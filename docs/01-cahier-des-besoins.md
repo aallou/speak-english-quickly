@@ -1,7 +1,9 @@
 # Cahier des besoins : application d'apprentissage de l'anglais (web puis mobile)
 
-> Version 0.1, 20 décembre 2026. Document à valider avant toute ligne de code.
-> Nom de travail du produit : **SpeakPath** (provisoire, à remplacer).
+> Version 0.2, 21 décembre 2026. Document à valider avant toute ligne de code.
+> Nom proposé : **SpeakLoop** (voir §14, à valider).
+>
+> Changements v0.2 : schéma de la stack de la référence (§1.3), transcription synchronisée corrigée (elle existe sur la référence), connexion Google/Apple retirée, réponses aux points ouverts intégrées (§12), paramètres activables (§6.1), hébergement européen (§9), contenu produit par Claude (§11), proposition de nom et d'identité visuelle (§14).
 
 ---
 
@@ -19,7 +21,7 @@ Le site de référence est une **plateforme d'adhésion** qui accompagne une sé
 **Contenu d'une unité**
 - Un thème (ex. « Resilience ») et un titre de texte.
 - Un **audio** d'environ 1 minute.
-- Un **texte de lecture**, verrouillé tant que l'audio n'a pas été écouté 3 fois en entier.
+- Un **texte de lecture**, verrouillé tant que l'audio n'a pas été écouté 3 fois en entier, puis affiché « Read with audio » : chaque mot du texte possède un **horodatage** (début/fin en secondes), ce qui permet de suivre le texte mot à mot pendant l'écoute.
 - Un **point de grammaire** avec une astuce.
 - **15 mots de vocabulaire** (nature, définition, exemple).
 - Une **grille de suivi des mots** : chaque mot doit être réutilisé 5 fois, l'apprenant coche chaque utilisation.
@@ -47,7 +49,60 @@ Découverte (méthode, niveaux) → aperçu gratuit d'un niveau (unité 1 ouvert
 - Interface bilingue anglais / arabe (public arabophone visé).
 - Progression sauvegardée côté serveur si connecté, dans le navigateur sinon.
 - Communauté WhatsApp.
-- Stack observée : Supabase (auth, base, fichiers), Cloudflare (hébergement), Google (connexion). Pas d'application native, seulement un site installable sur l'écran d'accueil.
+- Stack observée : Supabase (auth, base, fichiers), Cloudflare (hébergement), Google (connexion), détaillée au §1.3. Pas d'application native, seulement un site installable sur l'écran d'accueil.
+
+### 1.3 Comment fonctionne la stack de la référence
+
+Constat fait le 21/12/2026 en inspectant le site (en-têtes HTTP, politique de sécurité du contenu, page d'une unité, politique de confidentialité). Ce qui suit est **observé** sauf mention « déduit ».
+
+**Les briques**
+- **Cloudflare** : tout le trafic passe par son réseau (en-têtes `server: cloudflare`, `cf-ray`). Il fournit le certificat HTTPS, la protection et l'exécution du site. Le site lui-même est une application **vinext** (réimplémentation de Next.js sur Vite, faite pour tourner sur **Cloudflare Workers**, des fonctions exécutées au plus près de l'utilisateur). Les pages sont générées côté serveur à chaque requête (`cache-control: no-store`).
+- **Supabase** (un seul projet `*.supabase.co`) regroupe trois services :
+  - **Auth** : comptes email + mot de passe (haché) et connexion Google ; la session est gardée dans un cookie.
+  - **Base PostgreSQL** : profils, progression (unités ouvertes, écoutes terminées, unités finies, marques de vocabulaire), packages et droits obtenus par code.
+  - **Storage** : les audios sont dans un espace privé (`read-to-speak-audio/b1-core/unit-01.mp3`). Le navigateur ne reçoit qu'une **URL signée valable 1 heure**.
+- **Google** : uniquement pour « Continuer avec Google » (`accounts.google.com`).
+- Pas de prestataire de paiement, pas de publicité ; statistiques maison (simples compteurs de pages vues).
+
+**Schéma d'ensemble**
+```
+┌─────────────────────────── Navigateur de l'apprenant ────────────────────────────┐
+│  Pages HTML + JS (React)   │  Lecteur <audio>   │  localStorage (progression      │
+│                            │                    │  si non connecté)               │
+└──────┬─────────────────────┴─────────┬──────────┴────────────────────────────────┘
+       │ (1) HTTPS : pages, données     │ (4) MP3 via URL signée (1 h)
+       ▼                                │
+┌──────────────────────────────┐        │          ┌──────────────────────────┐
+│ CLOUDFLARE (réseau + CDN)    │        │          │ GOOGLE                   │
+│  • TLS, HSTS, protection     │        │          │ accounts.google.com      │
+│  • Worker « vinext »         │        │          │ (écran de consentement)  │
+│    = serveur Next.js         │        │          └───────────▲──────────────┘
+│    - rend les pages          │        │                      │ (2b) OAuth
+│    - lit la session (cookie) │        │                      │
+│    - filtre selon les droits │        │                      │
+└──────────┬───────────────────┘        │                      │
+           │ (2) (3) API Supabase       │                      │
+           ▼ (clé serveur / jeton)      ▼                      │
+┌───────────────────────────────────────────────────────────────┴───────────┐
+│ SUPABASE  (fwfulkynhahysjcefwcn.supabase.co)                               │
+│  ┌──────────────┐   ┌───────────────────────────┐   ┌───────────────────┐  │
+│  │ Auth         │   │ PostgreSQL                │   │ Storage (privé)   │  │
+│  │ email+mdp    │──▶│ profils, progression,     │   │ read-to-speak-    │  │
+│  │ Google OAuth │   │ marques vocabulaire,      │   │ audio/<niveau>/   │  │
+│  │ sessions JWT │   │ packages, codes, droits   │   │ unit-XX.mp3       │  │
+│  └──────────────┘   └───────────────────────────┘   └───────────────────┘  │
+└────────────────────────────────────────────────────────────────────────────┘
+```
+
+**Les parcours techniques**
+1. **Ouvrir une unité** : le navigateur demande `/learn/b1-core` à Cloudflare → le Worker lit le cookie de session, interroge Supabase (droits de l'utilisateur, progression) → il renvoie la page avec les données de l'unité **déjà intégrées** : titre, vocabulaire, questions, texte et **horodatages mot par mot**. Pour une unité verrouillée, le texte, le vocabulaire et les questions sont renvoyés **vides** : le contenu payant ne quitte jamais le serveur.
+2. **Connexion email** : formulaire → Worker → Supabase Auth vérifie le mot de passe → jeton de session → cookie posé sur le site.
+   **(2b) Connexion Google** : redirection vers Google → consentement → retour vers Supabase Auth, qui crée ou retrouve le compte → retour sur le site avec la session.
+3. **Saisir un code** : le Worker vérifie dans PostgreSQL que le code existe et n'est pas utilisé → il le marque comme utilisé par ce compte → il crée le droit sur le package → les unités se déverrouillent.
+4. **Écouter l'audio** : la page contient une URL Supabase Storage **signée** (jeton qui expire après 1 h). Le MP3 est téléchargé directement depuis Supabase, sans repasser par le Worker. Une copie de l'URL ne fonctionne donc plus après une heure.
+5. **Progression** : à chaque écoute terminée, unité finie ou mot coché, le site enregistre l'événement dans PostgreSQL (ou dans le navigateur si l'utilisateur n'est pas connecté).
+
+**Ce qu'on en retient pour notre projet** : la séparation « serveur qui filtre selon les droits » et « fichiers privés servis par URL signée » est bonne et sera reprise. En revanche, cette architecture est pensée pour un site web seul. Pour servir aussi une application mobile, nous plaçons toute la logique dans une **API commune** (§9), plutôt que dans le serveur du site.
 
 ### 1.2 Ce que nous reprenons et ce que nous améliorons
 
@@ -56,12 +111,14 @@ Découverte (méthode, niveaux) → aperçu gratuit d'un niveau (unité 1 ouvert
 | Méthode écoute → shadowing → lecture → vocabulaire → oral | Oui | **Reprise**, c'est le cœur du produit |
 | Contenu (textes, audios, livres) | Propriété de l'auteur | **Contenu original**, créé par nous (voir §11) |
 | Enregistrement de sa voix | Absent | **Ajouté** : s'enregistrer, se réécouter, comparer à l'audio |
-| Transcription synchronisée avec l'audio | Absente | **Ajoutée** (surlignage phrase par phrase) |
+| Transcription synchronisée avec l'audio | **Présente** : horodatage mot par mot, lecture « Read with audio » | **Reprise** : surlignage mot par mot, et clic sur un mot ou une phrase pour réécouter à partir de là |
 | Révision espacée du vocabulaire | Grille manuelle | **Ajoutée** en phase 2 |
 | Pratique avec l'IA | Bouton « Practice with AI » | Conversation et correction par IA en phase 2 |
-| Paiement | Codes hors site | Codes **et** abonnement en ligne (phase 2) |
+| Paiement | Codes hors site | Codes au MVP, **abonnement** en ligne ensuite (V2) |
 | Application mobile | Non | **Oui**, phase 3, avec le même code métier et la même API |
-| Langues d'interface | EN / AR | FR / EN / AR (extensible) |
+| Connexion | Email ou Google | **Email uniquement** (simplicité) |
+| Ordre des unités | Libre dans un niveau débloqué | **Paramétrable** : libre ou imposé (§6.1) |
+| Langues d'interface | EN / AR | FR / EN au lancement, extensible |
 
 ---
 
@@ -96,11 +153,9 @@ Légende des priorités : **MVP** (première version web), **V2** (après lancem
 | ID | Fonctionnalité | Priorité |
 |---|---|---|
 | F-01 | Inscription email + mot de passe, vérification de l'email | MVP |
-| F-02 | Connexion avec Google | MVP |
 | F-03 | Mot de passe oublié / réinitialisation | MVP |
 | F-04 | Profil : nom, langue d'interface, niveau visé, objectif quotidien | MVP |
 | F-05 | Test de positionnement (10 à 15 questions + écoute) pour proposer un niveau | V2 |
-| F-06 | Connexion avec Apple (obligatoire sur iOS si Google est proposé) | V3 |
 | F-07 | Suppression du compte et export des données (RGPD) | MVP |
 
 ### 4.2 Catalogue et contenu
@@ -118,7 +173,7 @@ Légende des priorités : **MVP** (première version web), **V2** (après lancem
 | F-20 | Lecteur audio : lecture/pause, barre de progression, vitesses 0,75 / 1 / 1,25, boucles 1/2/3/5, recommencer | MVP |
 | F-21 | Compteur d'écoutes complètes ; le texte se débloque après 3 écoutes | MVP |
 | F-22 | Étape shadowing guidée : audio découpé en phrases, lecture phrase par phrase avec pause pour répéter | MVP |
-| F-23 | Texte de lecture avec surlignage synchronisé à l'audio | MVP |
+| F-23 | Texte de lecture avec surlignage **mot par mot** synchronisé à l'audio ; clic sur un mot pour reprendre la lecture à cet endroit | MVP |
 | F-24 | Point de grammaire + astuce | MVP |
 | F-25 | Fiche vocabulaire (15 mots) : nature, définition, exemple, prononciation audio | MVP |
 | F-26 | Grille de suivi : 5 marques par mot, cochées par l'apprenant | MVP |
@@ -147,7 +202,7 @@ Légende des priorités : **MVP** (première version web), **V2** (après lancem
 |---|---|---|
 | F-50 | Notion de **package** (ensemble de livres/niveaux) et de **droit d'accès** (entitlement) par compte | MVP |
 | F-51 | Saisie d'un **code d'accès** à usage unique qui débloque un package | MVP |
-| F-52 | Paiement en ligne (Stripe) : achat d'un niveau ou abonnement mensuel/annuel | V2 |
+| F-52 | Abonnement en ligne (Stripe) mensuel / annuel, qui donne accès à tous les niveaux | V2 |
 | F-53 | Achats intégrés iOS / Android (obligatoires pour le contenu numérique dans les stores) | V3 |
 | F-54 | Espace enseignant : codes en lot, classes, suivi des élèves | V3 |
 
@@ -160,11 +215,12 @@ Légende des priorités : **MVP** (première version web), **V2** (après lancem
 | F-63 | Gestion des utilisateurs (recherche, droits, blocage) | MVP |
 | F-64 | Tableaux de bord d'usage (inscriptions, rétention, unités terminées) | V2 |
 | F-65 | Brouillon / publication d'une unité, prévisualisation | MVP |
+| F-66 | Écran des paramètres activables (§6.1) : modifier un réglage sans redéployer | MVP |
 
 ### 4.7 Transverse
 | ID | Fonctionnalité | Priorité |
 |---|---|---|
-| F-70 | Interface en français, anglais et arabe (droite à gauche) | MVP (FR + EN), V2 (AR) |
+| F-70 | Interface en français et anglais ; d'autres langues pourront être ajoutées | MVP |
 | F-71 | Pages publiques : accueil, méthode, niveaux, tarifs, mentions légales, confidentialité, CGU | MVP |
 | F-72 | Mode hors ligne (unités téléchargées) | V3 (mobile) |
 
@@ -177,18 +233,18 @@ Légende des priorités : **MVP** (première version web), **V2** (après lancem
 2. Choisit un niveau ou clique « Essayer gratuitement ».
 3. Fait l'unité 1 sans compte ; la progression est gardée dans le navigateur.
 4. À la fin, on lui propose de créer un compte pour garder sa progression.
-5. Inscription → la progression locale est rattachée au compte.
+5. Inscription (nom, email, mot de passe, puis confirmation de l'email) → la progression locale est rattachée au compte.
 
 ### 5.2 Débloquer un niveau
 1. Depuis une unité verrouillée ou le tableau de bord : « Débloquer ce niveau ».
 2. MVP : saisie d'un code → vérification → accès immédiat.
-3. V2 : choix d'une offre → paiement Stripe → accès immédiat.
+3. V2 : souscription à l'abonnement → paiement Stripe → accès immédiat à tous les niveaux.
 
 ### 5.3 Une séance type (15 à 20 min)
 1. Tableau de bord → « Continuer : Unité 4 ».
 2. **Écouter** : 3 écoutes complètes (compteur visible) → le texte se déverrouille.
 3. **Shadowing** : phrase par phrase, l'apprenant répète en même temps.
-4. **Lire** : texte surligné avec l'audio, puis lecture à voix haute seul (enregistrement facultatif).
+4. **Lire** : texte surligné mot par mot avec l'audio, puis lecture à voix haute seul (enregistrement facultatif).
 5. **Grammaire** : lecture du point et de l'astuce.
 6. **Vocabulaire** : les 15 mots ; il coche chaque réutilisation dans la grille.
 7. **Parler** : enregistre ses réponses aux 4 questions.
@@ -206,33 +262,51 @@ Créer une unité en brouillon → saisir texte, vocabulaire, grammaire, questio
 
 - **R-01** Le texte d'une unité est visible après **3 écoutes complètes** (une écoute compte si au moins 95 % de l'audio a été joué, quelle que soit la vitesse).
 - **R-02** Une unité peut être terminée quand : 3 écoutes faites, et au moins 1 question orale enregistrée (ajustable dans l'admin).
-- **R-03** Les unités d'un niveau débloqué sont toutes accessibles ; l'ordre est conseillé, pas imposé (à confirmer, voir §12).
+- **R-03** L'ordre des unités dépend du paramètre `unitOrder` (§6.1) : en mode **libre**, toutes les unités d'un niveau débloqué sont ouvertes ; en mode **imposé**, une unité s'ouvre quand la précédente est terminée.
 - **R-04** Un mot est « maîtrisé » quand il a 5 marques.
 - **R-05** Un code est utilisable une seule fois, par un seul compte ; il peut avoir une date d'expiration.
 - **R-06** L'unité 1 de chaque niveau est toujours gratuite.
 - **R-07** Le streak augmente si l'utilisateur termine au moins une étape dans la journée (fuseau horaire de l'utilisateur).
-- **R-08** Les règles R-01, R-02, R-04, R-07 sont codées **une seule fois** dans le paquet partagé et utilisées par le web, le mobile et l'API.
+- **R-08** Les règles R-01 à R-07 sont codées **une seule fois** dans le paquet partagé et utilisées par le web, le mobile et l'API.
+
+### 6.1 Paramètres activables (feature flags)
+
+Certains comportements se règlent depuis l'administration, sans nouvelle version de l'application. Les valeurs sont stockées en base, exposées par l'API (`GET /config`) et lues par les règles partagées.
+
+| Clé | Valeurs | Défaut | Portée |
+|---|---|---|---|
+| `unitOrder` | `free` (libre) / `sequential` (imposé) | `sequential` | globale, modifiable par niveau |
+| `listensToUnlockText` | nombre (0 = texte toujours visible) | 3 | globale |
+| `unitCompletionRequires` | liste d'étapes requises | écoutes + 1 question orale | globale |
+| `freeUnitsPerLevel` | nombre | 1 | globale |
+| `accessMode` | `codes` / `codes+subscription` | `codes` | globale |
+| `aiPractice` | activé / désactivé | désactivé | globale (V2) |
+
+Un paramètre défini sur un niveau prend le pas sur la valeur globale.
 
 ---
 
 ## 7. Modèle de données (première version)
 
 ```
-User (id, email, name, locale, targetLevel, dailyGoalMin, role, createdAt)
-AuthIdentity (userId, provider[email|google|apple], providerId)
+User (id, email, passwordHash, emailVerifiedAt, name, locale, targetLevel, dailyGoalMin, role, createdAt)
 
 Level (id, code[A2..C1], title, description, order)
 Book (id, levelId, kind[core|continuation], title, coverUrl, order)
 Unit (id, bookId, number, kind[standard|review], theme, title, status[draft|published], isFree)
 UnitAudio (unitId, url, durationMs)
-Segment (id, unitId, order, text, startMs, endMs)          -- phrases pour shadowing et surlignage
+Segment (id, unitId, order, text, startMs, endMs)          -- phrases, pour le shadowing
+WordTiming (unitId, index, word, startMs, endMs)          -- mots, pour le surlignage synchronisé
 Grammar (unitId, title, explanation, tip)
 VocabularyItem (id, unitId, word, partOfSpeech, definition, example, audioUrl)
 SpeakingPrompt (id, unitId, order, text)
 
 Package (id, name, levelIds[])
-Entitlement (userId, packageId, source[code|stripe|iap], grantedAt, expiresAt)
+Entitlement (userId, packageId, source[code|subscription], grantedAt, expiresAt)
+Subscription (userId, stripeCustomerId, status, currentPeriodEnd)   -- V2
 AccessCode (code, packageId, batchId, redeemedBy, redeemedAt, expiresAt)
+
+FeatureFlag (key, scope[global|level], scopeId?, value, updatedAt)
 
 UnitProgress (userId, unitId, listenCount, textUnlocked, stepsDone[], completedAt)
 WordMark (userId, vocabularyItemId, marks 0..5, updatedAt)
@@ -251,10 +325,10 @@ DailyActivity (userId, date, minutes, stepsDone)
 | **Accessibilité** | WCAG 2.1 AA : contraste, navigation clavier, lecteur audio pilotable au clavier, sous-titres/transcription. |
 | **Sécurité** | HTTPS partout ; mots de passe hachés (argon2/bcrypt) ; jetons courts + rafraîchissement ; limitation des tentatives (login, codes) ; audios servis par URL signée à durée courte. |
 | **Protection du contenu** | Contenu payant uniquement via l'API après vérification des droits ; pas de lien direct permanent vers les fichiers. |
-| **Vie privée / RGPD** | Consentement explicite pour l'enregistrement du micro ; enregistrements privés, supprimables ; export et suppression du compte ; données hébergées dans l'UE ; aucune publicité ni traceur tiers. |
+| **Vie privée / RGPD** | Consentement explicite pour l'enregistrement du micro ; enregistrements privés, supprimables ; export et suppression du compte ; **toutes les données hébergées dans l'UE chez un fournisseur européen** ; aucune publicité ni traceur tiers. |
 | **Disponibilité** | 99,5 % ; sauvegarde quotidienne de la base, rétention 30 jours. |
 | **Hors ligne** | Web : tolérer une coupure courte (progression mise en file puis envoyée). Mobile : unités téléchargeables (V3). |
-| **Internationalisation** | Tous les textes d'interface dans des fichiers de traduction partagés ; support droite à gauche pour l'arabe. |
+| **Internationalisation** | Tous les textes d'interface dans des fichiers de traduction partagés ; FR et EN au lancement, ajout d'une langue sans modifier le code. |
 | **Qualité** | Tests unitaires sur les règles métier partagées, tests d'API, tests de bout en bout sur le parcours d'une unité ; intégration continue à chaque modification. |
 | **Observabilité** | Journaux structurés, suivi des erreurs (Sentry), métriques d'usage anonymisées. |
 | **Évolutivité** | Supporter 10 000 utilisateurs actifs sans changement d'architecture. |
@@ -288,8 +362,9 @@ Un **monorepo TypeScript** avec une **API unique** et des **paquets partagés**.
                     │ (Prisma ou   │   │ R2) : audios, enreg. │
                     │  Drizzle)    │   │ URLs signées + CDN   │
                     └──────────────┘   └──────────────────────┘
-                     Services externes : Google/Apple OAuth, email transactionnel,
-                     Stripe (V2), reconnaissance vocale + LLM (V2), Sentry
+                     Services externes : email transactionnel (Brevo), Stripe (V2),
+                     reconnaissance vocale + LLM (V2), Sentry (région UE)
+                     Hébergement : Scaleway, Paris (web, API, base, fichiers)
 ```
 
 ### 9.2 Organisation du dépôt
@@ -302,7 +377,7 @@ english/
 ├─ packages/
 │  ├─ core/         Types, schémas Zod, règles métier (déblocage, streak, maîtrise)
 │  ├─ api-client/   Client typé de l'API, utilisé par web ET mobile
-│  ├─ i18n/         Traductions FR / EN / AR
+│  ├─ i18n/         Traductions FR / EN
 │  ├─ ui-tokens/    Couleurs, typographie, espacements communs web/mobile
 │  └─ config/       ESLint, TypeScript, Prettier partagés
 ├─ docs/            Ce cahier des besoins, le plan, les décisions d'architecture
@@ -318,20 +393,23 @@ Outils : **pnpm** (espaces de travail) + **Turborepo** (builds et tests en cache
 | Mobile | Expo (React Native) | Réutilise React, `core`, `api-client`, `i18n` ; builds iOS/Android simplifiés |
 | API | Fastify + Zod + OpenAPI | Léger, rapide ; les schémas Zod de `core` servent à la validation et à la doc |
 | Base | PostgreSQL + Prisma | Relationnel adapté au modèle ; migrations versionnées |
-| Auth | Sessions/JWT gérés par l'API (ex. Better Auth), OAuth Google puis Apple | Même authentification pour web et mobile |
-| Fichiers | S3 compatible (Cloudflare R2 ou Scaleway) + URLs signées | Peu coûteux, CDN, protection du contenu |
+| Auth | Email + mot de passe uniquement, géré par l'API (ex. Better Auth) : vérification d'email, réinitialisation, jetons d'accès courts + jeton de rafraîchissement | Simple, une seule méthode pour web et mobile ; pas de dépendance à Google ou Apple |
+| Fichiers | Scaleway Object Storage (Paris, compatible S3) + URLs signées + Edge Services (CDN) | Peu coûteux, protection du contenu, données en France |
 | Audio | Lecteur maison sur `<audio>` (web) et `expo-audio` (mobile), logique commune dans `core` | Contrôle des écoutes et des segments |
 | Enregistrement | MediaRecorder (web), `expo-audio` (mobile) → envoi direct vers le stockage | Pas de transit lourd par l'API |
 | IA (V2) | Reconnaissance vocale (type Whisper) + LLM pour le retour | Correction des réponses orales |
-| Paiement (V2) | Stripe (web), RevenueCat pour les stores (V3) | Gère abonnements et achats intégrés |
-| Hébergement | Web : Vercel ; API + base : Railway / Render / Scaleway (UE) | Simple à démarrer, évolutif |
+| Paiement (V2) | Stripe Billing (abonnement web), RevenueCat pour les stores (V3) | Gère abonnements et achats intégrés |
+| Email | Brevo (France) | Emails de vérification et de réinitialisation, données dans l'UE |
+| Hébergement | **Scaleway (France)** : Serverless Containers pour le web et l'API, Managed PostgreSQL, Object Storage. Alternatives européennes : Clever Cloud, OVHcloud | Fournisseur européen, données dans l'UE, coût faible au démarrage |
 | CI/CD | GitHub Actions | Lint, tests, build à chaque modification |
 
 **Alternative plus rapide** : utiliser Supabase (auth, base, stockage, comme le site de référence) à la place de l'API maison. Moins de code au départ, mais la logique métier se retrouve dispersée et l'API est moins maîtrisée pour le mobile. Recommandation : API maison, car vous voulez un vrai projet évolutif web + mobile.
 
 ### 9.4 Contrat d'API (premières routes)
 ```
-POST /auth/signup | /auth/login | /auth/google | /auth/refresh | /auth/logout
+POST /auth/signup | /auth/login | /auth/refresh | /auth/logout
+POST /auth/verify-email | /auth/forgot-password | /auth/reset-password
+GET  /config                  (paramètres activables)
 GET  /me                      PATCH /me            DELETE /me
 GET  /levels                  GET /levels/:code    (livres + unités + statut pour l'utilisateur)
 GET  /units/:id               (contenu, filtré selon droits et déblocage)
@@ -342,34 +420,33 @@ PUT  /vocabulary/:id/marks
 POST /recordings/upload-url   POST /recordings     GET /recordings?unitId=
 POST /codes/redeem
 GET  /dashboard               (unité en cours, streak, stats)
-/admin/*                      (contenu, codes, utilisateurs : rôle admin requis)
+/admin/*                      (contenu, codes, utilisateurs, paramètres : rôle admin requis)
 ```
 
 ---
 
 ## 10. Hors périmètre du MVP
-Paiement en ligne, IA, application mobile, test de positionnement, espace enseignant, mode hors ligne complet, arabe (prévu techniquement mais traduit en V2), communauté intégrée.
+Abonnement en ligne, IA, application mobile, test de positionnement, espace enseignant, mode hors ligne complet, connexion par Google ou Apple, langues autres que FR/EN, communauté intégrée.
 
 ---
 
 ## 11. Contenu pédagogique (point critique)
-Les livres, textes et audios de readtospeakbooks.com appartiennent à leur auteur : nous **ne pouvons pas les reprendre**. Il faut produire notre propre contenu :
-- Pour le MVP : **1 niveau complet (B1 conseillé, 12 unités + 4 révisions)**, plus l'unité 1 des autres niveaux pour l'aperçu.
-- Textes de 120 à 200 mots selon le niveau, 15 mots et 4 questions par unité.
-- Audios : voix humaine (meilleur) ou synthèse vocale neuronale de qualité, avec horodatage des phrases.
-- Prévoir un modèle de fiche de rédaction et une relecture par un anglophone.
+Les livres, textes et audios de readtospeakbooks.com appartiennent à leur auteur : nous **ne les reprenons pas**. Le contenu est produit par **Claude** :
+- **Textes, vocabulaire, grammaire, questions orales** : rédigés par Claude selon une fiche modèle par niveau (longueur du texte de 120 à 220 mots, 15 mots cibles adaptés au niveau CECRL, 1 point de grammaire, 4 questions orales). Un fichier JSON par unité, relu par vous avant publication.
+- **Audios** : Claude ne produit pas de son lui-même. Les audios sont générés par une **synthèse vocale neuronale** qui renvoie aussi l'horodatage de chaque mot (nécessaire au surlignage). Choix du service à l'étape 3, en privilégiant la qualité de la voix et l'hébergement UE ; candidats : ElevenLabs, Azure Speech (région UE), Google Cloud TTS (région UE). Deux voix (une féminine, une masculine), accent américain ou britannique à choisir.
+- **Volume MVP** : 1 niveau complet (B1 : 24 unités + 8 révisions), plus l'unité 1 gratuite des autres niveaux.
+- **Contrôle qualité** : relecture du niveau de langue, vérification que chaque mot cible apparaît dans le texte, écoute de chaque audio avant publication.
 
----
-
-## 12. Points à trancher
-1. Nom du produit et identité visuelle.
-2. Langues d'interface au lancement : FR + EN, ou FR + EN + AR tout de suite ?
-3. Ordre des unités imposé ou libre (R-03) ?
-4. Modèle économique : codes seuls au MVP, puis abonnement (recommandé) ou achat par niveau ?
-5. Production du contenu : qui écrit, quelle voix pour les audios ?
-6. Hébergement : préférence pour un fournisseur européen ?
-
----
+## 12. Décisions prises (21/12/2026)
+| # | Question | Décision |
+|---|---|---|
+| 1 | Nom et identité visuelle | Proposition de Claude au §14, **à valider** |
+| 2 | Langues d'interface au lancement | **FR + EN** |
+| 3 | Ordre des unités | **Paramétrable** (libre ou imposé), voir §6.1 |
+| 4 | Modèle économique | **Codes seuls** au MVP, **abonnement** ensuite |
+| 5 | Production du contenu | **Claude** rédige ; audio par synthèse vocale (§11) |
+| 6 | Hébergement | **Fournisseur européen** : Scaleway (France) recommandé |
+| 7 | Connexion | **Email uniquement**, pas de Google ni Apple |
 
 ## 13. Glossaire
 - **CECRL** : Cadre européen commun de référence pour les langues (A1 à C2).
@@ -377,3 +454,35 @@ Les livres, textes et audios de readtospeakbooks.com appartiennent à leur auteu
 - **Entitlement / droit d'accès** : ce qu'un compte a le droit d'ouvrir.
 - **Monorepo** : un seul dépôt de code contenant plusieurs applications et paquets partagés.
 - **API** : le serveur commun auquel le web et le mobile s'adressent.
+- **Feature flag / paramètre activable** : réglage qui change un comportement de l'application sans nouvelle version.
+- **URL signée** : lien vers un fichier privé, valable un temps limité.
+
+---
+
+## 14. Proposition de nom et d'identité visuelle
+
+### 14.1 Noms proposés
+| Nom | Idée | Avis |
+|---|---|---|
+| **SpeakLoop** (recommandé) | La boucle de la méthode : écouter, répéter, parler, recommencer | Court, compréhensible en français comme en anglais, évoque la répétition |
+| **Shadowly** | Le shadowing, cœur de la méthode | Original, mais le mot « shadowing » est peu connu des débutants |
+| **EchoPath** | Faire écho à l'audio, un chemin de niveau en niveau | Doux et clair, un peu plus générique |
+| **Speak English Quickly** | Le nom du dépôt | Très explicite, mais long et difficile à protéger |
+
+Avant de fixer le nom : vérifier la disponibilité du nom de domaine (.com / .app / .fr), des noms sur les stores et l'absence de marque déposée (INPI, EUIPO).
+
+### 14.2 Identité visuelle (pour SpeakLoop)
+- **Logo** : une bulle de parole dont le contour forme une boucle, avec une petite onde sonore à l'intérieur.
+- **Couleurs** :
+  | Rôle | Couleur | Code |
+  |---|---|---|
+  | Principale (texte, en-têtes) | Bleu nuit | `#1F2A44` |
+  | Action (boutons, enregistrement) | Corail | `#FF6B4A` |
+  | Réussite (progression, mots maîtrisés) | Vert menthe | `#2BB673` |
+  | Surlignage du mot lu | Jaune doux | `#FFE08A` |
+  | Fond | Blanc cassé | `#FAF7F2` |
+- **Typographies** : *Plus Jakarta Sans* pour les titres, *Inter* pour le texte (libres de droits, hébergées par nos soins).
+- **Ton** : encourageant et direct, phrases courtes, aucune culpabilisation (« On reprend ? » plutôt que « Vous avez raté 3 jours »).
+- **Style** : interface aérée, grands boutons utilisables au pouce, le texte à lire est toujours l'élément le plus visible.
+
+Ces choix seront précisés dans les maquettes (étape 2).
