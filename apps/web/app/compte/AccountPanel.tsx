@@ -16,6 +16,7 @@ export function AccountPanel() {
   const [status, setStatus] = useState<string | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [confirmDelete, setConfirmDelete] = useState(false);
+  const [nameStatus, setNameStatus] = useState<'idle' | 'saving' | 'saved'>('idle');
   const locale: Locale = user?.locale ?? 'fr';
 
   useEffect(() => {
@@ -31,13 +32,15 @@ export function AccountPanel() {
       });
   }, [router]);
 
-  async function update(body: Parameters<typeof browserApi.updateMe>[0]) {
+  async function update(body: Parameters<typeof browserApi.updateMe>[0], showStatus = true) {
     setError(null);
     try {
       setUser(await browserApi.updateMe(body));
-      setStatus(t(locale, 'account.saved'));
+      if (showStatus) setStatus(t(locale, 'account.saved'));
+      return true;
     } catch (err) {
       setError(errorMessage(err, locale));
+      return false;
     }
   }
 
@@ -59,9 +62,12 @@ export function AccountPanel() {
         <p className="muted">{user.email}</p>
         <form
           className="row"
-          onSubmit={(e: FormEvent) => {
+          onSubmit={async (e: FormEvent) => {
             e.preventDefault();
-            void update({ name: name.trim() || null });
+            setNameStatus('saving');
+            setStatus(null);
+            const ok = await update({ name: name.trim() || null }, false);
+            setNameStatus(ok ? 'saved' : 'idle');
           }}
         >
           <label htmlFor="name" className="grow">
@@ -70,11 +76,18 @@ export function AccountPanel() {
               id="name"
               value={name}
               maxLength={60}
-              onChange={(e) => setName(e.target.value)}
+              onChange={(e) => {
+                setName(e.target.value);
+                setNameStatus('idle');
+              }}
             />
           </label>
-          <button type="submit" className="secondary">
-            {t(locale, 'account.save')}
+          <button
+            type="submit"
+            className="secondary"
+            disabled={nameStatus !== 'idle' || name.trim() === (user.name ?? '')}
+          >
+            {t(locale, nameStatus === 'saved' ? 'account.saved' : 'account.save')}
           </button>
         </form>
         <div className="row between">
@@ -106,6 +119,15 @@ export function AccountPanel() {
               </button>
             ))}
           </div>
+        </div>
+        <div className="row between">
+          <span>{t(locale, 'account.placement')}</span>
+          <span>
+            <b>{user.placementLevel ?? t(locale, 'account.placementNone')}</b>{' '}
+            <Link href="/positionnement">
+              {t(locale, user.placementLevel ? 'placement.retake' : 'placement.start')}
+            </Link>
+          </span>
         </div>
         {status && (
           <p className="ok small" role="status">

@@ -10,6 +10,7 @@ import { authRoutes } from './routes/auth';
 import { healthRoutes } from './routes/health';
 import { v1Routes } from './routes/levels';
 import { meRoutes } from './routes/me';
+import { placementRoutes } from './routes/placement';
 
 export interface AppDeps {
   db: Db;
@@ -45,6 +46,7 @@ export async function buildApp(env: AppEnv, deps?: AppDeps) {
         await scope.register(authPlugin, { db: deps.db });
         await scope.register(authRoutes, { db: deps.db, mailer: deps.mailer, env: authEnv });
         await scope.register(meRoutes, { db: deps.db, env: authEnv });
+        await scope.register(placementRoutes, { db: deps.db });
       },
       { prefix: '/v1' },
     );

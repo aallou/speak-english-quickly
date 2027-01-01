@@ -20,7 +20,7 @@ export function AccentPicker() {
     setError(null);
     try {
       await browserApi.updateMe({ preferredAccent: accent });
-      router.push('/compte');
+      router.push('/positionnement');
     } catch (err) {
       setError(errorMessage(err, locale));
       setBusy(false);

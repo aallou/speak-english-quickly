@@ -9,7 +9,7 @@ describe.skipIf(!process.env.DATABASE_URL)('connexion par code (base réelle)', 
   let db: Db;
   let app: Awaited<ReturnType<typeof buildApp>>;
   const { mailer, sent } = createMemoryMailer();
-  const email = `test-${Date.now()}@exemple.fr`;
+  const email = `test-auth-${Date.now()}@exemple.fr`;
 
   beforeAll(async () => {
     db = createDb();
@@ -24,8 +24,8 @@ describe.skipIf(!process.env.DATABASE_URL)('connexion par code (base réelle)', 
     );
   });
   afterAll(async () => {
-    await db.user.deleteMany({ where: { email: { startsWith: 'test-' } } });
-    await db.loginCode.deleteMany({ where: { email: { startsWith: 'test-' } } });
+    await db.user.deleteMany({ where: { email: { startsWith: 'test-auth-' } } });
+    await db.loginCode.deleteMany({ where: { email: { startsWith: 'test-auth-' } } });
     await app.close();
     await db.$disconnect();
   });
@@ -90,7 +90,7 @@ describe.skipIf(!process.env.DATABASE_URL)('connexion par code (base réelle)', 
   });
 
   it('bloque après 5 essais ratés', async () => {
-    const other = `test-essais-${Date.now()}@exemple.fr`;
+    const other = `test-auth-essais-${Date.now()}@exemple.fr`;
     await requestCode(other);
     const code = sent[0]!.code;
     const wrong = code === '000000' ? '111111' : '000000';
@@ -123,13 +123,13 @@ describe.skipIf(!process.env.DATABASE_URL)('connexion par code (base réelle)', 
   });
 
   it('limite à 5 codes par heure pour un même email', async () => {
-    const other = `test-limite-${Date.now()}@exemple.fr`;
+    const other = `test-auth-limite-${Date.now()}@exemple.fr`;
     for (let i = 0; i < 5; i++) expect((await requestCode(other)).statusCode).toBe(202);
     expect((await requestCode(other)).statusCode).toBe(429);
   });
 
   it('supprime le compte et ses sessions', async () => {
-    const other = `test-suppr-${Date.now()}@exemple.fr`;
+    const other = `test-auth-suppr-${Date.now()}@exemple.fr`;
     await requestCode(other);
     const token = verifyCodeResponseSchema.parse(
       (await verify(sent[0]!.code, other, 'mobile')).json(),

@@ -202,3 +202,41 @@ button.link {
 a {
   color: var(--color-terracotta-dark);
 }
+.pill {
+  background: var(--color-champagne);
+  color: var(--color-petrol);
+  font-weight: 600;
+  font-size: 13px;
+  padding: 6px 12px;
+  border-radius: 999px;
+}
+.progress {
+  height: 8px;
+  background: #e6e0d4;
+  border-radius: 99px;
+  overflow: hidden;
+}
+.progress div {
+  height: 100%;
+  background: var(--color-sage);
+}
+.question {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 4px 0;
+}
+.skills {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.skills li {
+  display: flex;
+  justify-content: space-between;
+  background: var(--color-beige);
+  border-radius: 12px;
+  padding: 12px 14px;
+}

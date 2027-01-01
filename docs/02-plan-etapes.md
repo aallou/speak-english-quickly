@@ -36,7 +36,7 @@ Démo : tests verts. (1 à 2 jours)
 Demande de code par email, saisie du code, choix de l'accent, sessions de 30 jours, déconnexion (dont tous les appareils), limitation des tentatives, profil, suppression de compte. Côté API + écrans web.
 Démo : se connecter avec un code reçu par email. (2 jours)
 
-**Étape 8. Test de positionnement**
+**Étape 8. Test de positionnement** *(livrée le 01/01/2027, en attente de fusion)*
 Test adaptatif (vocabulaire, grammaire, écoute), résultat et niveau recommandé, possibilité de refaire le test.
 Démo : passer le test et obtenir un niveau. (2 jours)
 

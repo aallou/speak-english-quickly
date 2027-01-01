@@ -2,11 +2,16 @@ import {
   apiErrorSchema,
   healthSchema,
   levelSummarySchema,
+  placementResultSchema,
+  placementStateSchema,
   userSchema,
   verifyCodeResponseSchema,
   type Health,
   type LevelSummary,
   type Locale,
+  type PlacementAnswerBody,
+  type PlacementResultPublic,
+  type PlacementState,
   type UpdateMeBody,
   type User,
   type VerifyCodeBody,
@@ -91,6 +96,17 @@ export function createApiClient(
     me: (): Promise<User> => request('GET', '/v1/me', userSchema),
     updateMe: (body: UpdateMeBody): Promise<User> => request('PATCH', '/v1/me', userSchema, body),
     deleteMe: () => request('DELETE', '/v1/me', okSchema),
+
+    placement: {
+      start: (): Promise<PlacementState> =>
+        request('POST', '/v1/placement/start', placementStateSchema, {}),
+      current: (): Promise<PlacementState> =>
+        request('GET', '/v1/placement/current', placementStateSchema),
+      answer: (body: PlacementAnswerBody): Promise<PlacementState> =>
+        request('POST', '/v1/placement/answer', placementStateSchema, body),
+      result: (): Promise<PlacementResultPublic> =>
+        request('GET', '/v1/placement/result', placementResultSchema),
+    },
   };
 }
 
