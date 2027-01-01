@@ -40,7 +40,7 @@ Démo : se connecter avec un code reçu par email. (2 jours)
 Test adaptatif (vocabulaire, grammaire, écoute), résultat et niveau recommandé, possibilité de refaire le test.
 Démo : passer le test et obtenir un niveau. (2 jours)
 
-**Étape 9. Catalogue** *(livrée le 02/01/2027, en attente de fusion)*
+**Étape 9. Catalogue** *(livrée et fusionnée le 02/01/2027)*
 Routes `/levels`, `/levels/:code` ; pages Niveaux et Niveau, avec les modules et le statut des unités.
 Démo : naviguer dans B1 et voir les unités verrouillées ou libres. (1 à 2 jours)
 
