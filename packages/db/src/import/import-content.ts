@@ -1,4 +1,4 @@
-import { type LEVEL_CODES, listLevels } from '@speakloop/core';
+import { DEFAULT_FLAGS, isFreeUnit, type LEVEL_CODES, listLevels } from '@speakloop/core';
 import type { Db } from '../client';
 import type { Prisma } from '../generated/client';
 import { levelCodeToDb } from '../level-code';
@@ -97,8 +97,8 @@ async function importUnit(db: Db, u: UnitFile, moduleId: string): Promise<number
     passageText: u.passage.text,
     wordCount: u.passage.word_count,
     status: u.status,
-    // Unité gratuite : la première de chaque niveau (paramètre freeUnitsPerLevel = 1).
-    isFree: u.module === 1 && u.number === 1,
+    // Unité gratuite d'après la règle partagée (R-06, paramètre freeUnitsPerLevel).
+    isFree: isFreeUnit(u, DEFAULT_FLAGS),
     reviewData:
       u.kind === 'review'
         ? ({

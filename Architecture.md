@@ -68,6 +68,20 @@ infra/          Docker Compose de développement
 docs/           Cahier des besoins, plan, ADR, diagrammes
 ```
 
+Règles métier de `packages/core` (règle R-08 du cahier : codées une seule fois, pour le web, le mobile et l'API) :
+
+| Fichier | Règles |
+|---|---|
+| `flags.ts` | Paramètres activables, valeur du niveau prioritaire sur la valeur globale (§6.1) |
+| `progress.ts` | Écoute complète à 95 %, texte débloqué après N écoutes, étapes requises pour terminer (R-01, R-02) |
+| `unit-status.ts` | Statut des unités d'un niveau : ordre libre ou imposé, accès, prochaine unité (R-03) |
+| `access.ts` | Unités gratuites, droits par niveau, codes d'activation (R-05, R-06) |
+| `login-code.ts` | Codes de connexion : format, durée, essais, limite par heure (R-06b) |
+| `accent.ts` | Accent utilisé : lecteur, puis profil, puis défaut (R-07b) |
+| `vocabulary.ts` | Marques et mots maîtrisés (R-04) |
+| `streak.ts` | Jour local et série de jours consécutifs (R-07) |
+| `placement.ts` | Test de positionnement adaptatif et niveau conseillé (F-05) |
+
 Règles de dépendance :
 
 - `core` ne dépend de rien d'autre que Zod. Il doit tourner partout (navigateur, Node, React Native).
