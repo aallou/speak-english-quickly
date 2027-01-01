@@ -99,15 +99,16 @@ model User {
   role            Role       @default(learner)
   createdAt       DateTime   @default(now()) @map("created_at")
 
-  sessions         Session[]
-  entitlements     Entitlement[]
-  redeemedCodes    ActivationCode[]
-  unitProgress     UnitProgress[]
-  wordUses         WordUse[]
-  wordMarks        WordMark[]
-  placementResults PlacementResult[]
-  recordings       Recording[]
-  dailyActivity    DailyActivity[]
+  sessions          Session[]
+  entitlements      Entitlement[]
+  redeemedCodes     ActivationCode[]
+  unitProgress      UnitProgress[]
+  wordUses          WordUse[]
+  wordMarks         WordMark[]
+  placementResults  PlacementResult[]
+  placementAttempts PlacementAttempt[]
+  recordings        Recording[]
+  dailyActivity     DailyActivity[]
 
   @@map("users")
 }
@@ -289,9 +290,9 @@ model VocabularyItem {
   audioKeyUs    String? @map("audio_key_us")
   audioKeyUk    String? @map("audio_key_uk")
 
-  unit     Unit       @relation(fields: [unitId], references: [id], onDelete: Cascade)
-  uses     WordUse[]
-  marks    WordMark[]
+  unit  Unit       @relation(fields: [unitId], references: [id], onDelete: Cascade)
+  uses  WordUse[]
+  marks WordMark[]
 
   @@unique([unitId, order])
   @@map("vocabulary_items")
@@ -313,12 +314,12 @@ model SpeakingPrompt {
 // ─── Offres, droits et codes d'activation ─────────────────────
 
 model Offer {
-  id         String      @id @default(cuid())
-  name       String
-  levelCodes LevelCode[] @map("level_codes")
+  id           String      @id @default(cuid())
+  name         String
+  levelCodes   LevelCode[] @map("level_codes")
   /// Durée des droits accordés, en jours (null = sans limite).
-  durationDays Int?      @map("duration_days")
-  createdAt  DateTime    @default(now()) @map("created_at")
+  durationDays Int?        @map("duration_days")
+  createdAt    DateTime    @default(now()) @map("created_at")
 
   entitlements    Entitlement[]
   activationCodes ActivationCode[]
@@ -477,6 +478,24 @@ model PlacementQuestion {
 
   @@index([level, skill])
   @@map("placement_questions")
+}
+
+/// Test en cours : les réponses restent côté serveur (la bonne réponse n'est jamais envoyée au navigateur).
+model PlacementAttempt {
+  id                String    @id @default(cuid())
+  userId            String    @map("user_id")
+  /// Question affichée en ce moment, à laquelle l'apprenant doit répondre.
+  currentQuestionId String?   @map("current_question_id")
+  /// Réponses données : [{ questionId, level, skill, choice, correct }].
+  answers           Json      @default("[]")
+  startedAt         DateTime  @default(now()) @map("started_at")
+  finishedAt        DateTime? @map("finished_at")
+  abandonedAt       DateTime? @map("abandoned_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId, startedAt])
+  @@map("placement_attempts")
 }
 
 model PlacementResult {

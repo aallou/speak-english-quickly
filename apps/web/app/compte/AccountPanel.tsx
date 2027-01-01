@@ -107,6 +107,15 @@ export function AccountPanel() {
             ))}
           </div>
         </div>
+        <div className="row between">
+          <span>{t(locale, 'account.placement')}</span>
+          <span>
+            <b>{user.placementLevel ?? t(locale, 'account.placementNone')}</b>{' '}
+            <Link href="/positionnement">
+              {t(locale, user.placementLevel ? 'placement.retake' : 'placement.start')}
+            </Link>
+          </span>
+        </div>
         {status && (
           <p className="ok small" role="status">
             {status}

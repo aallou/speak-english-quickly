@@ -10,4 +10,5 @@ export * from './streak';
 export * from './login-code';
 export * from './auth';
 export * from './placement';
+export * from './placement-api';
 export * from './health';

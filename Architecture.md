@@ -159,7 +159,7 @@ Le modèle complet est dans [`packages/db/prisma/schema.prisma`](packages/db/pri
 | Accès | `offers`, `entitlements`, `activation_codes` |
 | Réglages | `feature_flags` (global ou par niveau) |
 | Progression | `unit_progress` (écoutes, accent choisi pour l'unité, étapes faites), `word_uses`, `word_marks`, `recordings`, `daily_activity` |
-| Test de positionnement | `placement_questions`, `placement_results` |
+| Test de positionnement | `placement_questions`, `placement_attempts`, `placement_results` |
 
 Conventions : identifiants `cuid`, tables et colonnes en `snake_case`, dates en UTC. Les identifiants lisibles du contenu (`b1-m01-unit-01`, `pl-a2-01`) sont gardés comme clés stables, pour que les réimports ne cassent pas la progression des apprenants.
 
@@ -167,8 +167,19 @@ Conventions : identifiants `cuid`, tables et colonnes en `snake_case`, dates en 
 
 - Routes versionnées sous `/v1`, JSON uniquement, validées par des schémas Zod partagés avec les clients.
 - Le client typé `@speakloop/api-client` est la seule façon d'appeler l'API depuis le web et le mobile.
-- Routes existantes : `GET /health`, `GET /v1/levels`, `GET /v1/config`, la connexion et le profil (§9). Les routes prévues sont listées au §9 du cahier (authentification, unités, audio par accent, progression, codes d'activation, test de positionnement, back-office).
+- Routes existantes : `GET /health`, `GET /v1/levels`, `GET /v1/config`, la connexion et le profil (§9), le test de positionnement (ci-dessous). Les routes prévues sont listées au §9 du cahier (authentification, unités, audio par accent, progression, codes d'activation, test de positionnement, back-office).
 - Erreurs : format unique `{ error: { code, message } }`, codes HTTP standard.
+
+**Test de positionnement** (connexion requise). 20 questions, commençant en B1, qui montent ou descendent d'un niveau selon les réponses ; règles dans `packages/core/src/placement.ts`. La tentative en cours et ses réponses restent en base (`placement_attempts`) : la bonne réponse n'est jamais envoyée au navigateur, et le test reprend là où il s'est arrêté.
+
+| Route | Rôle |
+|---|---|
+| `POST /v1/placement/start` | Démarre un test (abandonne celui en cours) et renvoie la première question |
+| `GET /v1/placement/current` | Reprend le test en cours |
+| `POST /v1/placement/answer` | Enregistre la réponse à la question en cours ; renvoie la suivante, ou le résultat après la 20ᵉ |
+| `GET /v1/placement/result` | Dernier résultat (le plus récent fait foi, le niveau conseillé est aussi copié sur le profil) |
+
+En attendant la génération des audios du test, les questions d'écoute sont lues par la synthèse vocale du navigateur, dans l'accent choisi.
 
 ## 8. Audio, accents et stockage
 
