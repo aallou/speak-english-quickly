@@ -82,7 +82,13 @@ export function LevelView({ code }: { code: string }) {
                         <> · {t(locale, 'catalog.words', { count: u.wordCount })}</>
                       )}
                     </span>
-                    <b lang="en">{u.title}</b>
+                    {locked ? (
+                      <b lang="en">{u.title}</b>
+                    ) : (
+                      <Link href={`/unites/${u.slug}`} className="unit-link" lang="en">
+                        {u.title}
+                      </Link>
+                    )}
                     <span className="muted small">{u.themeFr}</span>
                   </div>
                   <div className="unit-side">

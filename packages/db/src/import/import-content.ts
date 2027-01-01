@@ -1,3 +1,7 @@
+import { existsSync } from 'node:fs';
+import { readFile } from 'node:fs/promises';
+import { extname, join } from 'node:path';
+import { AUDIO_CONTENT_TYPES, type Storage } from '@speakloop/storage';
 import { DEFAULT_FLAGS, isFreeUnit, type LEVEL_CODES, listLevels } from '@speakloop/core';
 import type { Db } from '../client';
 import type { Prisma } from '../generated/client';
@@ -20,6 +24,33 @@ export interface ImportReport {
   units: number;
   vocabulary: number;
   placementQuestions: number;
+  audiosUploaded: number;
+}
+
+/** Envoie dans le stockage les fichiers audio cités par les unités et présents sur le disque. */
+async function uploadAudios(
+  units: UnitFile[],
+  root: string,
+  storage: Storage,
+  force: boolean,
+): Promise<number> {
+  let count = 0;
+  for (const u of units) {
+    for (const a of Object.values(u.audio)) {
+      if (!a?.file) continue;
+      const path = join(root, a.file);
+      if (!existsSync(path)) continue;
+      if (!force && (await storage.exists(a.file))) continue;
+      const ext = extname(a.file).slice(1);
+      await storage.put(
+        a.file,
+        await readFile(path),
+        AUDIO_CONTENT_TYPES[ext] ?? 'application/octet-stream',
+      );
+      count++;
+    }
+  }
+  return count;
 }
 
 /**
@@ -27,7 +58,18 @@ export interface ImportReport {
  * Les lignes liées à la progression des apprenants (mots, consignes orales) sont mises à jour
  * sur place, jamais supprimées puis recréées, pour ne pas perdre leur historique.
  */
-export async function importContent(db: Db, contentRoot: string): Promise<ImportReport> {
+export interface ImportOptions {
+  /** Stockage où envoyer les fichiers audio présents dans content/audio (sinon, seules les métadonnées). */
+  storage?: Storage;
+  /** Renvoie les audios même s'ils sont déjà dans le stockage. */
+  forceUpload?: boolean;
+}
+
+export async function importContent(
+  db: Db,
+  contentRoot: string,
+  options: ImportOptions = {},
+): Promise<ImportReport> {
   const { units, placement } = await readContent(contentRoot);
   const report: ImportReport = {
     levels: 0,
@@ -35,7 +77,17 @@ export async function importContent(db: Db, contentRoot: string): Promise<Import
     units: 0,
     vocabulary: 0,
     placementQuestions: 0,
+    audiosUploaded: 0,
   };
+  if (options.storage) {
+    await options.storage.ensureBucket();
+    report.audiosUploaded = await uploadAudios(
+      units,
+      contentRoot,
+      options.storage,
+      !!options.forceUpload,
+    );
+  }
 
   const levelIds = new Map<string, string>();
   for (const l of listLevels()) {

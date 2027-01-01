@@ -1,5 +1,10 @@
 import {
   apiErrorSchema,
+  audioUrlSchema,
+  listenResponseSchema,
+  unitDetailSchema,
+  unitStepSchema,
+  accentSchema,
   healthSchema,
   levelCardSchema,
   levelDetailSchema,
@@ -7,7 +12,13 @@ import {
   placementStateSchema,
   userSchema,
   verifyCodeResponseSchema,
+  type Accent,
+  type AudioUrl,
   type Health,
+  type ListenBody,
+  type ListenResponse,
+  type UnitDetail,
+  type UnitStep,
   type LevelCard,
   type LevelDetail,
   type Locale,
@@ -109,6 +120,38 @@ export function createApiClient(
         request('POST', '/v1/placement/answer', placementStateSchema, body),
       result: (): Promise<PlacementResultPublic> =>
         request('GET', '/v1/placement/result', placementResultSchema),
+    },
+
+    units: {
+      get: (slug: string): Promise<UnitDetail> =>
+        request('GET', `/v1/units/${encodeURIComponent(slug)}`, unitDetailSchema),
+      audioUrl: (slug: string, accent: Accent): Promise<AudioUrl> =>
+        request(
+          'GET',
+          `/v1/units/${encodeURIComponent(slug)}/audio?accent=${accent}`,
+          audioUrlSchema,
+        ),
+      listen: (slug: string, body: ListenBody): Promise<ListenResponse> =>
+        request(
+          'POST',
+          `/v1/units/${encodeURIComponent(slug)}/listens`,
+          listenResponseSchema,
+          body,
+        ),
+      markStep: (slug: string, step: UnitStep): Promise<{ stepsDone: UnitStep[] }> =>
+        request(
+          'POST',
+          `/v1/units/${encodeURIComponent(slug)}/steps`,
+          z.object({ stepsDone: z.array(unitStepSchema) }),
+          { step },
+        ),
+      setAccent: (slug: string, accent: Accent): Promise<{ accent: Accent }> =>
+        request(
+          'PATCH',
+          `/v1/units/${encodeURIComponent(slug)}/accent`,
+          z.object({ accent: accentSchema }),
+          { accent },
+        ),
     },
   };
 }
