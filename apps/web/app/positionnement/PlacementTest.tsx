@@ -115,7 +115,7 @@ export function PlacementTest() {
             </li>
           ))}
         </ul>
-        <Link className="button primary" href="/">
+        <Link className="button primary" href={`/niveaux/${encodeURIComponent(r.level)}`}>
           {t(locale, 'placement.startLevel', { level: r.level })}
         </Link>
         <button

@@ -7,6 +7,7 @@ import type { Env } from './env';
 import type { Mailer } from './lib/mailer';
 import { authPlugin } from './plugins/auth';
 import { authRoutes } from './routes/auth';
+import { catalogRoutes } from './routes/catalog';
 import { healthRoutes } from './routes/health';
 import { v1Routes } from './routes/levels';
 import { meRoutes } from './routes/me';
@@ -34,7 +35,7 @@ export async function buildApp(env: AppEnv, deps?: AppDeps) {
   await app.register(cookie);
   await app.register(rateLimit, { global: false });
   await app.register(healthRoutes);
-  await app.register(v1Routes, { prefix: '/v1' });
+  await app.register(v1Routes, { prefix: '/v1', withStaticLevels: !deps });
   if (deps) {
     const authEnv = {
       AUTH_SECRET: env.AUTH_SECRET ?? '',
@@ -47,6 +48,7 @@ export async function buildApp(env: AppEnv, deps?: AppDeps) {
         await scope.register(authRoutes, { db: deps.db, mailer: deps.mailer, env: authEnv });
         await scope.register(meRoutes, { db: deps.db, env: authEnv });
         await scope.register(placementRoutes, { db: deps.db });
+        await scope.register(catalogRoutes, { db: deps.db });
       },
       { prefix: '/v1' },
     );

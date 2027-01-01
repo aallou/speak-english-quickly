@@ -167,8 +167,10 @@ Conventions : identifiants `cuid`, tables et colonnes en `snake_case`, dates en 
 
 - Routes versionnées sous `/v1`, JSON uniquement, validées par des schémas Zod partagés avec les clients.
 - Le client typé `@speakloop/api-client` est la seule façon d'appeler l'API depuis le web et le mobile.
-- Routes existantes : `GET /health`, `GET /v1/levels`, `GET /v1/config`, la connexion et le profil (§9), le test de positionnement (ci-dessous). Les routes prévues sont listées au §9 du cahier (authentification, unités, audio par accent, progression, codes d'activation, test de positionnement, back-office).
+- Routes existantes : `GET /health`, `GET /v1/levels`, `GET /v1/config`, la connexion et le profil (§9), le catalogue et le test de positionnement (ci-dessous). Les routes prévues sont listées au §9 du cahier (authentification, unités, audio par accent, progression, codes d'activation, test de positionnement, back-office).
 - Erreurs : format unique `{ error: { code, message } }`, codes HTTP standard.
+
+**Catalogue** (sans compte possible ; la session, si elle existe, personnalise la réponse). `GET /v1/levels` liste les 6 niveaux (modules rédigés, unités terminées, droit en cours, niveau conseillé). `GET /v1/levels/:code` donne les modules et le statut de chaque unité (verrouillée faute de droit, verrouillée par l'ordre imposé, à commencer, en cours, terminée) et la prochaine unité à faire. Les statuts sont calculés par `computeUnitStatuses` (`packages/core/src/unit-status.ts`), avec les feature flags de la base (ordre des unités, unités gratuites). Pour l'instant, toutes les unités importées sont listées ; le filtre sur les unités publiées viendra avec le back-office.
 
 **Test de positionnement** (connexion requise). 20 questions, commençant en B1, qui montent ou descendent d'un niveau selon les réponses ; règles dans `packages/core/src/placement.ts`. La tentative en cours et ses réponses restent en base (`placement_attempts`) : la bonne réponse n'est jamais envoyée au navigateur, et le test reprend là où il s'est arrêté.
 

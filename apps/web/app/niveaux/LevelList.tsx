@@ -1,0 +1,82 @@
+'use client';
+
+import type { LevelCard } from '@speakloop/core';
+import { t, type MessageKey } from '@speakloop/i18n';
+import Link from 'next/link';
+import { useEffect, useState } from 'react';
+import { browserApi, errorMessage } from '../lib/api';
+
+const locale = 'fr';
+
+/** Page Niveaux (F-10) : visible sans compte. */
+export function LevelList() {
+  const [levels, setLevels] = useState<LevelCard[] | null>(null);
+  const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    browserApi.levels().then(setLevels, (err) => setError(errorMessage(err, locale)));
+  }, []);
+
+  if (error) return <p className="error">{error}</p>;
+  if (!levels) return <p className="muted">…</p>;
+
+  const hasRecommendation = levels.some((l) => l.recommended);
+  return (
+    <div className="stack">
+      <h1>{t(locale, 'catalog.title')}</h1>
+      <p className="muted">{t(locale, 'catalog.intro')}</p>
+      {!hasRecommendation && (
+        <Link href="/positionnement">{t(locale, 'catalog.placementCta')}</Link>
+      )}
+      <ul className="level-grid">
+        {levels.map((l) => {
+          const open = l.unitsAvailable > 0;
+          const body = (
+            <>
+              <div className="row between">
+                <span className="level-code">{l.code}</span>
+                {l.recommended && <span className="pill">{t(locale, 'catalog.recommended')}</span>}
+              </div>
+              <b>{t(locale, `level.name.${l.code}` as MessageKey)}</b>
+              {open ? (
+                <>
+                  <span className="muted small">
+                    {t(locale, 'catalog.modulesAvailable', {
+                      available: l.modulesAvailable,
+                      planned: l.modulesPlanned,
+                    })}
+                  </span>
+                  <div className="progress" aria-hidden="true">
+                    <div style={{ width: `${(l.completedUnits / l.unitsAvailable) * 100}%` }} />
+                  </div>
+                  <span className="muted small">
+                    {t(locale, 'catalog.progress', {
+                      done: l.completedUnits,
+                      total: l.unitsAvailable,
+                    })}
+                  </span>
+                  <span className={`chip ${l.hasAccess ? 'chip-ok' : ''}`}>
+                    {t(locale, l.hasAccess ? 'catalog.unlocked' : 'catalog.freeUnits')}
+                  </span>
+                </>
+              ) : (
+                <span className="muted small">{t(locale, 'catalog.comingSoon')}</span>
+              )}
+            </>
+          );
+          return (
+            <li key={l.code} className={`card level-card ${l.recommended ? 'recommended' : ''}`}>
+              {open ? (
+                <Link href={`/niveaux/${encodeURIComponent(l.code)}`} className="stack plain">
+                  {body}
+                </Link>
+              ) : (
+                <div className="stack disabled">{body}</div>
+              )}
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
+}

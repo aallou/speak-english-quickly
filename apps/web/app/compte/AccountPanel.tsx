@@ -165,7 +165,7 @@ export function AccountPanel() {
           {error}
         </p>
       )}
-      <Link href="/">SpeakLoop</Link>
+      <Link href="/niveaux">{t(locale, 'nav.levels')}</Link>
     </div>
   );
 }
