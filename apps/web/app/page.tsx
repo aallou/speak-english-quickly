@@ -32,8 +32,8 @@ export default async function HomePage() {
         <Link className="button secondary" href="/connexion">
           {t(locale, 'nav.login')}
         </Link>
-        <Link className="button secondary" href="/compte">
-          {t(locale, 'nav.account')}
+        <Link className="button secondary" href="/tableau-de-bord">
+          {t(locale, 'nav.dashboard')}
         </Link>
       </div>
       <section className="card" aria-live="polite">

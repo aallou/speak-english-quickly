@@ -1,5 +1,8 @@
 import {
+  activityPingResponseSchema,
   apiErrorSchema,
+  dashboardSchema,
+  mergeResponseSchema,
   audioUrlSchema,
   completeResponseSchema,
   recordingSchema,
@@ -16,6 +19,8 @@ import {
   verifyCodeResponseSchema,
   type Accent,
   type AudioUrl,
+  type Dashboard,
+  type GuestProgress,
   type Health,
   type ListenBody,
   type ListenResponse,
@@ -128,6 +133,11 @@ export function createApiClient(
         request('GET', '/v1/placement/result', placementResultSchema),
     },
 
+    dashboard: (): Promise<Dashboard> => request('GET', '/v1/dashboard', dashboardSchema),
+    activityPing: () => request('POST', '/v1/activity/ping', activityPingResponseSchema, {}),
+    mergeGuestProgress: (body: GuestProgress) =>
+      request('POST', '/v1/progress/merge', mergeResponseSchema, body),
+
     setWordMarks: (vocabularyItemId: string, marks: number): Promise<{ marks: number }> =>
       request(
         'PUT',
@@ -137,8 +147,13 @@ export function createApiClient(
       ),
 
     units: {
-      get: (slug: string): Promise<UnitDetail> =>
-        request('GET', `/v1/units/${encodeURIComponent(slug)}`, unitDetailSchema),
+      /** `guestListens` : écoutes comptées dans le navigateur d'un visiteur (mode invité). */
+      get: (slug: string, guestListens?: number): Promise<UnitDetail> =>
+        request(
+          'GET',
+          `/v1/units/${encodeURIComponent(slug)}${guestListens ? `?listens=${guestListens}` : ''}`,
+          unitDetailSchema,
+        ),
       audioUrl: (slug: string, accent: Accent): Promise<AudioUrl> =>
         request(
           'GET',

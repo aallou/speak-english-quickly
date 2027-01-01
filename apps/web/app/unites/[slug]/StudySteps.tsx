@@ -11,6 +11,7 @@ import {
 import { t, type MessageKey } from '@speakloop/i18n';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { browserApi, errorMessage } from '../../lib/api';
+import { setGuestMarks } from '../../lib/guest';
 import type { UnitAudio } from './useUnitAudio';
 
 const locale = 'fr';
@@ -22,23 +23,24 @@ export function VocabularyStep({
   audio,
   onMarkStep,
   onChanged,
+  guest,
 }: {
   unit: UnitDetail;
   accent: Accent;
   audio: UnitAudio;
   onMarkStep: (step: UnitStep) => Promise<void>;
   onChanged: () => Promise<void>;
+  guest: boolean;
 }) {
   const study = unit.study!;
   const words = unit.audio[accent].words ?? [];
   const [marks, setMarks] = useState<Record<string, number>>(() =>
     Object.fromEntries(study.vocabulary.map((v) => [v.id, v.marks])),
   );
-  const signedIn = !!unit.progress;
-
   async function setWordMarks(id: string, value: number) {
     setMarks((m) => ({ ...m, [id]: value }));
-    if (signedIn) await browserApi.setWordMarks(id, value).catch(() => onChanged());
+    if (guest) setGuestMarks(id, value);
+    else await browserApi.setWordMarks(id, value).catch(() => onChanged());
   }
 
   return (
@@ -181,7 +183,6 @@ export function StepDoneButton({
 }) {
   if (unit.progress?.stepsDone.includes(step))
     return <p className="ok small">✓ {t(locale, 'unit.stepDone')}</p>;
-  if (!unit.progress) return null;
   return (
     <button type="button" className="secondary" onClick={() => onMarkStep(step)}>
       {t(locale, 'unit.markDone')}
@@ -266,15 +267,17 @@ export function SpeakStep({
   unit,
   accent,
   onChanged,
+  guest,
 }: {
   unit: UnitDetail;
   accent: Accent;
   onChanged: () => Promise<void>;
+  guest: boolean;
 }) {
   const prompts = unit.study!.prompts;
   const [recordings, setRecordings] = useState<RecordingPublic[]>([]);
   const [error, setError] = useState<string | null>(null);
-  const signedIn = !!unit.progress;
+  const signedIn = !guest;
 
   const loadRecordings = useCallback(async () => {
     if (!signedIn) return;

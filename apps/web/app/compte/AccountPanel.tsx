@@ -121,6 +121,20 @@ export function AccountPanel() {
           </div>
         </div>
         <div className="row between">
+          <label htmlFor="goal">{t(locale, 'dash.goalEdit')}</label>
+          <select
+            id="goal"
+            value={user.dailyGoalMin}
+            onChange={(e) => update({ dailyGoalMin: Number(e.target.value) })}
+          >
+            {[5, 10, 15, 20, 30, 45, 60].map((m) => (
+              <option key={m} value={m}>
+                {m}
+              </option>
+            ))}
+          </select>
+        </div>
+        <div className="row between">
           <span>{t(locale, 'account.placement')}</span>
           <span>
             <b>{user.placementLevel ?? t(locale, 'account.placementNone')}</b>{' '}
@@ -165,7 +179,10 @@ export function AccountPanel() {
           {error}
         </p>
       )}
-      <Link href="/niveaux">{t(locale, 'nav.levels')}</Link>
+      <div className="row">
+        <Link href="/tableau-de-bord">{t(locale, 'nav.dashboard')}</Link>
+        <Link href="/niveaux">{t(locale, 'nav.levels')}</Link>
+      </div>
     </div>
   );
 }

@@ -10,6 +10,8 @@ export function toPublicUser(u: DbUser): User {
     locale: u.locale === 'en' ? 'en' : 'fr',
     preferredAccent: u.preferredAccent,
     placementLevel: u.placementLevel ? levelCodeFromDb(u.placementLevel) : null,
+    timeZone: u.timeZone,
+    dailyGoalMin: u.dailyGoalMin,
     createdAt: u.createdAt.toISOString(),
   };
 }

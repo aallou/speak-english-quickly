@@ -591,3 +591,43 @@ a {
     break-inside: avoid;
   }
 }
+.streak {
+  font-size: 28px;
+}
+.week {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+}
+.week .day {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--color-beige);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-muted);
+}
+.week .day.on {
+  background: var(--color-sage);
+  color: var(--color-white);
+}
+.week .day.today {
+  outline: 2px solid var(--color-terracotta);
+}
+.continue {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border: 2px solid var(--color-terracotta);
+}
+.continue-title {
+  font-size: 22px;
+}
+.continue .button {
+  align-self: flex-start;
+  margin-top: 6px;
+}

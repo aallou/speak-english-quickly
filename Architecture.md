@@ -12,7 +12,7 @@
 5. [Production chez Scaleway](#5-production-chez-scaleway)
 6. [Données](#6-données)
 7. [API](#7-api)
-8. [Audio, accents et stockage](#8-audio-accents-et-stockage)
+8. [Audio, accents et stockage](#8-audio-accents-et-stockage) ; 8 bis. [Progression et tableau de bord](#8-bis-progression-et-tableau-de-bord)
 9. [Connexion sans mot de passe](#9-connexion-sans-mot-de-passe)
 10. [Fabrication du contenu](#10-fabrication-du-contenu)
 11. [Qualité, CI et déploiement](#11-qualité-ci-et-déploiement)
@@ -158,7 +158,7 @@ Le modèle complet est dans [`packages/db/prisma/schema.prisma`](packages/db/pri
 
 | Domaine | Tables |
 |---|---|
-| Comptes | `users` (accent préféré, niveau conseillé), `login_codes`, `sessions` |
+| Comptes | `users` (accent préféré, niveau conseillé, fuseau horaire, objectif quotidien), `login_codes`, `sessions` |
 | Contenu | `levels` → `modules` → `units` ; `unit_audios` (une ligne par accent) avec `word_timings` et `segment_timings` ; `segments`, `grammar`, `vocabulary_items` (variantes US et UK), `speaking_prompts` |
 | Accès | `offers`, `entitlements`, `activation_codes` |
 | Réglages | `feature_flags` (global ou par niveau) |
@@ -171,7 +171,7 @@ Conventions : identifiants `cuid`, tables et colonnes en `snake_case`, dates en 
 
 - Routes versionnées sous `/v1`, JSON uniquement, validées par des schémas Zod partagés avec les clients.
 - Le client typé `@speakloop/api-client` est la seule façon d'appeler l'API depuis le web et le mobile.
-- Routes existantes : `GET /health`, `GET /v1/levels`, `GET /v1/config`, la connexion et le profil (§9), le catalogue et le test de positionnement (ci-dessous). Les routes prévues sont listées au §9 du cahier (authentification, unités, audio par accent, progression, codes d'activation, test de positionnement, back-office).
+- Routes existantes : `GET /health`, `GET /v1/levels`, `GET /v1/config`, la connexion et le profil (§9), le catalogue et le test de positionnement (ci-dessous), les unités (§8), la progression et le tableau de bord (§8 bis). Les routes prévues sont listées au §9 du cahier (authentification, unités, audio par accent, progression, codes d'activation, test de positionnement, back-office).
 - Erreurs : format unique `{ error: { code, message } }`, codes HTTP standard.
 
 **Catalogue** (sans compte possible ; la session, si elle existe, personnalise la réponse). `GET /v1/levels` liste les 6 niveaux (modules rédigés, unités terminées, droit en cours, niveau conseillé). `GET /v1/levels/:code` donne les modules et le statut de chaque unité (verrouillée faute de droit, verrouillée par l'ordre imposé, à commencer, en cours, terminée) et la prochaine unité à faire. Les statuts sont calculés par `computeUnitStatuses` (`packages/core/src/unit-status.ts`), avec les feature flags de la base (ordre des unités, unités gratuites). Pour l'instant, toutes les unités importées sont listées ; le filtre sur les unités publiées viendra avec le back-office.
@@ -228,6 +228,18 @@ La prononciation d'un mot de vocabulaire rejoue le passage de l'audio de l'unit�
 Côté web (`apps/web/app/unites/[slug]`), un seul élément audio sert aux trois étapes (`useUnitAudio`). La part réellement jouée est suivie par tranches de 250 ms (`PlayedTracker`, dans core), pour qu'une écoute compte quelle que soit la vitesse, mais pas en sautant. Le surlignage rattache chaque mot du texte à son horodatage (`alignTextToWords`, qui tolère les mots scindés par la synthèse) et cherche le mot en cours par dichotomie (`wordAt`). Le shadowing joue une phrase, puis laisse le temps de la répéter (durée de la phrase × 1,2).
 
 ![Écouter une unité](docs/architecture/06-ecouter-une-unite.drawio.svg)
+
+## 8 bis. Progression et tableau de bord
+
+| Route | Rôle |
+|---|---|
+| `GET /v1/dashboard` | Tableau de bord : série de jours (streak), minutes du jour face à l'objectif, 7 derniers jours, unité à reprendre avec sa prochaine étape, avancement par niveau, mots maîtrisés (5 marques), unités terminées |
+| `POST /v1/activity/ping` | Une minute de pratique. Le web l'appelle chaque minute où la page unité est visible et utilisée (clic, touche ou audio en lecture). Une minute au plus toutes les 50 s |
+| `POST /v1/progress/merge` | Fusionne la progression faite en invité, à la connexion : unités gratuites seulement, on garde le maximum des écoutes, l'union des étapes et le maximum des marques |
+
+**Jour local et série.** `daily_activity` a une ligne par apprenant et par jour, dans son fuseau horaire (`users.time_zone`, envoyé par le navigateur à la connexion). Chaque étape qui avance (écoute comptée, étape marquée, réponse orale, unité terminée, fusion invitée) ajoute 1 à `steps_done` (`recordStep`, dans `apps/api/src/lib/activity.ts`). Un jour compte pour la série s'il a au moins une étape ; la série d'hier reste valable jusqu'à minuit.
+
+**Mode invité.** Un visiteur peut faire les unités gratuites sans compte. Sa progression (écoutes, étapes, marques) est gardée dans le navigateur (`localStorage`, clé `speakloop.guest.v1`, `apps/web/app/lib/guest.ts`). Comme l'API ne connaît pas ses écoutes, `GET /v1/units/:slug?listens=N` lui renvoie le texte quand N atteint le seuil (unités gratuites seulement, le texte n'y est pas secret). À la connexion, le web envoie tout à `/v1/progress/merge`, puis l'efface du navigateur. La progression d'un compte est ensuite côté serveur : on la retrouve sur n'importe quel navigateur.
 
 ## 9. Connexion sans mot de passe
 
