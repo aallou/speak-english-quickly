@@ -1,6 +1,6 @@
 # ADR 0002 : synthèse vocale et horodatage des audios
 
-- **Statut** : proposé (décision après une écoute comparée)
+- **Statut** : accepté pour démarrer avec Kokoro (01/01/2027), à confirmer après l'écoute
 - **Date** : 1er janvier 2027
 
 ## Contexte
@@ -31,7 +31,15 @@ Sources : [ElevenLabs, synthèse avec horodatage](https://elevenlabs.io/docs/api
 
 Les tarifs ne sont pas comparés ici : pour environ 7 heures d'audio produites une seule fois, le coût total reste de l'ordre de quelques dizaines d'euros, quel que soit le service. Ce n'est pas le critère décisif.
 
-## Recommandation
+## Option gratuite : Kokoro (ajoutée le 01/01/2027)
+
+[Kokoro](https://github.com/hexgrad/kokoro) est un modèle libre sous licence **Apache 2.0**, donc utilisable dans un produit commercial. Il propose des voix américaines et britanniques, tourne en local sur un Mac, et ne demande ni compte ni clé d'API. Il ne fournit pas d'horodatage documenté, mais l'alignement forcé prévu plus haut le complète.
+
+Attention : les **poids ouverts de Voxtral TTS** sont sous licence **CC BY-NC 4.0** (usage non commercial) et demandent une carte graphique de 16 Go ([fiche du modèle](https://huggingface.co/mistralai/Voxtral-4B-TTS-2603)). Pour nous, Voxtral n'est utilisable que par son API payante. Les voix gratuites en ligne (Edge, Google Traduction) ne sont pas autorisées pour un produit.
+
+**Décision (01/01/2027)** : on commence avec **Kokoro**, et un échantillon de l'unité 2 est généré pour une écoute. Les services payants restent une option si la qualité ne suffit pas.
+
+## Recommandation initiale
 
 1. **Test d'écoute** : générer l'unité 2 (*Small steps*) avec **Voxtral TTS** et avec **ElevenLabs**, en voix US et UK, puis choisir à l'oreille.
 2. **Préférence à qualité égale : Voxtral TTS**. C'est un fournisseur européen, les poids du modèle sont ouverts, et il est cohérent avec les fonctions d'IA de la V2.

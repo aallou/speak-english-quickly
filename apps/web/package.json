@@ -1,0 +1,30 @@
+{
+  "name": "@speakloop/web",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev --port 3000",
+    "build": "next build",
+    "start": "next start --port 3000",
+    "lint": "eslint .",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@speakloop/api-client": "workspace:*",
+    "@speakloop/core": "workspace:*",
+    "@speakloop/i18n": "workspace:*",
+    "@speakloop/ui-tokens": "workspace:*",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@speakloop/config": "workspace:*",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "eslint": "^10.17.0",
+    "typescript": "~6.0.3"
+  }
+}

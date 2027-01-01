@@ -18,7 +18,7 @@ Livrable : `content/b1/module-01/*.json`, `content/placement/*.json` + audios. (
 
 ## Phase 1 : Socle technique
 
-**Étape 4. Monorepo et outillage**
+**Étape 4. Monorepo et outillage** *(livrée le 01/01/2027 sur la branche `etape-4-socle`)*
 pnpm + Turborepo, `apps/web`, `apps/api`, `packages/core`, `packages/api-client`, `packages/i18n`, `packages/config`. Lint, formatage, TypeScript strict, GitHub Actions, Docker Compose (Postgres, stockage S3 local, boîte mail de test pour les codes de connexion).
 Démo : `pnpm dev` lance web + API ; la CI passe. (1 jour)
 
