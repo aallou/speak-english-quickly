@@ -40,7 +40,7 @@ export const en: Record<keyof typeof fr, string> = {
   'account.name': 'First name',
   'account.language': 'Interface language',
   'account.save': 'Save',
-  'account.saved': 'Saved.',
+  'account.saved': 'Saved ✓',
   'account.logout': 'Sign out',
   'account.logoutAll': 'Sign out of all my devices',
   'account.delete': 'Delete my account',

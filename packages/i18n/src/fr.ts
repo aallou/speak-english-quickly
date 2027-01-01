@@ -38,7 +38,7 @@ export const fr = {
   'account.name': 'Prénom',
   'account.language': "Langue de l'interface",
   'account.save': 'Enregistrer',
-  'account.saved': 'Enregistré.',
+  'account.saved': 'Enregistré ✓',
   'account.logout': 'Se déconnecter',
   'account.logoutAll': 'Déconnecter tous mes appareils',
   'account.delete': 'Supprimer mon compte',
