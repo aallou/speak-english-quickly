@@ -1,7 +1,9 @@
 # Cahier des besoins : application d'apprentissage de l'anglais (web puis mobile)
 
-> Version 0.2, 21 décembre 2026. Document à valider avant toute ligne de code.
+> Version 0.3, 1er janvier 2027. Document à valider avant toute ligne de code.
 > Nom proposé : **SpeakLoop** (voir §14, à valider).
+>
+> Changements v0.3 : test de positionnement en MVP (F-05), plus de notion de livres (les niveaux sont découpés en modules), connexion sans mot de passe par code envoyé par email, vérification automatique de l'usage des mots (§6.2), avis sur le volume d'unités par niveau (§15), choix de l'hébergeur dans un ADR (`docs/adr/0001-choix-hebergeur.md`), palette de couleurs validée (§14.2).
 >
 > Changements v0.2 : schéma de la stack de la référence (§1.3), transcription synchronisée corrigée (elle existe sur la référence), connexion Google/Apple retirée, réponses aux points ouverts intégrées (§12), paramètres activables (§6.1), hébergement européen (§9), contenu produit par Claude (§11), proposition de nom et d'identité visuelle (§14).
 
@@ -110,13 +112,16 @@ Constat fait le 21/12/2026 en inspectant le site (en-têtes HTTP, politique de s
 |---|---|---|
 | Méthode écoute → shadowing → lecture → vocabulaire → oral | Oui | **Reprise**, c'est le cœur du produit |
 | Contenu (textes, audios, livres) | Propriété de l'auteur | **Contenu original**, créé par nous (voir §11) |
+| Livres | 2 livres par niveau, accès vendu avec les livres | **Aucun livre** : l'application est le produit, chaque niveau est découpé en modules |
 | Enregistrement de sa voix | Absent | **Ajouté** : s'enregistrer, se réécouter, comparer à l'audio |
 | Transcription synchronisée avec l'audio | **Présente** : horodatage mot par mot, lecture « Read with audio » | **Reprise** : surlignage mot par mot, et clic sur un mot ou une phrase pour réécouter à partir de là |
-| Révision espacée du vocabulaire | Grille manuelle | **Ajoutée** en phase 2 |
+| Suivi du vocabulaire | Grille cochée par l'apprenant | **Vérifié automatiquement** : les mots sont détectés dans les réponses orales et écrites (§6.2) |
+| Révision espacée du vocabulaire | Absente | **Ajoutée** en phase 2 |
+| Test de niveau | Absent | **Test de positionnement** dès le MVP |
 | Pratique avec l'IA | Bouton « Practice with AI » | Conversation et correction par IA en phase 2 |
 | Paiement | Codes hors site | Codes au MVP, **abonnement** en ligne ensuite (V2) |
 | Application mobile | Non | **Oui**, phase 3, avec le même code métier et la même API |
-| Connexion | Email ou Google | **Email uniquement** (simplicité) |
+| Connexion | Email + mot de passe, ou Google | **Sans mot de passe** : un code à usage unique est envoyé par email à chaque connexion |
 | Ordre des unités | Libre dans un niveau débloqué | **Paramétrable** : libre ou imposé (§6.1) |
 | Langues d'interface | EN / AR | FR / EN au lancement, extensible |
 
@@ -152,17 +157,17 @@ Légende des priorités : **MVP** (première version web), **V2** (après lancem
 ### 4.1 Comptes et accès
 | ID | Fonctionnalité | Priorité |
 |---|---|---|
-| F-01 | Inscription email + mot de passe, vérification de l'email | MVP |
-| F-03 | Mot de passe oublié / réinitialisation | MVP |
+| F-01 | Connexion **sans mot de passe** : l'utilisateur saisit son email, reçoit un code à 6 chiffres, le saisit et il est connecté. Le même parcours sert à l'inscription (le nom est demandé à la première connexion) | MVP |
+| F-03 | Sessions longues (30 jours sur un appareil), déconnexion, déconnexion de tous les appareils | MVP |
 | F-04 | Profil : nom, langue d'interface, niveau visé, objectif quotidien | MVP |
-| F-05 | Test de positionnement (10 à 15 questions + écoute) pour proposer un niveau | V2 |
+| F-05 | Test de positionnement adaptatif (environ 20 questions : vocabulaire, grammaire, compréhension orale) qui propose un niveau de départ ; proposé à l'inscription, peut être refait | MVP |
 | F-07 | Suppression du compte et export des données (RGPD) | MVP |
 
 ### 4.2 Catalogue et contenu
 | ID | Fonctionnalité | Priorité |
 |---|---|---|
 | F-10 | Liste des niveaux (A2 à C1) avec description | MVP |
-| F-11 | Page d'un niveau : livres, liste des unités, statut (verrouillée, disponible, en cours, terminée) | MVP |
+| F-11 | Page d'un niveau : modules (3 unités + 1 révision), liste des unités, statut (verrouillée, disponible, en cours, terminée) | MVP |
 | F-12 | Unités de révision toutes les 3 unités | MVP |
 | F-13 | Aperçu gratuit : unité 1 de chaque niveau sans paiement (et sans compte) | MVP |
 | F-14 | Ajout d'un niveau A1 | V2 |
@@ -176,13 +181,15 @@ Légende des priorités : **MVP** (première version web), **V2** (après lancem
 | F-23 | Texte de lecture avec surlignage **mot par mot** synchronisé à l'audio ; clic sur un mot pour reprendre la lecture à cet endroit | MVP |
 | F-24 | Point de grammaire + astuce | MVP |
 | F-25 | Fiche vocabulaire (15 mots) : nature, définition, exemple, prononciation audio | MVP |
-| F-26 | Grille de suivi : 5 marques par mot, cochées par l'apprenant | MVP |
+| F-26 | Grille de suivi : 5 marques par mot, **attribuées automatiquement** quand le mot est bien utilisé à l'oral ou à l'écrit (§6.2) | MVP |
+| F-26b | Exercice « Écris une phrase avec ce mot », corrigé automatiquement avec une explication | MVP |
 | F-27 | 4 questions orales | MVP |
 | F-28 | Enregistrer sa réponse orale, la réécouter, la garder dans un historique | MVP |
 | F-29 | S'enregistrer en lisant le texte et comparer à l'audio original | V2 |
 | F-30 | Fiche A4 imprimable / PDF de l'unité | MVP |
 | F-31 | Bouton « Terminer l'unité » quand les étapes requises sont faites | MVP |
-| F-32 | Transcription automatique de la réponse orale + retour IA (grammaire, vocabulaire utilisé, prononciation) | V2 |
+| F-32 | Transcription automatique des réponses orales (nécessaire au §6.2) | MVP |
+| F-32b | Retour détaillé de l'IA sur les réponses orales (grammaire, richesse, prononciation) | V2 |
 | F-33 | Conversation libre avec un tuteur IA sur le thème de l'unité | V2 |
 | F-34 | Exercices automatiques : texte à trous, association mot/définition, dictée | V2 |
 | F-35 | Révision espacée des mots appris (cartes quotidiennes) | V2 |
@@ -195,13 +202,13 @@ Légende des priorités : **MVP** (première version web), **V2** (après lancem
 | F-42 | Progression synchronisée entre appareils ; mode invité stocké localement puis fusionné à l'inscription | MVP |
 | F-43 | Statistiques : temps de pratique, mots maîtrisés, unités terminées | V2 |
 | F-44 | Badges et rappels (email, puis notifications push sur mobile) | V2 / V3 |
-| F-45 | Certificat de fin de niveau | V2 |
+| F-45 | Test de fin de niveau et certificat | V2 |
 
 ### 4.5 Accès payant
 | ID | Fonctionnalité | Priorité |
 |---|---|---|
-| F-50 | Notion de **package** (ensemble de livres/niveaux) et de **droit d'accès** (entitlement) par compte | MVP |
-| F-51 | Saisie d'un **code d'accès** à usage unique qui débloque un package | MVP |
+| F-50 | Notion d'**offre** (un ou plusieurs niveaux) et de **droit d'accès** (entitlement) par compte | MVP |
+| F-51 | Saisie d'un **code d'activation** à usage unique qui débloque une offre (à ne pas confondre avec le code de connexion reçu par email) | MVP |
 | F-52 | Abonnement en ligne (Stripe) mensuel / annuel, qui donne accès à tous les niveaux | V2 |
 | F-53 | Achats intégrés iOS / Android (obligatoires pour le contenu numérique dans les stores) | V3 |
 | F-54 | Espace enseignant : codes en lot, classes, suivi des élèves | V3 |
@@ -209,9 +216,9 @@ Légende des priorités : **MVP** (première version web), **V2** (après lancem
 ### 4.6 Back-office (administration)
 | ID | Fonctionnalité | Priorité |
 |---|---|---|
-| F-60 | Gestion des niveaux, livres, unités, textes, vocabulaire, questions | MVP |
+| F-60 | Gestion des niveaux, modules, unités, textes, vocabulaire, questions, banque de questions du test de positionnement | MVP |
 | F-61 | Téléversement des audios et découpage en phrases (horodatage) | MVP |
-| F-62 | Génération et export de codes d'accès, suivi de leur utilisation | MVP |
+| F-62 | Génération et export de codes d'activation, suivi de leur utilisation | MVP |
 | F-63 | Gestion des utilisateurs (recherche, droits, blocage) | MVP |
 | F-64 | Tableaux de bord d'usage (inscriptions, rétention, unités terminées) | V2 |
 | F-65 | Brouillon / publication d'une unité, prévisualisation | MVP |
@@ -233,28 +240,32 @@ Légende des priorités : **MVP** (première version web), **V2** (après lancem
 2. Choisit un niveau ou clique « Essayer gratuitement ».
 3. Fait l'unité 1 sans compte ; la progression est gardée dans le navigateur.
 4. À la fin, on lui propose de créer un compte pour garder sa progression.
-5. Inscription (nom, email, mot de passe, puis confirmation de l'email) → la progression locale est rattachée au compte.
+5. Il saisit son email → reçoit un code à 6 chiffres → le saisit → indique son prénom → la progression locale est rattachée au compte.
+6. On lui propose le test de positionnement (environ 10 minutes) → un niveau de départ est recommandé.
+
+### 5.1b Connexion suivante
+Email → code reçu par email (valable 10 minutes) → connecté pour 30 jours sur cet appareil.
 
 ### 5.2 Débloquer un niveau
 1. Depuis une unité verrouillée ou le tableau de bord : « Débloquer ce niveau ».
-2. MVP : saisie d'un code → vérification → accès immédiat.
+2. MVP : saisie d'un code d'activation → vérification → accès immédiat.
 3. V2 : souscription à l'abonnement → paiement Stripe → accès immédiat à tous les niveaux.
 
-### 5.3 Une séance type (15 à 20 min)
+### 5.3 Une séance type (25 à 35 min, éventuellement sur deux jours)
 1. Tableau de bord → « Continuer : Unité 4 ».
 2. **Écouter** : 3 écoutes complètes (compteur visible) → le texte se déverrouille.
 3. **Shadowing** : phrase par phrase, l'apprenant répète en même temps.
 4. **Lire** : texte surligné mot par mot avec l'audio, puis lecture à voix haute seul (enregistrement facultatif).
 5. **Grammaire** : lecture du point et de l'astuce.
-6. **Vocabulaire** : les 15 mots ; il coche chaque réutilisation dans la grille.
-7. **Parler** : enregistre ses réponses aux 4 questions.
+6. **Vocabulaire** : les 15 mots, puis quelques phrases à écrire avec les mots cibles ; chaque bonne utilisation ajoute une marque automatiquement.
+7. **Parler** : enregistre ses réponses aux 4 questions ; les mots cibles bien utilisés sont détectés et marqués.
 8. « Terminer l'unité » → résumé, streak mis à jour, unité suivante proposée.
 
 ### 5.4 Révision
 Après 3 unités, l'unité de révision reprend le vocabulaire, la grammaire et propose de nouvelles questions orales.
 
 ### 5.5 Administrateur
-Créer une unité en brouillon → saisir texte, vocabulaire, grammaire, questions → téléverser l'audio → caler les phrases → prévisualiser → publier. Générer 200 codes pour un package → exporter en CSV.
+Créer une unité en brouillon → saisir texte, vocabulaire, grammaire, questions → téléverser l'audio → caler les phrases → prévisualiser → publier. Générer 200 codes d'activation pour une offre → exporter en CSV.
 
 ---
 
@@ -263,9 +274,10 @@ Créer une unité en brouillon → saisir texte, vocabulaire, grammaire, questio
 - **R-01** Le texte d'une unité est visible après **3 écoutes complètes** (une écoute compte si au moins 95 % de l'audio a été joué, quelle que soit la vitesse).
 - **R-02** Une unité peut être terminée quand : 3 écoutes faites, et au moins 1 question orale enregistrée (ajustable dans l'admin).
 - **R-03** L'ordre des unités dépend du paramètre `unitOrder` (§6.1) : en mode **libre**, toutes les unités d'un niveau débloqué sont ouvertes ; en mode **imposé**, une unité s'ouvre quand la précédente est terminée.
-- **R-04** Un mot est « maîtrisé » quand il a 5 marques.
-- **R-05** Un code est utilisable une seule fois, par un seul compte ; il peut avoir une date d'expiration.
+- **R-04** Un mot est « maîtrisé » quand il a 5 marques obtenues sur **au moins 2 jours différents** (voir §6.2).
+- **R-05** Un code d'activation est utilisable une seule fois, par un seul compte ; il peut avoir une date d'expiration.
 - **R-06** L'unité 1 de chaque niveau est toujours gratuite.
+- **R-06b** Un code de connexion compte 6 chiffres, vaut 10 minutes, accepte 5 essais, et un email ne peut en recevoir que 5 par heure.
 - **R-07** Le streak augmente si l'utilisateur termine au moins une étape dans la journée (fuseau horaire de l'utilisateur).
 - **R-08** Les règles R-01 à R-07 sont codées **une seule fois** dans le paquet partagé et utilisées par le web, le mobile et l'API.
 
@@ -280,20 +292,45 @@ Certains comportements se règlent depuis l'administration, sans nouvelle versio
 | `unitCompletionRequires` | liste d'étapes requises | écoutes + 1 question orale | globale |
 | `freeUnitsPerLevel` | nombre | 1 | globale |
 | `accessMode` | `codes` / `codes+subscription` | `codes` | globale |
+| `vocabValidation` | `auto` (vérifiée) / `self` (cochée par l'apprenant) | `auto` | globale |
 | `aiPractice` | activé / désactivé | désactivé | globale (V2) |
 
 Un paramètre défini sur un niveau prend le pas sur la valeur globale.
+
+### 6.2 Vérifier que l'apprenant utilise vraiment les mots
+
+Sur le site de référence, l'apprenant coche lui-même ses 5 utilisations. Rien ne garantit qu'il a vraiment utilisé les mots. Nous remplaçons cette déclaration par une **vérification automatique**, sur des productions réelles.
+
+**Où une marque se gagne**
+1. **À l'oral** : chaque réponse aux questions orales est transcrite automatiquement (reconnaissance vocale). Le système cherche les mots cibles et leurs formes (*adapt, adapted, adapting*). Un modèle de langage vérifie ensuite que chaque mot trouvé est **employé correctement et dans son sens**, et non simplement récité.
+2. **À l'écrit** : l'exercice « Écris une phrase avec *resist* » est corrigé de la même façon. L'apprenant voit pourquoi sa phrase est acceptée ou refusée, avec un exemple corrigé.
+3. **Dans les révisions** : les unités de révision et les unités suivantes contiennent des questions pensées pour faire réemployer les mots des unités précédentes.
+
+**Règles anti-triche et d'apprentissage**
+- Au plus 1 marque par mot et par réponse : une liste de mots récitée ne rapporte rien.
+- Au plus 2 marques par mot et par jour : 5 marques demandent donc au moins 3 jours.
+- Une phrase recopiée de l'exemple du cours n'est pas comptée.
+- Le mot doit être compris : une phrase grammaticalement correcte mais hors sens est refusée.
+
+**Ce que voit l'apprenant** : la grille se remplit toute seule ; un clic sur une marque montre la phrase où le mot a été utilisé.
+
+**Repli** : si le service d'IA est indisponible, ou si le paramètre `vocabValidation` vaut `self`, la grille redevient manuelle.
+
+**Technique** : la transcription et la vérification sont faites par l'API (jamais depuis le navigateur), avec des fournisseurs qui traitent les données dans l'UE. Candidats : Mistral AI (France), qui propose un modèle de transcription (Voxtral) et des modèles de langage, ou Whisper hébergé en UE. Coût estimé : moins de 1 centime par unité et par apprenant. Les enregistrements restent privés et sont supprimables (RGPD).
 
 ---
 
 ## 7. Modèle de données (première version)
 
 ```
-User (id, email, passwordHash, emailVerifiedAt, name, locale, targetLevel, dailyGoalMin, role, createdAt)
+User (id, email, emailVerifiedAt, name, locale, placementLevel, targetLevel, dailyGoalMin, role, createdAt)
+
+LoginCode (email, codeHash, expiresAt, attempts, usedAt)
+Session (id, userId, device, createdAt, expiresAt, revokedAt)
 
 Level (id, code[A2..C1], title, description, order)
-Book (id, levelId, kind[core|continuation], title, coverUrl, order)
-Unit (id, bookId, number, kind[standard|review], theme, title, status[draft|published], isFree)
+Module (id, levelId, number, title)                      -- 3 unités + 1 révision
+Unit (id, moduleId, number, kind[standard|review], theme, title, status[draft|published], isFree)
 UnitAudio (unitId, url, durationMs)
 Segment (id, unitId, order, text, startMs, endMs)          -- phrases, pour le shadowing
 WordTiming (unitId, index, word, startMs, endMs)          -- mots, pour le surlignage synchronisé
@@ -301,15 +338,19 @@ Grammar (unitId, title, explanation, tip)
 VocabularyItem (id, unitId, word, partOfSpeech, definition, example, audioUrl)
 SpeakingPrompt (id, unitId, order, text)
 
-Package (id, name, levelIds[])
-Entitlement (userId, packageId, source[code|subscription], grantedAt, expiresAt)
+Offer (id, name, levelIds[])
+Entitlement (userId, offerId, source[code|subscription], grantedAt, expiresAt)
 Subscription (userId, stripeCustomerId, status, currentPeriodEnd)   -- V2
-AccessCode (code, packageId, batchId, redeemedBy, redeemedAt, expiresAt)
+ActivationCode (code, offerId, batchId, redeemedBy, redeemedAt, expiresAt)
 
 FeatureFlag (key, scope[global|level], scopeId?, value, updatedAt)
 
 UnitProgress (userId, unitId, listenCount, textUnlocked, stepsDone[], completedAt)
-WordMark (userId, vocabularyItemId, marks 0..5, updatedAt)
+WordUse (id, userId, vocabularyItemId, source[oral|written|self], recordingId?, sentence, accepted, reason, createdAt)
+WordMark (userId, vocabularyItemId, marks 0..5, updatedAt)   -- calculé à partir de WordUse
+
+PlacementQuestion (id, skill[vocab|grammar|listening], level, prompt, audioUrl?, choices[], answer)
+PlacementResult (userId, level, score, takenAt)
 Recording (id, userId, unitId, promptId?, kind[answer|reading], url, durationMs, createdAt)
 DailyActivity (userId, date, minutes, stepsDone)
 ```
@@ -323,9 +364,10 @@ DailyActivity (userId, date, minutes, stepsDone)
 | **Performance** | Page d'unité affichée en moins de 2 s sur 4G ; audio qui démarre en moins de 1 s (fichiers courts, CDN, formats AAC/Opus). |
 | **Responsive** | Web utilisable dès 360 px de large ; pensé « mobile d'abord » puisque la majorité pratiquera sur téléphone. |
 | **Accessibilité** | WCAG 2.1 AA : contraste, navigation clavier, lecteur audio pilotable au clavier, sous-titres/transcription. |
-| **Sécurité** | HTTPS partout ; mots de passe hachés (argon2/bcrypt) ; jetons courts + rafraîchissement ; limitation des tentatives (login, codes) ; audios servis par URL signée à durée courte. |
+| **Sécurité** | HTTPS partout ; aucun mot de passe stocké ; codes de connexion hachés, à usage unique et limités dans le temps ; limitation des tentatives (envoi et saisie des codes de connexion, codes d'activation) ; sessions révocables ; audios servis par URL signée à durée courte. |
 | **Protection du contenu** | Contenu payant uniquement via l'API après vérification des droits ; pas de lien direct permanent vers les fichiers. |
 | **Vie privée / RGPD** | Consentement explicite pour l'enregistrement du micro ; enregistrements privés, supprimables ; export et suppression du compte ; **toutes les données hébergées dans l'UE chez un fournisseur européen** ; aucune publicité ni traceur tiers. |
+| **Email** | Le code de connexion arrive en moins de 30 secondes dans 95 % des cas (service d'envoi fiable, domaine authentifié SPF/DKIM/DMARC). Sans email, pas de connexion : c'est un service critique. |
 | **Disponibilité** | 99,5 % ; sauvegarde quotidienne de la base, rétention 30 jours. |
 | **Hors ligne** | Web : tolérer une coupure courte (progression mise en file puis envoyée). Mobile : unités téléchargeables (V3). |
 | **Internationalisation** | Tous les textes d'interface dans des fichiers de traduction partagés ; FR et EN au lancement, ajout d'une langue sans modifier le code. |
@@ -362,9 +404,10 @@ Un **monorepo TypeScript** avec une **API unique** et des **paquets partagés**.
                     │ (Prisma ou   │   │ R2) : audios, enreg. │
                     │  Drizzle)    │   │ URLs signées + CDN   │
                     └──────────────┘   └──────────────────────┘
-                     Services externes : email transactionnel (Brevo), Stripe (V2),
-                     reconnaissance vocale + LLM (V2), Sentry (région UE)
-                     Hébergement : Scaleway, Paris (web, API, base, fichiers)
+                     Services externes : email transactionnel (codes de connexion),
+                     transcription + modèle de langage UE (vérification du vocabulaire),
+                     Stripe (V2), Sentry (région UE)
+                     Hébergement : Scaleway, Paris, proposé (voir ADR 0001)
 ```
 
 ### 9.2 Organisation du dépôt
@@ -393,32 +436,36 @@ Outils : **pnpm** (espaces de travail) + **Turborepo** (builds et tests en cache
 | Mobile | Expo (React Native) | Réutilise React, `core`, `api-client`, `i18n` ; builds iOS/Android simplifiés |
 | API | Fastify + Zod + OpenAPI | Léger, rapide ; les schémas Zod de `core` servent à la validation et à la doc |
 | Base | PostgreSQL + Prisma | Relationnel adapté au modèle ; migrations versionnées |
-| Auth | Email + mot de passe uniquement, géré par l'API (ex. Better Auth) : vérification d'email, réinitialisation, jetons d'accès courts + jeton de rafraîchissement | Simple, une seule méthode pour web et mobile ; pas de dépendance à Google ou Apple |
+| Auth | **Sans mot de passe** : code à usage unique envoyé par email, géré par l'API (ex. Better Auth, module « email OTP ») ; cookie de session sur le web, jeton d'accès + jeton de rafraîchissement sur mobile | Rien à retenir pour l'apprenant, pas de mot de passe à protéger, même méthode web et mobile |
 | Fichiers | Scaleway Object Storage (Paris, compatible S3) + URLs signées + Edge Services (CDN) | Peu coûteux, protection du contenu, données en France |
 | Audio | Lecteur maison sur `<audio>` (web) et `expo-audio` (mobile), logique commune dans `core` | Contrôle des écoutes et des segments |
 | Enregistrement | MediaRecorder (web), `expo-audio` (mobile) → envoi direct vers le stockage | Pas de transit lourd par l'API |
 | IA (V2) | Reconnaissance vocale (type Whisper) + LLM pour le retour | Correction des réponses orales |
 | Paiement (V2) | Stripe Billing (abonnement web), RevenueCat pour les stores (V3) | Gère abonnements et achats intégrés |
-| Email | Brevo (France) | Emails de vérification et de réinitialisation, données dans l'UE |
-| Hébergement | **Scaleway (France)** : Serverless Containers pour le web et l'API, Managed PostgreSQL, Object Storage. Alternatives européennes : Clever Cloud, OVHcloud | Fournisseur européen, données dans l'UE, coût faible au démarrage |
+| Email | Scaleway Transactional Email, Brevo en repli | Envoi des codes de connexion, données dans l'UE |
+| IA | Transcription + modèle de langage hébergés en UE (ex. Mistral AI) | Vérification de l'usage des mots (§6.2) |
+| Hébergement | **Scaleway (France)** proposé : Serverless Containers pour le web et l'API, Managed PostgreSQL, Object Storage. Comparaison avec Clever Cloud, OVHcloud, Hetzner, Hostinger et Contabo dans `docs/adr/0001-choix-hebergeur.md` | Fournisseur européen, peu d'administration, coût dans le budget |
 | CI/CD | GitHub Actions | Lint, tests, build à chaque modification |
 
 **Alternative plus rapide** : utiliser Supabase (auth, base, stockage, comme le site de référence) à la place de l'API maison. Moins de code au départ, mais la logique métier se retrouve dispersée et l'API est moins maîtrisée pour le mobile. Recommandation : API maison, car vous voulez un vrai projet évolutif web + mobile.
 
 ### 9.4 Contrat d'API (premières routes)
 ```
-POST /auth/signup | /auth/login | /auth/refresh | /auth/logout
-POST /auth/verify-email | /auth/forgot-password | /auth/reset-password
+POST /auth/request-code        (email → envoie un code)
+POST /auth/verify-code         (email + code → session)
+POST /auth/refresh | /auth/logout | /auth/logout-all
+GET  /placement/test          POST /placement/answers   (test de positionnement)
 GET  /config                  (paramètres activables)
 GET  /me                      PATCH /me            DELETE /me
-GET  /levels                  GET /levels/:code    (livres + unités + statut pour l'utilisateur)
+GET  /levels                  GET /levels/:code    (modules + unités + statut pour l'utilisateur)
 GET  /units/:id               (contenu, filtré selon droits et déblocage)
 GET  /units/:id/audio-url     (URL signée)
 POST /units/:id/listens       (déclare une écoute complète)
 POST /units/:id/complete
-PUT  /vocabulary/:id/marks
+POST /vocabulary/:id/sentences  (phrase écrite → vérification → marque)
+PUT  /vocabulary/:id/marks    (uniquement en mode `self`)
 POST /recordings/upload-url   POST /recordings     GET /recordings?unitId=
-POST /codes/redeem
+POST /activation-codes/redeem
 GET  /dashboard               (unité en cours, streak, stats)
 /admin/*                      (contenu, codes, utilisateurs, paramètres : rôle admin requis)
 ```
@@ -426,7 +473,7 @@ GET  /dashboard               (unité en cours, streak, stats)
 ---
 
 ## 10. Hors périmètre du MVP
-Abonnement en ligne, IA, application mobile, test de positionnement, espace enseignant, mode hors ligne complet, connexion par Google ou Apple, langues autres que FR/EN, communauté intégrée.
+Abonnement en ligne, conversation avec un tuteur IA, retour IA détaillé sur l'oral, application mobile, espace enseignant, mode hors ligne complet, connexion par Google ou Apple, langues autres que FR/EN, communauté intégrée.
 
 ---
 
@@ -434,10 +481,10 @@ Abonnement en ligne, IA, application mobile, test de positionnement, espace ense
 Les livres, textes et audios de readtospeakbooks.com appartiennent à leur auteur : nous **ne les reprenons pas**. Le contenu est produit par **Claude** :
 - **Textes, vocabulaire, grammaire, questions orales** : rédigés par Claude selon une fiche modèle par niveau (longueur du texte de 120 à 220 mots, 15 mots cibles adaptés au niveau CECRL, 1 point de grammaire, 4 questions orales). Un fichier JSON par unité, relu par vous avant publication.
 - **Audios** : Claude ne produit pas de son lui-même. Les audios sont générés par une **synthèse vocale neuronale** qui renvoie aussi l'horodatage de chaque mot (nécessaire au surlignage). Choix du service à l'étape 3, en privilégiant la qualité de la voix et l'hébergement UE ; candidats : ElevenLabs, Azure Speech (région UE), Google Cloud TTS (région UE). Deux voix (une féminine, une masculine), accent américain ou britannique à choisir.
-- **Volume MVP** : 1 niveau complet (B1 : 24 unités + 8 révisions), plus l'unité 1 gratuite des autres niveaux.
+- **Volume MVP** : 1 niveau complet (B1 : 8 modules, soit 24 unités + 8 révisions, et une bibliothèque de 10 textes d'écoute libre), plus l'unité 1 gratuite des autres niveaux, et la banque de questions du test de positionnement (environ 120 questions, de A2 à C1).
 - **Contrôle qualité** : relecture du niveau de langue, vérification que chaque mot cible apparaît dans le texte, écoute de chaque audio avant publication.
 
-## 12. Décisions prises (21/12/2026)
+## 12. Décisions prises
 | # | Question | Décision |
 |---|---|---|
 | 1 | Nom et identité visuelle | Proposition de Claude au §14, **à valider** |
@@ -446,7 +493,13 @@ Les livres, textes et audios de readtospeakbooks.com appartiennent à leur auteu
 | 4 | Modèle économique | **Codes seuls** au MVP, **abonnement** ensuite |
 | 5 | Production du contenu | **Claude** rédige ; audio par synthèse vocale (§11) |
 | 6 | Hébergement | **Fournisseur européen** : Scaleway (France) recommandé |
-| 7 | Connexion | **Email uniquement**, pas de Google ni Apple |
+| 7 | Connexion | **Sans mot de passe** : code envoyé par email à chaque connexion (01/01/2027) |
+| 8 | Test de positionnement | **MVP** (01/01/2027) |
+| 9 | Livres | **Aucun livre vendu** : l'application est le produit (01/01/2027) |
+| 10 | Palette de couleurs | Bleu pétrole, terracotta, sauge, champagne, beige (01/01/2027), §14.2 |
+| 11 | Hébergeur | ADR 0001, **à valider** |
+| 12 | Vérification du vocabulaire | Automatique, §6.2, **à valider** |
+| 13 | Volume par niveau | Voir l'avis au §15, **à valider** |
 
 ## 13. Glossaire
 - **CECRL** : Cadre européen commun de référence pour les langues (A1 à C2).
@@ -472,17 +525,42 @@ Les livres, textes et audios de readtospeakbooks.com appartiennent à leur auteu
 Avant de fixer le nom : vérifier la disponibilité du nom de domaine (.com / .app / .fr), des noms sur les stores et l'absence de marque déposée (INPI, EUIPO).
 
 ### 14.2 Identité visuelle (pour SpeakLoop)
-- **Logo** : une bulle de parole dont le contour forme une boucle, avec une petite onde sonore à l'intérieur.
+- **Logo** : une bulle de parole bleu pétrole dont le contour forme une boucle, avec une petite onde sonore terracotta à l'intérieur.
 - **Couleurs** :
   | Rôle | Couleur | Code |
   |---|---|---|
-  | Principale (texte, en-têtes) | Bleu nuit | `#1F2A44` |
-  | Action (boutons, enregistrement) | Corail | `#FF6B4A` |
-  | Réussite (progression, mots maîtrisés) | Vert menthe | `#2BB673` |
-  | Surlignage du mot lu | Jaune doux | `#FFE08A` |
-  | Fond | Blanc cassé | `#FAF7F2` |
+  | Principale (texte, en-têtes) | Bleu pétrole | `#193B45` |
+  | Action (boutons, enregistrement) | Terracotta | `#D97757` |
+  | Réussite (progression, mots maîtrisés) | Sauge | `#789B83` |
+  | Surlignage du mot lu | Champagne | `#F3DFA2` |
+  | Fond | Beige naturel | `#F7F4EE` |
+
+  **Accessibilité (contraste WCAG AA)** : le bleu pétrole sur beige (10,9:1) et sur champagne (9,1:1) est excellent. Le blanc sur terracotta (3,1:1) et le blanc sur sauge (3,1:1) ne conviennent qu'aux textes en gros caractères ou en gras et aux icônes. Pour les petits textes, on ajoute deux variantes foncées : terracotta foncé `#A9583C` (5,1:1 avec du blanc) et sauge foncé `#52705C` (5,0:1 sur le beige).
 - **Typographies** : *Plus Jakarta Sans* pour les titres, *Inter* pour le texte (libres de droits, hébergées par nos soins).
 - **Ton** : encourageant et direct, phrases courtes, aucune culpabilisation (« On reprend ? » plutôt que « Vous avez raté 3 jours »).
 - **Style** : interface aérée, grands boutons utilisables au pouce, le texte à lire est toujours l'élément le plus visible.
 
 Ces choix seront précisés dans les maquettes (étape 2).
+
+---
+
+## 15. Volume d'un niveau : avis pédagogique
+
+**Question** : 24 unités et 8 révisions suffisent-elles pour finir un niveau ?
+
+**Réponse courte** : non, pas pour un niveau complet du CECRL. En revanche, c'est un bon volume pour un **demi-niveau** (par exemple B1, puis B1+), à condition d'ajouter de l'écoute libre et de la révision espacée.
+
+**Les ordres de grandeur**
+- Les estimations couramment citées (Cambridge English) parlent d'environ **180 à 200 heures** d'apprentissage guidé, cumulées, pour atteindre A2, **350 à 400** pour B1, **500 à 600** pour B2 et **700 à 800** pour C1. Passer d'un niveau au suivant demande donc **150 à 200 heures**.
+- Une unité prend 25 à 35 minutes. 24 unités et 8 révisions représentent donc **15 à 20 heures**, et jusqu'à 25 heures avec les écoutes répétées.
+- Vocabulaire : 24 × 15 = **360 mots actifs**. Pour passer d'un niveau au suivant, il faut plusieurs centaines de mots nouveaux, en plus de ceux qu'on reconnaît sans les employer.
+
+**Ce que je recommande**
+1. **Garder le découpage en demi-niveaux** : A2, B1, B1+, B2, B2+, C1 (et A1 plus tard). Chaque demi-niveau compte 8 modules (24 unités + 8 révisions). Un niveau CECRL complet correspond donc à 48 unités, environ 720 mots actifs et 40 à 50 heures guidées.
+2. **Ajouter une bibliothèque d'écoute et de lecture libre** : 10 à 15 textes audio par demi-niveau, sans exercices, qui réemploient le vocabulaire. C'est l'apport en quantité qui fait progresser la compréhension.
+3. **Réviser le vocabulaire de façon espacée** (V2) : les mots reviennent au bon moment, ce qui évite d'oublier.
+4. **Vérifier l'usage des mots** (§6.2) plutôt que de le déclarer : c'est ce qui transforme le vocabulaire reconnu en vocabulaire utilisé.
+5. **Être honnête dans le discours** : « terminer B1 dans l'application » veut dire avoir fait le parcours guidé, pas avoir atteint B1. Un **test de fin de niveau** (V2) le mesure.
+6. **Un rythme réaliste à afficher** : 4 à 5 séances par semaine, soit environ 2 mois par demi-niveau.
+
+En résumé, la structure de la référence (24 unités + 8 révisions) est un bon cœur de programme. Pour vraiment faire progresser d'un niveau, il faut compter deux demi-niveaux et ajouter de l'écoute libre et de la révision.
