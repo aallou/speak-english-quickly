@@ -1,7 +1,7 @@
 # ADR 0001 : choix de l'hébergeur
 
 - **Statut** : proposé (à valider)
-- **Date** : 1er janvier 2027
+- **Date** : 1er janvier 2027 (Vercel ajouté le même jour)
 - **Décideurs** : Abdelhafid (décision), Claude (analyse)
 
 ## 1. Contexte
@@ -31,23 +31,23 @@ Trafic attendu la première année : faible (quelques centaines à quelques mill
 
 Prix relevés entre novembre 2026 et janvier 2027 sur les sites des fournisseurs ou dans des comparatifs, hors TVA sauf mention. Ils sont **indicatifs**, à revérifier au moment de commander.
 
-| Critère | **Scaleway** | **Clever Cloud** | **OVHcloud** | **Hetzner** | **Hostinger** | **Contabo** |
-|---|---|---|---|---|---|---|
-| Pays du siège | France | France | France | Allemagne | Lituanie | Allemagne |
-| Centres de données UE | Paris, Amsterdam, Varsovie | France (Paris, Roubaix…) | France et plusieurs pays de l'UE | Allemagne, Finlande | Plusieurs en Europe (à choisir à la commande) | Allemagne et autres sites UE |
-| Famille | A (managé) + VPS | A (PaaS pur) | B (VPS) + offres managées | B (VPS) | B (VPS) | B (VPS) |
-| Conteneurs managés | Oui (Serverless Containers, facturés à l'usage) | Oui (applications Node.js, facturées à la seconde) | Oui mais plus complexe (Kubernetes managé) | Non | Non | Non |
-| PostgreSQL managé | Oui, dès ~11,40 €/mois (DB-DEV-S, 2 vCPU, 2 Go) | Oui (add-on, sauvegardes quotidiennes) | Oui (Public Cloud Databases) | Non, à installer soi-même | Non, à installer soi-même | Non, à installer soi-même |
-| Stockage S3 | Oui (Object Storage) | Oui (Cellar) | Oui (Object Storage) | Oui (Object Storage) | Non | Oui (Object Storage) |
-| Email transactionnel | Oui (Transactional Email) | Non (service tiers) | Non (service tiers) | Non | Non | Non |
-| Prix VPS d'entrée | ~5 € | — | dès ~3,81 €/mois (VPS 1, gamme 2027) | CX23 5,49 €/mois, CX33 8,49 €/mois (tarifs du 15/06/2026) | KVM 1 6,49 $/mois, **11,99 $ au renouvellement** (engagement 24 mois) | Cloud VPS 4 ~5,76 €/mois TTC (engagement 24 mois, frais d'installation au mois) |
-| Coût estimé pour notre MVP | **~20–35 €/mois** (2 conteneurs à faible trafic + base managée + stockage + email) | **~30–50 €/mois** | ~10–15 € en VPS, ~35 €+ en managé | ~10 € (1 VPS CX33 + stockage) | ~10–15 € (hausse au renouvellement) | ~6–10 € |
-| Administration système | Faible | Très faible | Moyenne à forte | Forte | Forte | Forte |
-| Sauvegardes de la base | Automatiques | Automatiques | Automatiques en managé, sinon à faire | À faire soi-même | À faire soi-même | À faire soi-même |
-| Montée en charge | Automatique (conteneurs) | Automatique | Manuelle (VPS plus gros) | Manuelle | Manuelle | Manuelle |
-| Points d'attention | Interface riche mais dense | Prix moins lisibles (calculateur) | Offre très large, console complexe | Fortes hausses de prix en 2026 ; pas de services managés | Prix d'appel sur 24 mois, doublement au renouvellement ; orienté hébergement web | Performances et support souvent jugés inégaux ; débit réseau limité sur les petites offres |
+| Critère | **Scaleway** | **Clever Cloud** | **OVHcloud** | **Hetzner** | **Hostinger** | **Contabo** | **Vercel** |
+|---|---|---|---|---|---|---|---|
+| Pays du siège | France | France | France | Allemagne | Lituanie | Allemagne | **États-Unis** |
+| Centres de données UE | Paris, Amsterdam, Varsovie | France (Paris, Roubaix…) | France et plusieurs pays de l'UE | Allemagne, Finlande | Plusieurs en Europe (à choisir à la commande) | Allemagne et autres sites UE | Régions de calcul à Paris et Francfort, mais le réseau est mondial et l'entreprise est américaine |
+| Famille | A (managé) + VPS | A (PaaS pur) | B (VPS) + offres managées | B (VPS) | B (VPS) | B (VPS) | A (PaaS pour le front-end) |
+| Conteneurs managés | Oui (Serverless Containers, facturés à l'usage) | Oui (applications Node.js, facturées à la seconde) | Oui mais plus complexe (Kubernetes managé) | Non | Non | Non | Fonctions serverless, idéales pour Next.js ; pas fait pour une API Node.js qui tourne en continu |
+| PostgreSQL managé | Oui, dès ~11,40 €/mois (DB-DEV-S, 2 vCPU, 2 Go) | Oui (add-on, sauvegardes quotidiennes) | Oui (Public Cloud Databases) | Non, à installer soi-même | Non, à installer soi-même | Non, à installer soi-même | Via des partenaires (Neon, Supabase…), facturés à part |
+| Stockage S3 | Oui (Object Storage) | Oui (Cellar) | Oui (Object Storage) | Oui (Object Storage) | Non | Oui (Object Storage) | Vercel Blob (API propre, pas S3) dès 0,023 $/Go |
+| Email transactionnel | Oui (Transactional Email) | Non (service tiers) | Non (service tiers) | Non | Non | Non | Non |
+| Prix VPS d'entrée | ~5 € | — | dès ~3,81 €/mois (VPS 1, gamme 2027) | CX23 5,49 €/mois, CX33 8,49 €/mois (tarifs du 15/06/2026) | KVM 1 6,49 $/mois, **11,99 $ au renouvellement** (engagement 24 mois) | Cloud VPS 4 ~5,76 €/mois TTC (engagement 24 mois, frais d'installation au mois) | — (gratuit en Hobby, **usage non commercial uniquement** ; Pro 20 $/mois par membre) |
+| Coût estimé pour notre MVP | **~20–35 €/mois** (2 conteneurs à faible trafic + base managée + stockage + email) | **~30–50 €/mois** | ~10–15 € en VPS, ~35 €+ en managé | ~10 € (1 VPS CX33 + stockage) | ~10–15 € (hausse au renouvellement) | ~6–10 € | ~20 $ (Pro) pour le web seul, plus un autre hébergeur pour l'API, la base et les fichiers : **~40–60 €/mois** au total |
+| Administration système | Faible | Très faible | Moyenne à forte | Forte | Forte | Forte | Très faible |
+| Sauvegardes de la base | Automatiques | Automatiques | Automatiques en managé, sinon à faire | À faire soi-même | À faire soi-même | À faire soi-même | Selon le partenaire choisi |
+| Montée en charge | Automatique (conteneurs) | Automatique | Manuelle (VPS plus gros) | Manuelle | Manuelle | Manuelle | Automatique |
+| Points d'attention | Interface riche mais dense | Prix moins lisibles (calculateur) | Offre très large, console complexe | Fortes hausses de prix en 2026 ; pas de services managés | Prix d'appel sur 24 mois, doublement au renouvellement ; orienté hébergement web | Performances et support souvent jugés inégaux ; débit réseau limité sur les petites offres | Entreprise américaine (CLOUD Act) : **ne respecte pas la contrainte « fournisseur européen »** ; coût qui grimpe vite avec le trafic ; hébergement réparti sur deux fournisseurs |
 
-Sources : [Hostinger VPS](https://www.hostinger.com/vps-hosting), [Contabo VPS](https://contabo.com/vps), [Hetzner, ajustement des prix](https://docs.hetzner.com/general/infrastructure-and-availability/price-adjustment/), [Scaleway, bases managées](https://www.scaleway.com/fr/tarifs/managed-databases), [OVHcloud, gamme VPS 2027](https://blog.ovhcloud.com/vps-2027/), [Clever Cloud, tarifs](https://www.clever.cloud/pricing).
+Sources : [Hostinger VPS](https://www.hostinger.com/vps-hosting), [Contabo VPS](https://contabo.com/vps), [Hetzner, ajustement des prix](https://docs.hetzner.com/general/infrastructure-and-availability/price-adjustment/), [Scaleway, bases managées](https://www.scaleway.com/fr/tarifs/managed-databases), [OVHcloud, gamme VPS 2027](https://blog.ovhcloud.com/vps-2027/), [Clever Cloud, tarifs](https://www.clever.cloud/pricing), [Vercel, tarifs](https://vercel.com/pricing).
 
 ## 4. Analyse
 
@@ -55,6 +55,7 @@ Sources : [Hostinger VPS](https://www.hostinger.com/vps-hosting), [Contabo VPS](
 - **Hetzner** a un très bon rapport performance/prix, mais n'a pas de base managée et ses prix ont fortement augmenté en 2026.
 - **OVHcloud** est solide et français. Son VPS est le meilleur choix de la famille B si le budget devient la priorité. Son offre managée est plus lourde à prendre en main.
 - **Clever Cloud** est le plus simple (on pousse le code, c'est déployé), mais un peu plus cher et moins lisible sur les prix.
+- **Vercel** offre la meilleure expérience pour déployer un site Next.js (c'est l'éditeur de Next.js). Mais c'est une entreprise américaine : même avec des serveurs à Paris, elle reste soumise au droit américain, ce qui ne respecte pas notre contrainte de fournisseur européen. Elle n'héberge que le site web : il faudrait un deuxième hébergeur pour l'API, la base et les fichiers. L'offre gratuite est interdite pour un usage commercial. Vercel n'est donc pas retenu. Il reste une option si la contrainte européenne est un jour assouplie, pour le site web seulement.
 - **Scaleway** réunit tout ce dont on a besoin chez un seul fournisseur français : conteneurs facturés à l'usage, PostgreSQL managé avec sauvegardes, stockage S3 et email transactionnel (utile pour les codes de connexion). Le budget reste dans la cible.
 
 ## 5. Décision proposée

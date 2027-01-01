@@ -1,7 +1,9 @@
 # Cahier des besoins : application d'apprentissage de l'anglais (web puis mobile)
 
-> Version 0.3, 1er janvier 2027. Document à valider avant toute ligne de code.
-> Nom proposé : **SpeakLoop** (voir §14, à valider).
+> Version 0.4, 1er janvier 2027. Document à valider avant toute ligne de code.
+> Nom du produit : **SpeakLoop** (validé le 01/01/2027).
+>
+> Changements v0.4 : Vercel ajouté à l'ADR hébergeur, vérification automatique du vocabulaire déplacée en V2 avec les autres fonctions d'IA, volume porté à environ 70 heures guidées par niveau CECRL (§15), nom validé.
 >
 > Changements v0.3 : test de positionnement en MVP (F-05), plus de notion de livres (les niveaux sont découpés en modules), connexion sans mot de passe par code envoyé par email, vérification automatique de l'usage des mots (§6.2), avis sur le volume d'unités par niveau (§15), choix de l'hébergeur dans un ADR (`docs/adr/0001-choix-hebergeur.md`), palette de couleurs validée (§14.2).
 >
@@ -115,7 +117,7 @@ Constat fait le 21/12/2026 en inspectant le site (en-têtes HTTP, politique de s
 | Livres | 2 livres par niveau, accès vendu avec les livres | **Aucun livre** : l'application est le produit, chaque niveau est découpé en modules |
 | Enregistrement de sa voix | Absent | **Ajouté** : s'enregistrer, se réécouter, comparer à l'audio |
 | Transcription synchronisée avec l'audio | **Présente** : horodatage mot par mot, lecture « Read with audio » | **Reprise** : surlignage mot par mot, et clic sur un mot ou une phrase pour réécouter à partir de là |
-| Suivi du vocabulaire | Grille cochée par l'apprenant | **Vérifié automatiquement** : les mots sont détectés dans les réponses orales et écrites (§6.2) |
+| Suivi du vocabulaire | Grille cochée par l'apprenant | Grille cochée au MVP, puis **vérifiée automatiquement** en V2 : les mots sont détectés dans les réponses orales et écrites (§6.2) |
 | Révision espacée du vocabulaire | Absente | **Ajoutée** en phase 2 |
 | Test de niveau | Absent | **Test de positionnement** dès le MVP |
 | Pratique avec l'IA | Bouton « Practice with AI » | Conversation et correction par IA en phase 2 |
@@ -181,14 +183,15 @@ Légende des priorités : **MVP** (première version web), **V2** (après lancem
 | F-23 | Texte de lecture avec surlignage **mot par mot** synchronisé à l'audio ; clic sur un mot pour reprendre la lecture à cet endroit | MVP |
 | F-24 | Point de grammaire + astuce | MVP |
 | F-25 | Fiche vocabulaire (15 mots) : nature, définition, exemple, prononciation audio | MVP |
-| F-26 | Grille de suivi : 5 marques par mot, **attribuées automatiquement** quand le mot est bien utilisé à l'oral ou à l'écrit (§6.2) | MVP |
-| F-26b | Exercice « Écris une phrase avec ce mot », corrigé automatiquement avec une explication | MVP |
+| F-26 | Grille de suivi : 5 marques par mot, cochées par l'apprenant | MVP |
+| F-26a | Marques **attribuées automatiquement** quand le mot est bien utilisé à l'oral ou à l'écrit (§6.2) | V2 |
+| F-26b | Exercice « Écris une phrase avec ce mot », corrigé automatiquement avec une explication | V2 |
 | F-27 | 4 questions orales | MVP |
 | F-28 | Enregistrer sa réponse orale, la réécouter, la garder dans un historique | MVP |
 | F-29 | S'enregistrer en lisant le texte et comparer à l'audio original | V2 |
 | F-30 | Fiche A4 imprimable / PDF de l'unité | MVP |
 | F-31 | Bouton « Terminer l'unité » quand les étapes requises sont faites | MVP |
-| F-32 | Transcription automatique des réponses orales (nécessaire au §6.2) | MVP |
+| F-32 | Transcription automatique des réponses orales (nécessaire au §6.2) | V2 |
 | F-32b | Retour détaillé de l'IA sur les réponses orales (grammaire, richesse, prononciation) | V2 |
 | F-33 | Conversation libre avec un tuteur IA sur le thème de l'unité | V2 |
 | F-34 | Exercices automatiques : texte à trous, association mot/définition, dictée | V2 |
@@ -257,8 +260,8 @@ Email → code reçu par email (valable 10 minutes) → connecté pour 30 jours 
 3. **Shadowing** : phrase par phrase, l'apprenant répète en même temps.
 4. **Lire** : texte surligné mot par mot avec l'audio, puis lecture à voix haute seul (enregistrement facultatif).
 5. **Grammaire** : lecture du point et de l'astuce.
-6. **Vocabulaire** : les 15 mots, puis quelques phrases à écrire avec les mots cibles ; chaque bonne utilisation ajoute une marque automatiquement.
-7. **Parler** : enregistre ses réponses aux 4 questions ; les mots cibles bien utilisés sont détectés et marqués.
+6. **Vocabulaire** : les 15 mots ; il coche chaque réutilisation dans la grille (en V2 : phrases à écrire et marques attribuées automatiquement).
+7. **Parler** : enregistre ses réponses aux 4 questions (en V2 : les mots cibles bien utilisés sont détectés et marqués).
 8. « Terminer l'unité » → résumé, streak mis à jour, unité suivante proposée.
 
 ### 5.4 Révision
@@ -274,7 +277,7 @@ Créer une unité en brouillon → saisir texte, vocabulaire, grammaire, questio
 - **R-01** Le texte d'une unité est visible après **3 écoutes complètes** (une écoute compte si au moins 95 % de l'audio a été joué, quelle que soit la vitesse).
 - **R-02** Une unité peut être terminée quand : 3 écoutes faites, et au moins 1 question orale enregistrée (ajustable dans l'admin).
 - **R-03** L'ordre des unités dépend du paramètre `unitOrder` (§6.1) : en mode **libre**, toutes les unités d'un niveau débloqué sont ouvertes ; en mode **imposé**, une unité s'ouvre quand la précédente est terminée.
-- **R-04** Un mot est « maîtrisé » quand il a 5 marques obtenues sur **au moins 2 jours différents** (voir §6.2).
+- **R-04** Un mot est « maîtrisé » quand il a 5 marques. En V2, avec la vérification automatique, les marques doivent être obtenues sur **au moins 3 jours différents** (§6.2).
 - **R-05** Un code d'activation est utilisable une seule fois, par un seul compte ; il peut avoir une date d'expiration.
 - **R-06** L'unité 1 de chaque niveau est toujours gratuite.
 - **R-06b** Un code de connexion compte 6 chiffres, vaut 10 minutes, accepte 5 essais, et un email ne peut en recevoir que 5 par heure.
@@ -292,12 +295,14 @@ Certains comportements se règlent depuis l'administration, sans nouvelle versio
 | `unitCompletionRequires` | liste d'étapes requises | écoutes + 1 question orale | globale |
 | `freeUnitsPerLevel` | nombre | 1 | globale |
 | `accessMode` | `codes` / `codes+subscription` | `codes` | globale |
-| `vocabValidation` | `auto` (vérifiée) / `self` (cochée par l'apprenant) | `auto` | globale |
+| `vocabValidation` | `self` (cochée par l'apprenant) / `auto` (vérifiée, V2) | `self` | globale |
 | `aiPractice` | activé / désactivé | désactivé | globale (V2) |
 
 Un paramètre défini sur un niveau prend le pas sur la valeur globale.
 
-### 6.2 Vérifier que l'apprenant utilise vraiment les mots
+### 6.2 Vérifier que l'apprenant utilise vraiment les mots (V2, avec les fonctions d'IA)
+
+Au MVP, la grille reste cochée par l'apprenant, comme sur la référence. La vérification automatique décrite ci-dessous arrive en V2, avec les autres fonctions d'IA (retour sur l'oral, tuteur). Le modèle de données du MVP la prévoit déjà (table `WordUse`), pour ne rien réécrire.
 
 Sur le site de référence, l'apprenant coche lui-même ses 5 utilisations. Rien ne garantit qu'il a vraiment utilisé les mots. Nous remplaçons cette déclaration par une **vérification automatique**, sur des productions réelles.
 
@@ -405,7 +410,7 @@ Un **monorepo TypeScript** avec une **API unique** et des **paquets partagés**.
                     │  Drizzle)    │   │ URLs signées + CDN   │
                     └──────────────┘   └──────────────────────┘
                      Services externes : email transactionnel (codes de connexion),
-                     transcription + modèle de langage UE (vérification du vocabulaire),
+                     transcription + modèle de langage UE (V2 : vocabulaire, retour oral),
                      Stripe (V2), Sentry (région UE)
                      Hébergement : Scaleway, Paris, proposé (voir ADR 0001)
 ```
@@ -443,7 +448,7 @@ Outils : **pnpm** (espaces de travail) + **Turborepo** (builds et tests en cache
 | IA (V2) | Reconnaissance vocale (type Whisper) + LLM pour le retour | Correction des réponses orales |
 | Paiement (V2) | Stripe Billing (abonnement web), RevenueCat pour les stores (V3) | Gère abonnements et achats intégrés |
 | Email | Scaleway Transactional Email, Brevo en repli | Envoi des codes de connexion, données dans l'UE |
-| IA | Transcription + modèle de langage hébergés en UE (ex. Mistral AI) | Vérification de l'usage des mots (§6.2) |
+| IA (V2) | Transcription + modèle de langage hébergés en UE (ex. Mistral AI) | Vérification de l'usage des mots (§6.2), retour sur l'oral, tuteur |
 | Hébergement | **Scaleway (France)** proposé : Serverless Containers pour le web et l'API, Managed PostgreSQL, Object Storage. Comparaison avec Clever Cloud, OVHcloud, Hetzner, Hostinger et Contabo dans `docs/adr/0001-choix-hebergeur.md` | Fournisseur européen, peu d'administration, coût dans le budget |
 | CI/CD | GitHub Actions | Lint, tests, build à chaque modification |
 
@@ -462,8 +467,8 @@ GET  /units/:id               (contenu, filtré selon droits et déblocage)
 GET  /units/:id/audio-url     (URL signée)
 POST /units/:id/listens       (déclare une écoute complète)
 POST /units/:id/complete
-POST /vocabulary/:id/sentences  (phrase écrite → vérification → marque)
-PUT  /vocabulary/:id/marks    (uniquement en mode `self`)
+PUT  /vocabulary/:id/marks    (MVP : grille cochée)
+POST /vocabulary/:id/sentences  (V2 : phrase écrite → vérification → marque)
 POST /recordings/upload-url   POST /recordings     GET /recordings?unitId=
 POST /activation-codes/redeem
 GET  /dashboard               (unité en cours, streak, stats)
@@ -473,7 +478,7 @@ GET  /dashboard               (unité en cours, streak, stats)
 ---
 
 ## 10. Hors périmètre du MVP
-Abonnement en ligne, conversation avec un tuteur IA, retour IA détaillé sur l'oral, application mobile, espace enseignant, mode hors ligne complet, connexion par Google ou Apple, langues autres que FR/EN, communauté intégrée.
+Abonnement en ligne, toutes les fonctions d'IA (vérification automatique du vocabulaire, retour sur l'oral, tuteur), application mobile, espace enseignant, mode hors ligne complet, connexion par Google ou Apple, langues autres que FR/EN, communauté intégrée.
 
 ---
 
@@ -481,13 +486,13 @@ Abonnement en ligne, conversation avec un tuteur IA, retour IA détaillé sur l'
 Les livres, textes et audios de readtospeakbooks.com appartiennent à leur auteur : nous **ne les reprenons pas**. Le contenu est produit par **Claude** :
 - **Textes, vocabulaire, grammaire, questions orales** : rédigés par Claude selon une fiche modèle par niveau (longueur du texte de 120 à 220 mots, 15 mots cibles adaptés au niveau CECRL, 1 point de grammaire, 4 questions orales). Un fichier JSON par unité, relu par vous avant publication.
 - **Audios** : Claude ne produit pas de son lui-même. Les audios sont générés par une **synthèse vocale neuronale** qui renvoie aussi l'horodatage de chaque mot (nécessaire au surlignage). Choix du service à l'étape 3, en privilégiant la qualité de la voix et l'hébergement UE ; candidats : ElevenLabs, Azure Speech (région UE), Google Cloud TTS (région UE). Deux voix (une féminine, une masculine), accent américain ou britannique à choisir.
-- **Volume MVP** : 1 niveau complet (B1 : 8 modules, soit 24 unités + 8 révisions, et une bibliothèque de 10 textes d'écoute libre), plus l'unité 1 gratuite des autres niveaux, et la banque de questions du test de positionnement (environ 120 questions, de A2 à C1).
+- **Volume MVP** : 1 demi-niveau complet (B1 : 12 modules, soit 36 unités + 12 révisions, et une bibliothèque de 20 textes d'écoute libre, voir §15), plus l'unité 1 gratuite des autres niveaux, et la banque de questions du test de positionnement (environ 120 questions, de A2 à C1).
 - **Contrôle qualité** : relecture du niveau de langue, vérification que chaque mot cible apparaît dans le texte, écoute de chaque audio avant publication.
 
 ## 12. Décisions prises
 | # | Question | Décision |
 |---|---|---|
-| 1 | Nom et identité visuelle | Proposition de Claude au §14, **à valider** |
+| 1 | Nom et identité visuelle | **SpeakLoop** (01/01/2027), palette au §14.2 |
 | 2 | Langues d'interface au lancement | **FR + EN** |
 | 3 | Ordre des unités | **Paramétrable** (libre ou imposé), voir §6.1 |
 | 4 | Modèle économique | **Codes seuls** au MVP, **abonnement** ensuite |
@@ -497,9 +502,9 @@ Les livres, textes et audios de readtospeakbooks.com appartiennent à leur auteu
 | 8 | Test de positionnement | **MVP** (01/01/2027) |
 | 9 | Livres | **Aucun livre vendu** : l'application est le produit (01/01/2027) |
 | 10 | Palette de couleurs | Bleu pétrole, terracotta, sauge, champagne, beige (01/01/2027), §14.2 |
-| 11 | Hébergeur | ADR 0001, **à valider** |
-| 12 | Vérification du vocabulaire | Automatique, §6.2, **à valider** |
-| 13 | Volume par niveau | Voir l'avis au §15, **à valider** |
+| 11 | Hébergeur | ADR 0001 (Vercel ajouté), **à valider** |
+| 12 | Vérification du vocabulaire | Grille manuelle au MVP, vérification automatique en **V2** avec l'IA (01/01/2027) |
+| 13 | Volume par niveau | Environ **70 heures guidées par niveau CECRL** (§15), **à valider** |
 
 ## 13. Glossaire
 - **CECRL** : Cadre européen commun de référence pour les langues (A1 à C2).
@@ -514,15 +519,15 @@ Les livres, textes et audios de readtospeakbooks.com appartiennent à leur auteu
 
 ## 14. Proposition de nom et d'identité visuelle
 
-### 14.1 Noms proposés
+### 14.1 Noms étudiés (SpeakLoop retenu)
 | Nom | Idée | Avis |
 |---|---|---|
-| **SpeakLoop** (recommandé) | La boucle de la méthode : écouter, répéter, parler, recommencer | Court, compréhensible en français comme en anglais, évoque la répétition |
+| **SpeakLoop** (retenu) | La boucle de la méthode : écouter, répéter, parler, recommencer | Court, compréhensible en français comme en anglais, évoque la répétition |
 | **Shadowly** | Le shadowing, cœur de la méthode | Original, mais le mot « shadowing » est peu connu des débutants |
 | **EchoPath** | Faire écho à l'audio, un chemin de niveau en niveau | Doux et clair, un peu plus générique |
 | **Speak English Quickly** | Le nom du dépôt | Très explicite, mais long et difficile à protéger |
 
-Avant de fixer le nom : vérifier la disponibilité du nom de domaine (.com / .app / .fr), des noms sur les stores et l'absence de marque déposée (INPI, EUIPO).
+Avant le lancement : vérifier la disponibilité du nom de domaine (.com / .app / .fr), des noms sur les stores et l'absence de marque déposée (INPI, EUIPO).
 
 ### 14.2 Identité visuelle (pour SpeakLoop)
 - **Logo** : une bulle de parole bleu pétrole dont le contour forme une boucle, avec une petite onde sonore terracotta à l'intérieur.
@@ -555,12 +560,31 @@ Ces choix seront précisés dans les maquettes (étape 2).
 - Une unité prend 25 à 35 minutes. 24 unités et 8 révisions représentent donc **15 à 20 heures**, et jusqu'à 25 heures avec les écoutes répétées.
 - Vocabulaire : 24 × 15 = **360 mots actifs**. Pour passer d'un niveau au suivant, il faut plusieurs centaines de mots nouveaux, en plus de ceux qu'on reconnaît sans les employer.
 
-**Ce que je recommande**
-1. **Garder le découpage en demi-niveaux** : A2, B1, B1+, B2, B2+, C1 (et A1 plus tard). Chaque demi-niveau compte 8 modules (24 unités + 8 révisions). Un niveau CECRL complet correspond donc à 48 unités, environ 720 mots actifs et 40 à 50 heures guidées.
-2. **Ajouter une bibliothèque d'écoute et de lecture libre** : 10 à 15 textes audio par demi-niveau, sans exercices, qui réemploient le vocabulaire. C'est l'apport en quantité qui fait progresser la compréhension.
-3. **Réviser le vocabulaire de façon espacée** (V2) : les mots reviennent au bon moment, ce qui évite d'oublier.
-4. **Vérifier l'usage des mots** (§6.2) plutôt que de le déclarer : c'est ce qui transforme le vocabulaire reconnu en vocabulaire utilisé.
-5. **Être honnête dans le discours** : « terminer B1 dans l'application » veut dire avoir fait le parcours guidé, pas avoir atteint B1. Un **test de fin de niveau** (V2) le mesure.
-6. **Un rythme réaliste à afficher** : 4 à 5 séances par semaine, soit environ 2 mois par demi-niveau.
+**Ce que je recommande (révisé le 01/01/2027) : viser 70 heures guidées par niveau CECRL**
 
-En résumé, la structure de la référence (24 unités + 8 révisions) est un bon cœur de programme. Pour vraiment faire progresser d'un niveau, il faut compter deux demi-niveaux et ajouter de l'écoute libre et de la révision.
+Oui, on peut ajouter des unités pour atteindre 70 heures, et c'est pertinent : la méthode marche par répétition et réemploi, donc plus d'unités signifie plus d'exposition et plus de mots actifs. Les 150 à 200 heures citées plus haut comprennent aussi la pratique en dehors du cours ; 70 heures guidées, complétées par l'écoute libre et la pratique personnelle, forment un parcours sérieux.
+
+| | Par demi-niveau (ex. B1) | Par niveau CECRL (B1 + B1+) |
+|---|---|---|
+| Modules (3 unités + 1 révision) | **12** | 24 |
+| Unités | 36 | 72 |
+| Révisions | 12 | 24 |
+| Temps guidé (unité ≈ 35 min, révision ≈ 30 min) | ≈ 27 h | ≈ 54 h |
+| Bibliothèque d'écoute libre (textes de ≈ 15 min) | 20 textes, ≈ 5 h | 40 textes, ≈ 10 h |
+| Test de fin de niveau et bilans | ≈ 2 h | ≈ 4 h |
+| **Total** | **≈ 35 h** | **≈ 70 h** |
+| Mots actifs (15 par unité) | 540 | 1 080 |
+
+Si vous visiez plutôt 70 heures **par demi-niveau**, il faudrait environ 24 modules (72 unités) par demi-niveau. Cela double le contenu à produire pour un gain limité : je recommande le tableau ci-dessus.
+
+**Ce qui accompagne ce volume**
+1. **Garder le découpage en demi-niveaux** : A2, B1, B1+, B2, B2+, C1 (et A1 plus tard).
+2. **Une bibliothèque d'écoute et de lecture libre**, qui réemploie le vocabulaire : c'est l'apport en quantité qui fait progresser la compréhension.
+3. **La révision espacée du vocabulaire** (V2), pour ne pas oublier les mots.
+4. **La vérification de l'usage des mots** (V2, §6.2), pour que les mots reconnus deviennent des mots utilisés.
+5. **Un discours honnête** : « terminer B1 dans l'application » veut dire avoir fait le parcours guidé, et le test de fin de niveau (V2) le mesure.
+6. **Un rythme réaliste à afficher** : 4 à 5 séances par semaine, soit environ 3 mois par demi-niveau.
+
+**Conséquence sur le contenu** : 36 unités, 12 révisions et 20 textes libres par demi-niveau. Tout est rédigé par Claude et généré par synthèse vocale, donc le volume est faisable, mais la relecture de votre côté prend plus de temps. Pour le MVP, on produit B1 en entier (12 modules), puis B1+ juste après le lancement.
+
+En résumé, la structure de la référence (24 unités + 8 révisions par demi-niveau) est un bon point de départ. Nous l'étendons à 12 modules par demi-niveau, et nous ajoutons l'écoute libre pour atteindre environ 70 heures guidées par niveau CECRL.
