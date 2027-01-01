@@ -4,3 +4,4 @@ docs/
 *.md
 .next/
 dist/
+packages/db/src/generated

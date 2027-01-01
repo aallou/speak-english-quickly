@@ -14,7 +14,9 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "infra:up": "docker compose -f infra/docker-compose.yml up -d",
-    "infra:down": "docker compose -f infra/docker-compose.yml down"
+    "infra:down": "docker compose -f infra/docker-compose.yml down",
+    "db:migrate": "pnpm --filter @speakloop/db migrate:dev",
+    "db:import": "pnpm --filter @speakloop/db import:content"
   },
   "devDependencies": {
     "@speakloop/config": "workspace:*",
