@@ -9,11 +9,11 @@
 Hébergeur validé (ADR 0001). Reste à valider : le volume par niveau (§15, 12 modules par demi-niveau). Le cahier passe ensuite en version 1.0.
 
 **Étape 2. Maquettes des écrans clés** *(validée le 01/01/2027 : https://claude.ai/artifact/M58y4FQAu3S3hqXhRbJLxK)*
-Accueil, connexion par code, test de positionnement, page niveau (modules), page unité (les 5 étapes), tableau de bord, saisie d'un code d'activation, admin unité. Version mobile d'abord, avec la palette validée.
+Accueil, connexion par code, choix de l'accent, test de positionnement, page niveau (modules), page unité (les 5 étapes), tableau de bord, saisie d'un code d'activation, admin unité. Version mobile d'abord, avec la palette validée.
 Livrable : maquettes cliquables validées. (2 à 3 jours)
 
 **Étape 3. Contenu pilote (rédigé par Claude)** *(textes livrés le 01/01/2027 ; audios en attente du choix de la voix, ADR 0002)*
-Fiche modèle par niveau, puis le module 1 de B1 (3 unités + 1 révision) au format JSON, relu par vous. Banque de questions du test de positionnement (environ 120). Choix du service de synthèse vocale, génération des audios avec horodatage mot par mot et phrase par phrase.
+Fiche modèle par niveau, puis le module 1 de B1 (3 unités + 1 révision) au format JSON, relu par vous. Banque de questions du test de positionnement (environ 120). Génération des audios en deux accents (américain et britannique) avec Kokoro, puis horodatage mot par mot et phrase par phrase pour chaque accent.
 Livrable : `content/b1/module-01/*.json`, `content/placement/*.json` + audios. (en parallèle des étapes 4 à 6)
 
 ## Phase 1 : Socle technique
@@ -33,7 +33,7 @@ Démo : tests verts. (1 à 2 jours)
 ## Phase 2 : MVP web
 
 **Étape 7. Connexion sans mot de passe**
-Demande de code par email, saisie du code, sessions de 30 jours, déconnexion (dont tous les appareils), limitation des tentatives, profil, suppression de compte. Côté API + écrans web.
+Demande de code par email, saisie du code, choix de l'accent, sessions de 30 jours, déconnexion (dont tous les appareils), limitation des tentatives, profil, suppression de compte. Côté API + écrans web.
 Démo : se connecter avec un code reçu par email. (2 jours)
 
 **Étape 8. Test de positionnement**
@@ -45,7 +45,7 @@ Routes `/levels`, `/levels/:code` ; pages Niveaux et Niveau, avec les modules et
 Démo : naviguer dans B1 et voir les unités verrouillées ou libres. (1 à 2 jours)
 
 **Étape 10. Page unité, partie écoute et lecture**
-Lecteur audio (vitesses, boucles, compteur), URL signée, déblocage du texte après 3 écoutes, shadowing phrase par phrase, surlignage mot par mot synchronisé et clic sur un mot pour reprendre la lecture.
+Lecteur audio (vitesses, boucles, compteur, bascule US / UK), URL signée par accent, déblocage du texte après 3 écoutes, shadowing phrase par phrase, surlignage mot par mot synchronisé et clic sur un mot pour reprendre la lecture.
 Démo : faire les étapes Écouter, Shadowing et Lire de l'unité 1. (3 à 4 jours)
 
 **Étape 11. Page unité, partie vocabulaire, grammaire, oral**

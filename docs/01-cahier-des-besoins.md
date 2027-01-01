@@ -1,7 +1,9 @@
 # Cahier des besoins : application d'apprentissage de l'anglais (web puis mobile)
 
-> Version 0.4, 1er janvier 2027. Document à valider avant toute ligne de code.
+> Version 0.5, 1er janvier 2027.
 > Nom du produit : **SpeakLoop** (validé le 01/01/2027).
+>
+> Changements v0.5 : l'apprenant choisit l'**accent américain ou britannique** (F-21b, §6.3) ; chaque unité a un audio par accent ; synthèse vocale démarrée avec Kokoro (ADR 0002).
 >
 > Changements v0.4 : Vercel ajouté à l'ADR hébergeur, vérification automatique du vocabulaire déplacée en V2 avec les autres fonctions d'IA, volume porté à environ 70 heures guidées par niveau CECRL (§15), nom validé.
 >
@@ -126,6 +128,7 @@ Constat fait le 21/12/2026 en inspectant le site (en-têtes HTTP, politique de s
 | Connexion | Email + mot de passe, ou Google | **Sans mot de passe** : un code à usage unique est envoyé par email à chaque connexion |
 | Ordre des unités | Libre dans un niveau débloqué | **Paramétrable** : libre ou imposé (§6.1) |
 | Langues d'interface | EN / AR | FR / EN au lancement, extensible |
+| Accent des audios | Un seul audio par unité | **Au choix : américain ou britannique**, pour chaque audio de l'application (§6.3) |
 
 ---
 
@@ -161,7 +164,7 @@ Légende des priorités : **MVP** (première version web), **V2** (après lancem
 |---|---|---|
 | F-01 | Connexion **sans mot de passe** : l'utilisateur saisit son email, reçoit un code à 6 chiffres, le saisit et il est connecté. Le même parcours sert à l'inscription (le nom est demandé à la première connexion) | MVP |
 | F-03 | Sessions longues (30 jours sur un appareil), déconnexion, déconnexion de tous les appareils | MVP |
-| F-04 | Profil : nom, langue d'interface, niveau visé, objectif quotidien | MVP |
+| F-04 | Profil : nom, langue d'interface, **accent préféré (américain ou britannique)**, niveau visé, objectif quotidien | MVP |
 | F-05 | Test de positionnement adaptatif (environ 20 questions : vocabulaire, grammaire, compréhension orale) qui propose un niveau de départ ; proposé à l'inscription, peut être refait | MVP |
 | F-07 | Suppression du compte et export des données (RGPD) | MVP |
 
@@ -178,11 +181,12 @@ Légende des priorités : **MVP** (première version web), **V2** (après lancem
 | ID | Fonctionnalité | Priorité |
 |---|---|---|
 | F-20 | Lecteur audio : lecture/pause, barre de progression, vitesses 0,75 / 1 / 1,25, boucles 1/2/3/5, recommencer | MVP |
+| F-21b | **Choix de l'accent** : américain (US) ou britannique (UK). Demandé juste après la première connexion, modifiable dans le compte, et basculable à tout moment dans le lecteur (le changement dans le lecteur vaut pour l'unité en cours, avec la proposition d'en faire l'accent par défaut). S'applique aux audios des unités, du vocabulaire, du test de positionnement et de la bibliothèque d'écoute | MVP |
 | F-21 | Compteur d'écoutes complètes ; le texte se débloque après 3 écoutes | MVP |
 | F-22 | Étape shadowing guidée : audio découpé en phrases, lecture phrase par phrase avec pause pour répéter | MVP |
 | F-23 | Texte de lecture avec surlignage **mot par mot** synchronisé à l'audio ; clic sur un mot pour reprendre la lecture à cet endroit | MVP |
 | F-24 | Point de grammaire + astuce | MVP |
-| F-25 | Fiche vocabulaire (15 mots) : nature, définition, exemple, prononciation audio | MVP |
+| F-25 | Fiche vocabulaire (15 mots) : nature, définition, exemple, prononciation audio dans l'accent choisi, avec la variante de l'autre accent quand le mot change (*flat* / *apartment*) | MVP |
 | F-26 | Grille de suivi : 5 marques par mot, cochées par l'apprenant | MVP |
 | F-26a | Marques **attribuées automatiquement** quand le mot est bien utilisé à l'oral ou à l'écrit (§6.2) | V2 |
 | F-26b | Exercice « Écris une phrase avec ce mot », corrigé automatiquement avec une explication | V2 |
@@ -244,7 +248,8 @@ Légende des priorités : **MVP** (première version web), **V2** (après lancem
 3. Fait l'unité 1 sans compte ; la progression est gardée dans le navigateur.
 4. À la fin, on lui propose de créer un compte pour garder sa progression.
 5. Il saisit son email → reçoit un code à 6 chiffres → le saisit → indique son prénom → la progression locale est rattachée au compte.
-6. On lui propose le test de positionnement (environ 10 minutes) → un niveau de départ est recommandé.
+6. Il choisit son accent : américain ou britannique, après avoir écouté une phrase dans chacun (modifiable plus tard).
+7. On lui propose le test de positionnement (environ 10 minutes) → un niveau de départ est recommandé.
 
 ### 5.1b Connexion suivante
 Email → code reçu par email (valable 10 minutes) → connecté pour 30 jours sur cet appareil.
@@ -282,7 +287,8 @@ Créer une unité en brouillon → saisir texte, vocabulaire, grammaire, questio
 - **R-06** L'unité 1 de chaque niveau est toujours gratuite.
 - **R-06b** Un code de connexion compte 6 chiffres, vaut 10 minutes, accepte 5 essais, et un email ne peut en recevoir que 5 par heure.
 - **R-07** Le streak augmente si l'utilisateur termine au moins une étape dans la journée (fuseau horaire de l'utilisateur).
-- **R-08** Les règles R-01 à R-07 sont codées **une seule fois** dans le paquet partagé et utilisées par le web, le mobile et l'API.
+- **R-07b** L'accent utilisé est, dans l'ordre : celui choisi dans le lecteur pour l'unité en cours, sinon l'accent préféré du profil, sinon l'accent par défaut (`defaultAccent`). Les écoutes comptent quel que soit l'accent : 2 écoutes US + 1 écoute UK = 3 écoutes.
+- **R-08** Les règles R-01 à R-07b sont codées **une seule fois** dans le paquet partagé et utilisées par le web, le mobile et l'API.
 
 ### 6.1 Paramètres activables (feature flags)
 
@@ -296,9 +302,19 @@ Certains comportements se règlent depuis l'administration, sans nouvelle versio
 | `freeUnitsPerLevel` | nombre | 1 | globale |
 | `accessMode` | `codes` / `codes+subscription` | `codes` | globale |
 | `vocabValidation` | `self` (cochée par l'apprenant) / `auto` (vérifiée, V2) | `self` | globale |
+| `defaultAccent` | `us` / `uk` | `us` | globale |
 | `aiPractice` | activé / désactivé | désactivé | globale (V2) |
 
 Un paramètre défini sur un niveau prend le pas sur la valeur globale.
+
+### 6.3 Accent américain ou britannique
+
+- **Pourquoi** : beaucoup d'apprenants visent un accent précis (études au Royaume-Uni, travail avec des Américains). Pouvoir comparer les deux aide aussi à comprendre tous les anglophones.
+- **Contenu** : chaque audio existe en deux versions, une voix américaine et une voix britannique, chacune avec ses propres horodatages (le rythme diffère). Les voix alternent femme et homme d'une unité à l'autre.
+- **Texte** : un seul texte par unité, écrit dans une orthographe cohérente pour l'unité. Quand un mot diffère selon l'accent (*flat* / *apartment*, *holiday* / *vacation*, *colour* / *color*), la fiche vocabulaire affiche les deux formes ; le texte affiché ne change pas.
+- **Dans le lecteur** : un bouton « US | UK » bascule l'audio sans perdre la position (la lecture reprend à la même phrase).
+- **Shadowing et enregistrements** : l'apprenant imite l'accent qu'il a choisi ; ses enregistrements gardent l'accent écouté, pour l'historique.
+- **Coût** : le volume d'audio double (environ 14 heures pour les 6 demi-niveaux). Avec la synthèse vocale gratuite Kokoro (ADR 0002), cela ne coûte que du temps de génération et de relecture.
 
 ### 6.2 Vérifier que l'apprenant utilise vraiment les mots (V2, avec les fonctions d'IA)
 
@@ -328,7 +344,7 @@ Sur le site de référence, l'apprenant coche lui-même ses 5 utilisations. Rien
 ## 7. Modèle de données (première version)
 
 ```
-User (id, email, emailVerifiedAt, name, locale, placementLevel, targetLevel, dailyGoalMin, role, createdAt)
+User (id, email, emailVerifiedAt, name, locale, preferredAccent[us|uk], placementLevel, targetLevel, dailyGoalMin, role, createdAt)
 
 LoginCode (email, codeHash, expiresAt, attempts, usedAt)
 Session (id, userId, device, createdAt, expiresAt, revokedAt)
@@ -336,11 +352,12 @@ Session (id, userId, device, createdAt, expiresAt, revokedAt)
 Level (id, code[A2..C1], title, description, order)
 Module (id, levelId, number, title)                      -- 3 unités + 1 révision
 Unit (id, moduleId, number, kind[standard|review], theme, title, status[draft|published], isFree)
-UnitAudio (unitId, url, durationMs)
-Segment (id, unitId, order, text, startMs, endMs)          -- phrases, pour le shadowing
-WordTiming (unitId, index, word, startMs, endMs)          -- mots, pour le surlignage synchronisé
+UnitAudio (id, unitId, accent[us|uk], voice, url, durationMs)   -- un audio par accent
+Segment (id, unitId, order, text)                          -- phrases, pour le shadowing
+SegmentTiming (segmentId, unitAudioId, startMs, endMs)     -- horodatage de chaque phrase, par audio
+WordTiming (unitAudioId, index, word, startMs, endMs)      -- mots, pour le surlignage synchronisé, par audio
 Grammar (unitId, title, explanation, tip)
-VocabularyItem (id, unitId, word, partOfSpeech, definition, example, audioUrl)
+VocabularyItem (id, unitId, word, variantUs?, variantUk?, partOfSpeech, definition, example, audioUrlUs, audioUrlUk)
 SpeakingPrompt (id, unitId, order, text)
 
 Offer (id, name, levelIds[])
@@ -350,13 +367,13 @@ ActivationCode (code, offerId, batchId, redeemedBy, redeemedAt, expiresAt)
 
 FeatureFlag (key, scope[global|level], scopeId?, value, updatedAt)
 
-UnitProgress (userId, unitId, listenCount, textUnlocked, stepsDone[], completedAt)
+UnitProgress (userId, unitId, listenCount, accentOverride?, textUnlocked, stepsDone[], completedAt)
 WordUse (id, userId, vocabularyItemId, source[oral|written|self], recordingId?, sentence, accepted, reason, createdAt)
 WordMark (userId, vocabularyItemId, marks 0..5, updatedAt)   -- calculé à partir de WordUse
 
-PlacementQuestion (id, skill[vocab|grammar|listening], level, prompt, audioUrl?, choices[], answer)
+PlacementQuestion (id, skill[vocab|grammar|listening], level, prompt, audioUrlUs?, audioUrlUk?, choices[], answer)
 PlacementResult (userId, level, score, takenAt)
-Recording (id, userId, unitId, promptId?, kind[answer|reading], url, durationMs, createdAt)
+Recording (id, userId, unitId, promptId?, kind[answer|reading], accent[us|uk], url, durationMs, createdAt)
 DailyActivity (userId, date, minutes, stepsDone)
 ```
 
@@ -464,7 +481,7 @@ GET  /config                  (paramètres activables)
 GET  /me                      PATCH /me            DELETE /me
 GET  /levels                  GET /levels/:code    (modules + unités + statut pour l'utilisateur)
 GET  /units/:id               (contenu, filtré selon droits et déblocage)
-GET  /units/:id/audio-url     (URL signée)
+GET  /units/:id/audio?accent=us|uk   (URL signée + horodatages de cet accent)
 POST /units/:id/listens       (déclare une écoute complète)
 POST /units/:id/complete
 PUT  /vocabulary/:id/marks    (MVP : grille cochée)
@@ -485,7 +502,7 @@ Abonnement en ligne, toutes les fonctions d'IA (vérification automatique du voc
 ## 11. Contenu pédagogique (point critique)
 Les livres, textes et audios de readtospeakbooks.com appartiennent à leur auteur : nous **ne les reprenons pas**. Le contenu est produit par **Claude** :
 - **Textes, vocabulaire, grammaire, questions orales** : rédigés par Claude selon une fiche modèle par niveau (longueur du texte de 120 à 220 mots, 15 mots cibles adaptés au niveau CECRL, 1 point de grammaire, 4 questions orales). Un fichier JSON par unité, relu par vous avant publication.
-- **Audios** : Claude ne produit pas de son lui-même. Les audios sont générés par une **synthèse vocale neuronale** qui renvoie aussi l'horodatage de chaque mot (nécessaire au surlignage). Choix du service à l'étape 3, en privilégiant la qualité de la voix et l'hébergement UE ; candidats : ElevenLabs, Azure Speech (région UE), Google Cloud TTS (région UE). Deux voix (une féminine, une masculine), accent américain ou britannique à choisir.
+- **Audios** : Claude ne produit pas de son lui-même. Les audios sont générés par **synthèse vocale**, en **deux versions par unité (américaine et britannique)**, puis horodatés mot par mot par alignement forcé. Outil retenu pour démarrer : Kokoro, libre et gratuit (ADR 0002). Voix alternées femme et homme d'une unité à l'autre.
 - **Volume MVP** : 1 demi-niveau complet (B1 : 12 modules, soit 36 unités + 12 révisions, et une bibliothèque de 20 textes d'écoute libre, voir §15), plus l'unité 1 gratuite des autres niveaux, et la banque de questions du test de positionnement (environ 120 questions, de A2 à C1).
 - **Contrôle qualité** : relecture du niveau de langue, vérification que chaque mot cible apparaît dans le texte, écoute de chaque audio avant publication.
 
@@ -504,7 +521,9 @@ Les livres, textes et audios de readtospeakbooks.com appartiennent à leur auteu
 | 10 | Palette de couleurs | Bleu pétrole, terracotta, sauge, champagne, beige (01/01/2027), §14.2 |
 | 11 | Hébergeur | **Scaleway (Paris)**, ADR 0001 accepté (01/01/2027) |
 | 12 | Vérification du vocabulaire | Grille manuelle au MVP, vérification automatique en **V2** avec l'IA (01/01/2027) |
-| 13 | Volume par niveau | Environ **70 heures guidées par niveau CECRL** (§15), **à valider** |
+| 13 | Volume par niveau | Environ **70 heures guidées par niveau CECRL** (§15), 12 modules par demi-niveau |
+| 14 | Accent | **Au choix de l'apprenant : américain ou britannique** (01/01/2027), §6.3 |
+| 15 | Synthèse vocale | **Kokoro** (gratuit, libre) pour démarrer, ADR 0002 (01/01/2027) |
 
 ## 13. Glossaire
 - **CECRL** : Cadre européen commun de référence pour les langues (A1 à C2).

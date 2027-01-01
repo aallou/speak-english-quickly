@@ -143,8 +143,14 @@
       "answer": 1,
       "id": "pl-a2-10",
       "audio": {
-        "status": "to_generate",
-        "file": null
+        "us": {
+          "status": "to_generate",
+          "file": null
+        },
+        "uk": {
+          "status": "to_generate",
+          "file": null
+        }
       }
     },
     {
@@ -161,8 +167,14 @@
       "answer": 2,
       "id": "pl-a2-11",
       "audio": {
-        "status": "to_generate",
-        "file": null
+        "us": {
+          "status": "to_generate",
+          "file": null
+        },
+        "uk": {
+          "status": "to_generate",
+          "file": null
+        }
       }
     },
     {
@@ -179,8 +191,14 @@
       "answer": 1,
       "id": "pl-a2-12",
       "audio": {
-        "status": "to_generate",
-        "file": null
+        "us": {
+          "status": "to_generate",
+          "file": null
+        },
+        "uk": {
+          "status": "to_generate",
+          "file": null
+        }
       }
     },
     {
@@ -314,8 +332,14 @@
       "answer": 0,
       "id": "pl-b1-10",
       "audio": {
-        "status": "to_generate",
-        "file": null
+        "us": {
+          "status": "to_generate",
+          "file": null
+        },
+        "uk": {
+          "status": "to_generate",
+          "file": null
+        }
       }
     },
     {
@@ -332,8 +356,14 @@
       "answer": 1,
       "id": "pl-b1-11",
       "audio": {
-        "status": "to_generate",
-        "file": null
+        "us": {
+          "status": "to_generate",
+          "file": null
+        },
+        "uk": {
+          "status": "to_generate",
+          "file": null
+        }
       }
     },
     {
@@ -350,8 +380,14 @@
       "answer": 0,
       "id": "pl-b1-12",
       "audio": {
-        "status": "to_generate",
-        "file": null
+        "us": {
+          "status": "to_generate",
+          "file": null
+        },
+        "uk": {
+          "status": "to_generate",
+          "file": null
+        }
       }
     },
     {
@@ -485,8 +521,14 @@
       "answer": 2,
       "id": "pl-b1p-10",
       "audio": {
-        "status": "to_generate",
-        "file": null
+        "us": {
+          "status": "to_generate",
+          "file": null
+        },
+        "uk": {
+          "status": "to_generate",
+          "file": null
+        }
       }
     },
     {
@@ -503,8 +545,14 @@
       "answer": 2,
       "id": "pl-b1p-11",
       "audio": {
-        "status": "to_generate",
-        "file": null
+        "us": {
+          "status": "to_generate",
+          "file": null
+        },
+        "uk": {
+          "status": "to_generate",
+          "file": null
+        }
       }
     },
     {
@@ -521,8 +569,14 @@
       "answer": 0,
       "id": "pl-b1p-12",
       "audio": {
-        "status": "to_generate",
-        "file": null
+        "us": {
+          "status": "to_generate",
+          "file": null
+        },
+        "uk": {
+          "status": "to_generate",
+          "file": null
+        }
       }
     },
     {
@@ -656,8 +710,14 @@
       "answer": 0,
       "id": "pl-b2-10",
       "audio": {
-        "status": "to_generate",
-        "file": null
+        "us": {
+          "status": "to_generate",
+          "file": null
+        },
+        "uk": {
+          "status": "to_generate",
+          "file": null
+        }
       }
     },
     {
@@ -674,8 +734,14 @@
       "answer": 1,
       "id": "pl-b2-11",
       "audio": {
-        "status": "to_generate",
-        "file": null
+        "us": {
+          "status": "to_generate",
+          "file": null
+        },
+        "uk": {
+          "status": "to_generate",
+          "file": null
+        }
       }
     },
     {
@@ -692,8 +758,14 @@
       "answer": 0,
       "id": "pl-b2-12",
       "audio": {
-        "status": "to_generate",
-        "file": null
+        "us": {
+          "status": "to_generate",
+          "file": null
+        },
+        "uk": {
+          "status": "to_generate",
+          "file": null
+        }
       }
     },
     {
@@ -827,8 +899,14 @@
       "answer": 0,
       "id": "pl-b2p-10",
       "audio": {
-        "status": "to_generate",
-        "file": null
+        "us": {
+          "status": "to_generate",
+          "file": null
+        },
+        "uk": {
+          "status": "to_generate",
+          "file": null
+        }
       }
     },
     {
@@ -845,8 +923,14 @@
       "answer": 2,
       "id": "pl-b2p-11",
       "audio": {
-        "status": "to_generate",
-        "file": null
+        "us": {
+          "status": "to_generate",
+          "file": null
+        },
+        "uk": {
+          "status": "to_generate",
+          "file": null
+        }
       }
     },
     {
@@ -863,8 +947,14 @@
       "answer": 3,
       "id": "pl-b2p-12",
       "audio": {
-        "status": "to_generate",
-        "file": null
+        "us": {
+          "status": "to_generate",
+          "file": null
+        },
+        "uk": {
+          "status": "to_generate",
+          "file": null
+        }
       }
     },
     {
@@ -998,8 +1088,14 @@
       "answer": 1,
       "id": "pl-c1-10",
       "audio": {
-        "status": "to_generate",
-        "file": null
+        "us": {
+          "status": "to_generate",
+          "file": null
+        },
+        "uk": {
+          "status": "to_generate",
+          "file": null
+        }
       }
     },
     {
@@ -1016,8 +1112,14 @@
       "answer": 0,
       "id": "pl-c1-11",
       "audio": {
-        "status": "to_generate",
-        "file": null
+        "us": {
+          "status": "to_generate",
+          "file": null
+        },
+        "uk": {
+          "status": "to_generate",
+          "file": null
+        }
       }
     },
     {
@@ -1034,8 +1136,14 @@
       "answer": 1,
       "id": "pl-c1-12",
       "audio": {
-        "status": "to_generate",
-        "file": null
+        "us": {
+          "status": "to_generate",
+          "file": null
+        },
+        "uk": {
+          "status": "to_generate",
+          "file": null
+        }
       }
     }
   ],

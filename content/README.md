@@ -22,7 +22,8 @@ content/
 | Grammaire | Un seul point par unité, expliqué en français, 3 exemples tirés ou proches du texte, une astuce. |
 | Vocabulaire | 15 mots ou expressions du niveau, **tous présents dans le texte** (`form_in_text` donne la forme exacte, vérifiée par script), avec définition simple en anglais, traduction française et un exemple différent du texte. |
 | Questions orales | 4 questions ouvertes : 1 expérience personnelle, 1 qui fait employer le point de grammaire, 1 de description, 1 d'opinion. |
-| Audio | Voix alternées (US/UK, femme/homme) d'une unité à l'autre pour habituer l'oreille à plusieurs accents. Horodatage par mot et par phrase après génération. |
+| Audio | **Deux versions par unité : américaine (`us`) et britannique (`uk`)**, au choix de l'apprenant. Voix femme et homme alternées d'une unité à l'autre. Horodatage par mot et par phrase pour chaque version. |
+| Variantes | Un mot qui change selon l'accent (*flat* / *apartment*) porte `variant_us` et `variant_uk` dans la fiche vocabulaire. |
 | Révision | Nouveau texte qui réemploie au moins 15 mots des 3 unités précédentes, exercices de rappel pour chaque point de grammaire, 4 questions orales qui mobilisent le module entier. |
 
 | Niveau | Longueur du texte | Durée audio visée |
@@ -38,4 +39,4 @@ Pour chaque unité, vérifier : le texte sonne naturel et reste au niveau ; les 
 
 ## Test de positionnement
 
-`placement/questions.json` : 72 questions (12 par niveau, de A2 à C1 : 5 de grammaire, 4 de vocabulaire, 3 d'écoute). Les questions d'écoute contiennent leur transcription, qui sera transformée en audio. L'algorithme adaptatif est décrit dans le fichier. Objectif : 120 questions avant l'étape 8, pour éviter qu'un apprenant qui repasse le test retombe sur les mêmes.
+`placement/questions.json` : 72 questions (12 par niveau, de A2 à C1 : 5 de grammaire, 4 de vocabulaire, 3 d'écoute). Les questions d'écoute contiennent leur transcription, qui sera transformée en audio, dans les deux accents. L'algorithme adaptatif est décrit dans le fichier. Objectif : 120 questions avant l'étape 8, pour éviter qu'un apprenant qui repasse le test retombe sur les mêmes.
