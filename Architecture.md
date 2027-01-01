@@ -1,0 +1,207 @@
+# Architecture technique de SpeakLoop
+
+> Version 1, 1er janvier 2027 (après l'étape 5 du plan).
+> Ce document décrit l'architecture **telle qu'elle est construite** et celle qui est **prévue**. Le besoin fonctionnel est dans le [cahier des besoins](docs/01-cahier-des-besoins.md), et les choix techniques argumentés dans les [ADR](docs/adr/).
+
+## Sommaire
+
+1. [Principes](#1-principes)
+2. [Vue d'ensemble](#2-vue-densemble)
+3. [Monorepo et paquets partagés](#3-monorepo-et-paquets-partagés)
+4. [Stack locale de développement](#4-stack-locale-de-développement)
+5. [Production chez Scaleway](#5-production-chez-scaleway)
+6. [Données](#6-données)
+7. [API](#7-api)
+8. [Audio, accents et stockage](#8-audio-accents-et-stockage)
+9. [Connexion sans mot de passe](#9-connexion-sans-mot-de-passe)
+10. [Fabrication du contenu](#10-fabrication-du-contenu)
+11. [Qualité, CI et déploiement](#11-qualité-ci-et-déploiement)
+12. [Sécurité et données personnelles](#12-sécurité-et-données-personnelles)
+13. [Application mobile (V3)](#13-application-mobile-v3)
+14. [Modifier les diagrammes](#14-modifier-les-diagrammes)
+
+---
+
+## 1. Principes
+
+- **Une seule API pour tous les clients.** Le site web, le back-office et, plus tard, l'app mobile passent par la même API versionnée (`/v1`). Aucun client ne parle directement à la base.
+- **Code partagé en TypeScript.** Les types, schémas de validation (Zod) et règles métier sont écrits une fois dans `packages/core` et réutilisés par le web, l'API et le mobile.
+- **Hébergement en Europe.** Scaleway, région Paris ([ADR 0001](docs/adr/0001-choix-hebergeur.md)).
+- **Contenu versionné.** Les unités sont des fichiers JSON dans `content/`, relus puis importés en base par un script relançable.
+- **Paramètres activables.** Les choix qui peuvent changer (ordre des unités, nombre d'écoutes, accent par défaut, etc.) sont des paramètres en base, pas du code (cahier, §6.1).
+
+## 2. Vue d'ensemble
+
+![Vue d'ensemble](docs/architecture/01-vue-ensemble.drawio.svg)
+
+| Brique | Rôle | Technologie | État |
+|---|---|---|---|
+| Site web | Pages publiques, parcours de l'apprenant, back-office | Next.js 16 (App Router), React 19 | socle livré |
+| API | Règles métier, droits d'accès, progression, URL signées | Fastify 5, Zod 4, Prisma 7 | socle livré |
+| Base de données | Utilisateurs, contenu, progression, codes | PostgreSQL 17 | livrée (étape 5) |
+| Stockage objet | Audios (2 accents), enregistrements des apprenants | Scaleway Object Storage (S3), MinIO en local | prévu |
+| Email | Codes de connexion à 6 chiffres | Scaleway Transactional Email, Mailpit en local | prévu (étape 7) |
+| Suivi des erreurs | Erreurs du web et de l'API | Sentry, région UE | prévu |
+| Paiements | Abonnement | Stripe (V2), RevenueCat (V3) | plus tard |
+| App mobile | Même parcours sur iOS et Android | Expo (React Native) | V3 |
+
+## 3. Monorepo et paquets partagés
+
+![Monorepo](docs/architecture/02-monorepo.drawio.svg)
+
+Outils : **pnpm 10** (workspaces) et **Turborepo 2** (tâches en cache), TypeScript 6.0, ESLint 10, Prettier 3, Vitest 5.
+
+```
+apps/
+  web/          Next.js : site, parcours, back-office
+  api/          Fastify : API /v1, compilée avec tsup
+  mobile/       Expo (V3, pas encore créée)
+packages/
+  core/         Types, schémas Zod, règles (déblocage, accent, marques de vocabulaire…)
+  api-client/   Client typé de l'API, pour le web et le mobile
+  db/           Schéma Prisma, migrations, client, import du contenu
+  i18n/         Traductions FR / EN
+  ui-tokens/    Couleurs, typographies, rayons (palette validée)
+  config/       Configurations TypeScript et ESLint communes
+content/        Unités (JSON), banque du test de positionnement, schéma
+infra/          Docker Compose de développement
+docs/           Cahier des besoins, plan, ADR, diagrammes
+```
+
+Règles de dépendance :
+
+- `core` ne dépend de rien d'autre que Zod. Il doit tourner partout (navigateur, Node, React Native).
+- `db` n'est utilisé **que** par l'API et les scripts. Le web et le mobile n'y ont pas accès.
+- Les paquets sont publiés en TypeScript source (`exports: ./src/index.ts`) : Next les transpile (`transpilePackages`), tsup les intègre dans le bundle de l'API.
+
+## 4. Stack locale de développement
+
+![Stack locale](docs/architecture/04-stack-locale.drawio.svg)
+
+### Prérequis
+
+- Node.js 22 (voir `.nvmrc`) et pnpm 10 (`corepack enable`)
+- Docker Desktop (pour PostgreSQL, MinIO et Mailpit)
+- Pour générer des audios : Python 3.11, `espeak-ng` (Homebrew) et l'environnement `.venv-audio` (voir [ADR 0002](docs/adr/0002-synthese-vocale.md))
+
+### Démarrer
+
+```bash
+pnpm install          # installe tout et génère le client Prisma
+cp .env.example .env  # réglages locaux (jamais commités)
+pnpm infra:up         # PostgreSQL, MinIO, Mailpit dans Docker
+pnpm db:migrate       # crée ou met à jour les tables
+pnpm db:import        # charge content/ en base (relançable)
+pnpm dev              # site + API en mode développement
+```
+
+Arrêter les services : `pnpm infra:down` (les données restent dans les volumes Docker).
+
+### Services et ports
+
+| Service | Adresse | Identifiants locaux | Sert à |
+|---|---|---|---|
+| Site web | http://localhost:3000 | | Parcours et back-office |
+| API | http://localhost:4000 (ex. `/health`, `/v1/levels`) | | API |
+| PostgreSQL 17 | `localhost:5432`, base `speakloop` | `speakloop` / `speakloop` | Base de données |
+| MinIO (S3) | API http://localhost:9000, console http://localhost:9001 | `speakloop` / `speakloop-secret` | Audios et enregistrements |
+| Mailpit | SMTP `localhost:1025`, boîte http://localhost:8025 | | Lire les codes de connexion envoyés |
+
+### Commandes utiles
+
+| Commande | Effet |
+|---|---|
+| `pnpm lint` / `pnpm typecheck` / `pnpm test` / `pnpm build` | Vérifications, comme en CI |
+| `pnpm format` | Met en forme tout le dépôt (Prettier) |
+| `pnpm --filter @speakloop/db exec prisma studio` | Explorer la base dans le navigateur |
+| `pnpm --filter @speakloop/db migrate:dev --name <nom>` | Créer une migration après un changement du schéma |
+
+Les tests d'intégration de la base (`*.db.test.ts`) ne tournent que si `DATABASE_URL` est défini.
+
+## 5. Production chez Scaleway
+
+![Production](docs/architecture/03-production.drawio.svg)
+
+| Composant Scaleway | Usage | Taille de départ |
+|---|---|---|
+| Serverless Containers | Un conteneur pour le web, un pour l'API ; mise à l'échelle automatique | 1 instance minimum pour l'API (pas de démarrage à froid pendant l'écoute) |
+| Managed Database for PostgreSQL | Base principale, sauvegardes quotidiennes | DB-DEV-S |
+| Object Storage | Bucket privé des audios et enregistrements | quelques Go |
+| Transactional Email | Envoi des codes de connexion | domaine vérifié (SPF, DKIM, DMARC) |
+| Container Registry | Images Docker construites par la CI | |
+| Secret Manager | `DATABASE_URL`, clés S3, clé email, clé Sentry | |
+| Cockpit | Logs et métriques | offre gratuite |
+
+Environnements prévus : **local** (Docker), **préproduction** (mêmes services, taille minimale) et **production**. Les migrations sont appliquées par `prisma migrate deploy` avant le démarrage de la nouvelle version de l'API.
+
+## 6. Données
+
+Le modèle complet est dans [`packages/db/prisma/schema.prisma`](packages/db/prisma/schema.prisma). Il suit le §7 du cahier. Le choix de Prisma 7 est expliqué dans l'[ADR 0003](docs/adr/0003-acces-donnees.md).
+
+| Domaine | Tables |
+|---|---|
+| Comptes | `users` (accent préféré, niveau conseillé), `login_codes`, `sessions` |
+| Contenu | `levels` → `modules` → `units` ; `unit_audios` (une ligne par accent) avec `word_timings` et `segment_timings` ; `segments`, `grammar`, `vocabulary_items` (variantes US et UK), `speaking_prompts` |
+| Accès | `offers`, `entitlements`, `activation_codes` |
+| Réglages | `feature_flags` (global ou par niveau) |
+| Progression | `unit_progress` (écoutes, accent choisi pour l'unité, étapes faites), `word_uses`, `word_marks`, `recordings`, `daily_activity` |
+| Test de positionnement | `placement_questions`, `placement_results` |
+
+Conventions : identifiants `cuid`, tables et colonnes en `snake_case`, dates en UTC. Les identifiants lisibles du contenu (`b1-m01-unit-01`, `pl-a2-01`) sont gardés comme clés stables, pour que les réimports ne cassent pas la progression des apprenants.
+
+## 7. API
+
+- Routes versionnées sous `/v1`, JSON uniquement, validées par des schémas Zod partagés avec les clients.
+- Le client typé `@speakloop/api-client` est la seule façon d'appeler l'API depuis le web et le mobile.
+- Routes existantes : `GET /health`, `GET /v1/levels`, `GET /v1/config`. Les routes prévues sont listées au §9 du cahier (authentification, unités, audio par accent, progression, codes d'activation, test de positionnement, back-office).
+- Erreurs (prévu) : format unique `{ error: { code, message } }`, codes HTTP standard.
+
+## 8. Audio, accents et stockage
+
+Chaque unité a **deux audios** : américain (voix Kokoro `af_heart`) et britannique (`bm_fable`), chacun avec ses propres horodatages, car le rythme diffère. Voir le cahier (§6.3) et l'[ADR 0002](docs/adr/0002-synthese-vocale.md).
+
+- **Fichiers** : dans l'Object Storage, jamais en base. La base garde seulement la clé de l'objet, la voix, la durée et les horodatages.
+- **Lecture** : l'API vérifie les droits de l'apprenant, choisit l'accent (règle R-07b : choix fait dans le lecteur pour l'unité, sinon préférence du profil, sinon `defaultAccent`), puis renvoie une **URL signée valable 1 heure** avec les horodatages. Le navigateur lit le fichier directement dans le stockage.
+- **Enregistrements des apprenants** (shadowing, oral) : envoyés dans le même stockage par une URL signée d'envoi, rattachés à l'unité et à l'accent écouté.
+
+![Écouter une unité](docs/architecture/06-ecouter-une-unite.drawio.svg)
+
+## 9. Connexion sans mot de passe
+
+Un code à 6 chiffres est envoyé par email à chaque connexion (règle R-06b : valable 10 minutes, 5 essais, 5 demandes par heure). Seule l'empreinte du code est stockée. La session dure 30 jours, dans un cookie `httpOnly` et `Secure` pour le web (un jeton dans le stockage sécurisé du téléphone pour le mobile). Bibliothèque prévue : Better Auth avec son extension « email OTP » (étape 7).
+
+![Connexion par code](docs/architecture/07-connexion-par-code.drawio.svg)
+
+## 10. Fabrication du contenu
+
+![Fabrication du contenu](docs/architecture/05-pipeline-contenu.drawio.svg)
+
+- Le format des fichiers est décrit dans [`content/schema/unit.schema.json`](content/schema/unit.schema.json) et vérifié à l'import par `packages/db/src/import/content-schema.ts` (15 mots par unité, chaque mot présent dans le texte, un audio par accent).
+- La synthèse vocale tourne en local sur le Mac (Kokoro, gratuit). Les fichiers produits sont convertis en MP3 puis envoyés dans l'Object Storage (outillage à écrire avec la génération des audios de l'étape 3).
+
+## 11. Qualité, CI et déploiement
+
+- **CI GitHub Actions** (à chaque PR et sur `main`) : format, lint, typecheck, tests (avec un service PostgreSQL 17 et les migrations appliquées), build.
+- **Branches** : une branche par étape du plan, fusionnée dans `main` après validation.
+- **Déploiement** (prévu) : la CI construit les images Docker du web et de l'API, les pousse dans le Container Registry, applique les migrations, puis met à jour les conteneurs.
+
+## 12. Sécurité et données personnelles
+
+- Données hébergées en France (Scaleway), sous-traitants européens quand c'est possible (Sentry UE).
+- Aucun mot de passe stocké. Codes de connexion et jetons de session stockés sous forme d'empreinte.
+- Audios et enregistrements privés, accessibles uniquement par URL signée à durée courte.
+- Secrets dans Secret Manager et dans les secrets GitHub, jamais dans le code (`.env` est ignoré par git).
+- Suppression du compte : suppression en cascade des données de l'apprenant (progression, enregistrements).
+
+## 13. Application mobile (V3)
+
+L'app Expo réutilisera `core`, `api-client`, `i18n` et `ui-tokens`, et la même API. Seules l'interface et la lecture audio (lecteur natif, lecture en arrière-plan) seront propres au mobile. Les achats intégrés passeront par RevenueCat.
+
+## 14. Modifier les diagrammes
+
+Les diagrammes sont des fichiers **`.drawio.svg`** dans [`docs/architecture/`](docs/architecture/) : GitHub les affiche comme des images, et [draw.io](https://app.diagrams.net) (ou l'extension draw.io de VS Code) les ouvre directement pour les modifier, car le schéma draw.io est enregistré dans le fichier.
+
+Ils ont été générés par `docs/architecture/source/diagrams.py` (`python3 docs/architecture/source/diagrams.py docs/architecture`). Deux façons de les faire évoluer :
+
+- **Dans draw.io** : ouvrir le fichier, modifier, enregistrer au même format. Le script ne doit alors plus être relancé pour ce diagramme, sinon il écrase les modifications.
+- **Par le script** : modifier `diagrams.py` puis le relancer.
