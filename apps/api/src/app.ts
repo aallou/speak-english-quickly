@@ -2,6 +2,7 @@ import cookie from '@fastify/cookie';
 import cors from '@fastify/cors';
 import rateLimit from '@fastify/rate-limit';
 import type { Db } from '@speakloop/db';
+import type { Storage } from '@speakloop/storage';
 import Fastify from 'fastify';
 import type { Env } from './env';
 import type { Mailer } from './lib/mailer';
@@ -12,10 +13,13 @@ import { healthRoutes } from './routes/health';
 import { v1Routes } from './routes/levels';
 import { meRoutes } from './routes/me';
 import { placementRoutes } from './routes/placement';
+import { unitRoutes } from './routes/units';
 
 export interface AppDeps {
   db: Db;
   mailer: Mailer;
+  /** Stockage des audios ; sans lui, les audios sont annoncés « pas encore générés ». */
+  storage?: Storage;
 }
 
 type AppEnv = Pick<Env, 'WEB_ORIGIN' | 'NODE_ENV'> &
@@ -49,6 +53,7 @@ export async function buildApp(env: AppEnv, deps?: AppDeps) {
         await scope.register(meRoutes, { db: deps.db, env: authEnv });
         await scope.register(placementRoutes, { db: deps.db });
         await scope.register(catalogRoutes, { db: deps.db });
+        await scope.register(unitRoutes, { db: deps.db, storage: deps.storage });
       },
       { prefix: '/v1' },
     );

@@ -21,6 +21,7 @@ describe.skipIf(!process.env.DATABASE_URL)('import du contenu en base', () => {
       units: 4,
       vocabulary: 45,
       placementQuestions: 72,
+      audiosUploaded: 0,
     });
     const vocabBefore = await db.vocabularyItem.findMany({
       select: { id: true },

@@ -68,6 +68,7 @@ export const API_ERROR_CODES = [
   'too_many_requests',
   'unauthorized',
   'not_found',
+  'unit_locked',
   'internal',
 ] as const;
 export type ApiErrorCode = (typeof API_ERROR_CODES)[number];

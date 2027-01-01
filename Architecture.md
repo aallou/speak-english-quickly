@@ -60,10 +60,12 @@ packages/
   core/         Types, schémas Zod, règles (déblocage, accent, marques de vocabulaire…)
   api-client/   Client typé de l'API, pour le web et le mobile
   db/           Schéma Prisma, migrations, client, import du contenu
+  storage/      Stockage objet S3 (MinIO, Scaleway) : envoi et URL signées
   i18n/         Traductions FR / EN
   ui-tokens/    Couleurs, typographies, rayons (palette validée)
   config/       Configurations TypeScript et ESLint communes
 content/        Unités (JSON), banque du test de positionnement, schéma
+scripts/audio/  Génération des audios (Kokoro) et audio provisoire pour les tests
 infra/          Docker Compose de développement
 docs/           Cahier des besoins, plan, ADR, diagrammes
 ```
@@ -81,11 +83,12 @@ Règles métier de `packages/core` (règle R-08 du cahier : codées une seule fo
 | `vocabulary.ts` | Marques et mots maîtrisés (R-04) |
 | `streak.ts` | Jour local et série de jours consécutifs (R-07) |
 | `placement.ts` | Test de positionnement adaptatif et niveau conseillé (F-05) |
+| `catalog.ts`, `unit-api.ts` | Contrats du catalogue et de la page unité ; surlignage mot par mot et suivi de la part jouée |
 
 Règles de dépendance :
 
 - `core` ne dépend de rien d'autre que Zod. Il doit tourner partout (navigateur, Node, React Native).
-- `db` n'est utilisé **que** par l'API et les scripts. Le web et le mobile n'y ont pas accès.
+- `db` et `storage` ne sont utilisés **que** par l'API et les scripts. Le web et le mobile n'y ont pas accès.
 - Les paquets sont publiés en TypeScript source (`exports: ./src/index.ts`) : Next les transpile (`transpilePackages`), tsup les intègre dans le bundle de l'API.
 
 ## 4. Stack locale de développement
@@ -129,6 +132,7 @@ Arrêter les services : `pnpm infra:down` (les données restent dans les volumes
 | `pnpm format` | Met en forme tout le dépôt (Prettier) |
 | `pnpm --filter @speakloop/db exec prisma studio` | Explorer la base dans le navigateur |
 | `pnpm --filter @speakloop/db migrate:dev --name <nom>` | Créer une migration après un changement du schéma |
+| `python scripts/audio/generate_kokoro.py` puis `pnpm db:import` | Générer les audios manquants (Mac, `.venv-audio`) et les envoyer dans le stockage |
 
 Les tests d'intégration de la base (`*.db.test.ts`) ne tournent que si `DATABASE_URL` est défini.
 
@@ -190,6 +194,27 @@ Chaque unité a **deux audios** : américain (voix Kokoro `af_heart`) et britann
 - **Fichiers** : dans l'Object Storage, jamais en base. La base garde seulement la clé de l'objet, la voix, la durée et les horodatages.
 - **Lecture** : l'API vérifie les droits de l'apprenant, choisit l'accent (règle R-07b : choix fait dans le lecteur pour l'unité, sinon préférence du profil, sinon `defaultAccent`), puis renvoie une **URL signée valable 1 heure** avec les horodatages. Le navigateur lit le fichier directement dans le stockage.
 - **Enregistrements des apprenants** (shadowing, oral) : envoyés dans le même stockage par une URL signée d'envoi, rattachés à l'unité et à l'accent écouté.
+- **Code** : le paquet `@speakloop/storage` (client S3 : MinIO en local, Scaleway en production) est utilisé par l'API (URL signées) et par l'import du contenu (envoi des fichiers). Variables `S3_ENDPOINT`, `S3_BUCKET`, `S3_ACCESS_KEY`, `S3_SECRET_KEY`, et `S3_REGION` (`fr-par` chez Scaleway). Sans stockage configuré, l'API annonce les audios comme « pas encore prêts ».
+
+### Fabriquer les audios
+
+1. Sur le Mac, dans `.venv-audio` : `python scripts/audio/generate_kokoro.py` génère, phrase par phrase, l'audio de chaque unité dont le statut est `to_generate`, pour les deux accents. Le fichier va dans `content/audio/<niveau>/<module>/<unité>.<accent>.mp3` (ignoré par git, MP3 si ffmpeg est installé, sinon WAV). Le JSON de l'unité reçoit la clé du fichier, la durée, l'horodatage des phrases (pour le shadowing) et celui des mots (fourni par Kokoro), avec le statut `aligned`.
+2. `pnpm db:import` envoie les fichiers absents du stockage (ou tous, avec `--force-upload`) et enregistre les horodatages en base.
+3. On commite les JSON mis à jour, pas les fichiers audio.
+
+Pour les tests et la CI, `scripts/audio/placeholder_audio.py <copie de content>` fabrique un audio provisoire (un bip par mot, horodatage régulier) au même format, sans Kokoro.
+
+### Page unité (étapes Écouter, Shadowing, Lire)
+
+| Route | Rôle |
+|---|---|
+| `GET /v1/units/:slug` | Unité, statut, accent retenu, progression, audios (URL signée, horodatage des phrases). Le texte et l'horodatage des mots ne sont envoyés qu'une fois le texte débloqué (R-01). Refus `403 unit_locked` pour une unité verrouillée. Visiteur accepté pour les unités gratuites. |
+| `GET /v1/units/:slug/audio?accent=` | Nouvelle URL signée, quand la précédente a expiré |
+| `POST /v1/units/:slug/listens` | Déclare une écoute `{ accent, playedMs }` ; comptée si 95 % de l'audio a été parcouru (`isCompleteListen`) |
+| `POST /v1/units/:slug/steps` | Marque une étape faite (`shadow`, `read`…), après le déblocage du texte |
+| `PATCH /v1/units/:slug/accent` | Bascule US / UK du lecteur, retenue pour l'unité |
+
+Côté web (`apps/web/app/unites/[slug]`), un seul élément audio sert aux trois étapes (`useUnitAudio`). La part réellement jouée est suivie par tranches de 250 ms (`PlayedTracker`, dans core), pour qu'une écoute compte quelle que soit la vitesse, mais pas en sautant. Le surlignage rattache chaque mot du texte à son horodatage (`alignTextToWords`, qui tolère les mots scindés par la synthèse) et cherche le mot en cours par dichotomie (`wordAt`). Le shadowing joue une phrase, puis laisse le temps de la répéter (durée de la phrase × 1,2).
 
 ![Écouter une unité](docs/architecture/06-ecouter-une-unite.drawio.svg)
 

@@ -5,40 +5,21 @@ import {
   MODULES_PER_LEVEL,
   nextUnitId,
   resolveFlags,
-  type EntitlementState,
   type LevelCard,
   type LevelCode,
   type LevelDetail,
-  type ProgressForStatus,
   type UnitForStatus,
 } from '@speakloop/core';
 import { levelCodeFromDb, levelCodeToDb, type Db } from '@speakloop/db';
 import type { FastifyPluginAsync } from 'fastify';
 import { sendError } from '../lib/errors';
+import { learnerContext, type LearnerContext } from '../lib/learner';
 
 /**
  * Catalogue (F-10, F-11). Accessible sans compte : un visiteur voit les unités gratuites
  * ouvertes et les autres verrouillées. Règles de statut dans packages/core/src/unit-status.ts.
  */
 export const catalogRoutes: FastifyPluginAsync<{ db: Db }> = async (app, { db }) => {
-  async function context(userId: string | undefined) {
-    const [flagRows, entitlements, progressRows, user] = await Promise.all([
-      db.featureFlag.findMany(),
-      userId
-        ? db.entitlement.findMany({ where: { userId }, include: { offer: true } })
-        : Promise.resolve([]),
-      userId ? db.unitProgress.findMany({ where: { userId } }) : Promise.resolve([]),
-      userId ? db.user.findUnique({ where: { id: userId } }) : Promise.resolve(null),
-    ]);
-    const rights: EntitlementState[] = entitlements.map((e) => ({
-      levelCodes: e.offer.levelCodes.map(levelCodeFromDb),
-      expiresAt: e.expiresAt,
-    }));
-    const progress = new Map<string, ProgressForStatus>(progressRows.map((p) => [p.unitId, p]));
-    const recommended = user?.placementLevel ? levelCodeFromDb(user.placementLevel) : null;
-    return { flagRows, rights, progress, recommended };
-  }
-
   const loadLevels = () =>
     db.level.findMany({
       orderBy: { order: 'asc' },
@@ -48,7 +29,7 @@ export const catalogRoutes: FastifyPluginAsync<{ db: Db }> = async (app, { db })
     });
   type LevelRow = Awaited<ReturnType<typeof loadLevels>>[number];
 
-  function build(level: LevelRow, ctx: Awaited<ReturnType<typeof context>>, now: Date) {
+  function build(level: LevelRow, ctx: LearnerContext, now: Date) {
     const code = levelCodeFromDb(level.code);
     const flags = resolveFlags(ctx.flagRows, code);
     const units = level.modules.flatMap((m) =>
@@ -69,7 +50,7 @@ export const catalogRoutes: FastifyPluginAsync<{ db: Db }> = async (app, { db })
   }
 
   app.get('/levels', async (req): Promise<LevelCard[]> => {
-    const ctx = await context(req.user?.id);
+    const ctx = await learnerContext(db, req.user?.id);
     const now = new Date();
     return (await loadLevels()).map((l) => build(l, ctx, now).card);
   });
@@ -80,7 +61,7 @@ export const catalogRoutes: FastifyPluginAsync<{ db: Db }> = async (app, { db })
     const code: LevelCode = parsed.data;
     const level = (await loadLevels()).find((l) => l.code === levelCodeToDb(code));
     if (!level) return sendError(reply, 404, 'not_found', 'Niveau inconnu');
-    const ctx = await context(req.user?.id);
+    const ctx = await learnerContext(db, req.user?.id);
     const { card, flags, statuses, units } = build(level, ctx, new Date());
     const slugOf = new Map(units.map((u) => [u.id, u.slug]));
     const next = nextUnitId(statuses);

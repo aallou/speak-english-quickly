@@ -11,7 +11,7 @@ coverage/
 next-env.d.ts
 *.tsbuildinfo
 .venv-audio/
-content/audio/samples/
+content/audio/
 sauvegarde-*/
 packages/db/src/generated/
 __pycache__/
