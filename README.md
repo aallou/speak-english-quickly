@@ -43,5 +43,6 @@ infra/          Docker Compose pour le développement
 - [ADR 0001 : choix de l'hébergeur](docs/adr/0001-choix-hebergeur.md)
 - [ADR 0002 : synthèse vocale](docs/adr/0002-synthese-vocale.md)
 - [ADR 0003 : accès aux données (Prisma 7)](docs/adr/0003-acces-donnees.md)
+- [ADR 0004 : connexion sans mot de passe](docs/adr/0004-connexion-sans-mot-de-passe.md)
 - [Contenu pédagogique](content/README.md)
 - [Maquettes (canvas Claude)](https://claude.ai/artifact/M58y4FQAu3S3hqXhRbJLxK)

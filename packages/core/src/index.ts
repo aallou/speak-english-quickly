@@ -8,5 +8,6 @@ export * from './unit-status';
 export * from './vocabulary';
 export * from './streak';
 export * from './login-code';
+export * from './auth';
 export * from './placement';
 export * from './health';
