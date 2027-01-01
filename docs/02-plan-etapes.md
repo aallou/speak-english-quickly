@@ -22,11 +22,11 @@ Livrable : `content/b1/module-01/*.json`, `content/placement/*.json` + audios. (
 pnpm + Turborepo, `apps/web`, `apps/api`, `packages/core`, `packages/api-client`, `packages/i18n`, `packages/config`. Lint, formatage, TypeScript strict, GitHub Actions, Docker Compose (Postgres, stockage S3 local, boîte mail de test pour les codes de connexion).
 Démo : `pnpm dev` lance web + API ; la CI passe. (1 jour)
 
-**Étape 5. Base de données et modèle** *(livrée le 01/01/2027 sur la branche `etape-5-base-de-donnees`, ADR 0003)*
+**Étape 5. Base de données et modèle** *(livrée et fusionnée le 01/01/2027, ADR 0003)*
 Schéma Prisma (§7 : niveaux, modules, unités, offres, codes, progression, usages des mots, test de positionnement), migrations, script d'import du contenu JSON.
 Démo : le module 1 de B1 et la banque de questions sont en base. (1 jour)
 
-**Étape 6. Règles métier partagées (`packages/core`)**
+**Étape 6. Règles métier partagées (`packages/core`)** *(livrée le 01/01/2027 sur la branche `etape-6-regles-metier`)*
 Déblocage après N écoutes, ordre libre ou imposé, achèvement d'une unité, marques de vocabulaire, streak, droits d'accès, calcul du niveau au test de positionnement, lecture des paramètres activables. Tests unitaires complets.
 Démo : tests verts. (1 à 2 jours)
 
