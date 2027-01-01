@@ -16,7 +16,9 @@ services:
 
   # Stockage compatible S3 (remplace Scaleway Object Storage en local)
   minio:
-    image: minio/minio:latest
+    # MinIO ne publie plus d'image officielle (Docker Hub, Quay) : image Chainguard,
+    # version RELEASE.2026-12-21T00-09-29Z figée par son empreinte
+    image: cgr.dev/chainguard/minio@sha256:474964d16792c39330e2c0abbf52ed515c3e4ac0fcdec977705ee1eae4e63e60
     command: server /data --console-address ':9001'
     environment:
       MINIO_ROOT_USER: speakloop
