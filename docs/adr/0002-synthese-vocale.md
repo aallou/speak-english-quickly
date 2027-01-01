@@ -49,3 +49,5 @@ Attention : les **poids ouverts de Voxtral TTS** sont sous licence **CC BY-NC 4.
 ## Ce qu'il faut pour avancer
 
 Un compte et une clé d'API chez les services testés (Mistral, ElevenLabs), créés par vous. Je n'ai pas le droit de créer de compte à votre place. La clé est ensuite stockée comme secret du projet, jamais dans le code.
+
+**Choix des voix (01/01/2027)** : après écoute de l'unité 2, l'utilisateur retient **`af_heart`** pour l'accent américain (« le son est très clair ») et **`bm_fable`** pour l'accent britannique, parmi les voix masculines George, Fable, Lewis et Daniel. Ces deux voix sont utilisées pour toutes les unités. Si Fable paraît trop rapide pour les niveaux A2 et B1, on pourra réduire la vitesse de génération (paramètre `speed`).

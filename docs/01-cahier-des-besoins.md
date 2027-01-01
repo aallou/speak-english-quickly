@@ -310,7 +310,7 @@ Un paramètre défini sur un niveau prend le pas sur la valeur globale.
 ### 6.3 Accent américain ou britannique
 
 - **Pourquoi** : beaucoup d'apprenants visent un accent précis (études au Royaume-Uni, travail avec des Américains). Pouvoir comparer les deux aide aussi à comprendre tous les anglophones.
-- **Contenu** : chaque audio existe en deux versions, une voix américaine et une voix britannique, chacune avec ses propres horodatages (le rythme diffère). Les voix alternent femme et homme d'une unité à l'autre.
+- **Contenu** : chaque audio existe en deux versions, une voix américaine et une voix britannique, chacune avec ses propres horodatages (le rythme diffère). Voix fixes validées le 01/01/2027 : **Heart** (femme, américaine, Kokoro `af_heart`) et **Fable** (homme, britannique, Kokoro `bm_fable`), pour toutes les unités.
 - **Texte** : un seul texte par unité, écrit dans une orthographe cohérente pour l'unité. Quand un mot diffère selon l'accent (*flat* / *apartment*, *holiday* / *vacation*, *colour* / *color*), la fiche vocabulaire affiche les deux formes ; le texte affiché ne change pas.
 - **Dans le lecteur** : un bouton « US | UK » bascule l'audio sans perdre la position (la lecture reprend à la même phrase).
 - **Shadowing et enregistrements** : l'apprenant imite l'accent qu'il a choisi ; ses enregistrements gardent l'accent écouté, pour l'historique.
@@ -502,7 +502,7 @@ Abonnement en ligne, toutes les fonctions d'IA (vérification automatique du voc
 ## 11. Contenu pédagogique (point critique)
 Les livres, textes et audios de readtospeakbooks.com appartiennent à leur auteur : nous **ne les reprenons pas**. Le contenu est produit par **Claude** :
 - **Textes, vocabulaire, grammaire, questions orales** : rédigés par Claude selon une fiche modèle par niveau (longueur du texte de 120 à 220 mots, 15 mots cibles adaptés au niveau CECRL, 1 point de grammaire, 4 questions orales). Un fichier JSON par unité, relu par vous avant publication.
-- **Audios** : Claude ne produit pas de son lui-même. Les audios sont générés par **synthèse vocale**, en **deux versions par unité (américaine et britannique)**, puis horodatés mot par mot par alignement forcé. Outil retenu pour démarrer : Kokoro, libre et gratuit (ADR 0002). Voix alternées femme et homme d'une unité à l'autre.
+- **Audios** : Claude ne produit pas de son lui-même. Les audios sont générés par **synthèse vocale**, en **deux versions par unité (américaine et britannique)**, puis horodatés mot par mot par alignement forcé. Outil retenu pour démarrer : Kokoro, libre et gratuit (ADR 0002). Voix fixes validées le 01/01/2027 : **Heart** (femme, américaine, Kokoro `af_heart`) et **Fable** (homme, britannique, Kokoro `bm_fable`), pour toutes les unités.
 - **Volume MVP** : 1 demi-niveau complet (B1 : 12 modules, soit 36 unités + 12 révisions, et une bibliothèque de 20 textes d'écoute libre, voir §15), plus l'unité 1 gratuite des autres niveaux, et la banque de questions du test de positionnement (environ 120 questions, de A2 à C1).
 - **Contrôle qualité** : relecture du niveau de langue, vérification que chaque mot cible apparaît dans le texte, écoute de chaque audio avant publication.
 
@@ -523,7 +523,7 @@ Les livres, textes et audios de readtospeakbooks.com appartiennent à leur auteu
 | 12 | Vérification du vocabulaire | Grille manuelle au MVP, vérification automatique en **V2** avec l'IA (01/01/2027) |
 | 13 | Volume par niveau | Environ **70 heures guidées par niveau CECRL** (§15), 12 modules par demi-niveau |
 | 14 | Accent | **Au choix de l'apprenant : américain ou britannique** (01/01/2027), §6.3 |
-| 15 | Synthèse vocale | **Kokoro** (gratuit, libre) pour démarrer, ADR 0002 (01/01/2027) |
+| 15 | Synthèse vocale | **Kokoro** (gratuit, libre) pour démarrer, ADR 0002 ; voix Heart (US) et Fable (UK) (01/01/2027) |
 
 ## 13. Glossaire
 - **CECRL** : Cadre européen commun de référence pour les langues (A1 à C2).

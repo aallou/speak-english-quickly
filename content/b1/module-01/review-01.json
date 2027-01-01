@@ -172,7 +172,7 @@
   ],
   "audio": {
     "us": {
-      "voice": "af_bella",
+      "voice": "af_heart",
       "status": "to_generate",
       "file": null,
       "duration_ms": null,
@@ -180,7 +180,7 @@
       "word_timings": null
     },
     "uk": {
-      "voice": "bf_isabella",
+      "voice": "bm_fable",
       "status": "to_generate",
       "file": null,
       "duration_ms": null,

@@ -196,7 +196,7 @@
   ],
   "audio": {
     "us": {
-      "voice": "am_michael",
+      "voice": "af_heart",
       "status": "to_generate",
       "file": null,
       "duration_ms": null,
@@ -204,7 +204,7 @@
       "word_timings": null
     },
     "uk": {
-      "voice": "bm_george",
+      "voice": "bm_fable",
       "status": "to_generate",
       "file": null,
       "duration_ms": null,
