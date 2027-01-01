@@ -1,6 +1,6 @@
 # ADR 0003 : accès aux données
 
-- **Statut** : proposé (01/01/2027)
+- **Statut** : accepté (01/01/2027)
 - **Contexte** : étape 5 du plan. Le cahier (§9) prévoyait PostgreSQL et Prisma. Il faut fixer la version et la manière de s'en servir.
 
 ## Décision
