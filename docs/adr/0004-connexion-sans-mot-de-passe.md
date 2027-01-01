@@ -1,6 +1,6 @@
 # ADR 0004 : connexion sans mot de passe, code maison plutôt que Better Auth
 
-- **Statut** : proposé (01/01/2027)
+- **Statut** : accepté (01/01/2027)
 - **Contexte** : étape 7. La connexion se fait uniquement par un code à 6 chiffres envoyé par email (F-01, règle R-06b), sans mot de passe, sans Google ni Apple. Le cahier et `Architecture.md` prévoyaient la bibliothèque Better Auth (extension « email OTP »).
 
 ## Options

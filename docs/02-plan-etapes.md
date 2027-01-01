@@ -32,7 +32,7 @@ Démo : tests verts. (1 à 2 jours)
 
 ## Phase 2 : MVP web
 
-**Étape 7. Connexion sans mot de passe** *(livrée le 01/01/2027 sur la branche `etape-7-connexion`, ADR 0004)*
+**Étape 7. Connexion sans mot de passe** *(livrée et fusionnée le 01/01/2027, ADR 0004)*
 Demande de code par email, saisie du code, choix de l'accent, sessions de 30 jours, déconnexion (dont tous les appareils), limitation des tentatives, profil, suppression de compte. Côté API + écrans web.
 Démo : se connecter avec un code reçu par email. (2 jours)
 
