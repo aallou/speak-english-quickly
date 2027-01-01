@@ -10,3 +10,6 @@ coverage/
 .DS_Store
 next-env.d.ts
 *.tsbuildinfo
+.venv-audio/
+content/audio/samples/
+sauvegarde-*/
