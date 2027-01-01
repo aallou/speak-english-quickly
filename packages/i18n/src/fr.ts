@@ -6,4 +6,10 @@ export const fr = {
   'home.apiDown': 'injoignable',
   'home.levels': 'Niveaux disponibles',
   'level.units': '{count} unités',
+  'accent.title': 'Quel accent voulez-vous entendre ?',
+  'accent.us': 'Américain',
+  'accent.uk': 'Britannique',
+  'accent.hint': 'Vous pourrez changer à tout moment.',
+  'accent.preferred': 'Accent préféré',
+  'accent.makeDefault': 'En faire mon accent par défaut',
 } as const;

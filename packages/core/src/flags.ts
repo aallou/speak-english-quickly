@@ -1,4 +1,5 @@
 import { z } from 'zod';
+import { accentSchema } from './accent';
 
 /** Paramètres activables (cahier des besoins, §6.1). */
 export const featureFlagsSchema = z.object({
@@ -8,6 +9,7 @@ export const featureFlagsSchema = z.object({
   accessMode: z.enum(['codes', 'codes+subscription']),
   vocabValidation: z.enum(['self', 'auto']),
   aiPractice: z.boolean(),
+  defaultAccent: accentSchema,
 });
 export type FeatureFlags = z.infer<typeof featureFlagsSchema>;
 
@@ -18,4 +20,5 @@ export const DEFAULT_FLAGS: FeatureFlags = {
   accessMode: 'codes',
   vocabValidation: 'self',
   aiPractice: false,
+  defaultAccent: 'us',
 };
