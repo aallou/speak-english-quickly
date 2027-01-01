@@ -199,10 +199,21 @@
     }
   ],
   "audio": {
-    "status": "to_generate",
-    "voice": "en-US-female",
-    "file": null,
-    "duration_ms": null,
-    "word_timings": null
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bf_emma",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
   }
 }

@@ -7,7 +7,7 @@
 
 Chaque unité a besoin d'un audio d'environ une minute, avec une voix naturelle, et de l'**horodatage de chaque mot et de chaque phrase** (surlignage pendant la lecture, shadowing phrase par phrase). Les questions d'écoute du test de positionnement ont aussi besoin d'audio.
 
-Volume : par demi-niveau, 48 audios d'unités et de révisions, plus 20 textes d'écoute libre, soit environ 70 minutes et 60 000 caractères. Pour les 6 demi-niveaux : environ 7 heures et 360 000 caractères. La génération se fait **une fois, hors ligne**, au moment de produire le contenu. Aucune donnée d'utilisateur n'est envoyée au service.
+Volume (par accent) : par demi-niveau, 48 audios d'unités et de révisions, plus 20 textes d'écoute libre, soit environ 70 minutes et 60 000 caractères. Pour les 6 demi-niveaux : environ 7 heures et 360 000 caractères. La génération se fait **une fois, hors ligne**, au moment de produire le contenu. Aucune donnée d'utilisateur n'est envoyée au service.
 
 ## Principe retenu : séparer la voix et l'horodatage
 

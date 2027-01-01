@@ -171,10 +171,21 @@
     }
   ],
   "audio": {
-    "status": "to_generate",
-    "voice": "en-US-male",
-    "file": null,
-    "duration_ms": null,
-    "word_timings": null
+    "us": {
+      "voice": "af_bella",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bf_isabella",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
   }
 }
