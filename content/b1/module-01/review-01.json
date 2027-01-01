@@ -1,0 +1,180 @@
+{
+  "level": "B1",
+  "module": 1,
+  "module_title_fr": "Nouveaux départs",
+  "schema_version": 1,
+  "status": "draft",
+  "id": "b1-m01-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Starting again",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Starting again",
+    "text": "Last spring, Tom moved to Lisbon for a new job. At first, he wasn't used to speaking Portuguese all day, and he often felt exhausted in the evening. Instead of giving up, he decided to take small steps. He signed up for a language class and made a habit of learning five new words every morning. He used to be quite shy, but he joined a football team and got to know his neighbours. Some weeks he didn't feel motivated, but he kept going anyway. Little by little, his efforts added up. Today he feels confident at work, and he is proud of the new life he has built. He is looking forward to his first visitors from home.",
+    "word_count": 119
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "at first",
+      "from_unit": 1
+    },
+    {
+      "word": "be used to",
+      "from_unit": 3
+    },
+    {
+      "word": "exhausted",
+      "from_unit": 1
+    },
+    {
+      "word": "instead of",
+      "from_unit": 2
+    },
+    {
+      "word": "give up",
+      "from_unit": 2
+    },
+    {
+      "word": "sign up for",
+      "from_unit": 1
+    },
+    {
+      "word": "habit",
+      "from_unit": 2
+    },
+    {
+      "word": "used to",
+      "from_unit": 3
+    },
+    {
+      "word": "join",
+      "from_unit": 3
+    },
+    {
+      "word": "get to know",
+      "from_unit": 3
+    },
+    {
+      "word": "motivated",
+      "from_unit": 2
+    },
+    {
+      "word": "keep going",
+      "from_unit": 2
+    },
+    {
+      "word": "add up",
+      "from_unit": 2
+    },
+    {
+      "word": "confident",
+      "from_unit": 1
+    },
+    {
+      "word": "proud of",
+      "from_unit": 2
+    },
+    {
+      "word": "look forward to",
+      "from_unit": 1
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Present perfect ou prétérit",
+      "items": [
+        {
+          "sentence": "Tom ___ (move) to Lisbon last spring.",
+          "answer": "moved"
+        },
+        {
+          "sentence": "Since then, he ___ (make) a lot of friends.",
+          "answer": "has made"
+        }
+      ]
+    },
+    {
+      "point": "Instead of + -ing",
+      "items": [
+        {
+          "sentence": "Instead of ___ (give) up, he took small steps.",
+          "answer": "giving"
+        },
+        {
+          "sentence": "He learns words by ___ (write) them down.",
+          "answer": "writing"
+        }
+      ]
+    },
+    {
+      "point": "Used to / be used to",
+      "items": [
+        {
+          "sentence": "He ___ be shy, but not anymore.",
+          "answer": "used to"
+        },
+        {
+          "sentence": "Now he is used to ___ (speak) Portuguese.",
+          "answer": "speaking"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell the story of a time you started again from zero. Use at least three words from this module.",
+    "Which new habit from this module would you like to start? Explain how.",
+    "Compare your life five years ago with your life today: what did you use to do?",
+    "Give advice to someone who is moving abroad next month."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last spring, Tom moved to Lisbon for a new job."
+    },
+    {
+      "index": 2,
+      "text": "At first, he wasn't used to speaking Portuguese all day, and he often felt exhausted in the evening."
+    },
+    {
+      "index": 3,
+      "text": "Instead of giving up, he decided to take small steps."
+    },
+    {
+      "index": 4,
+      "text": "He signed up for a language class and made a habit of learning five new words every morning."
+    },
+    {
+      "index": 5,
+      "text": "He used to be quite shy, but he joined a football team and got to know his neighbours."
+    },
+    {
+      "index": 6,
+      "text": "Some weeks he didn't feel motivated, but he kept going anyway."
+    },
+    {
+      "index": 7,
+      "text": "Little by little, his efforts added up."
+    },
+    {
+      "index": 8,
+      "text": "Today he feels confident at work, and he is proud of the new life he has built."
+    },
+    {
+      "index": 9,
+      "text": "He is looking forward to his first visitors from home."
+    }
+  ],
+  "audio": {
+    "status": "to_generate",
+    "voice": "en-US-male",
+    "file": null,
+    "duration_ms": null,
+    "word_timings": null
+  }
+}

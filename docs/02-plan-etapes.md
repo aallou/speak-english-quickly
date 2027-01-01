@@ -8,11 +8,11 @@
 **Étape 1. Valider le cahier des besoins** *(en cours : v0.4)*
 Hébergeur validé (ADR 0001). Reste à valider : le volume par niveau (§15, 12 modules par demi-niveau). Le cahier passe ensuite en version 1.0.
 
-**Étape 2. Maquettes des écrans clés** *(v1 livrée le 01/01/2027, en relecture : https://claude.ai/artifact/M58y4FQAu3S3hqXhRbJLxK)*
+**Étape 2. Maquettes des écrans clés** *(validée le 01/01/2027 : https://claude.ai/artifact/M58y4FQAu3S3hqXhRbJLxK)*
 Accueil, connexion par code, test de positionnement, page niveau (modules), page unité (les 5 étapes), tableau de bord, saisie d'un code d'activation, admin unité. Version mobile d'abord, avec la palette validée.
 Livrable : maquettes cliquables validées. (2 à 3 jours)
 
-**Étape 3. Contenu pilote (rédigé par Claude)**
+**Étape 3. Contenu pilote (rédigé par Claude)** *(textes livrés le 01/01/2027 ; audios en attente du choix de la voix, ADR 0002)*
 Fiche modèle par niveau, puis le module 1 de B1 (3 unités + 1 révision) au format JSON, relu par vous. Banque de questions du test de positionnement (environ 120). Choix du service de synthèse vocale, génération des audios avec horodatage mot par mot et phrase par phrase.
 Livrable : `content/b1/module-01/*.json`, `content/placement/*.json` + audios. (en parallèle des étapes 4 à 6)
 

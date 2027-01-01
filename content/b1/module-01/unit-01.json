@@ -1,0 +1,204 @@
+{
+  "level": "B1",
+  "module": 1,
+  "module_title_fr": "Nouveaux départs",
+  "schema_version": 1,
+  "status": "draft",
+  "id": "b1-m01-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The first step",
+  "theme_fr": "Oser commencer quelque chose de nouveau",
+  "passage": {
+    "title": "The first step",
+    "text": "Three months ago, Karim was working in a bank and feeling bored every day. He had always dreamed of becoming a chef, but he was afraid of leaving a safe job. One evening, his sister asked him a simple question: 'What are you waiting for?' That night, he decided to take the first step. He signed up for an evening cooking course. At first, it was hard to balance work and classes, and he often felt exhausted. However, he soon realised that he was looking forward to every lesson. Since then, he has learnt to prepare dozens of dishes, and he has even found a part-time job in a small restaurant. He hasn't left the bank yet, but he feels more confident about the future. 'The hardest part,' he says, 'was deciding to begin.'",
+    "word_count": 138
+  },
+  "grammar": {
+    "title_fr": "Present perfect ou prétérit",
+    "explanation_fr": "Le prétérit (past simple) raconte une action terminée à un moment précis du passé (three months ago, one evening). Le present perfect relie le passé au présent : une expérience, un résultat visible aujourd'hui, ou une période qui continue (since then, yet).",
+    "examples_en": [
+      "He signed up for a cooking course one evening.",
+      "Since then, he has learnt to prepare dozens of dishes.",
+      "He hasn't left the bank yet."
+    ],
+    "tip_fr": "Un repère de temps terminé (ago, last year, one evening) appelle le prétérit ; since, yet, already, ever appellent le present perfect."
+  },
+  "vocabulary": [
+    {
+      "word": "take the first step",
+      "part_of_speech": "expr.",
+      "form_in_text": "take the first step",
+      "definition_en": "to do the first action to start something",
+      "translation_fr": "faire le premier pas",
+      "example_en": "I finally took the first step and called the school."
+    },
+    {
+      "word": "dream of",
+      "part_of_speech": "v.",
+      "form_in_text": "dreamed of",
+      "definition_en": "to hope for something you would really like",
+      "translation_fr": "rêver de",
+      "example_en": "She dreams of living by the sea."
+    },
+    {
+      "word": "afraid of",
+      "part_of_speech": "adj.",
+      "form_in_text": "afraid of",
+      "definition_en": "feeling fear or worry about something",
+      "translation_fr": "avoir peur de",
+      "example_en": "Many people are afraid of speaking in public."
+    },
+    {
+      "word": "safe",
+      "part_of_speech": "adj.",
+      "form_in_text": "safe",
+      "definition_en": "without risk or danger",
+      "translation_fr": "sûr, sans risque",
+      "example_en": "It's a safe choice, but it isn't very exciting."
+    },
+    {
+      "word": "decide",
+      "part_of_speech": "v.",
+      "form_in_text": "decided",
+      "definition_en": "to choose to do something after thinking",
+      "translation_fr": "décider",
+      "example_en": "We decided to stay at home."
+    },
+    {
+      "word": "sign up for",
+      "part_of_speech": "v.",
+      "form_in_text": "signed up for",
+      "definition_en": "to register for a course or activity",
+      "translation_fr": "s'inscrire à",
+      "example_en": "I've signed up for a yoga class."
+    },
+    {
+      "word": "at first",
+      "part_of_speech": "adv.",
+      "form_in_text": "at first",
+      "definition_en": "at the beginning",
+      "translation_fr": "au début",
+      "example_en": "At first, the city seemed very big."
+    },
+    {
+      "word": "balance",
+      "part_of_speech": "v.",
+      "form_in_text": "balance",
+      "definition_en": "to give the right amount of time to two things",
+      "translation_fr": "concilier, équilibrer",
+      "example_en": "It's not easy to balance family and work."
+    },
+    {
+      "word": "exhausted",
+      "part_of_speech": "adj.",
+      "form_in_text": "exhausted",
+      "definition_en": "extremely tired",
+      "translation_fr": "épuisé",
+      "example_en": "After the trip, we were exhausted."
+    },
+    {
+      "word": "however",
+      "part_of_speech": "adv.",
+      "form_in_text": "however",
+      "definition_en": "used to add something that contrasts",
+      "translation_fr": "cependant",
+      "example_en": "The film was long. However, I enjoyed it."
+    },
+    {
+      "word": "realise",
+      "part_of_speech": "v.",
+      "form_in_text": "realised",
+      "definition_en": "to understand something you didn't notice before",
+      "translation_fr": "se rendre compte",
+      "example_en": "I realised I had left my keys at home."
+    },
+    {
+      "word": "look forward to",
+      "part_of_speech": "v.",
+      "form_in_text": "looking forward to",
+      "definition_en": "to feel happy about something that will happen",
+      "translation_fr": "avoir hâte de",
+      "example_en": "I'm looking forward to the weekend."
+    },
+    {
+      "word": "since then",
+      "part_of_speech": "adv.",
+      "form_in_text": "since then",
+      "definition_en": "from that moment until now",
+      "translation_fr": "depuis",
+      "example_en": "We met in 2020 and since then we have been friends."
+    },
+    {
+      "word": "part-time",
+      "part_of_speech": "adj.",
+      "form_in_text": "part-time",
+      "definition_en": "for only part of the normal working week",
+      "translation_fr": "à temps partiel",
+      "example_en": "She has a part-time job in a shop."
+    },
+    {
+      "word": "confident",
+      "part_of_speech": "adj.",
+      "form_in_text": "confident",
+      "definition_en": "sure about your abilities",
+      "translation_fr": "confiant, sûr de soi",
+      "example_en": "He feels more confident when he speaks English now."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever taken the first step towards a dream? What happened?",
+    "What are you afraid of when you start something new?",
+    "Describe something you are looking forward to at the moment.",
+    "Is it better to keep a safe job or to follow your dream? Explain your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Three months ago, Karim was working in a bank and feeling bored every day."
+    },
+    {
+      "index": 2,
+      "text": "He had always dreamed of becoming a chef, but he was afraid of leaving a safe job."
+    },
+    {
+      "index": 3,
+      "text": "One evening, his sister asked him a simple question: 'What are you waiting for?'"
+    },
+    {
+      "index": 4,
+      "text": "That night, he decided to take the first step."
+    },
+    {
+      "index": 5,
+      "text": "He signed up for an evening cooking course."
+    },
+    {
+      "index": 6,
+      "text": "At first, it was hard to balance work and classes, and he often felt exhausted."
+    },
+    {
+      "index": 7,
+      "text": "However, he soon realised that he was looking forward to every lesson."
+    },
+    {
+      "index": 8,
+      "text": "Since then, he has learnt to prepare dozens of dishes, and he has even found a part-time job in a small restaurant."
+    },
+    {
+      "index": 9,
+      "text": "He hasn't left the bank yet, but he feels more confident about the future."
+    },
+    {
+      "index": 10,
+      "text": "'The hardest part,' he says, 'was deciding to begin.'"
+    }
+  ],
+  "audio": {
+    "status": "to_generate",
+    "voice": "en-GB-male",
+    "file": null,
+    "duration_ms": null,
+    "word_timings": null
+  }
+}

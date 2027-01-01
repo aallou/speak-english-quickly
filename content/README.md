@@ -1,0 +1,41 @@
+# Contenu pédagogique SpeakLoop
+
+Le contenu est rédigé par Claude, puis relu par vous avant publication. Un fichier JSON par unité, validé par [`schema/unit.schema.json`](schema/unit.schema.json). Le script d'import (étape 5 du plan) charge ces fichiers en base.
+
+```
+content/
+├─ schema/unit.schema.json       format d'une unité
+├─ b1/module-01/                 B1, module 1 « Nouveaux départs »
+│  ├─ unit-01.json  The first step   (present perfect / prétérit)
+│  ├─ unit-02.json  Small steps      (instead of + -ing)
+│  ├─ unit-03.json  A new city       (used to / be used to)
+│  └─ review-01.json Starting again  (révision des unités 1 à 3)
+└─ placement/questions.json      banque du test de positionnement
+```
+
+## Fiche modèle d'une unité
+
+| Élément | Règle |
+|---|---|
+| Texte | Histoire courte et concrète, un personnage, un problème, une évolution. Longueur selon le niveau (tableau ci-dessous). Pas de noms de marques ni de personnes réelles. |
+| Phrases (`segments`) | Découpées automatiquement, 6 à 14 par texte, utilisées pour le shadowing. |
+| Grammaire | Un seul point par unité, expliqué en français, 3 exemples tirés ou proches du texte, une astuce. |
+| Vocabulaire | 15 mots ou expressions du niveau, **tous présents dans le texte** (`form_in_text` donne la forme exacte, vérifiée par script), avec définition simple en anglais, traduction française et un exemple différent du texte. |
+| Questions orales | 4 questions ouvertes : 1 expérience personnelle, 1 qui fait employer le point de grammaire, 1 de description, 1 d'opinion. |
+| Audio | Voix alternées (US/UK, femme/homme) d'une unité à l'autre pour habituer l'oreille à plusieurs accents. Horodatage par mot et par phrase après génération. |
+| Révision | Nouveau texte qui réemploie au moins 15 mots des 3 unités précédentes, exercices de rappel pour chaque point de grammaire, 4 questions orales qui mobilisent le module entier. |
+
+| Niveau | Longueur du texte | Durée audio visée |
+|---|---|---|
+| A2 | 90 à 120 mots | 45 à 60 s |
+| B1 / B1+ | 120 à 180 mots | 55 à 75 s |
+| B2 / B2+ | 170 à 230 mots | 70 à 95 s |
+| C1 | 220 à 280 mots | 90 à 110 s |
+
+## Relecture (à faire par vous)
+
+Pour chaque unité, vérifier : le texte sonne naturel et reste au niveau ; les 15 mots sont utiles ; la grammaire est juste ; les questions donnent envie de parler. Passer `status` de `draft` à `reviewed` une fois relu.
+
+## Test de positionnement
+
+`placement/questions.json` : 72 questions (12 par niveau, de A2 à C1 : 5 de grammaire, 4 de vocabulaire, 3 d'écoute). Les questions d'écoute contiennent leur transcription, qui sera transformée en audio. L'algorithme adaptatif est décrit dans le fichier. Objectif : 120 questions avant l'étape 8, pour éviter qu'un apprenant qui repasse le test retombe sur les mêmes.

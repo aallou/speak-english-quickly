@@ -1,0 +1,200 @@
+{
+  "level": "B1",
+  "module": 1,
+  "module_title_fr": "Nouveaux départs",
+  "schema_version": 1,
+  "status": "draft",
+  "id": "b1-m01-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "A new city",
+  "theme_fr": "S'installer dans une nouvelle ville",
+  "passage": {
+    "title": "A new city",
+    "text": "When Lina moved from Casablanca to Manchester for her studies, everything felt strange. She wasn't used to the grey sky, and the local accent was difficult to understand. In Morocco, she used to have lunch with her family every day; now she often ate alone in her tiny flat. During the first weeks, she felt homesick and almost booked a flight home. Then she made a decision: she would say yes to every invitation. She joined a running club, volunteered at a community café and chatted with her neighbours. Slowly, she got to know the city and its people. She discovered that the rain wasn't so bad when you had friends to share a hot drink with. Now, a year later, she is used to the weather, and she even misses Manchester when she goes back home for the holidays.",
+    "word_count": 140
+  },
+  "grammar": {
+    "title_fr": "Used to ou be used to",
+    "explanation_fr": "Used to + base verbale décrit une habitude passée qui n'existe plus (she used to have lunch with her family). Be used to + nom ou verbe en -ing veut dire « être habitué à » (she is used to the weather).",
+    "examples_en": [
+      "She used to have lunch with her family every day.",
+      "She wasn't used to the grey sky.",
+      "Now she is used to speaking English all day."
+    ],
+    "tip_fr": "Si vous pouvez traduire par « avoir l'habitude de, autrefois », c'est used to. Si c'est « être habitué à », c'est be used to, suivi d'un nom ou d'un -ing."
+  },
+  "vocabulary": [
+    {
+      "word": "move",
+      "part_of_speech": "v.",
+      "form_in_text": "moved",
+      "definition_en": "to go to live in another place",
+      "translation_fr": "déménager",
+      "example_en": "We moved to Lyon last year."
+    },
+    {
+      "word": "strange",
+      "part_of_speech": "adj.",
+      "form_in_text": "strange",
+      "definition_en": "unusual or unfamiliar",
+      "translation_fr": "étrange",
+      "example_en": "It felt strange to drive on the left."
+    },
+    {
+      "word": "be used to",
+      "part_of_speech": "expr.",
+      "form_in_text": "wasn't used to",
+      "definition_en": "to be familiar with something, so it is not difficult",
+      "translation_fr": "être habitué à",
+      "example_en": "I'm used to getting up early."
+    },
+    {
+      "word": "accent",
+      "part_of_speech": "n.",
+      "form_in_text": "accent",
+      "definition_en": "the way people from a place pronounce words",
+      "translation_fr": "accent",
+      "example_en": "She has a lovely Scottish accent."
+    },
+    {
+      "word": "used to",
+      "part_of_speech": "v.",
+      "form_in_text": "used to",
+      "definition_en": "did regularly in the past but not now",
+      "translation_fr": "avoir l'habitude de (autrefois)",
+      "example_en": "I used to play the piano."
+    },
+    {
+      "word": "homesick",
+      "part_of_speech": "adj.",
+      "form_in_text": "homesick",
+      "definition_en": "sad because you are far from home",
+      "translation_fr": "qui a le mal du pays",
+      "example_en": "He felt homesick during his first month abroad."
+    },
+    {
+      "word": "almost",
+      "part_of_speech": "adv.",
+      "form_in_text": "almost",
+      "definition_en": "nearly, but not completely",
+      "translation_fr": "presque",
+      "example_en": "I almost missed the train."
+    },
+    {
+      "word": "book",
+      "part_of_speech": "v.",
+      "form_in_text": "booked",
+      "definition_en": "to reserve a ticket, a room or a table",
+      "translation_fr": "réserver",
+      "example_en": "Have you booked the hotel?"
+    },
+    {
+      "word": "invitation",
+      "part_of_speech": "n.",
+      "form_in_text": "invitation",
+      "definition_en": "a request to come to an event",
+      "translation_fr": "invitation",
+      "example_en": "Thanks for the invitation to your party."
+    },
+    {
+      "word": "join",
+      "part_of_speech": "v.",
+      "form_in_text": "joined",
+      "definition_en": "to become a member of a group",
+      "translation_fr": "rejoindre, s'inscrire à",
+      "example_en": "I joined a book club last month."
+    },
+    {
+      "word": "volunteer",
+      "part_of_speech": "v.",
+      "form_in_text": "volunteered",
+      "definition_en": "to work for free to help others",
+      "translation_fr": "faire du bénévolat",
+      "example_en": "She volunteers at the library on Saturdays."
+    },
+    {
+      "word": "neighbour",
+      "part_of_speech": "n.",
+      "form_in_text": "neighbours",
+      "definition_en": "a person who lives near you",
+      "translation_fr": "voisin",
+      "example_en": "Our neighbours are very friendly."
+    },
+    {
+      "word": "get to know",
+      "part_of_speech": "v.",
+      "form_in_text": "got to know",
+      "definition_en": "to start to know someone or something well",
+      "translation_fr": "apprendre à connaître",
+      "example_en": "It takes time to get to know a new city."
+    },
+    {
+      "word": "discover",
+      "part_of_speech": "v.",
+      "form_in_text": "discovered",
+      "definition_en": "to find or learn something for the first time",
+      "translation_fr": "découvrir",
+      "example_en": "We discovered a great little restaurant."
+    },
+    {
+      "word": "miss",
+      "part_of_speech": "v.",
+      "form_in_text": "misses",
+      "definition_en": "to feel sad because someone or something is not there",
+      "translation_fr": "manquer (à quelqu'un)",
+      "example_en": "I miss my grandmother's cooking."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever moved to a new place? How did you feel at first?",
+    "What did you use to do as a child that you don't do anymore?",
+    "What would help a newcomer get to know your city?",
+    "Is it easy for you to get used to new situations? Give an example."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Lina moved from Casablanca to Manchester for her studies, everything felt strange."
+    },
+    {
+      "index": 2,
+      "text": "She wasn't used to the grey sky, and the local accent was difficult to understand."
+    },
+    {
+      "index": 3,
+      "text": "In Morocco, she used to have lunch with her family every day; now she often ate alone in her tiny flat."
+    },
+    {
+      "index": 4,
+      "text": "During the first weeks, she felt homesick and almost booked a flight home."
+    },
+    {
+      "index": 5,
+      "text": "Then she made a decision: she would say yes to every invitation."
+    },
+    {
+      "index": 6,
+      "text": "She joined a running club, volunteered at a community café and chatted with her neighbours."
+    },
+    {
+      "index": 7,
+      "text": "Slowly, she got to know the city and its people."
+    },
+    {
+      "index": 8,
+      "text": "She discovered that the rain wasn't so bad when you had friends to share a hot drink with."
+    },
+    {
+      "index": 9,
+      "text": "Now, a year later, she is used to the weather, and she even misses Manchester when she goes back home for the holidays."
+    }
+  ],
+  "audio": {
+    "status": "to_generate",
+    "voice": "en-GB-female",
+    "file": null,
+    "duration_ms": null,
+    "word_timings": null
+  }
+}

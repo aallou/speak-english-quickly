@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://speakloop.app/schema/unit.json",
+  "title": "Unité SpeakLoop",
+  "type": "object",
+  "required": ["schema_version", "id", "level", "module", "number", "kind", "title", "passage", "segments", "speaking_prompts", "audio", "status"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "id": { "type": "string", "pattern": "^[a-c][12]p?-m\\d{2}-(unit|review)-\\d{2}$" },
+    "status": { "enum": ["draft", "reviewed", "published"] },
+    "level": { "enum": ["A1", "A2", "B1", "B1+", "B2", "B2+", "C1"] },
+    "module": { "type": "integer", "minimum": 1, "maximum": 12 },
+    "module_title_fr": { "type": "string" },
+    "number": { "type": "integer", "minimum": 1, "maximum": 4 },
+    "kind": { "enum": ["standard", "review"] },
+    "title": { "type": "string" },
+    "theme_fr": { "type": "string" },
+    "passage": {
+      "type": "object",
+      "required": ["title", "text", "word_count"],
+      "properties": {
+        "title": { "type": "string" },
+        "text": { "type": "string" },
+        "word_count": { "type": "integer" }
+      }
+    },
+    "segments": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["index", "text"],
+        "properties": {
+          "index": { "type": "integer" },
+          "text": { "type": "string" },
+          "start_ms": { "type": "integer" },
+          "end_ms": { "type": "integer" }
+        }
+      }
+    },
+    "grammar": {
+      "type": "object",
+      "required": ["title_fr", "explanation_fr", "examples_en", "tip_fr"],
+      "properties": {
+        "title_fr": { "type": "string" },
+        "explanation_fr": { "type": "string" },
+        "examples_en": { "type": "array", "items": { "type": "string" }, "minItems": 2 },
+        "tip_fr": { "type": "string" }
+      }
+    },
+    "vocabulary": {
+      "type": "array",
+      "minItems": 15,
+      "maxItems": 15,
+      "items": {
+        "type": "object",
+        "required": ["word", "part_of_speech", "form_in_text", "definition_en", "translation_fr", "example_en"],
+        "properties": {
+          "word": { "type": "string" },
+          "part_of_speech": { "type": "string" },
+          "form_in_text": { "type": "string", "description": "Forme exacte présente dans le texte (ex. gave up pour give up)" },
+          "definition_en": { "type": "string" },
+          "translation_fr": { "type": "string" },
+          "example_en": { "type": "string", "description": "Exemple différent du texte" }
+        }
+      }
+    },
+    "recycled_vocabulary": {
+      "type": "array",
+      "items": { "type": "object", "properties": { "word": { "type": "string" }, "from_unit": { "type": "integer" } } }
+    },
+    "grammar_recap": { "type": "array" },
+    "speaking_prompts": { "type": "array", "items": { "type": "string" }, "minItems": 4, "maxItems": 4 },
+    "audio": {
+      "type": "object",
+      "required": ["status", "voice"],
+      "properties": {
+        "status": { "enum": ["to_generate", "generated", "aligned", "reviewed"] },
+        "voice": { "type": "string" },
+        "file": { "type": ["string", "null"] },
+        "duration_ms": { "type": ["integer", "null"] },
+        "word_timings": {
+          "type": ["array", "null"],
+          "items": {
+            "type": "object",
+            "properties": { "index": { "type": "integer" }, "word": { "type": "string" }, "start_ms": { "type": "integer" }, "end_ms": { "type": "integer" } }
+          }
+        }
+      }
+    }
+  }
+}

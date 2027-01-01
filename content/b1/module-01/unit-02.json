@@ -1,0 +1,208 @@
+{
+  "level": "B1",
+  "module": 1,
+  "module_title_fr": "Nouveaux départs",
+  "schema_version": 1,
+  "status": "draft",
+  "id": "b1-m01-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Small steps",
+  "theme_fr": "Changer ses habitudes petit à petit",
+  "passage": {
+    "title": "Small steps",
+    "text": "Last year, Maya wanted to change everything at once. She planned to run every morning, cook healthy meals and learn Spanish. After two weeks, she gave up. This year, she is trying a different approach. Instead of setting big goals, she chooses one small habit and repeats it until it feels natural. First, she walks for ten minutes after lunch. It doesn't seem like much, but it adds up. When the habit becomes part of her routine, she adds another one. Some days she doesn't feel motivated, but she keeps going anyway, because missing one day is easy and missing two days is the beginning of the end. Six months later, she is fitter, calmer and proud of her progress. 'Small steps,' she says, 'are easier to keep.'",
+    "word_count": 130
+  },
+  "grammar": {
+    "title_fr": "Instead of + verbe en -ing",
+    "explanation_fr": "Après une préposition (instead of, before, after, without, by…), le verbe prend la forme en -ing.",
+    "examples_en": [
+      "Instead of setting big goals, she chooses one small habit.",
+      "She relaxes by walking after lunch.",
+      "Don't start without checking your plan."
+    ],
+    "tip_fr": "Ne dites jamais « instead of set » : après instead of, toujours -ing."
+  },
+  "vocabulary": [
+    {
+      "word": "at once",
+      "part_of_speech": "adv.",
+      "form_in_text": "at once",
+      "definition_en": "all at the same time",
+      "translation_fr": "en même temps, d'un coup",
+      "example_en": "Don't try to do everything at once."
+    },
+    {
+      "word": "give up",
+      "part_of_speech": "v.",
+      "form_in_text": "gave up",
+      "definition_en": "to stop trying to do something",
+      "translation_fr": "abandonner",
+      "example_en": "He never gives up, even when it's difficult."
+    },
+    {
+      "word": "approach",
+      "part_of_speech": "n.",
+      "form_in_text": "approach",
+      "definition_en": "a way of dealing with something",
+      "translation_fr": "approche, méthode",
+      "example_en": "We need a new approach to this problem."
+    },
+    {
+      "word": "instead of",
+      "part_of_speech": "prep.",
+      "form_in_text": "instead of",
+      "definition_en": "in place of something",
+      "translation_fr": "au lieu de",
+      "example_en": "Let's walk instead of taking the bus."
+    },
+    {
+      "word": "habit",
+      "part_of_speech": "n.",
+      "form_in_text": "habit",
+      "definition_en": "something you do often and regularly",
+      "translation_fr": "habitude",
+      "example_en": "Reading before bed is a good habit."
+    },
+    {
+      "word": "repeat",
+      "part_of_speech": "v.",
+      "form_in_text": "repeats",
+      "definition_en": "to do or say something again",
+      "translation_fr": "répéter",
+      "example_en": "Repeat the sentence after the speaker."
+    },
+    {
+      "word": "natural",
+      "part_of_speech": "adj.",
+      "form_in_text": "natural",
+      "definition_en": "normal, easy, not forced",
+      "translation_fr": "naturel",
+      "example_en": "After a few weeks, speaking English felt natural."
+    },
+    {
+      "word": "add up",
+      "part_of_speech": "v.",
+      "form_in_text": "adds up",
+      "definition_en": "to increase little by little until it is important",
+      "translation_fr": "s'accumuler, finir par compter",
+      "example_en": "Ten minutes a day really adds up."
+    },
+    {
+      "word": "routine",
+      "part_of_speech": "n.",
+      "form_in_text": "routine",
+      "definition_en": "the usual order in which you do things",
+      "translation_fr": "routine",
+      "example_en": "Exercise is part of my morning routine."
+    },
+    {
+      "word": "motivated",
+      "part_of_speech": "adj.",
+      "form_in_text": "motivated",
+      "definition_en": "wanting to do something",
+      "translation_fr": "motivé",
+      "example_en": "I feel more motivated in the morning."
+    },
+    {
+      "word": "keep going",
+      "part_of_speech": "v.",
+      "form_in_text": "keeps going",
+      "definition_en": "to continue even when it's difficult",
+      "translation_fr": "continuer, tenir bon",
+      "example_en": "It's hard, but keep going!"
+    },
+    {
+      "word": "anyway",
+      "part_of_speech": "adv.",
+      "form_in_text": "anyway",
+      "definition_en": "despite something",
+      "translation_fr": "quand même",
+      "example_en": "It was raining, but we went out anyway."
+    },
+    {
+      "word": "fit",
+      "part_of_speech": "adj.",
+      "form_in_text": "fitter",
+      "definition_en": "healthy and strong, especially from exercise",
+      "translation_fr": "en forme",
+      "example_en": "Cycling to work keeps me fit."
+    },
+    {
+      "word": "proud of",
+      "part_of_speech": "adj.",
+      "form_in_text": "proud of",
+      "definition_en": "happy about something you or others have done",
+      "translation_fr": "fier de",
+      "example_en": "Her parents are proud of her."
+    },
+    {
+      "word": "progress",
+      "part_of_speech": "n.",
+      "form_in_text": "progress",
+      "definition_en": "improvement over time",
+      "translation_fr": "progrès",
+      "example_en": "You've made a lot of progress this month."
+    }
+  ],
+  "speaking_prompts": [
+    "Think of a habit you tried to change. What was your approach?",
+    "Have you ever given up on a goal? What happened?",
+    "Describe one small step you could take this week.",
+    "Do you prefer to change everything at once or little by little? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last year, Maya wanted to change everything at once."
+    },
+    {
+      "index": 2,
+      "text": "She planned to run every morning, cook healthy meals and learn Spanish."
+    },
+    {
+      "index": 3,
+      "text": "After two weeks, she gave up."
+    },
+    {
+      "index": 4,
+      "text": "This year, she is trying a different approach."
+    },
+    {
+      "index": 5,
+      "text": "Instead of setting big goals, she chooses one small habit and repeats it until it feels natural."
+    },
+    {
+      "index": 6,
+      "text": "First, she walks for ten minutes after lunch."
+    },
+    {
+      "index": 7,
+      "text": "It doesn't seem like much, but it adds up."
+    },
+    {
+      "index": 8,
+      "text": "When the habit becomes part of her routine, she adds another one."
+    },
+    {
+      "index": 9,
+      "text": "Some days she doesn't feel motivated, but she keeps going anyway, because missing one day is easy and missing two days is the beginning of the end."
+    },
+    {
+      "index": 10,
+      "text": "Six months later, she is fitter, calmer and proud of her progress."
+    },
+    {
+      "index": 11,
+      "text": "'Small steps,' she says, 'are easier to keep.'"
+    }
+  ],
+  "audio": {
+    "status": "to_generate",
+    "voice": "en-US-female",
+    "file": null,
+    "duration_ms": null,
+    "word_timings": null
+  }
+}

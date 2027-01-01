@@ -1,0 +1,1043 @@
+{
+  "schema_version": 1,
+  "status": "draft",
+  "count": 72,
+  "levels": [
+    "A2",
+    "B1",
+    "B1+",
+    "B2",
+    "B2+",
+    "C1"
+  ],
+  "algorithm_fr": "Test adaptatif de 20 questions. On commence en B1. Chaque bonne réponse fait monter d'un niveau pour la question suivante, chaque erreur fait descendre (entre A2 et C1). Les compétences alternent : grammaire, vocabulaire, écoute. Le niveau conseillé est le plus haut niveau où l'apprenant obtient au moins 70 % de bonnes réponses, avec au moins 3 questions posées à ce niveau. Un score est aussi donné par compétence.",
+  "questions": [
+    {
+      "skill": "grammar",
+      "level": "A2",
+      "prompt": "She ___ to work by bus every day.",
+      "choices": [
+        "is go",
+        "going",
+        "goes",
+        "go"
+      ],
+      "answer": 2,
+      "id": "pl-a2-01"
+    },
+    {
+      "skill": "grammar",
+      "level": "A2",
+      "prompt": "I ___ my keys yesterday.",
+      "choices": [
+        "have lose",
+        "losed",
+        "lost",
+        "lose"
+      ],
+      "answer": 2,
+      "id": "pl-a2-02"
+    },
+    {
+      "skill": "grammar",
+      "level": "A2",
+      "prompt": "There isn't ___ milk in the fridge.",
+      "choices": [
+        "any",
+        "some",
+        "many",
+        "a"
+      ],
+      "answer": 0,
+      "id": "pl-a2-03"
+    },
+    {
+      "skill": "grammar",
+      "level": "A2",
+      "prompt": "My brother is ___ than me.",
+      "choices": [
+        "taller",
+        "more tall",
+        "tall",
+        "the tallest"
+      ],
+      "answer": 0,
+      "id": "pl-a2-04"
+    },
+    {
+      "skill": "grammar",
+      "level": "A2",
+      "prompt": "What ___ you doing right now?",
+      "choices": [
+        "do",
+        "did",
+        "is",
+        "are"
+      ],
+      "answer": 3,
+      "id": "pl-a2-05"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "A2",
+      "prompt": "I'm hungry. Let's have ___.",
+      "choices": [
+        "a walk",
+        "a meal",
+        "a drive",
+        "a sleep"
+      ],
+      "answer": 1,
+      "id": "pl-a2-06"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "A2",
+      "prompt": "The opposite of 'cheap' is ___.",
+      "choices": [
+        "early",
+        "easy",
+        "expensive",
+        "empty"
+      ],
+      "answer": 2,
+      "id": "pl-a2-07"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "A2",
+      "prompt": "You need a ___ to travel to another country.",
+      "choices": [
+        "timetable",
+        "ticket office",
+        "passport",
+        "wallet"
+      ],
+      "answer": 2,
+      "id": "pl-a2-08"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "A2",
+      "prompt": "I usually ___ a shower in the morning.",
+      "choices": [
+        "make",
+        "get",
+        "take",
+        "do"
+      ],
+      "answer": 2,
+      "id": "pl-a2-09"
+    },
+    {
+      "skill": "listening",
+      "level": "A2",
+      "transcript": "Hi, it's Anna. I'm sorry, I can't meet you at six. Can we meet at seven instead?",
+      "prompt": "What time does Anna want to meet?",
+      "choices": [
+        "At half past six",
+        "At seven",
+        "At six",
+        "At eleven"
+      ],
+      "answer": 1,
+      "id": "pl-a2-10",
+      "audio": {
+        "status": "to_generate",
+        "file": null
+      }
+    },
+    {
+      "skill": "listening",
+      "level": "A2",
+      "transcript": "The museum is open every day from nine to five, except Monday, when it's closed.",
+      "prompt": "When is the museum closed?",
+      "choices": [
+        "Every evening",
+        "On Sunday",
+        "On Monday",
+        "At nine"
+      ],
+      "answer": 2,
+      "id": "pl-a2-11",
+      "audio": {
+        "status": "to_generate",
+        "file": null
+      }
+    },
+    {
+      "skill": "listening",
+      "level": "A2",
+      "transcript": "I'd like a large coffee with milk, please, and a piece of chocolate cake.",
+      "prompt": "What does the person order?",
+      "choices": [
+        "A small coffee and a cake",
+        "A large coffee and a cake",
+        "A tea and a sandwich",
+        "A coffee without milk"
+      ],
+      "answer": 1,
+      "id": "pl-a2-12",
+      "audio": {
+        "status": "to_generate",
+        "file": null
+      }
+    },
+    {
+      "skill": "grammar",
+      "level": "B1",
+      "prompt": "I ___ in Paris since 2019.",
+      "choices": [
+        "am living",
+        "have lived",
+        "lived",
+        "live"
+      ],
+      "answer": 1,
+      "id": "pl-b1-01"
+    },
+    {
+      "skill": "grammar",
+      "level": "B1",
+      "prompt": "If it rains tomorrow, we ___ at home.",
+      "choices": [
+        "stay",
+        "stayed",
+        "will stay",
+        "would stay"
+      ],
+      "answer": 2,
+      "id": "pl-b1-02"
+    },
+    {
+      "skill": "grammar",
+      "level": "B1",
+      "prompt": "She used to ___ the piano when she was a child.",
+      "choices": [
+        "plays",
+        "play",
+        "played",
+        "playing"
+      ],
+      "answer": 1,
+      "id": "pl-b1-03"
+    },
+    {
+      "skill": "grammar",
+      "level": "B1",
+      "prompt": "Instead of ___ the bus, let's walk.",
+      "choices": [
+        "taking",
+        "take",
+        "to take",
+        "took"
+      ],
+      "answer": 0,
+      "id": "pl-b1-04"
+    },
+    {
+      "skill": "grammar",
+      "level": "B1",
+      "prompt": "This is the restaurant ___ we had dinner last week.",
+      "choices": [
+        "what",
+        "who",
+        "which it",
+        "where"
+      ],
+      "answer": 3,
+      "id": "pl-b1-05"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "B1",
+      "prompt": "I'm really looking forward ___ the holidays.",
+      "choices": [
+        "on",
+        "at",
+        "to",
+        "for"
+      ],
+      "answer": 2,
+      "id": "pl-b1-06"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "B1",
+      "prompt": "He was so ___ after the marathon that he slept for ten hours.",
+      "choices": [
+        "confident",
+        "curious",
+        "exciting",
+        "exhausted"
+      ],
+      "answer": 3,
+      "id": "pl-b1-07"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "B1",
+      "prompt": "Don't ___ up! You're almost there.",
+      "choices": [
+        "put",
+        "make",
+        "give",
+        "take"
+      ],
+      "answer": 2,
+      "id": "pl-b1-08"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "B1",
+      "prompt": "I felt ___ during my first month abroad: I missed my family a lot.",
+      "choices": [
+        "proud",
+        "homesick",
+        "relaxed",
+        "lucky"
+      ],
+      "answer": 1,
+      "id": "pl-b1-09"
+    },
+    {
+      "skill": "listening",
+      "level": "B1",
+      "transcript": "I was going to drive to the conference, but my car broke down this morning, so I'm taking the train instead. I'll probably be about twenty minutes late.",
+      "prompt": "Why will the speaker be late?",
+      "choices": [
+        "His car broke down",
+        "He forgot the address",
+        "The conference started early",
+        "He missed the train"
+      ],
+      "answer": 0,
+      "id": "pl-b1-10",
+      "audio": {
+        "status": "to_generate",
+        "file": null
+      }
+    },
+    {
+      "skill": "listening",
+      "level": "B1",
+      "transcript": "Honestly, I didn't expect to enjoy the course. But the teacher was fantastic, and after a few weeks I actually started looking forward to every class.",
+      "prompt": "How does the speaker feel about the course now?",
+      "choices": [
+        "Bored",
+        "Positive",
+        "Nervous",
+        "Disappointed"
+      ],
+      "answer": 1,
+      "id": "pl-b1-11",
+      "audio": {
+        "status": "to_generate",
+        "file": null
+      }
+    },
+    {
+      "skill": "listening",
+      "level": "B1",
+      "transcript": "We've decided not to move to the countryside after all. The house was lovely, but it would take me almost two hours to get to work.",
+      "prompt": "Why didn't they move?",
+      "choices": [
+        "The journey to work was too long",
+        "It was too expensive",
+        "They didn't like the area",
+        "The house was too small"
+      ],
+      "answer": 0,
+      "id": "pl-b1-12",
+      "audio": {
+        "status": "to_generate",
+        "file": null
+      }
+    },
+    {
+      "skill": "grammar",
+      "level": "B1+",
+      "prompt": "By the time we arrived, the film ___.",
+      "choices": [
+        "was already start",
+        "has already started",
+        "had already started",
+        "already started"
+      ],
+      "answer": 2,
+      "id": "pl-b1p-01"
+    },
+    {
+      "skill": "grammar",
+      "level": "B1+",
+      "prompt": "If I ___ more time, I would learn Japanese.",
+      "choices": [
+        "have",
+        "had",
+        "will have",
+        "would have"
+      ],
+      "answer": 1,
+      "id": "pl-b1p-02"
+    },
+    {
+      "skill": "grammar",
+      "level": "B1+",
+      "prompt": "The new bridge ___ next year.",
+      "choices": [
+        "will build",
+        "will be built",
+        "is building",
+        "builds"
+      ],
+      "answer": 1,
+      "id": "pl-b1p-03"
+    },
+    {
+      "skill": "grammar",
+      "level": "B1+",
+      "prompt": "She asked me where ___.",
+      "choices": [
+        "do I live",
+        "did I live",
+        "I am live",
+        "I lived"
+      ],
+      "answer": 3,
+      "id": "pl-b1p-04"
+    },
+    {
+      "skill": "grammar",
+      "level": "B1+",
+      "prompt": "I'm not used to ___ up so early.",
+      "choices": [
+        "get",
+        "got",
+        "be getting",
+        "getting"
+      ],
+      "answer": 3,
+      "id": "pl-b1p-05"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "B1+",
+      "prompt": "The meeting was ___ because the manager was ill.",
+      "choices": [
+        "put up",
+        "called off",
+        "turned off",
+        "called up"
+      ],
+      "answer": 1,
+      "id": "pl-b1p-06"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "B1+",
+      "prompt": "It's a ___ decision: there are good arguments on both sides.",
+      "choices": [
+        "tough",
+        "rough",
+        "light",
+        "soft"
+      ],
+      "answer": 0,
+      "id": "pl-b1p-07"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "B1+",
+      "prompt": "Regular exercise can ___ your mood.",
+      "choices": [
+        "grow",
+        "raise up",
+        "boost",
+        "rise"
+      ],
+      "answer": 2,
+      "id": "pl-b1p-08"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "B1+",
+      "prompt": "He's very ___: he always arrives exactly on time.",
+      "choices": [
+        "generous",
+        "polite",
+        "punctual",
+        "patient"
+      ],
+      "answer": 2,
+      "id": "pl-b1p-09"
+    },
+    {
+      "skill": "listening",
+      "level": "B1+",
+      "transcript": "The survey shows that most people would happily work from home two or three days a week, but very few want to do it full-time, mainly because they miss their colleagues.",
+      "prompt": "Why don't people want to work from home full-time?",
+      "choices": [
+        "Their homes are too small",
+        "The internet is too slow",
+        "They miss their colleagues",
+        "Their managers don't allow it"
+      ],
+      "answer": 2,
+      "id": "pl-b1p-10",
+      "audio": {
+        "status": "to_generate",
+        "file": null
+      }
+    },
+    {
+      "skill": "listening",
+      "level": "B1+",
+      "transcript": "I'd been meaning to sign up for a gym for months, but what finally convinced me was a friend who offered to train with me twice a week.",
+      "prompt": "What made the speaker join a gym?",
+      "choices": [
+        "A special price",
+        "A new job",
+        "A friend's offer",
+        "A doctor's advice"
+      ],
+      "answer": 2,
+      "id": "pl-b1p-11",
+      "audio": {
+        "status": "to_generate",
+        "file": null
+      }
+    },
+    {
+      "skill": "listening",
+      "level": "B1+",
+      "transcript": "Unless you book at least two weeks in advance, you're unlikely to find a table on a Saturday night. It's that popular.",
+      "prompt": "What does the speaker suggest?",
+      "choices": [
+        "Booking early",
+        "Going on a weekday",
+        "Arriving early",
+        "Calling the manager"
+      ],
+      "answer": 0,
+      "id": "pl-b1p-12",
+      "audio": {
+        "status": "to_generate",
+        "file": null
+      }
+    },
+    {
+      "skill": "grammar",
+      "level": "B2",
+      "prompt": "I wish I ___ harder for the exam last month.",
+      "choices": [
+        "studied",
+        "had studied",
+        "have studied",
+        "would study"
+      ],
+      "answer": 1,
+      "id": "pl-b2-01"
+    },
+    {
+      "skill": "grammar",
+      "level": "B2",
+      "prompt": "Hardly ___ the house when it started to rain.",
+      "choices": [
+        "did I leave",
+        "I had left",
+        "had I left",
+        "I left"
+      ],
+      "answer": 2,
+      "id": "pl-b2-02"
+    },
+    {
+      "skill": "grammar",
+      "level": "B2",
+      "prompt": "She must ___ tired after such a long journey.",
+      "choices": [
+        "have",
+        "be",
+        "being",
+        "to be"
+      ],
+      "answer": 1,
+      "id": "pl-b2-03"
+    },
+    {
+      "skill": "grammar",
+      "level": "B2",
+      "prompt": "He denied ___ the window.",
+      "choices": [
+        "break",
+        "to break",
+        "that broke",
+        "breaking"
+      ],
+      "answer": 3,
+      "id": "pl-b2-04"
+    },
+    {
+      "skill": "grammar",
+      "level": "B2",
+      "prompt": "You ___ have told me earlier! Now it's too late.",
+      "choices": [
+        "must",
+        "would rather",
+        "should",
+        "can"
+      ],
+      "answer": 2,
+      "id": "pl-b2-05"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "B2",
+      "prompt": "The company is trying to ___ costs by using less energy.",
+      "choices": [
+        "cut down on",
+        "cut out of",
+        "come up with",
+        "get on with"
+      ],
+      "answer": 0,
+      "id": "pl-b2-06"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "B2",
+      "prompt": "Her argument was very ___; everyone agreed with her.",
+      "choices": [
+        "convincing",
+        "conscious",
+        "considerate",
+        "confused"
+      ],
+      "answer": 0,
+      "id": "pl-b2-07"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "B2",
+      "prompt": "The results were ___ different from what we expected.",
+      "choices": [
+        "significantly",
+        "seemingly",
+        "sensitively",
+        "sensibly"
+      ],
+      "answer": 0,
+      "id": "pl-b2-08"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "B2",
+      "prompt": "We need to ___ a solution before the deadline.",
+      "choices": [
+        "come up with",
+        "look up to",
+        "run out of",
+        "put up with"
+      ],
+      "answer": 0,
+      "id": "pl-b2-09"
+    },
+    {
+      "skill": "listening",
+      "level": "B2",
+      "transcript": "While the new policy has clearly reduced traffic in the city centre, shop owners argue that it has also driven customers to out-of-town shopping centres.",
+      "prompt": "What is the shop owners' concern?",
+      "choices": [
+        "They are losing customers",
+        "The city centre is too noisy",
+        "Traffic has increased",
+        "Parking is too expensive"
+      ],
+      "answer": 0,
+      "id": "pl-b2-10",
+      "audio": {
+        "status": "to_generate",
+        "file": null
+      }
+    },
+    {
+      "skill": "listening",
+      "level": "B2",
+      "transcript": "I'm not saying the plan is bad. I'm just saying we haven't thought enough about what happens if the funding doesn't come through.",
+      "prompt": "What is the speaker worried about?",
+      "choices": [
+        "The deadline is too short",
+        "The lack of a backup if there is no money",
+        "The team is too small",
+        "The plan is too simple"
+      ],
+      "answer": 1,
+      "id": "pl-b2-11",
+      "audio": {
+        "status": "to_generate",
+        "file": null
+      }
+    },
+    {
+      "skill": "listening",
+      "level": "B2",
+      "transcript": "Had the forecast been more accurate, the organisers would have moved the concert indoors, and none of this would have happened.",
+      "prompt": "What does the speaker imply?",
+      "choices": [
+        "The weather forecast was wrong",
+        "The organisers cancelled the concert",
+        "The concert was moved indoors",
+        "The concert was a success"
+      ],
+      "answer": 0,
+      "id": "pl-b2-12",
+      "audio": {
+        "status": "to_generate",
+        "file": null
+      }
+    },
+    {
+      "skill": "grammar",
+      "level": "B2+",
+      "prompt": "Not only ___ late, but he also forgot the documents.",
+      "choices": [
+        "did he arrive",
+        "he did arrive",
+        "he arrived",
+        "arrived he"
+      ],
+      "answer": 0,
+      "id": "pl-b2p-01"
+    },
+    {
+      "skill": "grammar",
+      "level": "B2+",
+      "prompt": "It's high time we ___ a decision.",
+      "choices": [
+        "will make",
+        "have made",
+        "made",
+        "make"
+      ],
+      "answer": 2,
+      "id": "pl-b2p-02"
+    },
+    {
+      "skill": "grammar",
+      "level": "B2+",
+      "prompt": "The project, ___ was approved last year, is now behind schedule.",
+      "choices": [
+        "that",
+        "which",
+        "who",
+        "what"
+      ],
+      "answer": 1,
+      "id": "pl-b2p-03"
+    },
+    {
+      "skill": "grammar",
+      "level": "B2+",
+      "prompt": "___ the bad weather, the event went ahead as planned.",
+      "choices": [
+        "Despite",
+        "In spite",
+        "Although",
+        "Even though"
+      ],
+      "answer": 0,
+      "id": "pl-b2p-04"
+    },
+    {
+      "skill": "grammar",
+      "level": "B2+",
+      "prompt": "She would rather you ___ smoke in the house.",
+      "choices": [
+        "won't",
+        "don't",
+        "didn't",
+        "not"
+      ],
+      "answer": 2,
+      "id": "pl-b2p-05"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "B2+",
+      "prompt": "The new evidence ___ doubt on his version of events.",
+      "choices": [
+        "casts",
+        "puts out",
+        "takes",
+        "throws away"
+      ],
+      "answer": 0,
+      "id": "pl-b2p-06"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "B2+",
+      "prompt": "His speech was full of ___ promises that nobody believed.",
+      "choices": [
+        "blank",
+        "vacant",
+        "empty",
+        "hollowed"
+      ],
+      "answer": 2,
+      "id": "pl-b2p-07"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "B2+",
+      "prompt": "The negotiations reached a ___ and both sides left the room.",
+      "choices": [
+        "deadlock",
+        "breakthrough",
+        "landmark",
+        "headline"
+      ],
+      "answer": 0,
+      "id": "pl-b2p-08"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "B2+",
+      "prompt": "She has a ___ for languages; she speaks six fluently.",
+      "choices": [
+        "fame",
+        "flair",
+        "flavour",
+        "feature"
+      ],
+      "answer": 1,
+      "id": "pl-b2p-09"
+    },
+    {
+      "skill": "listening",
+      "level": "B2+",
+      "transcript": "What struck me most wasn't the size of the city, but how quiet it was. You'd expect constant noise, and yet people seemed to go out of their way not to disturb each other.",
+      "prompt": "What surprised the speaker?",
+      "choices": [
+        "How calm the city was",
+        "How friendly people were",
+        "How expensive it was",
+        "How big the city was"
+      ],
+      "answer": 0,
+      "id": "pl-b2p-10",
+      "audio": {
+        "status": "to_generate",
+        "file": null
+      }
+    },
+    {
+      "skill": "listening",
+      "level": "B2+",
+      "transcript": "The report stops short of blaming the management directly, but it does point out that several warnings were ignored.",
+      "prompt": "What does the report say?",
+      "choices": [
+        "Management is clearly guilty",
+        "No warnings were given",
+        "Warnings were not acted on",
+        "The report blames the workers"
+      ],
+      "answer": 2,
+      "id": "pl-b2p-11",
+      "audio": {
+        "status": "to_generate",
+        "file": null
+      }
+    },
+    {
+      "skill": "listening",
+      "level": "B2+",
+      "transcript": "Frankly, the price was the least of my worries. What put me off was the thought of being locked into a two-year contract.",
+      "prompt": "Why did the speaker hesitate?",
+      "choices": [
+        "The service was poor",
+        "The company was unknown",
+        "The price was too high",
+        "The contract was too long"
+      ],
+      "answer": 3,
+      "id": "pl-b2p-12",
+      "audio": {
+        "status": "to_generate",
+        "file": null
+      }
+    },
+    {
+      "skill": "grammar",
+      "level": "C1",
+      "prompt": "Were it not for her support, I ___ the course.",
+      "choices": [
+        "won't finish",
+        "wouldn't have finished",
+        "hadn't finished",
+        "wouldn't finish"
+      ],
+      "answer": 1,
+      "id": "pl-c1-01"
+    },
+    {
+      "skill": "grammar",
+      "level": "C1",
+      "prompt": "So complex ___ that few people understood it.",
+      "choices": [
+        "did the problem be",
+        "the problem was",
+        "the problem is",
+        "was the problem"
+      ],
+      "answer": 3,
+      "id": "pl-c1-02"
+    },
+    {
+      "skill": "grammar",
+      "level": "C1",
+      "prompt": "I'd sooner ___ than apologise to him.",
+      "choices": [
+        "to resign",
+        "resigned",
+        "resigning",
+        "resign"
+      ],
+      "answer": 3,
+      "id": "pl-c1-03"
+    },
+    {
+      "skill": "grammar",
+      "level": "C1",
+      "prompt": "No sooner had the meeting started ___ the fire alarm went off.",
+      "choices": [
+        "then",
+        "than",
+        "that",
+        "when"
+      ],
+      "answer": 1,
+      "id": "pl-c1-04"
+    },
+    {
+      "skill": "grammar",
+      "level": "C1",
+      "prompt": "The minister is said ___ his decision before the vote.",
+      "choices": [
+        "having reconsidered",
+        "to have reconsidered",
+        "that he reconsidered",
+        "reconsidering"
+      ],
+      "answer": 1,
+      "id": "pl-c1-05"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "C1",
+      "prompt": "The scandal seriously ___ public trust in the institution.",
+      "choices": [
+        "understated",
+        "underwent",
+        "undermined",
+        "underlined"
+      ],
+      "answer": 2,
+      "id": "pl-c1-06"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "C1",
+      "prompt": "Her latest novel received ___ reviews from critics.",
+      "choices": [
+        "flaming",
+        "glowing",
+        "shining",
+        "burning"
+      ],
+      "answer": 1,
+      "id": "pl-c1-07"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "C1",
+      "prompt": "He tends to ___ around the bush instead of saying what he means.",
+      "choices": [
+        "hit",
+        "walk",
+        "beat",
+        "shake"
+      ],
+      "answer": 2,
+      "id": "pl-c1-08"
+    },
+    {
+      "skill": "vocabulary",
+      "level": "C1",
+      "prompt": "The proposal was rejected, ___ due to its cost.",
+      "choices": [
+        "highly",
+        "largely",
+        "greatly",
+        "widely"
+      ],
+      "answer": 1,
+      "id": "pl-c1-09"
+    },
+    {
+      "skill": "listening",
+      "level": "C1",
+      "transcript": "It would be disingenuous to claim the merger was purely about efficiency; let's be honest, eliminating a competitor was very much part of the calculation.",
+      "prompt": "What does the speaker suggest about the merger?",
+      "choices": [
+        "It failed",
+        "It was partly about removing a competitor",
+        "It was forced by the government",
+        "It was only about efficiency"
+      ],
+      "answer": 1,
+      "id": "pl-c1-10",
+      "audio": {
+        "status": "to_generate",
+        "file": null
+      }
+    },
+    {
+      "skill": "listening",
+      "level": "C1",
+      "transcript": "The findings, while intriguing, rest on a rather small sample, so I'd be wary of drawing any sweeping conclusions just yet.",
+      "prompt": "What is the speaker's attitude to the findings?",
+      "choices": [
+        "Cautious",
+        "Dismissive",
+        "Angry",
+        "Enthusiastic"
+      ],
+      "answer": 0,
+      "id": "pl-c1-11",
+      "audio": {
+        "status": "to_generate",
+        "file": null
+      }
+    },
+    {
+      "skill": "listening",
+      "level": "C1",
+      "transcript": "Far from being a setback, losing the contract forced us to rethink our whole strategy, and in hindsight it was the best thing that could have happened.",
+      "prompt": "How does the speaker now see losing the contract?",
+      "choices": [
+        "As an unfair decision",
+        "As a positive turning point",
+        "As a disaster",
+        "As a minor detail"
+      ],
+      "answer": 1,
+      "id": "pl-c1-12",
+      "audio": {
+        "status": "to_generate",
+        "file": null
+      }
+    }
+  ],
+  "display_note_fr": "L'application mélange aussi l'ordre des choix à chaque affichage."
+}
