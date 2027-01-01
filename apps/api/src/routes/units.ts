@@ -4,11 +4,17 @@ import {
   isCompleteListen,
   isTextUnlocked,
   listenBodySchema,
+  marksBodySchema,
+  MAX_RECORDING_BYTES,
+  MAX_RECORDING_MS,
+  missingForCompletion,
+  reviewDataSchema,
   resolveAccent,
   stepBodySchema,
   unitAccentBodySchema,
   type Accent,
   type ListenResponse,
+  type RecordingPublic,
   type UnitAudioPublic,
   type UnitDetail,
   type UnitStep,
@@ -41,6 +47,9 @@ export const unitRoutes: FastifyPluginAsync<{ db: Db; storage?: Storage }> = asy
         audios: {
           include: { segmentTimings: true, wordTimings: { orderBy: { index: 'asc' } } },
         },
+        vocabulary: { orderBy: { order: 'asc' } },
+        grammar: true,
+        speakingPrompts: { orderBy: { order: 'asc' } },
       },
     });
     if (!unit) {
@@ -75,6 +84,17 @@ export const unitRoutes: FastifyPluginAsync<{ db: Db; storage?: Storage }> = asy
     const listenCount = progress?.listenCount ?? 0;
     const unlocked = isTextUnlocked(listenCount, flags);
     const segOrder = new Map(unit.segments.map((s) => [s.id, s.order]));
+    const userId = req.user?.id;
+    const [marks, oralAnswers] = userId
+      ? await Promise.all([
+          db.wordMark.findMany({
+            where: { userId, vocabularyItemId: { in: unit.vocabulary.map((v) => v.id) } },
+          }),
+          db.recording.count({ where: { userId, unitId: unit.id, kind: 'answer' } }),
+        ])
+      : [[], 0];
+    const marksOf = new Map(marks.map((m) => [m.vocabularyItemId, m.marks]));
+    const review = reviewDataSchema.safeParse(unit.reviewData);
 
     const audio = {} as Record<Accent, UnitAudioPublic>;
     for (const accent of ACCENTS) {
@@ -120,12 +140,43 @@ export const unitRoutes: FastifyPluginAsync<{ db: Db; storage?: Storage }> = asy
       segmentCount: unit.segments.length,
       segments: unlocked ? unit.segments.map((s) => ({ index: s.order, text: s.text })) : null,
       audio,
+      study: unlocked
+        ? {
+            vocabulary: unit.vocabulary.map((v) => ({
+              id: v.id,
+              word: v.word,
+              formInText: v.formInText,
+              variantUs: v.variantUs,
+              variantUk: v.variantUk,
+              partOfSpeech: v.partOfSpeech,
+              definitionEn: v.definitionEn,
+              translationFr: v.translationFr,
+              exampleEn: v.exampleEn,
+              marks: marksOf.get(v.id) ?? 0,
+            })),
+            grammar: unit.grammar
+              ? {
+                  titleFr: unit.grammar.titleFr,
+                  explanationFr: unit.grammar.explanationFr,
+                  examplesEn: unit.grammar.examplesEn,
+                  tipFr: unit.grammar.tipFr,
+                }
+              : null,
+            review: review.success ? review.data : null,
+            prompts: unit.speakingPrompts.map((p) => ({ id: p.id, order: p.order, text: p.text })),
+          }
+        : null,
       progress: req.user
         ? {
             listenCount,
             listensRequired: flags.listensToUnlockText,
             stepsDone: progress?.stepsDone ?? [],
             completedAt: progress?.completedAt?.toISOString() ?? null,
+            oralAnswers,
+            missing: missingForCompletion(
+              { listenCount, stepsDone: progress?.stepsDone ?? [], oralAnswers },
+              flags,
+            ),
           }
         : null,
     };
@@ -232,6 +283,185 @@ export const unitRoutes: FastifyPluginAsync<{ db: Db; storage?: Storage }> = asy
         update: { accentOverride: body.accent },
       });
       return { accent: body.accent };
+    },
+  );
+
+  // ─── Vocabulaire, oral, fin d'unité (étape 11) ───────────────
+
+  /** Grille de suivi : l'apprenant coche de 0 à 5 marques par mot (F-26, R-04). */
+  app.put<{ Params: { id: string } }>(
+    '/vocabulary/:id/marks',
+    { preHandler: requireUser },
+    async (req, reply) => {
+      const body = parseBody(marksBodySchema, req.body, reply);
+      if (!body) return;
+      const item = await db.vocabularyItem.findUnique({
+        where: { id: req.params.id },
+        select: { id: true, unit: { select: { slug: true } } },
+      });
+      if (!item) return sendError(reply, 404, 'not_found', 'Mot inconnu');
+      const opened = await openUnit(
+        { ...req, params: { slug: item.unit.slug } } as FastifyRequest<{ Params: Params }>,
+        reply,
+      );
+      if (!opened) return;
+      const userId = req.user!.id;
+      await db.wordMark.upsert({
+        where: { userId_vocabularyItemId: { userId, vocabularyItemId: item.id } },
+        create: { userId, vocabularyItemId: item.id, marks: body.marks },
+        update: { marks: body.marks },
+      });
+      return { marks: body.marks };
+    },
+  );
+
+  async function toPublicRecording(r: {
+    id: string;
+    promptId: string | null;
+    kind: 'answer' | 'reading';
+    accent: Accent;
+    durationMs: number;
+    createdAt: Date;
+    storageKey: string;
+  }): Promise<RecordingPublic> {
+    return {
+      id: r.id,
+      promptId: r.promptId,
+      kind: r.kind,
+      accent: r.accent,
+      durationMs: r.durationMs,
+      createdAt: r.createdAt.toISOString(),
+      url: await signedUrl(r.storageKey),
+    };
+  }
+
+  // Les enregistrements arrivent en binaire (audio/webm, audio/mp4…), pas en JSON.
+  app.addContentTypeParser(
+    /^audio\//,
+    { parseAs: 'buffer', bodyLimit: MAX_RECORDING_BYTES },
+    (_req, body, done) => done(null, body),
+  );
+
+  /**
+   * Envoie un enregistrement de réponse orale (F-28). Corps : le fichier audio ;
+   * paramètres : promptId, durationMs, accent. L'API le range dans le stockage.
+   */
+  app.post<{
+    Params: Params;
+    Querystring: { promptId?: string; durationMs?: string; accent?: string };
+  }>('/units/:slug/recordings', { preHandler: requireUser }, async (req, reply) => {
+    if (!storage) return sendError(reply, 500, 'internal', 'Stockage non configuré');
+    const audio = req.body;
+    if (!Buffer.isBuffer(audio) || audio.length === 0) {
+      return sendError(reply, 400, 'invalid_body', 'Enregistrement vide');
+    }
+    const accent = accentSchema.safeParse(req.query.accent);
+    const durationMs = Number(req.query.durationMs);
+    if (
+      !accent.success ||
+      !Number.isInteger(durationMs) ||
+      durationMs <= 0 ||
+      durationMs > MAX_RECORDING_MS
+    ) {
+      return sendError(reply, 400, 'invalid_body', 'Accent ou durée invalide');
+    }
+    const opened = await openUnit(req, reply);
+    if (!opened) return;
+    const { unit, flags, progress } = opened;
+    if (!isTextUnlocked(progress?.listenCount ?? 0, flags)) {
+      return sendError(reply, 403, 'unit_locked', 'Écoutez d’abord l’audio');
+    }
+    const promptId = req.query.promptId ?? null;
+    if (
+      promptId &&
+      !(await db.speakingPrompt.findFirst({ where: { id: promptId, unitId: unit.id } }))
+    ) {
+      return sendError(reply, 400, 'invalid_body', 'Question inconnue');
+    }
+    const userId = req.user!.id;
+    const contentType = (req.headers['content-type'] ?? 'audio/webm').split(';')[0]!;
+    const ext = contentType.split('/')[1]?.replace('mpeg', 'mp3') ?? 'webm';
+    const key = `recordings/${userId}/${unit.slug}/${Date.now()}-${Math.random().toString(36).slice(2, 8)}.${ext}`;
+    await storage.put(key, audio, contentType);
+    const rec = await db.recording.create({
+      data: {
+        userId,
+        unitId: unit.id,
+        promptId,
+        kind: promptId ? 'answer' : 'reading',
+        accent: accent.data,
+        storageKey: key,
+        durationMs,
+      },
+    });
+    if (promptId) {
+      const stepsDone = [...new Set<UnitStep>([...(progress?.stepsDone ?? []), 'speak'])];
+      await db.unitProgress.upsert({
+        where: { userId_unitId: { userId, unitId: unit.id } },
+        create: { userId, unitId: unit.id, stepsDone },
+        update: { stepsDone },
+      });
+    }
+    return reply.status(201).send(await toPublicRecording(rec));
+  });
+
+  /** Historique des enregistrements de l'apprenant pour cette unité, du plus récent au plus ancien. */
+  app.get<{ Params: Params }>(
+    '/units/:slug/recordings',
+    { preHandler: requireUser },
+    async (req, reply) => {
+      const opened = await openUnit(req, reply);
+      if (!opened) return;
+      const rows = await db.recording.findMany({
+        where: { userId: req.user!.id, unitId: opened.unit.id },
+        orderBy: { createdAt: 'desc' },
+      });
+      return Promise.all(rows.map(toPublicRecording));
+    },
+  );
+
+  app.delete<{ Params: { id: string } }>(
+    '/recordings/:id',
+    { preHandler: requireUser },
+    async (req, reply) => {
+      const res = await db.recording.deleteMany({
+        where: { id: req.params.id, userId: req.user!.id },
+      });
+      if (res.count === 0) return sendError(reply, 404, 'not_found', 'Enregistrement inconnu');
+      return { ok: true };
+    },
+  );
+
+  /** Bouton « Terminer l'unité » (F-31) : accepté quand les étapes requises sont faites (R-02). */
+  app.post<{ Params: Params }>(
+    '/units/:slug/complete',
+    { preHandler: requireUser },
+    async (req, reply) => {
+      const opened = await openUnit(req, reply);
+      if (!opened) return;
+      const { unit, flags, progress } = opened;
+      const userId = req.user!.id;
+      const oralAnswers = await db.recording.count({
+        where: { userId, unitId: unit.id, kind: 'answer' },
+      });
+      const missing = missingForCompletion(
+        {
+          listenCount: progress?.listenCount ?? 0,
+          stepsDone: progress?.stepsDone ?? [],
+          oralAnswers,
+        },
+        flags,
+      );
+      if (missing.length > 0) {
+        return sendError(reply, 409, 'unit_incomplete', 'Étapes manquantes', { missing });
+      }
+      const completedAt = progress?.completedAt ?? new Date();
+      await db.unitProgress.upsert({
+        where: { userId_unitId: { userId, unitId: unit.id } },
+        create: { userId, unitId: unit.id, completedAt },
+        update: { completedAt },
+      });
+      return { completed: true, missing: [], completedAt: completedAt.toISOString() };
     },
   );
 };

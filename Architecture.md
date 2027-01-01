@@ -193,7 +193,7 @@ Chaque unité a **deux audios** : américain (voix Kokoro `af_heart`) et britann
 
 - **Fichiers** : dans l'Object Storage, jamais en base. La base garde seulement la clé de l'objet, la voix, la durée et les horodatages.
 - **Lecture** : l'API vérifie les droits de l'apprenant, choisit l'accent (règle R-07b : choix fait dans le lecteur pour l'unité, sinon préférence du profil, sinon `defaultAccent`), puis renvoie une **URL signée valable 1 heure** avec les horodatages. Le navigateur lit le fichier directement dans le stockage.
-- **Enregistrements des apprenants** (shadowing, oral) : envoyés dans le même stockage par une URL signée d'envoi, rattachés à l'unité et à l'accent écouté.
+- **Enregistrements des apprenants** (réponses orales) : envoyés à l'API, qui les range dans le même stockage ; rattachés à l'unité, à la question et à l'accent écouté, relus par URL signée.
 - **Code** : le paquet `@speakloop/storage` (client S3 : MinIO en local, Scaleway en production) est utilisé par l'API (URL signées) et par l'import du contenu (envoi des fichiers). Variables `S3_ENDPOINT`, `S3_BUCKET`, `S3_ACCESS_KEY`, `S3_SECRET_KEY`, et `S3_REGION` (`fr-par` chez Scaleway). Sans stockage configuré, l'API annonce les audios comme « pas encore prêts ».
 
 ### Fabriquer les audios
@@ -204,7 +204,7 @@ Chaque unité a **deux audios** : américain (voix Kokoro `af_heart`) et britann
 
 Pour les tests et la CI, `scripts/audio/placeholder_audio.py <copie de content>` fabrique un audio provisoire (un bip par mot, horodatage régulier) au même format, sans Kokoro.
 
-### Page unité (étapes Écouter, Shadowing, Lire)
+### Page unité (les 5 étapes)
 
 | Route | Rôle |
 |---|---|
@@ -213,6 +213,17 @@ Pour les tests et la CI, `scripts/audio/placeholder_audio.py <copie de content>`
 | `POST /v1/units/:slug/listens` | Déclare une écoute `{ accent, playedMs }` ; comptée si 95 % de l'audio a été parcouru (`isCompleteListen`) |
 | `POST /v1/units/:slug/steps` | Marque une étape faite (`shadow`, `read`…), après le déblocage du texte |
 | `PATCH /v1/units/:slug/accent` | Bascule US / UK du lecteur, retenue pour l'unité |
+| `PUT /v1/vocabulary/:id/marks` | Grille de suivi : marques cochées (0 à 5) pour un mot (F-26) |
+| `POST /v1/units/:slug/recordings?promptId=&durationMs=&accent=` | Envoie une réponse orale : le corps est le fichier audio (`audio/webm`, `audio/mp4`…, 5 Mo maximum). L'API le range dans le stockage (`recordings/<utilisateur>/<unité>/…`) et marque l'étape Oral |
+| `GET /v1/units/:slug/recordings` | Historique des enregistrements, avec URL signées |
+| `DELETE /v1/recordings/:id` | Supprime un enregistrement de l'apprenant |
+| `POST /v1/units/:slug/complete` | Bouton « Terminer l'unité » : accepté si les étapes requises sont faites (R-02, `missingForCompletion`), sinon `409 unit_incomplete` avec la liste des étapes manquantes |
+
+Une fois le texte débloqué, `GET /v1/units/:slug` renvoie aussi le contenu d'étude (`study`) : les 15 mots avec les marques de l'apprenant, la grammaire (ou, pour une révision, le vocabulaire repris et les exercices de rappel) et les 4 questions orales. La progression indique les réponses orales enregistrées et les étapes qui manquent pour terminer.
+
+Les enregistrements passent par l'API plutôt que par une URL signée d'envoi : ils sont petits, et cela évite de configurer le CORS du stockage pour les envois depuis le navigateur.
+
+La prononciation d'un mot de vocabulaire rejoue le passage de l'audio de l'unité où il est dit (`findPhrase`, dans core), dans l'accent choisi : pas de fichier audio par mot. La fiche imprimable (`/unites/[slug]/fiche`) a une mise en page A4 pour l'impression et l'enregistrement en PDF depuis le navigateur.
 
 Côté web (`apps/web/app/unites/[slug]`), un seul élément audio sert aux trois étapes (`useUnitAudio`). La part réellement jouée est suivie par tranches de 250 ms (`PlayedTracker`, dans core), pour qu'une écoute compte quelle que soit la vitesse, mais pas en sautant. Le surlignage rattache chaque mot du texte à son horodatage (`alignTextToWords`, qui tolère les mots scindés par la synthèse) et cherche le mot en cours par dichotomie (`wordAt`). Le shadowing joue une phrase, puis laisse le temps de la répéter (durée de la phrase × 1,2).
 

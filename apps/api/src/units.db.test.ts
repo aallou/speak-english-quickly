@@ -152,4 +152,77 @@ describe.skipIf(!process.env.DATABASE_URL)('page unité (base réelle)', () => {
     expect(res.statusCode).toBe(200);
     expect(unitDetailSchema.parse((await get('b1-m01-unit-01', auth)).json()).accent).toBe('uk');
   });
+
+  it('apprenant : vocabulaire, réponse orale et fin de l’unité', async () => {
+    const auth = await login('oral');
+    const duration = unitDetailSchema.parse((await get('b1-m01-unit-01', auth)).json()).audio.us
+      .durationMs!;
+    for (let n = 0; n < 3; n++) {
+      await app.inject({
+        method: 'POST',
+        url: '/v1/units/b1-m01-unit-01/listens',
+        headers: auth,
+        payload: { accent: 'us', playedMs: duration },
+      });
+    }
+    let u = unitDetailSchema.parse((await get('b1-m01-unit-01', auth)).json());
+    expect(u.study?.vocabulary).toHaveLength(15);
+    expect(u.study?.grammar?.titleFr).toBeTruthy();
+    expect(u.study?.prompts).toHaveLength(4);
+    expect(u.progress?.missing).toEqual(['speak']);
+
+    const word = u.study!.vocabulary[0]!;
+    const marks = await app.inject({
+      method: 'PUT',
+      url: `/v1/vocabulary/${word.id}/marks`,
+      headers: auth,
+      payload: { marks: 3 },
+    });
+    expect(marks.statusCode).toBe(200);
+
+    const early = await app.inject({
+      method: 'POST',
+      url: '/v1/units/b1-m01-unit-01/complete',
+      headers: auth,
+    });
+    expect(early.statusCode).toBe(409);
+    expect(early.json().error).toMatchObject({ code: 'unit_incomplete', missing: ['speak'] });
+
+    if (storage) {
+      const prompt = u.study!.prompts[0]!;
+      const rec = await app.inject({
+        method: 'POST',
+        url: `/v1/units/b1-m01-unit-01/recordings?promptId=${prompt.id}&durationMs=4200&accent=us`,
+        headers: { ...auth, 'content-type': 'audio/webm' },
+        payload: Buffer.from('faux-audio-webm'),
+      });
+      expect(rec.statusCode).toBe(201);
+      const list = await app.inject({
+        method: 'GET',
+        url: '/v1/units/b1-m01-unit-01/recordings',
+        headers: auth,
+      });
+      expect(list.json()).toHaveLength(1);
+      expect(await (await fetch(list.json()[0].url)).text()).toBe('faux-audio-webm');
+
+      const done = await app.inject({
+        method: 'POST',
+        url: '/v1/units/b1-m01-unit-01/complete',
+        headers: auth,
+      });
+      expect(done.json()).toMatchObject({ completed: true, missing: [] });
+      u = unitDetailSchema.parse((await get('b1-m01-unit-01', auth)).json());
+      expect(u.progress?.completedAt).not.toBeNull();
+      expect(u.status).toBe('completed');
+
+      const del = await app.inject({
+        method: 'DELETE',
+        url: `/v1/recordings/${rec.json().id}`,
+        headers: auth,
+      });
+      expect(del.statusCode).toBe(200);
+    }
+    u = unitDetailSchema.parse((await get('b1-m01-unit-01', auth)).json());
+    expect(u.study?.vocabulary[0]?.marks).toBe(3);
+  });
 });
