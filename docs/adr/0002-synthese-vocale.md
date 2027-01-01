@@ -1,6 +1,6 @@
 # ADR 0002 : synthèse vocale et horodatage des audios
 
-- **Statut** : accepté pour démarrer avec Kokoro (01/01/2027), à confirmer après l'écoute
+- **Statut** : accepté (01/01/2027) : Kokoro, voix Heart (US) et Fable (UK) validées à l'écoute
 - **Date** : 1er janvier 2027
 
 ## Contexte
