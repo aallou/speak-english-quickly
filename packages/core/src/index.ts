@@ -4,6 +4,7 @@ export * from './steps';
 export * from './flags';
 export * from './progress';
 export * from './access';
+export * from './activation';
 export * from './unit-status';
 export * from './catalog';
 export * from './unit-api';

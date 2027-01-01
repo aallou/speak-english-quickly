@@ -1,7 +1,7 @@
 'use client';
 
 import { ApiError } from '@speakloop/api-client';
-import type { Accent, Locale, User } from '@speakloop/core';
+import type { Accent, EntitlementInfo, Locale, User } from '@speakloop/core';
 import { t } from '@speakloop/i18n';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
@@ -17,6 +17,7 @@ export function AccountPanel() {
   const [error, setError] = useState<string | null>(null);
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [nameStatus, setNameStatus] = useState<'idle' | 'saving' | 'saved'>('idle');
+  const [rights, setRights] = useState<EntitlementInfo[]>([]);
   const locale: Locale = user?.locale ?? 'fr';
 
   useEffect(() => {
@@ -25,6 +26,10 @@ export function AccountPanel() {
       .then((u) => {
         setUser(u);
         setName(u.name ?? '');
+        void browserApi.entitlements().then(
+          (r) => setRights(r.entitlements),
+          () => undefined,
+        );
       })
       .catch((err) => {
         if (err instanceof ApiError && err.status === 401) router.replace('/connexion');
@@ -148,6 +153,27 @@ export function AccountPanel() {
             {status}
           </p>
         )}
+      </section>
+      <section className="card stack" data-testid="rights">
+        <h2>{t(locale, 'account.rights')}</h2>
+        {rights.length === 0 && <p className="muted">{t(locale, 'account.rightsNone')}</p>}
+        {rights.map((r) => (
+          <div key={r.id} className="row between">
+            <span>
+              <b>{r.levels.join(' + ')}</b> · {r.offerName}
+            </span>
+            <span className={`small ${r.active ? 'muted' : 'error'}`}>
+              {!r.active
+                ? t(locale, 'account.rightExpired')
+                : r.expiresAt
+                  ? t(locale, 'activate.until', {
+                      date: new Date(r.expiresAt).toLocaleDateString(locale),
+                    })
+                  : t(locale, 'activate.forever')}
+            </span>
+          </div>
+        ))}
+        <Link href="/activer">{t(locale, 'account.enterCode')}</Link>
       </section>
       <section className="card stack">
         <button type="button" className="secondary" onClick={() => leave('logout')}>

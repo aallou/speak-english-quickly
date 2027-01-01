@@ -52,7 +52,9 @@ export function LevelView({ code }: { code: string }) {
       </p>
       {!signedIn && <Link href="/connexion">{t(locale, 'catalog.signupCta')}</Link>}
       {signedIn && someLocked && !level.hasAccess && (
-        <Link href="/compte">{t(locale, 'catalog.unlockCta')}</Link>
+        <Link href={`/activer?niveau=${encodeURIComponent(level.code)}`}>
+          {t(locale, 'catalog.unlockCta')}
+        </Link>
       )}
       {level.modules.map((m) => (
         <section key={m.number} className="card stack">

@@ -12,7 +12,7 @@
 5. [Production chez Scaleway](#5-production-chez-scaleway)
 6. [Données](#6-données)
 7. [API](#7-api)
-8. [Audio, accents et stockage](#8-audio-accents-et-stockage) ; 8 bis. [Progression et tableau de bord](#8-bis-progression-et-tableau-de-bord)
+8. [Audio, accents et stockage](#8-audio-accents-et-stockage) ; 8 bis. [Progression et tableau de bord](#8-bis-progression-et-tableau-de-bord) ; 8 ter. [Codes d'activation et droits](#8-ter-codes-dactivation-et-droits)
 9. [Connexion sans mot de passe](#9-connexion-sans-mot-de-passe)
 10. [Fabrication du contenu](#10-fabrication-du-contenu)
 11. [Qualité, CI et déploiement](#11-qualité-ci-et-déploiement)
@@ -133,6 +133,7 @@ Arrêter les services : `pnpm infra:down` (les données restent dans les volumes
 | `pnpm --filter @speakloop/db exec prisma studio` | Explorer la base dans le navigateur |
 | `pnpm --filter @speakloop/db migrate:dev --name <nom>` | Créer une migration après un changement du schéma |
 | `python scripts/audio/generate_kokoro.py` puis `pnpm db:import` | Générer les audios manquants (Mac, `.venv-audio`) et les envoyer dans le stockage |
+| `pnpm codes:create --levels B1 --count 20 --days 365 [--expires 2027-12-31] [--out codes.csv]` | Créer une offre et un lot de codes d'activation, exportés en CSV (en attendant le back-office) |
 
 Les tests d'intégration de la base (`*.db.test.ts`) ne tournent que si `DATABASE_URL` est défini.
 
@@ -241,6 +242,21 @@ Côté web (`apps/web/app/unites/[slug]`), un seul élément audio sert aux troi
 
 **Mode invité.** Un visiteur peut faire les unités gratuites sans compte. Sa progression (écoutes, étapes, marques) est gardée dans le navigateur (`localStorage`, clé `speakloop.guest.v1`, `apps/web/app/lib/guest.ts`). Comme l'API ne connaît pas ses écoutes, `GET /v1/units/:slug?listens=N` lui renvoie le texte quand N atteint le seuil (unités gratuites seulement, le texte n'y est pas secret). À la connexion, le web envoie tout à `/v1/progress/merge`, puis l'efface du navigateur. La progression d'un compte est ensuite côté serveur : on la retrouve sur n'importe quel navigateur.
 
+## 8 ter. Codes d'activation et droits
+
+Une **offre** (`offers`) donne accès à un ou plusieurs niveaux, pour une durée en jours ou sans limite. Un **code d'activation** (`activation_codes`) appartient à une offre et à un lot ; sa saisie crée un **droit** (`entitlements`, source `code`) qui expire à la date de saisie + la durée de l'offre.
+
+| Route | Rôle |
+|---|---|
+| `POST /v1/activation/redeem` | Saisie d'un code `{ code }` (connexion requise). Réponses : le droit créé, ou `404 activation_unknown`, `409 activation_used`, `410 activation_expired`. 10 essais par adresse IP et par 10 minutes |
+| `GET /v1/me/entitlements` | Les droits de l'apprenant, actifs ou expirés (écran Mon compte) |
+
+- **Format** : `SPKL-B1-XXXX-XXXX` (`ALL` ou `MIX` pour une offre de plusieurs niveaux, `B1P` pour B1+). 8 caractères tirés au hasard parmi 25 (sans 0/O, 1/I/L, 2/Z, 5/S, 8/B), soit ≈ 37 bits : avec la limite d'essais, deviner un code est hors de portée. Règles dans `packages/core/src/activation.ts` et `access.ts` ; la saisie tolère minuscules et espaces (`normalizeActivationCode`).
+- **Usage unique** (R-05) : dans une transaction, le code n'est pris que par une mise à jour conditionnelle (`redeemed_at IS NULL`) ; un double clic ou deux comptes en même temps ne peuvent pas l'utiliser deux fois.
+- **Protection du contenu payant** : inchangée, elle se fait à chaque requête d'unité (`computeUnitStatuses` : gratuite, droit en cours, ordre imposé ou libre selon `unitOrder`). Dès que le droit existe, le niveau s'ouvre, sans déconnexion.
+- **Création des codes** : `createCodeBatch` et `exportBatchCsv` (`packages/db/src/codes`), utilisés par `pnpm codes:create` et, à l'étape 14, par le back-office.
+- **Web** : `/activer` (lien « Débloquer ce niveau avec un code » sur un niveau verrouillé, et depuis Mon compte, qui liste les accès). Un visiteur non connecté passe par la connexion puis revient sur `/activer` (`/connexion?suite=`, chemins internes seulement).
+
 ## 9. Connexion sans mot de passe
 
 Un code à 6 chiffres est envoyé par email à chaque connexion (règle R-06b : valable 10 minutes, 5 essais, 5 demandes par heure). Seule l'empreinte du code est stockée. La session dure 30 jours, dans un cookie `httpOnly` et `Secure` pour le web (un jeton dans le stockage sécurisé du téléphone pour le mobile). Le code est écrit dans l'API, sans bibliothèque d'authentification ([ADR 0004](docs/adr/0004-connexion-sans-mot-de-passe.md)). Routes : `POST /v1/auth/request-code`, `POST /v1/auth/verify-code`, `POST /v1/auth/logout`, `POST /v1/auth/logout-all`, `GET`, `PATCH` et `DELETE /v1/me`.
@@ -264,6 +280,7 @@ Un code à 6 chiffres est envoyé par email à chaque connexion (règle R-06b : 
 
 - Données hébergées en France (Scaleway), sous-traitants européens quand c'est possible (Sentry UE).
 - Aucun mot de passe stocké. Codes de connexion et jetons de session stockés sous forme d'empreinte.
+- Codes d'activation : usage unique garanti en base, essais limités par adresse IP.
 - Audios et enregistrements privés, accessibles uniquement par URL signée à durée courte.
 - Secrets dans Secret Manager et dans les secrets GitHub, jamais dans le code (`.env` est ignoré par git).
 - Suppression du compte : suppression en cascade des données de l'apprenant (progression, enregistrements).

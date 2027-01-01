@@ -631,3 +631,9 @@ a {
   align-self: flex-start;
   margin-top: 6px;
 }
+.code-input {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 20px;
+  letter-spacing: 0.08em;
+  text-align: center;
+}

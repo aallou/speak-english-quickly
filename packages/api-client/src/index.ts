@@ -1,5 +1,7 @@
 import {
   activityPingResponseSchema,
+  entitlementsResponseSchema,
+  redeemResponseSchema,
   apiErrorSchema,
   dashboardSchema,
   mergeResponseSchema,
@@ -135,6 +137,11 @@ export function createApiClient(
 
     dashboard: (): Promise<Dashboard> => request('GET', '/v1/dashboard', dashboardSchema),
     activityPing: () => request('POST', '/v1/activity/ping', activityPingResponseSchema, {}),
+    /** Saisie d'un code d'activation (F-51). */
+    redeemCode: (code: string) =>
+      request('POST', '/v1/activation/redeem', redeemResponseSchema, { code }),
+    entitlements: () => request('GET', '/v1/me/entitlements', entitlementsResponseSchema),
+
     mergeGuestProgress: (body: GuestProgress) =>
       request('POST', '/v1/progress/merge', mergeResponseSchema, body),
 
