@@ -26,7 +26,7 @@ Démo : `pnpm dev` lance web + API ; la CI passe. (1 jour)
 Schéma Prisma (§7 : niveaux, modules, unités, offres, codes, progression, usages des mots, test de positionnement), migrations, script d'import du contenu JSON.
 Démo : le module 1 de B1 et la banque de questions sont en base. (1 jour)
 
-**Étape 6. Règles métier partagées (`packages/core`)** *(livrée le 01/01/2027 sur la branche `etape-6-regles-metier`)*
+**Étape 6. Règles métier partagées (`packages/core`)** *(livrée et fusionnée le 01/01/2027)*
 Déblocage après N écoutes, ordre libre ou imposé, achèvement d'une unité, marques de vocabulaire, streak, droits d'accès, calcul du niveau au test de positionnement, lecture des paramètres activables. Tests unitaires complets.
 Démo : tests verts. (1 à 2 jours)
 
