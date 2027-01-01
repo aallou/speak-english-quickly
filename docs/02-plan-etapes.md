@@ -48,7 +48,7 @@ Démo : naviguer dans B1 et voir les unités verrouillées ou libres. (1 à 2 jo
 Lecteur audio (vitesses, boucles, compteur, bascule US / UK), URL signée par accent, déblocage du texte après 3 écoutes, shadowing phrase par phrase, surlignage mot par mot synchronisé et clic sur un mot pour reprendre la lecture.
 Démo : faire les étapes Écouter, Shadowing et Lire de l'unité 1. (3 à 4 jours)
 
-**Étape 11. Page unité, partie vocabulaire, grammaire, oral** *(livrée le 02/01/2027)*
+**Étape 11. Page unité, partie vocabulaire, grammaire, oral** *(livrée et fusionnée le 02/01/2027)*
 Fiche vocabulaire, grammaire, questions orales avec enregistrement du micro, historique, bouton Terminer, fiche imprimable.
 Démo : terminer une unité complète. (2 à 3 jours)
 
