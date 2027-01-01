@@ -15,3 +15,6 @@ content/audio/samples/
 sauvegarde-*/
 packages/db/src/generated/
 __pycache__/
+
+# Généré par `next dev` (instructions de mise à jour de Next)
+apps/web/AGENTS.md
