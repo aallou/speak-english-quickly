@@ -14,7 +14,8 @@
     "import:content": "tsx --env-file-if-exists=../../.env scripts/import-content.ts",
     "lint": "eslint .",
     "typecheck": "tsc -p tsconfig.json",
-    "test": "vitest run"
+    "test": "vitest run",
+    "codes:create": "tsx --env-file-if-exists=../../.env scripts/create-codes.ts"
   },
   "dependencies": {
     "@prisma/adapter-pg": "7.10.1",

@@ -9,7 +9,7 @@ import { clearGuest, guestProgressToMerge } from '../lib/guest';
 const locale = 'fr';
 
 /** Connexion en deux temps : email, puis code à 6 chiffres reçu par email (F-01). */
-export function LoginForm() {
+export function LoginForm({ next = null }: { next?: string | null }) {
   const router = useRouter();
   const [step, setStep] = useState<'email' | 'code'>('email');
   const [email, setEmail] = useState('');
@@ -50,7 +50,8 @@ export function LoginForm() {
         await browserApi.mergeGuestProgress(guest).catch(() => undefined);
         clearGuest();
       }
-      router.push(res.user.preferredAccent ? '/tableau-de-bord' : '/bienvenue/accent');
+      if (!res.user.preferredAccent) router.push('/bienvenue/accent');
+      else router.push(next ?? '/tableau-de-bord');
     } catch (err) {
       setError(errorMessage(err, locale));
       setBusy(false);

@@ -16,7 +16,8 @@
     "infra:up": "docker compose -f infra/docker-compose.yml up -d",
     "infra:down": "docker compose -f infra/docker-compose.yml down",
     "db:migrate": "pnpm --filter @speakloop/db migrate:dev",
-    "db:import": "pnpm --filter @speakloop/db import:content"
+    "db:import": "pnpm --filter @speakloop/db import:content",
+    "codes:create": "pnpm --filter @speakloop/db codes:create"
   },
   "devDependencies": {
     "@speakloop/config": "workspace:*",

@@ -84,6 +84,9 @@ export const API_ERROR_CODES = [
   'not_found',
   'unit_locked',
   'unit_incomplete',
+  'activation_unknown',
+  'activation_used',
+  'activation_expired',
   'internal',
 ] as const;
 export type ApiErrorCode = (typeof API_ERROR_CODES)[number];

@@ -56,7 +56,7 @@ Démo : terminer une unité complète. (2 à 3 jours)
 Progression côté serveur, mode invité stocké localement puis fusionné à l'inscription, tableau de bord, streak, objectif quotidien.
 Démo : reprendre là où on s'était arrêté sur un autre navigateur. (2 jours)
 
-**Étape 13. Codes d'activation**
+**Étape 13. Codes d'activation** *(livrée et fusionnée le 02/01/2027)*
 Offres, droits, saisie de code, protection du contenu payant, unités gratuites, ordre libre ou imposé selon le paramètre.
 Démo : débloquer B1 avec un code. (1 à 2 jours)
 

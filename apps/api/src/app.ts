@@ -9,6 +9,7 @@ import type { Mailer } from './lib/mailer';
 import { authPlugin } from './plugins/auth';
 import { authRoutes } from './routes/auth';
 import { catalogRoutes } from './routes/catalog';
+import { activationRoutes } from './routes/activation';
 import { dashboardRoutes } from './routes/dashboard';
 import { healthRoutes } from './routes/health';
 import { v1Routes } from './routes/levels';
@@ -56,6 +57,7 @@ export async function buildApp(env: AppEnv, deps?: AppDeps) {
         await scope.register(catalogRoutes, { db: deps.db });
         await scope.register(unitRoutes, { db: deps.db, storage: deps.storage });
         await scope.register(dashboardRoutes, { db: deps.db });
+        await scope.register(activationRoutes, { db: deps.db });
       },
       { prefix: '/v1' },
     );
