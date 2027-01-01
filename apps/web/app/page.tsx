@@ -1,6 +1,7 @@
 import { createApiClient } from '@speakloop/api-client';
 import type { LevelSummary } from '@speakloop/core';
 import { t } from '@speakloop/i18n';
+import Link from 'next/link';
 
 // Page rendue à chaque requête : elle interroge l'API en direct.
 export const dynamic = 'force-dynamic';
@@ -24,6 +25,14 @@ export default async function HomePage() {
     <main className="container">
       <h1>{t(locale, 'app.name')}</h1>
       <p className="muted">{t(locale, 'home.tagline')}</p>
+      <div className="row">
+        <Link className="button primary" href="/connexion">
+          {t(locale, 'nav.login')}
+        </Link>
+        <Link className="button secondary" href="/compte">
+          {t(locale, 'nav.account')}
+        </Link>
+      </div>
       <section className="card" aria-live="polite">
         {t(locale, 'home.apiStatus')} :{' '}
         <span className={`badge ${ok ? 'ok' : 'down'}`}>

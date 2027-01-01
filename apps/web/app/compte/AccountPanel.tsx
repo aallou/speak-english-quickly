@@ -1,0 +1,149 @@
+'use client';
+
+import { ApiError } from '@speakloop/api-client';
+import type { Accent, Locale, User } from '@speakloop/core';
+import { t } from '@speakloop/i18n';
+import Link from 'next/link';
+import { useRouter } from 'next/navigation';
+import { useEffect, useState, type FormEvent } from 'react';
+import { browserApi, errorMessage } from '../lib/api';
+
+/** Mon compte : profil (F-04), accent préféré, déconnexion, suppression du compte. */
+export function AccountPanel() {
+  const router = useRouter();
+  const [user, setUser] = useState<User | null>(null);
+  const [name, setName] = useState('');
+  const [status, setStatus] = useState<string | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const [confirmDelete, setConfirmDelete] = useState(false);
+  const locale: Locale = user?.locale ?? 'fr';
+
+  useEffect(() => {
+    browserApi
+      .me()
+      .then((u) => {
+        setUser(u);
+        setName(u.name ?? '');
+      })
+      .catch((err) => {
+        if (err instanceof ApiError && err.status === 401) router.replace('/connexion');
+        else setError(errorMessage(err, 'fr'));
+      });
+  }, [router]);
+
+  async function update(body: Parameters<typeof browserApi.updateMe>[0]) {
+    setError(null);
+    try {
+      setUser(await browserApi.updateMe(body));
+      setStatus(t(locale, 'account.saved'));
+    } catch (err) {
+      setError(errorMessage(err, locale));
+    }
+  }
+
+  async function leave(action: 'logout' | 'logoutAll' | 'deleteMe') {
+    try {
+      await browserApi[action]();
+      router.replace('/connexion');
+    } catch (err) {
+      setError(errorMessage(err, locale));
+    }
+  }
+
+  if (!user) return <p className="muted">…</p>;
+
+  return (
+    <div className="stack">
+      <h1>{t(locale, 'account.title')}</h1>
+      <section className="card stack">
+        <p className="muted">{user.email}</p>
+        <form
+          className="row"
+          onSubmit={(e: FormEvent) => {
+            e.preventDefault();
+            void update({ name: name.trim() || null });
+          }}
+        >
+          <label htmlFor="name" className="grow">
+            {t(locale, 'account.name')}
+            <input
+              id="name"
+              value={name}
+              maxLength={60}
+              onChange={(e) => setName(e.target.value)}
+            />
+          </label>
+          <button type="submit" className="secondary">
+            {t(locale, 'account.save')}
+          </button>
+        </form>
+        <div className="row between">
+          <span>{t(locale, 'accent.preferred')}</span>
+          <div role="group" aria-label={t(locale, 'accent.preferred')} className="segmented">
+            {(['us', 'uk'] as Accent[]).map((a) => (
+              <button
+                key={a}
+                type="button"
+                aria-pressed={user.preferredAccent === a}
+                onClick={() => update({ preferredAccent: a })}
+              >
+                {a.toUpperCase()}
+              </button>
+            ))}
+          </div>
+        </div>
+        <div className="row between">
+          <span>{t(locale, 'account.language')}</span>
+          <div role="group" aria-label={t(locale, 'account.language')} className="segmented">
+            {(['fr', 'en'] as Locale[]).map((l) => (
+              <button
+                key={l}
+                type="button"
+                aria-pressed={user.locale === l}
+                onClick={() => update({ locale: l })}
+              >
+                {l.toUpperCase()}
+              </button>
+            ))}
+          </div>
+        </div>
+        {status && (
+          <p className="ok small" role="status">
+            {status}
+          </p>
+        )}
+      </section>
+      <section className="card stack">
+        <button type="button" className="secondary" onClick={() => leave('logout')}>
+          {t(locale, 'account.logout')}
+        </button>
+        <button type="button" className="secondary" onClick={() => leave('logoutAll')}>
+          {t(locale, 'account.logoutAll')}
+        </button>
+        {confirmDelete ? (
+          <div className="stack">
+            <p className="error">{t(locale, 'account.deleteConfirm')}</p>
+            <div className="row">
+              <button type="button" className="danger" onClick={() => leave('deleteMe')}>
+                {t(locale, 'account.deleteYes')}
+              </button>
+              <button type="button" className="link" onClick={() => setConfirmDelete(false)}>
+                {t(locale, 'account.cancel')}
+              </button>
+            </div>
+          </div>
+        ) : (
+          <button type="button" className="link danger-text" onClick={() => setConfirmDelete(true)}>
+            {t(locale, 'account.delete')}
+          </button>
+        )}
+      </section>
+      {error && (
+        <p className="error" role="alert">
+          {error}
+        </p>
+      )}
+      <Link href="/">SpeakLoop</Link>
+    </div>
+  );
+}

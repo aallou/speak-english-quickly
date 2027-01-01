@@ -1,14 +1,53 @@
+import cookie from '@fastify/cookie';
 import cors from '@fastify/cors';
+import rateLimit from '@fastify/rate-limit';
+import type { Db } from '@speakloop/db';
 import Fastify from 'fastify';
 import type { Env } from './env';
+import type { Mailer } from './lib/mailer';
+import { authPlugin } from './plugins/auth';
+import { authRoutes } from './routes/auth';
 import { healthRoutes } from './routes/health';
 import { v1Routes } from './routes/levels';
+import { meRoutes } from './routes/me';
 
-/** Construit l'application sans l'écouter : utilisé par le serveur et par les tests. */
-export async function buildApp(env: Pick<Env, 'WEB_ORIGIN' | 'NODE_ENV'>) {
-  const app = Fastify({ logger: env.NODE_ENV !== 'test' });
-  await app.register(cors, { origin: env.WEB_ORIGIN.split(',') });
+export interface AppDeps {
+  db: Db;
+  mailer: Mailer;
+}
+
+type AppEnv = Pick<Env, 'WEB_ORIGIN' | 'NODE_ENV'> &
+  Partial<Pick<Env, 'AUTH_SECRET' | 'COOKIE_SECURE'>>;
+
+/**
+ * Construit l'application sans l'écouter : utilisé par le serveur et par les tests.
+ * Sans base de données (`deps` absent), seules les routes publiques sans données sont servies.
+ */
+export async function buildApp(env: AppEnv, deps?: AppDeps) {
+  const app = Fastify({ logger: env.NODE_ENV !== 'test', trustProxy: true });
+  await app.register(cors, {
+    origin: env.WEB_ORIGIN.split(','),
+    credentials: true,
+    methods: ['GET', 'HEAD', 'POST', 'PATCH', 'DELETE'],
+  });
+  await app.register(cookie);
+  await app.register(rateLimit, { global: false });
   await app.register(healthRoutes);
   await app.register(v1Routes, { prefix: '/v1' });
+  if (deps) {
+    const authEnv = {
+      AUTH_SECRET: env.AUTH_SECRET ?? '',
+      COOKIE_SECURE: env.COOKIE_SECURE ?? false,
+    };
+    if (authEnv.AUTH_SECRET.length < 32) throw new Error('AUTH_SECRET manquant');
+    await app.register(
+      async (scope) => {
+        await scope.register(authPlugin, { db: deps.db });
+        await scope.register(authRoutes, { db: deps.db, mailer: deps.mailer, env: authEnv });
+        await scope.register(meRoutes, { db: deps.db, env: authEnv });
+      },
+      { prefix: '/v1' },
+    );
+  }
   return app;
 }

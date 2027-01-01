@@ -1,10 +1,26 @@
-import { healthSchema, levelSummarySchema, type Health, type LevelSummary } from '@speakloop/core';
+import {
+  apiErrorSchema,
+  healthSchema,
+  levelSummarySchema,
+  userSchema,
+  verifyCodeResponseSchema,
+  type Health,
+  type LevelSummary,
+  type Locale,
+  type UpdateMeBody,
+  type User,
+  type VerifyCodeBody,
+  type VerifyCodeResponse,
+} from '@speakloop/core';
 import { z } from 'zod';
 
 export class ApiError extends Error {
   constructor(
     public readonly status: number,
     message: string,
+    /** Code d'erreur de l'API (ex. invalid_code), quand elle en renvoie un. */
+    public readonly code?: string,
+    public readonly attemptsLeft?: number,
   ) {
     super(message);
   }
@@ -12,19 +28,69 @@ export class ApiError extends Error {
 
 type FetchLike = (input: string, init?: RequestInit) => Promise<Response>;
 
+export interface ApiClientOptions {
+  fetch?: FetchLike;
+  /** Web : « include » pour envoyer le cookie de session à l'API. */
+  credentials?: RequestCredentials;
+  /** Mobile : jeton de session envoyé en « Authorization: Bearer ». */
+  getToken?: () => string | null | undefined;
+}
+
+const okSchema = z.object({ ok: z.literal(true) });
+
 /** Client typé de l'API, partagé par le site web et, plus tard, l'application mobile. */
-export function createApiClient(baseUrl: string, fetchImpl: FetchLike = fetch) {
-  async function get<T>(path: string, schema: z.ZodType<T>): Promise<T> {
-    const res = await fetchImpl(`${baseUrl.replace(/\/$/, '')}${path}`, {
-      headers: { accept: 'application/json' },
+export function createApiClient(
+  baseUrl: string,
+  fetchOrOptions: FetchLike | ApiClientOptions = {},
+) {
+  const opts: ApiClientOptions =
+    typeof fetchOrOptions === 'function' ? { fetch: fetchOrOptions } : fetchOrOptions;
+  const fetchImpl = opts.fetch ?? fetch;
+  const root = baseUrl.replace(/\/$/, '');
+
+  async function request<T>(
+    method: string,
+    path: string,
+    schema: z.ZodType<T>,
+    body?: unknown,
+  ): Promise<T> {
+    const headers: Record<string, string> = { accept: 'application/json' };
+    if (body !== undefined) headers['content-type'] = 'application/json';
+    const token = opts.getToken?.();
+    if (token) headers.authorization = `Bearer ${token}`;
+    const res = await fetchImpl(`${root}${path}`, {
+      method,
+      headers,
+      credentials: opts.credentials,
+      body: body === undefined ? undefined : JSON.stringify(body),
     });
-    if (!res.ok) throw new ApiError(res.status, `GET ${path} a échoué (${res.status})`);
-    return schema.parse(await res.json());
+    const data: unknown = await res.json().catch(() => null);
+    if (!res.ok) {
+      const parsed = apiErrorSchema.safeParse(data);
+      if (parsed.success) {
+        const e = parsed.data.error;
+        throw new ApiError(res.status, e.message, e.code, e.attemptsLeft);
+      }
+      throw new ApiError(res.status, `${method} ${path} a échoué (${res.status})`);
+    }
+    return schema.parse(data);
   }
 
   return {
-    health: (): Promise<Health> => get('/health', healthSchema),
-    levels: (): Promise<LevelSummary[]> => get('/v1/levels', z.array(levelSummarySchema)),
+    health: (): Promise<Health> => request('GET', '/health', healthSchema),
+    levels: (): Promise<LevelSummary[]> =>
+      request('GET', '/v1/levels', z.array(levelSummarySchema)),
+
+    requestCode: (email: string, locale?: Locale) =>
+      request('POST', '/v1/auth/request-code', okSchema, { email, locale }),
+    verifyCode: (body: VerifyCodeBody): Promise<VerifyCodeResponse> =>
+      request('POST', '/v1/auth/verify-code', verifyCodeResponseSchema, body),
+    logout: () => request('POST', '/v1/auth/logout', okSchema, {}),
+    logoutAll: () => request('POST', '/v1/auth/logout-all', okSchema, {}),
+
+    me: (): Promise<User> => request('GET', '/v1/me', userSchema),
+    updateMe: (body: UpdateMeBody): Promise<User> => request('PATCH', '/v1/me', userSchema, body),
+    deleteMe: () => request('DELETE', '/v1/me', okSchema),
   };
 }
 

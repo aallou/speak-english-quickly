@@ -40,7 +40,7 @@
 | API | Règles métier, droits d'accès, progression, URL signées | Fastify 5, Zod 4, Prisma 7 | socle livré |
 | Base de données | Utilisateurs, contenu, progression, codes | PostgreSQL 17 | livrée (étape 5) |
 | Stockage objet | Audios (2 accents), enregistrements des apprenants | Scaleway Object Storage (S3), MinIO en local | prévu |
-| Email | Codes de connexion à 6 chiffres | Scaleway Transactional Email, Mailpit en local | prévu (étape 7) |
+| Email | Codes de connexion à 6 chiffres | Scaleway Transactional Email (SMTP), Mailpit en local | livré (étape 7) |
 | Suivi des erreurs | Erreurs du web et de l'API | Sentry, région UE | prévu |
 | Paiements | Abonnement | Stripe (V2), RevenueCat (V3) | plus tard |
 | App mobile | Même parcours sur iOS et Android | Expo (React Native) | V3 |
@@ -167,8 +167,8 @@ Conventions : identifiants `cuid`, tables et colonnes en `snake_case`, dates en 
 
 - Routes versionnées sous `/v1`, JSON uniquement, validées par des schémas Zod partagés avec les clients.
 - Le client typé `@speakloop/api-client` est la seule façon d'appeler l'API depuis le web et le mobile.
-- Routes existantes : `GET /health`, `GET /v1/levels`, `GET /v1/config`. Les routes prévues sont listées au §9 du cahier (authentification, unités, audio par accent, progression, codes d'activation, test de positionnement, back-office).
-- Erreurs (prévu) : format unique `{ error: { code, message } }`, codes HTTP standard.
+- Routes existantes : `GET /health`, `GET /v1/levels`, `GET /v1/config`, la connexion et le profil (§9). Les routes prévues sont listées au §9 du cahier (authentification, unités, audio par accent, progression, codes d'activation, test de positionnement, back-office).
+- Erreurs : format unique `{ error: { code, message } }`, codes HTTP standard.
 
 ## 8. Audio, accents et stockage
 
@@ -182,7 +182,7 @@ Chaque unité a **deux audios** : américain (voix Kokoro `af_heart`) et britann
 
 ## 9. Connexion sans mot de passe
 
-Un code à 6 chiffres est envoyé par email à chaque connexion (règle R-06b : valable 10 minutes, 5 essais, 5 demandes par heure). Seule l'empreinte du code est stockée. La session dure 30 jours, dans un cookie `httpOnly` et `Secure` pour le web (un jeton dans le stockage sécurisé du téléphone pour le mobile). Bibliothèque prévue : Better Auth avec son extension « email OTP » (étape 7).
+Un code à 6 chiffres est envoyé par email à chaque connexion (règle R-06b : valable 10 minutes, 5 essais, 5 demandes par heure). Seule l'empreinte du code est stockée. La session dure 30 jours, dans un cookie `httpOnly` et `Secure` pour le web (un jeton dans le stockage sécurisé du téléphone pour le mobile). Le code est écrit dans l'API, sans bibliothèque d'authentification ([ADR 0004](docs/adr/0004-connexion-sans-mot-de-passe.md)). Routes : `POST /v1/auth/request-code`, `POST /v1/auth/verify-code`, `POST /v1/auth/logout`, `POST /v1/auth/logout-all`, `GET`, `PATCH` et `DELETE /v1/me`.
 
 ![Connexion par code](docs/architecture/07-connexion-par-code.drawio.svg)
 

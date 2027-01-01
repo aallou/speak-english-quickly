@@ -458,7 +458,7 @@ Outils : **pnpm** (espaces de travail) + **Turborepo** (builds et tests en cache
 | Mobile | Expo (React Native) | Réutilise React, `core`, `api-client`, `i18n` ; builds iOS/Android simplifiés |
 | API | Fastify + Zod + OpenAPI | Léger, rapide ; les schémas Zod de `core` servent à la validation et à la doc |
 | Base | PostgreSQL + Prisma | Relationnel adapté au modèle ; migrations versionnées |
-| Auth | **Sans mot de passe** : code à usage unique envoyé par email, géré par l'API (ex. Better Auth, module « email OTP ») ; cookie de session sur le web, jeton d'accès + jeton de rafraîchissement sur mobile | Rien à retenir pour l'apprenant, pas de mot de passe à protéger, même méthode web et mobile |
+| Auth | **Sans mot de passe** : code à usage unique envoyé par email, géré directement par l'API (ADR 0004) ; cookie de session sur le web, jeton de session de 30 jours sur mobile | Rien à retenir pour l'apprenant, pas de mot de passe à protéger, même méthode web et mobile |
 | Fichiers | Scaleway Object Storage (Paris, compatible S3) + URLs signées + Edge Services (CDN) | Peu coûteux, protection du contenu, données en France |
 | Audio | Lecteur maison sur `<audio>` (web) et `expo-audio` (mobile), logique commune dans `core` | Contrôle des écoutes et des segments |
 | Enregistrement | MediaRecorder (web), `expo-audio` (mobile) → envoi direct vers le stockage | Pas de transit lourd par l'API |
