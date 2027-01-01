@@ -38,6 +38,8 @@ export const userSchema = z.object({
   locale: localeSchema,
   preferredAccent: accentSchema.nullable(),
   placementLevel: levelCodeSchema.nullable(),
+  timeZone: z.string(),
+  dailyGoalMin: z.number().int(),
   createdAt: z.string(),
 });
 export type User = z.infer<typeof userSchema>;
@@ -50,11 +52,23 @@ export const verifyCodeResponseSchema = z.object({
 });
 export type VerifyCodeResponse = z.infer<typeof verifyCodeResponseSchema>;
 
+export function isValidTimeZone(tz: string): boolean {
+  try {
+    new Intl.DateTimeFormat('en', { timeZone: tz });
+    return true;
+  } catch {
+    return false;
+  }
+}
+
 export const updateMeBodySchema = z
   .object({
     name: z.string().trim().min(1).max(60).nullable(),
     locale: localeSchema,
     preferredAccent: accentSchema,
+    /** Fuseau horaire IANA (ex. Europe/Paris), envoyé par l'appareil. */
+    timeZone: z.string().refine(isValidTimeZone, 'Fuseau horaire inconnu'),
+    dailyGoalMin: z.number().int().min(5).max(120),
   })
   .partial();
 export type UpdateMeBody = z.infer<typeof updateMeBodySchema>;

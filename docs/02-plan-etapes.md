@@ -52,7 +52,7 @@ Démo : faire les étapes Écouter, Shadowing et Lire de l'unité 1. (3 à 4 jou
 Fiche vocabulaire, grammaire, questions orales avec enregistrement du micro, historique, bouton Terminer, fiche imprimable.
 Démo : terminer une unité complète. (2 à 3 jours)
 
-**Étape 12. Progression et tableau de bord**
+**Étape 12. Progression et tableau de bord** *(livrée et fusionnée le 02/01/2027)*
 Progression côté serveur, mode invité stocké localement puis fusionné à l'inscription, tableau de bord, streak, objectif quotidien.
 Démo : reprendre là où on s'était arrêté sur un autre navigateur. (2 jours)
 

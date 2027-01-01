@@ -4,6 +4,7 @@ import { t } from '@speakloop/i18n';
 import { useRouter } from 'next/navigation';
 import { useState, type FormEvent } from 'react';
 import { browserApi, errorMessage } from '../lib/api';
+import { clearGuest, guestProgressToMerge } from '../lib/guest';
 
 const locale = 'fr';
 
@@ -37,7 +38,19 @@ export function LoginForm() {
     setError(null);
     try {
       const res = await browserApi.verifyCode({ email, code, locale });
-      router.push(res.user.preferredAccent ? '/compte' : '/bienvenue/accent');
+      // Fuseau horaire de l'appareil, pour le jour local du streak (avant la fusion,
+      // qui compte les étapes invitées pour aujourd'hui).
+      const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+      if (timeZone && timeZone !== res.user.timeZone) {
+        await browserApi.updateMe({ timeZone }).catch(() => undefined);
+      }
+      // Progression faite en invité : fusionnée dans le compte, puis effacée du navigateur.
+      const guest = guestProgressToMerge();
+      if (guest) {
+        await browserApi.mergeGuestProgress(guest).catch(() => undefined);
+        clearGuest();
+      }
+      router.push(res.user.preferredAccent ? '/tableau-de-bord' : '/bienvenue/accent');
     } catch (err) {
       setError(errorMessage(err, locale));
       setBusy(false);

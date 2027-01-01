@@ -96,6 +96,8 @@ model User {
   placementLevel  LevelCode? @map("placement_level")
   targetLevel     LevelCode? @map("target_level")
   dailyGoalMin    Int        @default(15) @map("daily_goal_min")
+  /// Fuseau horaire IANA de l'apprenant, pour le jour local du streak (R-07).
+  timeZone        String     @default("Europe/Paris") @map("time_zone")
   role            Role       @default(learner)
   createdAt       DateTime   @default(now()) @map("created_at")
 
@@ -448,10 +450,12 @@ model Recording {
 }
 
 model DailyActivity {
-  userId    String   @map("user_id")
-  date      DateTime @db.Date
-  minutes   Int      @default(0)
-  stepsDone Int      @default(0) @map("steps_done")
+  userId     String    @map("user_id")
+  date       DateTime  @db.Date
+  minutes    Int       @default(0)
+  stepsDone  Int       @default(0) @map("steps_done")
+  /// Dernier signal de pratique reçu : une minute n'est comptée qu'une fois par minute.
+  lastPingAt DateTime? @map("last_ping_at")
 
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 

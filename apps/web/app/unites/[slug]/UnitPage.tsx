@@ -11,6 +11,7 @@ import { t, type MessageKey } from '@speakloop/i18n';
 import Link from 'next/link';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { browserApi, errorMessage } from '../../lib/api';
+import { addGuestListen, addGuestStep, guestMarks, guestUnit } from '../../lib/guest';
 import { SpeakStep, VocabularyStep } from './StudySteps';
 import { SPEEDS, useUnitAudio, type UnitAudio } from './useUnitAudio';
 
@@ -30,12 +31,34 @@ export function UnitPage({ slug }: { slug: string }) {
   const [tab, setTab] = useState<Tab>('listen');
   const [accent, setAccent] = useState<Accent>('us');
   const [notice, setNotice] = useState<string | null>(null);
-  const [guestListens, setGuestListens] = useState(0);
+  const [guest, setGuest] = useState(false);
   const accentSet = useRef(false);
 
   const load = useCallback(async () => {
     try {
-      const u = await browserApi.units.get(slug);
+      let u = await browserApi.units.get(slug);
+      if (!u.progress) {
+        // Visiteur (mode invité) : progression gardée dans le navigateur, fusionnée à la connexion.
+        const g = guestUnit(slug);
+        if (g.listenCount > 0) u = await browserApi.units.get(slug, g.listenCount);
+        const marks = guestMarks();
+        u = {
+          ...u,
+          progress: {
+            listenCount: g.listenCount,
+            listensRequired: 3,
+            stepsDone: g.stepsDone,
+            completedAt: null,
+            oralAnswers: 0,
+            missing: ['speak'],
+          },
+          study: u.study && {
+            ...u.study,
+            vocabulary: u.study.vocabulary.map((v) => ({ ...v, marks: marks[v.id] ?? 0 })),
+          },
+        };
+        setGuest(true);
+      }
       setUnit(u);
       if (!accentSet.current) {
         accentSet.current = true;
@@ -50,12 +73,36 @@ export function UnitPage({ slug }: { slug: string }) {
     void load();
   }, [load]);
 
+  // Temps de pratique (objectif quotidien) : une minute comptée chaque minute où la page est
+  // visible et utilisée (clic, touche, ou audio en cours de lecture).
+  const loaded = !!unit;
+  useEffect(() => {
+    if (guest || !loaded) return;
+    let lastActive = Date.now();
+    const active = () => (lastActive = Date.now());
+    window.addEventListener('pointerdown', active);
+    window.addEventListener('keydown', active);
+    const id = setInterval(() => {
+      const playing = [...document.querySelectorAll('audio')].some((a) => !a.paused);
+      if (playing) lastActive = Date.now();
+      if (document.visibilityState === 'visible' && Date.now() - lastActive < 120_000) {
+        void browserApi.activityPing().catch(() => undefined);
+      }
+    }, 60_000);
+    return () => {
+      clearInterval(id);
+      window.removeEventListener('pointerdown', active);
+      window.removeEventListener('keydown', active);
+    };
+  }, [guest, loaded]);
+
   const onCompleteListen = useCallback(
     async (playedMs: number) => {
       if (!unit) return;
-      if (!unit.progress) {
-        setGuestListens((n) => n + 1);
-        setNotice(t(locale, 'unit.listenCounted'));
+      if (guest) {
+        const n = addGuestListen(slug);
+        setNotice(t(locale, n === 3 ? 'unit.textUnlocked' : 'unit.listenCounted'));
+        await load();
         return;
       }
       try {
@@ -72,23 +119,23 @@ export function UnitPage({ slug }: { slug: string }) {
         setError(errorMessage(err, locale));
       }
     },
-    [unit, slug, accent, load],
+    [unit, guest, slug, accent, load],
   );
 
   if (error && !unit) return <p className="error">{error}</p>;
   if (!unit) return <p className="muted">…</p>;
 
   const required = unit.progress?.listensRequired ?? 3;
-  const listenCount = unit.progress?.listenCount ?? guestListens;
+  const listenCount = unit.progress?.listenCount ?? 0;
 
   async function changeAccent(a: Accent) {
     setAccent(a);
-    if (unit?.progress) await browserApi.units.setAccent(slug, a).catch(() => undefined);
+    if (!guest) await browserApi.units.setAccent(slug, a).catch(() => undefined);
   }
 
   async function markStep(step: UnitStep) {
-    if (!unit?.progress) return;
-    await browserApi.units.markStep(slug, step).catch(() => undefined);
+    if (guest) addGuestStep(slug, step);
+    else await browserApi.units.markStep(slug, step).catch(() => undefined);
     await load();
   }
 
@@ -153,6 +200,7 @@ export function UnitPage({ slug }: { slug: string }) {
         onCompleteListen={onCompleteListen}
         onMarkStep={markStep}
         onChanged={load}
+        guest={guest}
       />
       {unit.textUnlocked && (
         <Link href={`/unites/${unit.slug}/fiche`} className="small">
@@ -178,6 +226,7 @@ function UnitBody(props: {
   onCompleteListen: (playedMs: number) => void;
   onMarkStep: (step: UnitStep) => Promise<void>;
   onChanged: () => Promise<void>;
+  guest: boolean;
 }) {
   const { unit, accent, tab, required } = props;
   const audio = useUnitAudio(unit, accent, props.onCompleteListen);
@@ -257,11 +306,13 @@ function ListenStep({
   unit,
   required,
   listenCount,
+  guest,
 }: {
   audio: UnitAudio;
   unit: UnitDetail;
   required: number;
   listenCount: number;
+  guest: boolean;
 }) {
   return (
     <>
@@ -277,7 +328,7 @@ function ListenStep({
           {t(locale, 'unit.listenCount', { count: Math.min(listenCount, required), required })}
         </b>
       </div>
-      {!unit.progress && (
+      {guest && (
         <Link href="/connexion" className="small">
           {t(locale, 'unit.guestHint')}
         </Link>
@@ -388,7 +439,7 @@ function ShadowStep({
           {t(locale, 'unit.autoplay')}
         </button>
       )}
-      <StepDone done={!!done} canMark={!!unit.progress} onMark={() => onMarkStep('shadow')} />
+      <StepDone done={!!done} canMark onMark={() => onMarkStep('shadow')} />
     </>
   );
 }
@@ -435,7 +486,7 @@ function ReadStep({
           ),
         )}
       </p>
-      <StepDone done={!!done} canMark={!!unit.progress} onMark={() => onMarkStep('read')} />
+      <StepDone done={!!done} canMark onMark={() => onMarkStep('read')} />
     </>
   );
 }

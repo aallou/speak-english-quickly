@@ -24,6 +24,7 @@ import { levelCodeFromDb, type Db } from '@speakloop/db';
 import { SIGNED_URL_TTL_SECONDS, type Storage } from '@speakloop/storage';
 import type { FastifyPluginAsync, FastifyReply, FastifyRequest } from 'fastify';
 import { parseBody, sendError } from '../lib/errors';
+import { recordStep } from '../lib/activity';
 import { learnerContext, levelStatuses } from '../lib/learner';
 import { requireUser } from '../plugins/auth';
 
@@ -77,111 +78,121 @@ export const unitRoutes: FastifyPluginAsync<{ db: Db; storage?: Storage }> = asy
     return storage.signedGetUrl(key);
   }
 
-  app.get<{ Params: Params }>('/units/:slug', async (req, reply) => {
-    const opened = await openUnit(req, reply);
-    if (!opened) return;
-    const { unit, level, flags, status, progress, ctx } = opened;
-    const listenCount = progress?.listenCount ?? 0;
-    const unlocked = isTextUnlocked(listenCount, flags);
-    const segOrder = new Map(unit.segments.map((s) => [s.id, s.order]));
-    const userId = req.user?.id;
-    const [marks, oralAnswers] = userId
-      ? await Promise.all([
-          db.wordMark.findMany({
-            where: { userId, vocabularyItemId: { in: unit.vocabulary.map((v) => v.id) } },
-          }),
-          db.recording.count({ where: { userId, unitId: unit.id, kind: 'answer' } }),
-        ])
-      : [[], 0];
-    const marksOf = new Map(marks.map((m) => [m.vocabularyItemId, m.marks]));
-    const review = reviewDataSchema.safeParse(unit.reviewData);
+  app.get<{ Params: Params; Querystring: { listens?: string } }>(
+    '/units/:slug',
+    async (req, reply) => {
+      const opened = await openUnit(req, reply);
+      if (!opened) return;
+      const { unit, level, flags, status, progress, ctx } = opened;
+      // Visiteur (mode invité, F-42) : ses écoutes sont comptées dans son navigateur. On lui fait
+      // confiance, car il n'a accès qu'aux unités gratuites, dont le contenu est public.
+      const guestListens = req.user ? 0 : Math.min(50, Math.max(0, Number(req.query.listens) || 0));
+      const listenCount = progress?.listenCount ?? guestListens;
+      const unlocked = isTextUnlocked(listenCount, flags);
+      const segOrder = new Map(unit.segments.map((s) => [s.id, s.order]));
+      const userId = req.user?.id;
+      const [marks, oralAnswers] = userId
+        ? await Promise.all([
+            db.wordMark.findMany({
+              where: { userId, vocabularyItemId: { in: unit.vocabulary.map((v) => v.id) } },
+            }),
+            db.recording.count({ where: { userId, unitId: unit.id, kind: 'answer' } }),
+          ])
+        : [[], 0];
+      const marksOf = new Map(marks.map((m) => [m.vocabularyItemId, m.marks]));
+      const review = reviewDataSchema.safeParse(unit.reviewData);
 
-    const audio = {} as Record<Accent, UnitAudioPublic>;
-    for (const accent of ACCENTS) {
-      const a = unit.audios.find((x) => x.accent === accent);
-      const ready = !!a?.storageKey && a.status !== 'to_generate' && !!storage;
-      audio[accent] = {
-        accent,
-        status: ready ? 'ready' : 'missing',
-        url: ready ? await signedUrl(a!.storageKey) : null,
-        durationMs: a?.durationMs ?? null,
-        segments: (a?.segmentTimings ?? [])
-          .map((t) => ({ index: segOrder.get(t.segmentId)!, startMs: t.startMs, endMs: t.endMs }))
-          .sort((x, y) => x.index - y.index),
-        words:
-          unlocked && a
-            ? a.wordTimings.map((w) => ({
-                index: w.index,
-                word: w.word,
-                startMs: w.startMs,
-                endMs: w.endMs,
-              }))
-            : null,
-      };
-    }
-
-    const detail: UnitDetail = {
-      slug: unit.slug,
-      title: unit.title,
-      kind: unit.kind,
-      themeFr: unit.themeFr,
-      level,
-      module: { number: unit.module.number, title: unit.module.titleFr },
-      number: unit.number,
-      passageTitle: unit.passageTitle,
-      wordCount: unit.wordCount,
-      status,
-      accent: resolveAccent({
-        unitOverride: progress?.accentOverride,
-        preferred: ctx.user?.preferredAccent,
-        fallback: flags.defaultAccent,
-      }),
-      textUnlocked: unlocked,
-      segmentCount: unit.segments.length,
-      segments: unlocked ? unit.segments.map((s) => ({ index: s.order, text: s.text })) : null,
-      audio,
-      study: unlocked
-        ? {
-            vocabulary: unit.vocabulary.map((v) => ({
-              id: v.id,
-              word: v.word,
-              formInText: v.formInText,
-              variantUs: v.variantUs,
-              variantUk: v.variantUk,
-              partOfSpeech: v.partOfSpeech,
-              definitionEn: v.definitionEn,
-              translationFr: v.translationFr,
-              exampleEn: v.exampleEn,
-              marks: marksOf.get(v.id) ?? 0,
-            })),
-            grammar: unit.grammar
-              ? {
-                  titleFr: unit.grammar.titleFr,
-                  explanationFr: unit.grammar.explanationFr,
-                  examplesEn: unit.grammar.examplesEn,
-                  tipFr: unit.grammar.tipFr,
-                }
+      const audio = {} as Record<Accent, UnitAudioPublic>;
+      for (const accent of ACCENTS) {
+        const a = unit.audios.find((x) => x.accent === accent);
+        const ready = !!a?.storageKey && a.status !== 'to_generate' && !!storage;
+        audio[accent] = {
+          accent,
+          status: ready ? 'ready' : 'missing',
+          url: ready ? await signedUrl(a!.storageKey) : null,
+          durationMs: a?.durationMs ?? null,
+          segments: (a?.segmentTimings ?? [])
+            .map((t) => ({ index: segOrder.get(t.segmentId)!, startMs: t.startMs, endMs: t.endMs }))
+            .sort((x, y) => x.index - y.index),
+          words:
+            unlocked && a
+              ? a.wordTimings.map((w) => ({
+                  index: w.index,
+                  word: w.word,
+                  startMs: w.startMs,
+                  endMs: w.endMs,
+                }))
               : null,
-            review: review.success ? review.data : null,
-            prompts: unit.speakingPrompts.map((p) => ({ id: p.id, order: p.order, text: p.text })),
-          }
-        : null,
-      progress: req.user
-        ? {
-            listenCount,
-            listensRequired: flags.listensToUnlockText,
-            stepsDone: progress?.stepsDone ?? [],
-            completedAt: progress?.completedAt?.toISOString() ?? null,
-            oralAnswers,
-            missing: missingForCompletion(
-              { listenCount, stepsDone: progress?.stepsDone ?? [], oralAnswers },
-              flags,
-            ),
-          }
-        : null,
-    };
-    return detail;
-  });
+        };
+      }
+
+      const detail: UnitDetail = {
+        slug: unit.slug,
+        title: unit.title,
+        kind: unit.kind,
+        themeFr: unit.themeFr,
+        level,
+        module: { number: unit.module.number, title: unit.module.titleFr },
+        number: unit.number,
+        passageTitle: unit.passageTitle,
+        wordCount: unit.wordCount,
+        status,
+        accent: resolveAccent({
+          unitOverride: progress?.accentOverride,
+          preferred: ctx.user?.preferredAccent,
+          fallback: flags.defaultAccent,
+        }),
+        textUnlocked: unlocked,
+        segmentCount: unit.segments.length,
+        segments: unlocked ? unit.segments.map((s) => ({ index: s.order, text: s.text })) : null,
+        audio,
+        study: unlocked
+          ? {
+              vocabulary: unit.vocabulary.map((v) => ({
+                id: v.id,
+                word: v.word,
+                formInText: v.formInText,
+                variantUs: v.variantUs,
+                variantUk: v.variantUk,
+                partOfSpeech: v.partOfSpeech,
+                definitionEn: v.definitionEn,
+                translationFr: v.translationFr,
+                exampleEn: v.exampleEn,
+                marks: marksOf.get(v.id) ?? 0,
+              })),
+              grammar: unit.grammar
+                ? {
+                    titleFr: unit.grammar.titleFr,
+                    explanationFr: unit.grammar.explanationFr,
+                    examplesEn: unit.grammar.examplesEn,
+                    tipFr: unit.grammar.tipFr,
+                  }
+                : null,
+              review: review.success ? review.data : null,
+              prompts: unit.speakingPrompts.map((p) => ({
+                id: p.id,
+                order: p.order,
+                text: p.text,
+              })),
+            }
+          : null,
+        progress: req.user
+          ? {
+              listenCount,
+              listensRequired: flags.listensToUnlockText,
+              stepsDone: progress?.stepsDone ?? [],
+              completedAt: progress?.completedAt?.toISOString() ?? null,
+              oralAnswers,
+              missing: missingForCompletion(
+                { listenCount, stepsDone: progress?.stepsDone ?? [], oralAnswers },
+                flags,
+              ),
+            }
+          : null,
+      };
+      return detail;
+    },
+  );
 
   /** Nouvelle URL signée, quand la précédente a expiré (page ouverte plus d'une heure). */
   app.get<{ Params: Params; Querystring: { accent?: string } }>(
@@ -232,6 +243,7 @@ export const unitRoutes: FastifyPluginAsync<{ db: Db; storage?: Storage }> = asy
           },
           update: { listenCount, textUnlocked: unlocked, stepsDone: [...stepsDone] },
         });
+        await recordStep(db, userId);
       }
       const listenCount = row?.listenCount ?? 0;
       const res: ListenResponse = {
@@ -263,6 +275,7 @@ export const unitRoutes: FastifyPluginAsync<{ db: Db; storage?: Storage }> = asy
         create: { userId, unitId: unit.id, stepsDone },
         update: { stepsDone },
       });
+      if (!progress?.stepsDone.includes(body.step)) await recordStep(db, userId);
       return { stepsDone };
     },
   );
@@ -402,6 +415,7 @@ export const unitRoutes: FastifyPluginAsync<{ db: Db; storage?: Storage }> = asy
         update: { stepsDone },
       });
     }
+    await recordStep(db, userId);
     return reply.status(201).send(await toPublicRecording(rec));
   });
 
@@ -456,6 +470,7 @@ export const unitRoutes: FastifyPluginAsync<{ db: Db; storage?: Storage }> = asy
         return sendError(reply, 409, 'unit_incomplete', 'Étapes manquantes', { missing });
       }
       const completedAt = progress?.completedAt ?? new Date();
+      if (!progress?.completedAt) await recordStep(db, userId);
       await db.unitProgress.upsert({
         where: { userId_unitId: { userId, unitId: unit.id } },
         create: { userId, unitId: unit.id, completedAt },
