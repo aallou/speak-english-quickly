@@ -1,6 +1,8 @@
 import {
   apiErrorSchema,
   audioUrlSchema,
+  completeResponseSchema,
+  recordingSchema,
   listenResponseSchema,
   unitDetailSchema,
   unitStepSchema,
@@ -17,6 +19,7 @@ import {
   type Health,
   type ListenBody,
   type ListenResponse,
+  type RecordingPublic,
   type UnitDetail,
   type UnitStep,
   type LevelCard,
@@ -71,16 +74,19 @@ export function createApiClient(
     path: string,
     schema: z.ZodType<T>,
     body?: unknown,
+    /** Envoi binaire (enregistrement audio) à la place d'un corps JSON. */
+    raw?: { data: Blob; type: string },
   ): Promise<T> {
     const headers: Record<string, string> = { accept: 'application/json' };
-    if (body !== undefined) headers['content-type'] = 'application/json';
+    if (raw) headers['content-type'] = raw.type;
+    else if (body !== undefined) headers['content-type'] = 'application/json';
     const token = opts.getToken?.();
     if (token) headers.authorization = `Bearer ${token}`;
     const res = await fetchImpl(`${root}${path}`, {
       method,
       headers,
       credentials: opts.credentials,
-      body: body === undefined ? undefined : JSON.stringify(body),
+      body: raw ? raw.data : body === undefined ? undefined : JSON.stringify(body),
     });
     const data: unknown = await res.json().catch(() => null);
     if (!res.ok) {
@@ -122,6 +128,14 @@ export function createApiClient(
         request('GET', '/v1/placement/result', placementResultSchema),
     },
 
+    setWordMarks: (vocabularyItemId: string, marks: number): Promise<{ marks: number }> =>
+      request(
+        'PUT',
+        `/v1/vocabulary/${encodeURIComponent(vocabularyItemId)}/marks`,
+        z.object({ marks: z.number().int() }),
+        { marks },
+      ),
+
     units: {
       get: (slug: string): Promise<UnitDetail> =>
         request('GET', `/v1/units/${encodeURIComponent(slug)}`, unitDetailSchema),
@@ -145,6 +159,34 @@ export function createApiClient(
           z.object({ stepsDone: z.array(unitStepSchema) }),
           { step },
         ),
+      recordings: (slug: string): Promise<RecordingPublic[]> =>
+        request(
+          'GET',
+          `/v1/units/${encodeURIComponent(slug)}/recordings`,
+          z.array(recordingSchema),
+        ),
+      uploadRecording: (
+        slug: string,
+        audio: Blob,
+        meta: { promptId: string | null; durationMs: number; accent: Accent },
+      ): Promise<RecordingPublic> => {
+        const q = new URLSearchParams({
+          durationMs: String(Math.round(meta.durationMs)),
+          accent: meta.accent,
+        });
+        if (meta.promptId) q.set('promptId', meta.promptId);
+        return request(
+          'POST',
+          `/v1/units/${encodeURIComponent(slug)}/recordings?${q}`,
+          recordingSchema,
+          undefined,
+          { data: audio, type: (audio.type || 'audio/webm').split(';')[0]! },
+        );
+      },
+      deleteRecording: (id: string) =>
+        request('DELETE', `/v1/recordings/${encodeURIComponent(id)}`, okSchema),
+      complete: (slug: string) =>
+        request('POST', `/v1/units/${encodeURIComponent(slug)}/complete`, completeResponseSchema),
       setAccent: (slug: string, accent: Accent): Promise<{ accent: Accent }> =>
         request(
           'PATCH',

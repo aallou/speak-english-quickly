@@ -33,6 +33,76 @@ export const unitProgressSchema = z.object({
   listensRequired: z.number().int(),
   stepsDone: z.array(unitStepSchema),
   completedAt: z.string().nullable(),
+  /** Réponses orales enregistrées. */
+  oralAnswers: z.number().int(),
+  /** Étapes requises qui manquent pour terminer l'unité (R-02) ; vide = bouton Terminer actif. */
+  missing: z.array(unitStepSchema),
+});
+
+export const vocabItemSchema = z.object({
+  id: z.string(),
+  word: z.string(),
+  formInText: z.string(),
+  variantUs: z.string().nullable(),
+  variantUk: z.string().nullable(),
+  partOfSpeech: z.string(),
+  definitionEn: z.string(),
+  translationFr: z.string(),
+  exampleEn: z.string(),
+  /** Marques cochées par l'apprenant (0 à 5, R-04 ; grille manuelle au MVP). */
+  marks: z.number().int().min(0).max(5),
+});
+export type VocabItem = z.infer<typeof vocabItemSchema>;
+
+export const reviewDataSchema = z.object({
+  coversUnits: z.array(z.number().int()),
+  recycledVocabulary: z.array(z.object({ word: z.string(), from_unit: z.number().int() })),
+  grammarRecap: z.array(
+    z.object({
+      point: z.string(),
+      items: z.array(z.object({ sentence: z.string(), answer: z.string() })),
+    }),
+  ),
+});
+export type ReviewData = z.infer<typeof reviewDataSchema>;
+
+/** Contenu d'étude de l'unité : envoyé une fois le texte débloqué. */
+export const unitStudySchema = z.object({
+  vocabulary: z.array(vocabItemSchema),
+  grammar: z
+    .object({
+      titleFr: z.string(),
+      explanationFr: z.string(),
+      examplesEn: z.array(z.string()),
+      tipFr: z.string().nullable(),
+    })
+    .nullable(),
+  review: reviewDataSchema.nullable(),
+  prompts: z.array(z.object({ id: z.string(), order: z.number().int(), text: z.string() })),
+});
+export type UnitStudy = z.infer<typeof unitStudySchema>;
+
+export const recordingSchema = z.object({
+  id: z.string(),
+  promptId: z.string().nullable(),
+  kind: z.enum(['answer', 'reading']),
+  accent: accentSchema,
+  durationMs: z.number().int(),
+  createdAt: z.string(),
+  url: z.string().nullable(),
+});
+export type RecordingPublic = z.infer<typeof recordingSchema>;
+
+/** Taille maximale d'un enregistrement envoyé (environ 5 minutes en Opus). */
+export const MAX_RECORDING_BYTES = 5 * 1024 * 1024;
+export const MAX_RECORDING_MS = 5 * 60 * 1000;
+
+export const marksBodySchema = z.object({ marks: z.number().int().min(0).max(5) });
+
+export const completeResponseSchema = z.object({
+  completed: z.boolean(),
+  missing: z.array(unitStepSchema),
+  completedAt: z.string().nullable(),
 });
 
 export const unitDetailSchema = z.object({
@@ -53,6 +123,7 @@ export const unitDetailSchema = z.object({
   /** Phrases du texte : null tant que le texte n'est pas débloqué (R-01). */
   segments: z.array(z.object({ index: z.number().int(), text: z.string() })).nullable(),
   audio: z.object({ us: unitAudioSchema, uk: unitAudioSchema }),
+  study: unitStudySchema.nullable(),
   /** Progression de l'apprenant connecté ; null pour un visiteur. */
   progress: unitProgressSchema.nullable(),
 });
@@ -168,4 +239,25 @@ export class PlayedTracker {
     this.buckets.fill(0);
     this.count = 0;
   }
+}
+
+/**
+ * Passage de l'audio où l'expression est prononcée (prononciation d'un mot de vocabulaire,
+ * F-25), retrouvé dans l'horodatage mot par mot. Null si elle n'y est pas.
+ */
+export function findPhrase(
+  words: readonly { word: string; startMs: number; endMs: number }[],
+  phrase: string,
+): { startMs: number; endMs: number } | null {
+  const target = (phrase.match(WORD_RE) ?? []).map(norm).join('');
+  if (!target) return null;
+  for (let i = 0; i < words.length; i++) {
+    let acc = '';
+    for (let j = i; j < words.length && acc.length < target.length; j++) {
+      acc += norm(words[j]!.word);
+      if (acc === target) return { startMs: words[i]!.startMs, endMs: words[j]!.endMs };
+      if (!target.startsWith(acc)) break;
+    }
+  }
+  return null;
 }

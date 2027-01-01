@@ -31,7 +31,7 @@ describe('API', () => {
     expect(res.headers['access-control-allow-origin']).toBe('http://localhost:3000');
   });
 
-  it('autorise PATCH et DELETE en CORS, avec le cookie de session', async () => {
+  it('autorise PUT, PATCH et DELETE en CORS, avec le cookie de session', async () => {
     const res = await app.inject({
       method: 'OPTIONS',
       url: '/v1/me',
@@ -41,6 +41,7 @@ describe('API', () => {
       },
     });
     expect(res.headers['access-control-allow-methods']).toContain('PATCH');
+    expect(res.headers['access-control-allow-methods']).toContain('PUT');
     expect(res.headers['access-control-allow-methods']).toContain('DELETE');
     expect(res.headers['access-control-allow-credentials']).toBe('true');
   });

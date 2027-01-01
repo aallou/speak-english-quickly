@@ -34,7 +34,7 @@ export async function buildApp(env: AppEnv, deps?: AppDeps) {
   await app.register(cors, {
     origin: env.WEB_ORIGIN.split(','),
     credentials: true,
-    methods: ['GET', 'HEAD', 'POST', 'PATCH', 'DELETE'],
+    methods: ['GET', 'HEAD', 'POST', 'PUT', 'PATCH', 'DELETE'],
   });
   await app.register(cookie);
   await app.register(rateLimit, { global: false });

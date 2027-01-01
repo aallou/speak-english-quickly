@@ -11,10 +11,11 @@ import { t, type MessageKey } from '@speakloop/i18n';
 import Link from 'next/link';
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { browserApi, errorMessage } from '../../lib/api';
+import { SpeakStep, VocabularyStep } from './StudySteps';
 import { SPEEDS, useUnitAudio, type UnitAudio } from './useUnitAudio';
 
 const locale = 'fr';
-type Tab = 'listen' | 'shadow' | 'read';
+type Tab = UnitStep;
 const TABS: UnitStep[] = ['listen', 'shadow', 'read', 'vocabulary', 'speak'];
 
 function fmt(ms: number) {
@@ -110,20 +111,17 @@ export function UnitPage({ slug }: { slug: string }) {
 
       <nav className="steps" aria-label="Étapes">
         {TABS.map((s) => {
-          const soon = s === 'vocabulary' || s === 'speak';
           const done = unit.progress?.stepsDone.includes(s);
           return (
             <button
               key={s}
               type="button"
               className={`step ${tab === s ? 'active' : ''}`}
-              disabled={soon}
               aria-current={tab === s ? 'step' : undefined}
-              onClick={() => setTab(s as Tab)}
+              onClick={() => setTab(s)}
             >
               {done ? '✓ ' : ''}
               {t(locale, `unit.step.${s}` as MessageKey)}
-              {soon && <small> · {t(locale, 'unit.comingSoon')}</small>}
             </button>
           );
         })}
@@ -154,7 +152,13 @@ export function UnitPage({ slug }: { slug: string }) {
         listenCount={listenCount}
         onCompleteListen={onCompleteListen}
         onMarkStep={markStep}
+        onChanged={load}
       />
+      {unit.textUnlocked && (
+        <Link href={`/unites/${unit.slug}/fiche`} className="small">
+          🖨 {t(locale, 'unit.printable')}
+        </Link>
+      )}
       {notice && (
         <p className="ok small" role="status">
           {notice}
@@ -173,11 +177,13 @@ function UnitBody(props: {
   listenCount: number;
   onCompleteListen: (playedMs: number) => void;
   onMarkStep: (step: UnitStep) => Promise<void>;
+  onChanged: () => Promise<void>;
 }) {
   const { unit, accent, tab, required } = props;
   const audio = useUnitAudio(unit, accent, props.onCompleteListen);
 
-  if (!audio.ready) return <p className="card muted">{t(locale, 'unit.audioMissing')}</p>;
+  if (!audio.ready && tab !== 'vocabulary' && tab !== 'speak')
+    return <p className="card muted">{t(locale, 'unit.audioMissing')}</p>;
 
   const locked = !unit.textUnlocked && tab !== 'listen';
   return (
@@ -186,6 +192,8 @@ function UnitBody(props: {
       {locked && <p className="muted">{t(locale, 'unit.locked', { required })}</p>}
       {tab === 'shadow' && !locked && <ShadowStep audio={audio} {...props} />}
       {tab === 'read' && !locked && <ReadStep audio={audio} {...props} />}
+      {tab === 'vocabulary' && !locked && <VocabularyStep audio={audio} {...props} />}
+      {tab === 'speak' && !locked && <SpeakStep {...props} />}
     </section>
   );
 }

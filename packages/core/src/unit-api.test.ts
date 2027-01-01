@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { isCompleteListen } from './progress';
-import { alignTextToWords, PlayedTracker, wordAt } from './unit-api';
+import { alignTextToWords, findPhrase, PlayedTracker, wordAt } from './unit-api';
 
 describe('alignTextToWords', () => {
   it('rattache chaque mot du texte à son horodatage', () => {
@@ -51,5 +51,21 @@ describe('PlayedTracker', () => {
     t.reset();
     t.mark(0, 9_900); // saut
     expect(t.playedMs).toBe(0);
+  });
+});
+
+describe('findPhrase', () => {
+  const words = [
+    { word: 'He', startMs: 0, endMs: 100 },
+    { word: 'decided', startMs: 100, endMs: 500 },
+    { word: 'to', startMs: 500, endMs: 600 },
+    { word: 'sign', startMs: 600, endMs: 800 },
+    { word: 'up', startMs: 800, endMs: 900 },
+    { word: 'for', startMs: 900, endMs: 1000 },
+  ];
+  it('retrouve une expression de plusieurs mots', () => {
+    expect(findPhrase(words, 'signed up')).toBeNull();
+    expect(findPhrase(words, 'sign up for')).toEqual({ startMs: 600, endMs: 1000 });
+    expect(findPhrase(words, 'Decided')).toEqual({ startMs: 100, endMs: 500 });
   });
 });
