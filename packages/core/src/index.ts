@@ -5,6 +5,7 @@ export * from './flags';
 export * from './progress';
 export * from './access';
 export * from './unit-status';
+export * from './catalog';
 export * from './vocabulary';
 export * from './streak';
 export * from './login-code';

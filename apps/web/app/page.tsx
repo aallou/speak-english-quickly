@@ -1,5 +1,5 @@
 import { createApiClient } from '@speakloop/api-client';
-import type { LevelSummary } from '@speakloop/core';
+import type { LevelCard } from '@speakloop/core';
 import { t } from '@speakloop/i18n';
 import Link from 'next/link';
 
@@ -8,7 +8,7 @@ export const dynamic = 'force-dynamic';
 
 const api = createApiClient(process.env.NEXT_PUBLIC_API_URL ?? 'http://localhost:4000');
 
-async function loadStatus(): Promise<{ ok: boolean; levels: LevelSummary[] }> {
+async function loadStatus(): Promise<{ ok: boolean; levels: LevelCard[] }> {
   try {
     const [, levels] = await Promise.all([api.health(), api.levels()]);
     return { ok: true, levels };
@@ -26,7 +26,10 @@ export default async function HomePage() {
       <h1>{t(locale, 'app.name')}</h1>
       <p className="muted">{t(locale, 'home.tagline')}</p>
       <div className="row">
-        <Link className="button primary" href="/connexion">
+        <Link className="button primary" href="/niveaux">
+          {t(locale, 'nav.levels')}
+        </Link>
+        <Link className="button secondary" href="/connexion">
           {t(locale, 'nav.login')}
         </Link>
         <Link className="button secondary" href="/compte">
@@ -45,8 +48,12 @@ export default async function HomePage() {
           <ul className="levels">
             {levels.map((level) => (
               <li key={level.code}>
-                <b>{level.code}</b>
-                <span className="muted">{t(locale, 'level.units', { count: level.units })}</span>
+                <Link href={`/niveaux/${encodeURIComponent(level.code)}`}>
+                  <b>{level.code}</b>
+                </Link>
+                <span className="muted">
+                  {t(locale, 'level.units', { count: level.unitsAvailable })}
+                </span>
               </li>
             ))}
           </ul>

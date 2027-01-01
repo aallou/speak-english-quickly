@@ -1,13 +1,15 @@
 import {
   apiErrorSchema,
   healthSchema,
-  levelSummarySchema,
+  levelCardSchema,
+  levelDetailSchema,
   placementResultSchema,
   placementStateSchema,
   userSchema,
   verifyCodeResponseSchema,
   type Health,
-  type LevelSummary,
+  type LevelCard,
+  type LevelDetail,
   type Locale,
   type PlacementAnswerBody,
   type PlacementResultPublic,
@@ -83,8 +85,9 @@ export function createApiClient(
 
   return {
     health: (): Promise<Health> => request('GET', '/health', healthSchema),
-    levels: (): Promise<LevelSummary[]> =>
-      request('GET', '/v1/levels', z.array(levelSummarySchema)),
+    levels: (): Promise<LevelCard[]> => request('GET', '/v1/levels', z.array(levelCardSchema)),
+    level: (code: string): Promise<LevelDetail> =>
+      request('GET', `/v1/levels/${encodeURIComponent(code)}`, levelDetailSchema),
 
     requestCode: (email: string, locale?: Locale) =>
       request('POST', '/v1/auth/request-code', okSchema, { email, locale }),
