@@ -8,7 +8,7 @@
 **Étape 1. Valider le cahier des besoins** *(en cours : v0.4)*
 Hébergeur validé (ADR 0001). Reste à valider : le volume par niveau (§15, 12 modules par demi-niveau). Le cahier passe ensuite en version 1.0.
 
-**Étape 2. Maquettes des écrans clés** *(en cours)*
+**Étape 2. Maquettes des écrans clés** *(v1 livrée le 01/01/2027, en relecture : https://claude.ai/artifact/M58y4FQAu3S3hqXhRbJLxK)*
 Accueil, connexion par code, test de positionnement, page niveau (modules), page unité (les 5 étapes), tableau de bord, saisie d'un code d'activation, admin unité. Version mobile d'abord, avec la palette validée.
 Livrable : maquettes cliquables validées. (2 à 3 jours)
 
