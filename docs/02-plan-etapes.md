@@ -6,9 +6,9 @@
 ## Phase 0 : Cadrage (avant le code)
 
 **Étape 1. Valider le cahier des besoins** *(en cours : v0.4)*
-Reste à valider : l'hébergeur (ADR 0001) et le volume par niveau (§15, 12 modules par demi-niveau). Le cahier passe ensuite en version 1.0.
+Hébergeur validé (ADR 0001). Reste à valider : le volume par niveau (§15, 12 modules par demi-niveau). Le cahier passe ensuite en version 1.0.
 
-**Étape 2. Maquettes des écrans clés**
+**Étape 2. Maquettes des écrans clés** *(en cours)*
 Accueil, connexion par code, test de positionnement, page niveau (modules), page unité (les 5 étapes), tableau de bord, saisie d'un code d'activation, admin unité. Version mobile d'abord, avec la palette validée.
 Livrable : maquettes cliquables validées. (2 à 3 jours)
 

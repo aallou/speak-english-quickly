@@ -1,6 +1,6 @@
 # ADR 0001 : choix de l'hébergeur
 
-- **Statut** : proposé (à valider)
+- **Statut** : **accepté** le 1er janvier 2027
 - **Date** : 1er janvier 2027 (Vercel ajouté le même jour)
 - **Décideurs** : Abdelhafid (décision), Claude (analyse)
 

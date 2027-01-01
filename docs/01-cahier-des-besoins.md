@@ -502,7 +502,7 @@ Les livres, textes et audios de readtospeakbooks.com appartiennent à leur auteu
 | 8 | Test de positionnement | **MVP** (01/01/2027) |
 | 9 | Livres | **Aucun livre vendu** : l'application est le produit (01/01/2027) |
 | 10 | Palette de couleurs | Bleu pétrole, terracotta, sauge, champagne, beige (01/01/2027), §14.2 |
-| 11 | Hébergeur | ADR 0001 (Vercel ajouté), **à valider** |
+| 11 | Hébergeur | **Scaleway (Paris)**, ADR 0001 accepté (01/01/2027) |
 | 12 | Vérification du vocabulaire | Grille manuelle au MVP, vérification automatique en **V2** avec l'IA (01/01/2027) |
 | 13 | Volume par niveau | Environ **70 heures guidées par niveau CECRL** (§15), **à valider** |
 
