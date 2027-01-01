@@ -1,0 +1,495 @@
+// Modèle de données SpeakLoop (cahier des besoins, §7).
+// Conventions : identifiants cuid, noms de tables en snake_case, dates en UTC.
+
+generator client {
+  provider     = "prisma-client"
+  output       = "../src/generated"
+  moduleFormat = "esm"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+// ─── Énumérations ──────────────────────────────────────────────
+
+enum Role {
+  learner
+  admin
+}
+
+enum LevelCode {
+  A2
+  B1
+  B1_PLUS @map("B1+")
+  B2
+  B2_PLUS @map("B2+")
+  C1
+}
+
+enum Accent {
+  us
+  uk
+}
+
+enum UnitKind {
+  standard
+  review
+}
+
+enum ContentStatus {
+  draft
+  published
+}
+
+enum AudioStatus {
+  to_generate
+  generated
+  aligned
+  reviewed
+}
+
+enum EntitlementSource {
+  code
+  subscription
+}
+
+enum FlagScope {
+  global
+  level
+}
+
+enum WordUseSource {
+  oral
+  written
+  self
+}
+
+enum RecordingKind {
+  answer
+  reading
+}
+
+enum PlacementSkill {
+  grammar
+  vocabulary
+  listening
+}
+
+enum UnitStep {
+  listen
+  shadow
+  read
+  vocabulary
+  speak
+}
+
+// ─── Comptes et connexion sans mot de passe ───────────────────
+
+model User {
+  id              String     @id @default(cuid())
+  email           String     @unique
+  emailVerifiedAt DateTime?  @map("email_verified_at")
+  name            String?
+  locale          String     @default("fr")
+  preferredAccent Accent?    @map("preferred_accent")
+  placementLevel  LevelCode? @map("placement_level")
+  targetLevel     LevelCode? @map("target_level")
+  dailyGoalMin    Int        @default(15) @map("daily_goal_min")
+  role            Role       @default(learner)
+  createdAt       DateTime   @default(now()) @map("created_at")
+
+  sessions         Session[]
+  entitlements     Entitlement[]
+  redeemedCodes    ActivationCode[]
+  unitProgress     UnitProgress[]
+  wordUses         WordUse[]
+  wordMarks        WordMark[]
+  placementResults PlacementResult[]
+  recordings       Recording[]
+  dailyActivity    DailyActivity[]
+
+  @@map("users")
+}
+
+/// Code à 6 chiffres envoyé par email (règle R-06b) : seul son empreinte est stockée.
+model LoginCode {
+  id        String    @id @default(cuid())
+  email     String
+  codeHash  String    @map("code_hash")
+  expiresAt DateTime  @map("expires_at")
+  attempts  Int       @default(0)
+  usedAt    DateTime? @map("used_at")
+  createdAt DateTime  @default(now()) @map("created_at")
+
+  @@index([email, createdAt])
+  @@map("login_codes")
+}
+
+model Session {
+  id        String    @id @default(cuid())
+  userId    String    @map("user_id")
+  tokenHash String    @unique @map("token_hash")
+  device    String?
+  createdAt DateTime  @default(now()) @map("created_at")
+  expiresAt DateTime  @map("expires_at")
+  revokedAt DateTime? @map("revoked_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("sessions")
+}
+
+// ─── Contenu pédagogique ──────────────────────────────────────
+
+model Level {
+  id          String    @id @default(cuid())
+  code        LevelCode @unique
+  title       String
+  description String?
+  order       Int       @unique
+
+  modules Module[]
+
+  @@map("levels")
+}
+
+/// Un module = 3 unités + 1 révision.
+model Module {
+  id      String @id @default(cuid())
+  levelId String @map("level_id")
+  number  Int
+  titleFr String @map("title_fr")
+
+  level Level  @relation(fields: [levelId], references: [id], onDelete: Cascade)
+  units Unit[]
+
+  @@unique([levelId, number])
+  @@map("modules")
+}
+
+model Unit {
+  id             String        @id @default(cuid())
+  /// Identifiant stable venant du fichier de contenu (ex. b1-m01-unit-01).
+  slug           String        @unique
+  moduleId       String        @map("module_id")
+  number         Int
+  kind           UnitKind
+  title          String
+  themeFr        String        @map("theme_fr")
+  passageTitle   String        @map("passage_title")
+  passageText    String        @map("passage_text")
+  wordCount      Int           @map("word_count")
+  status         ContentStatus @default(draft)
+  isFree         Boolean       @default(false) @map("is_free")
+  /// Révision : vocabulaire repris et rappel de grammaire (JSON libre).
+  reviewData     Json?         @map("review_data")
+  contentVersion Int           @default(1) @map("content_version")
+  updatedAt      DateTime      @updatedAt @map("updated_at")
+
+  module          Module           @relation(fields: [moduleId], references: [id], onDelete: Cascade)
+  audios          UnitAudio[]
+  segments        Segment[]
+  grammar         Grammar?
+  vocabulary      VocabularyItem[]
+  speakingPrompts SpeakingPrompt[]
+  progress        UnitProgress[]
+  recordings      Recording[]
+
+  @@unique([moduleId, number])
+  @@map("units")
+}
+
+/// Un audio par accent (§6.3).
+model UnitAudio {
+  id         String      @id @default(cuid())
+  unitId     String      @map("unit_id")
+  accent     Accent
+  voice      String
+  status     AudioStatus @default(to_generate)
+  /// Clé de l'objet dans le stockage (jamais d'URL publique : URL signée à la demande).
+  storageKey String?     @map("storage_key")
+  durationMs Int?        @map("duration_ms")
+
+  unit           Unit            @relation(fields: [unitId], references: [id], onDelete: Cascade)
+  wordTimings    WordTiming[]
+  segmentTimings SegmentTiming[]
+
+  @@unique([unitId, accent])
+  @@map("unit_audios")
+}
+
+/// Phrase du texte, pour le shadowing.
+model Segment {
+  id     String @id @default(cuid())
+  unitId String @map("unit_id")
+  order  Int
+  text   String
+
+  unit    Unit            @relation(fields: [unitId], references: [id], onDelete: Cascade)
+  timings SegmentTiming[]
+
+  @@unique([unitId, order])
+  @@map("segments")
+}
+
+model SegmentTiming {
+  segmentId   String @map("segment_id")
+  unitAudioId String @map("unit_audio_id")
+  startMs     Int    @map("start_ms")
+  endMs       Int    @map("end_ms")
+
+  segment   Segment   @relation(fields: [segmentId], references: [id], onDelete: Cascade)
+  unitAudio UnitAudio @relation(fields: [unitAudioId], references: [id], onDelete: Cascade)
+
+  @@id([segmentId, unitAudioId])
+  @@map("segment_timings")
+}
+
+/// Mot du texte avec son horodatage, pour le surlignage synchronisé.
+model WordTiming {
+  unitAudioId String @map("unit_audio_id")
+  index       Int
+  word        String
+  startMs     Int    @map("start_ms")
+  endMs       Int    @map("end_ms")
+
+  unitAudio UnitAudio @relation(fields: [unitAudioId], references: [id], onDelete: Cascade)
+
+  @@id([unitAudioId, index])
+  @@map("word_timings")
+}
+
+model Grammar {
+  unitId        String   @id @map("unit_id")
+  titleFr       String   @map("title_fr")
+  explanationFr String   @map("explanation_fr")
+  examplesEn    String[] @map("examples_en")
+  tipFr         String?  @map("tip_fr")
+
+  unit Unit @relation(fields: [unitId], references: [id], onDelete: Cascade)
+
+  @@map("grammar")
+}
+
+model VocabularyItem {
+  id            String  @id @default(cuid())
+  unitId        String  @map("unit_id")
+  order         Int
+  word          String
+  /// Forme du mot telle qu'elle apparaît dans le texte.
+  formInText    String  @map("form_in_text")
+  variantUs     String? @map("variant_us")
+  variantUk     String? @map("variant_uk")
+  partOfSpeech  String  @map("part_of_speech")
+  definitionEn  String  @map("definition_en")
+  translationFr String  @map("translation_fr")
+  exampleEn     String  @map("example_en")
+  audioKeyUs    String? @map("audio_key_us")
+  audioKeyUk    String? @map("audio_key_uk")
+
+  unit     Unit       @relation(fields: [unitId], references: [id], onDelete: Cascade)
+  uses     WordUse[]
+  marks    WordMark[]
+
+  @@unique([unitId, order])
+  @@map("vocabulary_items")
+}
+
+model SpeakingPrompt {
+  id     String @id @default(cuid())
+  unitId String @map("unit_id")
+  order  Int
+  text   String
+
+  unit       Unit        @relation(fields: [unitId], references: [id], onDelete: Cascade)
+  recordings Recording[]
+
+  @@unique([unitId, order])
+  @@map("speaking_prompts")
+}
+
+// ─── Offres, droits et codes d'activation ─────────────────────
+
+model Offer {
+  id         String      @id @default(cuid())
+  name       String
+  levelCodes LevelCode[] @map("level_codes")
+  /// Durée des droits accordés, en jours (null = sans limite).
+  durationDays Int?      @map("duration_days")
+  createdAt  DateTime    @default(now()) @map("created_at")
+
+  entitlements    Entitlement[]
+  activationCodes ActivationCode[]
+
+  @@map("offers")
+}
+
+model Entitlement {
+  id        String            @id @default(cuid())
+  userId    String            @map("user_id")
+  offerId   String            @map("offer_id")
+  source    EntitlementSource
+  grantedAt DateTime          @default(now()) @map("granted_at")
+  expiresAt DateTime?         @map("expires_at")
+
+  user  User  @relation(fields: [userId], references: [id], onDelete: Cascade)
+  offer Offer @relation(fields: [offerId], references: [id])
+
+  @@index([userId])
+  @@map("entitlements")
+}
+
+model ActivationCode {
+  /// Code saisi par l'apprenant, ex. SPKL-B1-7QX4-M9 (stocké en majuscules).
+  code       String    @id
+  offerId    String    @map("offer_id")
+  batchId    String    @map("batch_id")
+  redeemedBy String?   @map("redeemed_by")
+  redeemedAt DateTime? @map("redeemed_at")
+  expiresAt  DateTime? @map("expires_at")
+  createdAt  DateTime  @default(now()) @map("created_at")
+
+  offer Offer @relation(fields: [offerId], references: [id])
+  user  User? @relation(fields: [redeemedBy], references: [id], onDelete: SetNull)
+
+  @@index([batchId])
+  @@map("activation_codes")
+}
+
+// ─── Paramètres activables (§6.1) ─────────────────────────────
+
+model FeatureFlag {
+  id        String    @id @default(cuid())
+  key       String
+  scope     FlagScope @default(global)
+  /// Code du niveau quand scope = level, chaîne vide sinon (pour l'unicité).
+  scopeId   String    @default("") @map("scope_id")
+  value     Json
+  updatedAt DateTime  @updatedAt @map("updated_at")
+
+  @@unique([key, scope, scopeId])
+  @@map("feature_flags")
+}
+
+// ─── Progression ──────────────────────────────────────────────
+
+model UnitProgress {
+  userId         String     @map("user_id")
+  unitId         String     @map("unit_id")
+  listenCount    Int        @default(0) @map("listen_count")
+  accentOverride Accent?    @map("accent_override")
+  textUnlocked   Boolean    @default(false) @map("text_unlocked")
+  stepsDone      UnitStep[] @map("steps_done")
+  completedAt    DateTime?  @map("completed_at")
+  updatedAt      DateTime   @updatedAt @map("updated_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+  unit Unit @relation(fields: [unitId], references: [id], onDelete: Cascade)
+
+  @@id([userId, unitId])
+  @@map("unit_progress")
+}
+
+/// Chaque utilisation d'un mot cible par l'apprenant (cochée au MVP, vérifiée en V2).
+model WordUse {
+  id               String        @id @default(cuid())
+  userId           String        @map("user_id")
+  vocabularyItemId String        @map("vocabulary_item_id")
+  source           WordUseSource
+  recordingId      String?       @map("recording_id")
+  sentence         String?
+  accepted         Boolean       @default(true)
+  reason           String?
+  createdAt        DateTime      @default(now()) @map("created_at")
+
+  user           User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  vocabularyItem VocabularyItem @relation(fields: [vocabularyItemId], references: [id], onDelete: Cascade)
+  recording      Recording?     @relation(fields: [recordingId], references: [id], onDelete: SetNull)
+
+  @@index([userId, vocabularyItemId])
+  @@map("word_uses")
+}
+
+/// Nombre de marques (0 à 5) d'un mot, calculé à partir de WordUse.
+model WordMark {
+  userId           String   @map("user_id")
+  vocabularyItemId String   @map("vocabulary_item_id")
+  marks            Int      @default(0)
+  updatedAt        DateTime @updatedAt @map("updated_at")
+
+  user           User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  vocabularyItem VocabularyItem @relation(fields: [vocabularyItemId], references: [id], onDelete: Cascade)
+
+  @@id([userId, vocabularyItemId])
+  @@map("word_marks")
+}
+
+model Recording {
+  id         String        @id @default(cuid())
+  userId     String        @map("user_id")
+  unitId     String        @map("unit_id")
+  promptId   String?       @map("prompt_id")
+  kind       RecordingKind
+  accent     Accent
+  storageKey String        @map("storage_key")
+  durationMs Int           @map("duration_ms")
+  createdAt  DateTime      @default(now()) @map("created_at")
+
+  user     User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  unit     Unit            @relation(fields: [unitId], references: [id], onDelete: Cascade)
+  prompt   SpeakingPrompt? @relation(fields: [promptId], references: [id], onDelete: SetNull)
+  wordUses WordUse[]
+
+  @@index([userId, unitId])
+  @@map("recordings")
+}
+
+model DailyActivity {
+  userId    String   @map("user_id")
+  date      DateTime @db.Date
+  minutes   Int      @default(0)
+  stepsDone Int      @default(0) @map("steps_done")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@id([userId, date])
+  @@map("daily_activity")
+}
+
+// ─── Test de positionnement (F-05) ────────────────────────────
+
+model PlacementQuestion {
+  /// Identifiant stable venant du fichier de contenu (ex. pl-a2-01).
+  id         String         @id
+  skill      PlacementSkill
+  level      LevelCode
+  prompt     String
+  /// Transcription des questions d'écoute (source des audios).
+  transcript String?
+  audioKeyUs String?        @map("audio_key_us")
+  audioKeyUk String?        @map("audio_key_uk")
+  choices    String[]
+  /// Index de la bonne réponse dans choices.
+  answer     Int
+  active     Boolean        @default(true)
+
+  @@index([level, skill])
+  @@map("placement_questions")
+}
+
+model PlacementResult {
+  id      String    @id @default(cuid())
+  userId  String    @map("user_id")
+  level   LevelCode
+  score   Int
+  /// Détail par niveau et par compétence (JSON).
+  details Json?
+  takenAt DateTime  @default(now()) @map("taken_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("placement_results")
+}

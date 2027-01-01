@@ -8,6 +8,20 @@ on:
 jobs:
   verify:
     runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17-alpine
+        env:
+          POSTGRES_USER: speakloop
+          POSTGRES_PASSWORD: speakloop
+          POSTGRES_DB: speakloop
+        ports: ['5432:5432']
+        options: >-
+          --health-cmd "pg_isready -U speakloop" --health-interval 5s --health-retries 10
+    env:
+      DATABASE_URL: postgresql://speakloop:speakloop@localhost:5432/speakloop
+      TURBO_TELEMETRY_DISABLED: 1
+      NEXT_TELEMETRY_DISABLED: 1
     steps:
       - uses: actions/checkout@v4
       - uses: pnpm/action-setup@v4
@@ -19,5 +33,6 @@ jobs:
       - run: pnpm format:check
       - run: pnpm lint
       - run: pnpm typecheck
+      - run: pnpm --filter @speakloop/db migrate:deploy
       - run: pnpm test
       - run: pnpm build

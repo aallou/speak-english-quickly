@@ -1,0 +1,34 @@
+{
+  "name": "@speakloop/db",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "postinstall": "prisma generate",
+    "generate": "prisma generate",
+    "migrate:dev": "prisma migrate dev",
+    "migrate:deploy": "prisma migrate deploy",
+    "import:content": "tsx --env-file-if-exists=../../.env scripts/import-content.ts",
+    "lint": "eslint .",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "@prisma/adapter-pg": "7.10.1",
+    "@prisma/client": "7.10.1",
+    "@speakloop/core": "workspace:*",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@speakloop/config": "workspace:*",
+    "@types/node": "^22.0.0",
+    "eslint": "^10.17.0",
+    "prisma": "7.10.1",
+    "tsx": "^4.23.18",
+    "typescript": "~6.0.3",
+    "vitest": "^5.1.2"
+  }
+}

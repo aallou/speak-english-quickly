@@ -13,3 +13,4 @@ next-env.d.ts
 .venv-audio/
 content/audio/samples/
 sauvegarde-*/
+packages/db/src/generated/
