@@ -2,7 +2,7 @@
 
 Généré par `python3 scripts/content/programme.py` à partir de `content/`. Ne pas modifier à la main.
 
-Total : 144 unités et 48 révisions.
+Total : 180 unités et 60 révisions.
 
 ## A2 (12 modules, 36 unités, 12 révisions)
 
@@ -215,3 +215,56 @@ Total : 144 unités et 48 révisions.
 | 12. Rencontres et cultures | 2 | Culture shock | Vivre un choc culturel | No matter + mot interrogatif |
 | 12. Rencontres et cultures | 3 | The language exchange | Apprendre l'un de l'autre | Les phrasal verbs du quotidien |
 | 12. Rencontres et cultures | R | Crossing borders | Révision des unités 1 à 3 | Révision |
+
+## B2+ (12 modules, 36 unités, 12 révisions)
+
+| Module | Unité | Titre | Thème | Grammaire |
+|---|---|---|---|---|
+| 1. Identités | 1 | Between two worlds | Vivre entre deux cultures | La mise en relief (fronting) |
+| 1. Identités | 2 | The name change | Changer de nom | Would rather et had better |
+| 1. Identités | 3 | DNA surprises | Découvrir ses origines | Les adverbes de phrase et l'emphase |
+| 1. Identités | R | Who we really are | Révision des unités 1 à 3 | Révision |
+| 2. Entreprendre | 1 | Had I known | Les leçons d'une première entreprise | Les conditionnels avec inversion |
+| 2. Entreprendre | 2 | The social enterprise | Concilier profit et utilité | Les préfixes et suffixes de sens |
+| 2. Entreprendre | 3 | Pitching to investors | Convaincre en public | Les verbes de perception |
+| 2. Entreprendre | R | Starting again | Révision des unités 1 à 3 | Révision |
+| 3. Justice et société | 1 | The wrongful conviction | Réparer une erreur judiciaire | Be to + base verbale et le passif impersonnel |
+| 3. Justice et société | 2 | Getting caught | Petites infractions et grandes conséquences | Le passif avec get |
+| 3. Justice et société | 3 | Jury duty | Juger ses pairs | Les adjectifs + that / to et les noms abstraits |
+| 3. Justice et société | R | Justice in question | Révision des unités 1 à 3 | Révision |
+| 4. Mémoire et histoire | 1 | The letters in the attic | Redécouvrir le passé familial | Le futur dans le passé et l'inversion après hardly |
+| 4. Mémoire et histoire | 2 | The museum of broken relationships | Garder la trace des émotions | L'inversion après un complément de lieu |
+| 4. Mémoire et histoire | 3 | False memories | Se méfier de ses souvenirs | Les structures de comparaison avancées |
+| 4. Mémoire et histoire | R | What we remember | Révision des unités 1 à 3 | Révision |
+| 5. Publicité et influence | 1 | The influencer | Vivre de son image | Spéculer et nuancer : may well, could easily, be bound to |
+| 5. Publicité et influence | 2 | Nudge | Influencer les comportements en douceur | Les verbes et leurs compléments : forbid, prevent, steer, stop |
+| 5. Publicité et influence | 3 | Greenwashing | Démasquer les fausses promesses | Les noms formés avec -ing et les composés |
+| 5. Publicité et influence | R | Seeing through the message | Révision des unités 1 à 3 | Révision |
+| 6. L'esprit et le cerveau | 1 | Learning to be bored | Redécouvrir l'ennui | Participiales passives et inversion avec so |
+| 6. L'esprit et le cerveau | 2 | The power of habit | Changer ses habitudes | L'emphase avec do / does / did |
+| 6. L'esprit et le cerveau | 3 | Two languages, one brain | Le cerveau bilingue | Inversion après only et nor |
+| 6. L'esprit et le cerveau | R | Rewiring the mind | Révision des unités 1 à 3 | Révision |
+| 7. Médias et pouvoir | 1 | The local newspaper | La fin de la presse locale | Les adverbes de commentaire et la prudence |
+| 7. Médias et pouvoir | 2 | Deepfakes | Quand on ne peut plus croire ses yeux | Les verbes de perception et de rapport au passif |
+| 7. Médias et pouvoir | 3 | The editor's dilemma | Publier ou ne pas publier | Le conditionnel inversé au passé |
+| 7. Médias et pouvoir | R | Who can we trust? | Révision des unités 1 à 3 | Révision |
+| 8. Sport et société | 1 | The marathon at sixty | Courir contre l'âge | Les comparaisons avancées et would sooner / would rather |
+| 8. Sport et société | 2 | Money on the pitch | L'argent dans le football | Comparer des idées : less… than, more… than, never + comparatif |
+| 8. Sport et société | 3 | Sport for all | Le sport comme outil d'inclusion | Les expressions de contraste et de concession |
+| 8. Sport et société | R | More than a game | Révision des unités 1 à 3 | Révision |
+| 9. Innovation | 1 | The lab-grown burger | La viande de demain | Le futur proche et le futur antérieur passif |
+| 9. Innovation | 2 | Pay as you go | Partager plutôt que posséder | Les relatifs formels : whereby, in which, by which |
+| 9. Innovation | 3 | The robot colleague | Travailler avec l'automatisation | Les verbes de prédiction et le futur dans le passé |
+| 9. Innovation | R | The future, sooner than expected | Révision des unités 1 à 3 | Révision |
+| 10. Nature et risques | 1 | The flood | Vivre avec les inondations | But for, if it weren't for, otherwise et in case |
+| 10. Nature et risques | 2 | Wildfire season | Quand la forêt brûle | Les structures causales et les mots de liaison |
+| 10. Nature et risques | 3 | Living with bears | Partager le territoire | Les expressions de l'habitude et de la réputation |
+| 10. Nature et risques | R | Facing nature | Révision des unités 1 à 3 | Révision |
+| 11. Relations humaines | 1 | The reunion | Retrouver un ami perdu de vue | Les structures emphatiques : it was… who, what… is |
+| 11. Relations humaines | 2 | Saying sorry | L'art de s'excuser | L'inversion après une expression négative |
+| 11. Relations humaines | 3 | The neighbours | Bien vivre ensemble | Révision des structures d'emphase et de concession |
+| 11. Relations humaines | R | Bridges between people | Révision des unités 1 à 3 | Révision |
+| 12. Choisir sa vie | 1 | The gap year at forty | Faire une pause à mi-carrière | Révision : hypothèses et structures avancées |
+| 12. Choisir sa vie | 2 | Less is more | Vivre avec moins | Révision : les relatives avancées et les concessions |
+| 12. Choisir sa vie | 3 | Letter to my younger self | Regarder le chemin parcouru | Révision générale du niveau B2+ |
+| 12. Choisir sa vie | R | The life I choose | Révision des unités 1 à 3 | Révision |

@@ -1,0 +1,219 @@
+{
+  "level": "B2+",
+  "module": 7,
+  "module_title_fr": "Médias et pouvoir",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m07-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Who can we trust?",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Who can we trust?",
+    "text": "When our local newspaper closed, my father was furious. Admittedly, he hadn't bought a copy in years, but he soon noticed the difference. Rumours spread on social media, and nobody scrutinised the council's decisions any more. Arguably, the town lost more than a newspaper; it lost a watchdog. Around the same time, a fabricated video of our mayor went viral. It was reportedly a deepfake, and it later emerged that it had been made by a rival candidate. Many people believed it, and it would appear that the damage to her credibility was real, even after a correction was published. My cousin, who is an editor at a national outlet, says these stories pose a growing challenge. She insists on giving everyone the right to reply, and refuses to publish anything that isn't properly checked. 'Had we rushed out every leaked document we received,' she says, 'we'd have faced a defamation lawsuit every week.' Her advice is simple: take a precaution before sharing anything, and remember that just because a story is explosive doesn't mean it's true.",
+    "word_count": 177
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "admittedly",
+      "from_unit": 1
+    },
+    {
+      "word": "rumour",
+      "from_unit": 1
+    },
+    {
+      "word": "scrutinise",
+      "from_unit": 1
+    },
+    {
+      "word": "council",
+      "from_unit": 1
+    },
+    {
+      "word": "arguably",
+      "from_unit": 1
+    },
+    {
+      "word": "fabricated",
+      "from_unit": 2
+    },
+    {
+      "word": "reportedly",
+      "from_unit": 2
+    },
+    {
+      "word": "deepfake",
+      "from_unit": 2
+    },
+    {
+      "word": "emerge",
+      "from_unit": 2
+    },
+    {
+      "word": "it would appear",
+      "from_unit": 1
+    },
+    {
+      "word": "credibility",
+      "from_unit": 3
+    },
+    {
+      "word": "correction",
+      "from_unit": 3
+    },
+    {
+      "word": "editor",
+      "from_unit": 3
+    },
+    {
+      "word": "outlet",
+      "from_unit": 3
+    },
+    {
+      "word": "pose",
+      "from_unit": 2
+    },
+    {
+      "word": "right to reply",
+      "from_unit": 3
+    },
+    {
+      "word": "leaked",
+      "from_unit": 3
+    },
+    {
+      "word": "defamation",
+      "from_unit": 3
+    },
+    {
+      "word": "lawsuit",
+      "from_unit": 3
+    },
+    {
+      "word": "precaution",
+      "from_unit": 2
+    },
+    {
+      "word": "explosive",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Adverbes de commentaire",
+      "items": [
+        {
+          "sentence": "___, he hadn't bought a copy in years, but he noticed the difference. (certes)",
+          "answer": "Admittedly"
+        },
+        {
+          "sentence": "It would ___ that the damage was real.",
+          "answer": "appear"
+        }
+      ]
+    },
+    {
+      "point": "Rapporter une information",
+      "items": [
+        {
+          "sentence": "The video was ___ a deepfake. (selon certaines sources)",
+          "answer": "reportedly"
+        },
+        {
+          "sentence": "It later ___ that a rival had made it.",
+          "answer": "emerged"
+        }
+      ]
+    },
+    {
+      "point": "Conditionnel inversé",
+      "items": [
+        {
+          "sentence": "If we had published it, we'd have been sued. → ___ we published it, we'd have been sued.",
+          "answer": "Had"
+        },
+        {
+          "sentence": "Had she ___ waited, she'd have made a mistake. (négatif)",
+          "answer": "not"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a news story you doubted. Use at least four words from this module.",
+    "Evaluate a decision made by a journalist or politician, using Had they… they would have…",
+    "Describe the media you trust most and why.",
+    "Is it still possible to find reliable information online? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When our local newspaper closed, my father was furious."
+    },
+    {
+      "index": 2,
+      "text": "Admittedly, he hadn't bought a copy in years, but he soon noticed the difference."
+    },
+    {
+      "index": 3,
+      "text": "Rumours spread on social media, and nobody scrutinised the council's decisions any more."
+    },
+    {
+      "index": 4,
+      "text": "Arguably, the town lost more than a newspaper; it lost a watchdog."
+    },
+    {
+      "index": 5,
+      "text": "Around the same time, a fabricated video of our mayor went viral."
+    },
+    {
+      "index": 6,
+      "text": "It was reportedly a deepfake, and it later emerged that it had been made by a rival candidate."
+    },
+    {
+      "index": 7,
+      "text": "Many people believed it, and it would appear that the damage to her credibility was real, even after a correction was published."
+    },
+    {
+      "index": 8,
+      "text": "My cousin, who is an editor at a national outlet, says these stories pose a growing challenge."
+    },
+    {
+      "index": 9,
+      "text": "She insists on giving everyone the right to reply, and refuses to publish anything that isn't properly checked."
+    },
+    {
+      "index": 10,
+      "text": "'Had we rushed out every leaked document we received,' she says, 'we'd have faced a defamation lawsuit every week.'"
+    },
+    {
+      "index": 11,
+      "text": "Her advice is simple: take a precaution before sharing anything, and remember that just because a story is explosive doesn't mean it's true."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

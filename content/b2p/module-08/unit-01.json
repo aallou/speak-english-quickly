@@ -1,0 +1,231 @@
+{
+  "level": "B2+",
+  "module": 8,
+  "module_title_fr": "Sport et société",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m08-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The marathon at sixty",
+  "theme_fr": "Courir contre l'âge",
+  "passage": {
+    "title": "The marathon at sixty",
+    "text": "When Margaret retired from teaching at sixty, she had never run further than the bus stop. Her daughter suggested she try a beginners' running programme, mostly to get her out of the house. Three years later, Margaret has completed four marathons, and her times are getting faster rather than slower. 'I'd sooner run in the rain than sit at home watching television,' she laughs. Her story is far from unique. Participation in endurance events among people over sixty has risen sharply over the past two decades, and the fastest older athletes are getting faster with each generation. Sports scientists believe that, while maximum heart rate and muscle mass decline with age, endurance declines much more slowly than most people assume, especially with consistent training. The older you are when you start, the more carefully you need to progress, but the benefits can be considerable. Research links regular running in later life to lower rates of heart disease, better sleep and even improved memory. Margaret admits it hasn't all been easy. She suffered a stress fracture in her first year and had to stop for three months. But the social side keeps her going as much as the physical benefits. 'My running club has become my second family,' she says. 'I've made more friends in three years than in the previous thirty.'",
+    "word_count": 221
+  },
+  "grammar": {
+    "title_fr": "Les comparaisons avancées et would sooner / would rather",
+    "explanation_fr": "The + comparatif…, the + comparatif exprime une progression parallèle. Far from + nom ou adjectif signifie « loin d'être ». Would sooner et would rather + base verbale + than expriment une préférence.",
+    "examples_en": [
+      "I'd sooner run in the rain than sit at home.",
+      "The older you are, the more carefully you need to progress.",
+      "Her story is far from unique."
+    ],
+    "tip_fr": "On peut aussi dire much more slowly, far faster, considerably better pour renforcer un comparatif."
+  },
+  "vocabulary": [
+    {
+      "word": "retire",
+      "part_of_speech": "v.",
+      "form_in_text": "retired",
+      "definition_en": "to stop working because of age",
+      "translation_fr": "prendre sa retraite",
+      "example_en": "He retired at sixty-five."
+    },
+    {
+      "word": "beginner",
+      "part_of_speech": "n.",
+      "form_in_text": "beginners'",
+      "definition_en": "a person who is starting to learn",
+      "translation_fr": "débutant",
+      "example_en": "This class is for beginners."
+    },
+    {
+      "word": "marathon",
+      "part_of_speech": "n.",
+      "form_in_text": "marathons",
+      "definition_en": "a running race of about 42 kilometres",
+      "translation_fr": "marathon",
+      "example_en": "She ran her first marathon last year."
+    },
+    {
+      "word": "would sooner",
+      "part_of_speech": "expr.",
+      "form_in_text": "'d sooner",
+      "definition_en": "would prefer to",
+      "translation_fr": "préférer",
+      "example_en": "I'd sooner walk than take the bus."
+    },
+    {
+      "word": "far from",
+      "part_of_speech": "expr.",
+      "form_in_text": "far from",
+      "definition_en": "not at all",
+      "translation_fr": "loin de",
+      "example_en": "The problem is far from solved."
+    },
+    {
+      "word": "endurance",
+      "part_of_speech": "n.",
+      "form_in_text": "endurance",
+      "definition_en": "the ability to continue a long effort",
+      "translation_fr": "endurance",
+      "example_en": "Cycling builds endurance."
+    },
+    {
+      "word": "sharply",
+      "part_of_speech": "adv.",
+      "form_in_text": "sharply",
+      "definition_en": "suddenly and by a large amount",
+      "translation_fr": "fortement, nettement",
+      "example_en": "Prices rose sharply."
+    },
+    {
+      "word": "athlete",
+      "part_of_speech": "n.",
+      "form_in_text": "athletes",
+      "definition_en": "a person who does sport, especially running",
+      "translation_fr": "athlète",
+      "example_en": "Olympic athletes train every day."
+    },
+    {
+      "word": "heart rate",
+      "part_of_speech": "n.",
+      "form_in_text": "heart rate",
+      "definition_en": "the speed at which your heart beats",
+      "translation_fr": "fréquence cardiaque",
+      "example_en": "Exercise increases your heart rate."
+    },
+    {
+      "word": "decline",
+      "part_of_speech": "v.",
+      "form_in_text": "decline",
+      "definition_en": "to become smaller or weaker",
+      "translation_fr": "diminuer, décliner",
+      "example_en": "His health began to decline."
+    },
+    {
+      "word": "consistent",
+      "part_of_speech": "adj.",
+      "form_in_text": "consistent",
+      "definition_en": "regular, always the same",
+      "translation_fr": "régulier, constant",
+      "example_en": "Consistent practice is the key."
+    },
+    {
+      "word": "progress",
+      "part_of_speech": "v.",
+      "form_in_text": "progress",
+      "definition_en": "to improve or move forward gradually",
+      "translation_fr": "progresser",
+      "example_en": "She's progressing quickly."
+    },
+    {
+      "word": "considerable",
+      "part_of_speech": "adj.",
+      "form_in_text": "considerable",
+      "definition_en": "large",
+      "translation_fr": "considérable",
+      "example_en": "It cost a considerable amount."
+    },
+    {
+      "word": "stress fracture",
+      "part_of_speech": "n.",
+      "form_in_text": "stress fracture",
+      "definition_en": "a small crack in a bone caused by repeated force",
+      "translation_fr": "fracture de fatigue",
+      "example_en": "Runners often get stress fractures."
+    },
+    {
+      "word": "keep someone going",
+      "part_of_speech": "expr.",
+      "form_in_text": "keeps her going",
+      "definition_en": "to help someone continue",
+      "translation_fr": "aider à tenir",
+      "example_en": "Coffee keeps me going in the morning."
+    }
+  ],
+  "speaking_prompts": [
+    "Is there a sport you started late or would like to start?",
+    "Compare two sports using The more…, the more… and far from.",
+    "Describe an older person who inspires you.",
+    "Is it ever too late to start a sport? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Margaret retired from teaching at sixty, she had never run further than the bus stop."
+    },
+    {
+      "index": 2,
+      "text": "Her daughter suggested she try a beginners' running programme, mostly to get her out of the house."
+    },
+    {
+      "index": 3,
+      "text": "Three years later, Margaret has completed four marathons, and her times are getting faster rather than slower."
+    },
+    {
+      "index": 4,
+      "text": "'I'd sooner run in the rain than sit at home watching television,' she laughs."
+    },
+    {
+      "index": 5,
+      "text": "Her story is far from unique."
+    },
+    {
+      "index": 6,
+      "text": "Participation in endurance events among people over sixty has risen sharply over the past two decades, and the fastest older athletes are getting faster with each generation."
+    },
+    {
+      "index": 7,
+      "text": "Sports scientists believe that, while maximum heart rate and muscle mass decline with age, endurance declines much more slowly than most people assume, especially with consistent training."
+    },
+    {
+      "index": 8,
+      "text": "The older you are when you start, the more carefully you need to progress, but the benefits can be considerable."
+    },
+    {
+      "index": 9,
+      "text": "Research links regular running in later life to lower rates of heart disease, better sleep and even improved memory."
+    },
+    {
+      "index": 10,
+      "text": "Margaret admits it hasn't all been easy."
+    },
+    {
+      "index": 11,
+      "text": "She suffered a stress fracture in her first year and had to stop for three months."
+    },
+    {
+      "index": 12,
+      "text": "But the social side keeps her going as much as the physical benefits."
+    },
+    {
+      "index": 13,
+      "text": "'My running club has become my second family,' she says."
+    },
+    {
+      "index": 14,
+      "text": "'I've made more friends in three years than in the previous thirty.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "level": "B2+",
+  "module": 1,
+  "module_title_fr": "Identités",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m01-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "Between two worlds",
+  "theme_fr": "Vivre entre deux cultures",
+  "passage": {
+    "title": "Between two worlds",
+    "text": "Amina was born in Marseille to Algerian parents, and for most of her childhood she felt she had to choose. At home, she spoke Arabic, ate her grandmother's couscous and celebrated Eid. At school, she spoke French, studied Molière and was occasionally asked where she was 'really' from. The thing is, she never felt entirely French in France or entirely Algerian in Algeria. When she visited her cousins in Oran, they teased her about her accent and called her 'the French girl'. What she found most painful was not rejection itself but the constant sense of having to justify her identity. It wasn't until she went to university and met other students with mixed backgrounds that she began to see things differently. It's not that she belongs nowhere, she realised; it's that she belongs to more than one place at once. All she had needed was permission to stop choosing. Today, Amina works as a translator and writes a blog about growing up between cultures, which has attracted thousands of readers. 'People used to ask me which side I was on,' she says. 'Now I tell them that identity isn't a football match. You don't have to support one team.'",
+    "word_count": 200
+  },
+  "grammar": {
+    "title_fr": "La mise en relief (fronting)",
+    "explanation_fr": "Pour mettre une idée en valeur, on place certains éléments en tête de phrase : What… is / was (ce qui… c'est), All… is / was (tout ce que… c'est), The thing is (le problème, c'est que), It's not that… it's that (ce n'est pas que… c'est que), It wasn't until… that (ce n'est qu'au moment où…).",
+    "examples_en": [
+      "What she found most painful was not rejection itself.",
+      "It wasn't until she went to university that she began to see things differently.",
+      "All she had needed was permission to stop choosing."
+    ],
+    "tip_fr": "Ces tournures sont très naturelles à l'oral pour structurer un argument."
+  },
+  "vocabulary": [
+    {
+      "word": "celebrate",
+      "part_of_speech": "v.",
+      "form_in_text": "celebrated",
+      "definition_en": "to mark a special occasion",
+      "translation_fr": "célébrer, fêter",
+      "example_en": "We celebrated Christmas at home."
+    },
+    {
+      "word": "occasionally",
+      "part_of_speech": "adv.",
+      "form_in_text": "occasionally",
+      "definition_en": "sometimes but not often",
+      "translation_fr": "parfois, de temps en temps",
+      "example_en": "We occasionally eat out."
+    },
+    {
+      "word": "the thing is",
+      "part_of_speech": "expr.",
+      "form_in_text": "The thing is",
+      "definition_en": "used to introduce an explanation or problem",
+      "translation_fr": "le truc, c'est que",
+      "example_en": "I'd love to come. The thing is, I have to work."
+    },
+    {
+      "word": "entirely",
+      "part_of_speech": "adv.",
+      "form_in_text": "entirely",
+      "definition_en": "completely",
+      "translation_fr": "entièrement",
+      "example_en": "I'm not entirely sure."
+    },
+    {
+      "word": "tease",
+      "part_of_speech": "v.",
+      "form_in_text": "teased",
+      "definition_en": "to laugh at someone in a playful or unkind way",
+      "translation_fr": "taquiner",
+      "example_en": "My brother always teased me."
+    },
+    {
+      "word": "rejection",
+      "part_of_speech": "n.",
+      "form_in_text": "rejection",
+      "definition_en": "the act of not accepting someone",
+      "translation_fr": "rejet",
+      "example_en": "Fear of rejection stopped him from asking."
+    },
+    {
+      "word": "justify",
+      "part_of_speech": "v.",
+      "form_in_text": "justify",
+      "definition_en": "to give reasons for something",
+      "translation_fr": "justifier",
+      "example_en": "You don't have to justify your choice."
+    },
+    {
+      "word": "identity",
+      "part_of_speech": "n.",
+      "form_in_text": "identity",
+      "definition_en": "who or what a person is",
+      "translation_fr": "identité",
+      "example_en": "Language is part of our identity."
+    },
+    {
+      "word": "it wasn't until",
+      "part_of_speech": "expr.",
+      "form_in_text": "It wasn't until",
+      "definition_en": "used to say something happened only at a later time",
+      "translation_fr": "ce n'est qu'à partir de",
+      "example_en": "It wasn't until I left home that I understood."
+    },
+    {
+      "word": "background",
+      "part_of_speech": "n.",
+      "form_in_text": "backgrounds",
+      "definition_en": "a person's family, culture and experience",
+      "translation_fr": "origines, milieu",
+      "example_en": "They come from different backgrounds."
+    },
+    {
+      "word": "belong",
+      "part_of_speech": "v.",
+      "form_in_text": "belongs",
+      "definition_en": "to feel you are part of a place or group",
+      "translation_fr": "appartenir, avoir sa place",
+      "example_en": "I finally feel I belong here."
+    },
+    {
+      "word": "permission",
+      "part_of_speech": "n.",
+      "form_in_text": "permission",
+      "definition_en": "the right to do something",
+      "translation_fr": "permission",
+      "example_en": "You need permission to park here."
+    },
+    {
+      "word": "translator",
+      "part_of_speech": "n.",
+      "form_in_text": "translator",
+      "definition_en": "a person who changes text into another language",
+      "translation_fr": "traducteur",
+      "example_en": "She works as a translator."
+    },
+    {
+      "word": "attract",
+      "part_of_speech": "v.",
+      "form_in_text": "attracted",
+      "definition_en": "to make people interested",
+      "translation_fr": "attirer",
+      "example_en": "The festival attracts thousands of visitors."
+    },
+    {
+      "word": "side",
+      "part_of_speech": "n.",
+      "form_in_text": "side",
+      "definition_en": "one of two groups in a conflict or debate",
+      "translation_fr": "camp, côté",
+      "example_en": "Which side are you on?"
+    }
+  ],
+  "speaking_prompts": [
+    "Do you feel you belong to one culture or several?",
+    "Explain something important to you, using What I… is, The thing is and It wasn't until.",
+    "Describe a person with a mixed cultural background.",
+    "Can a person have more than one national identity? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Amina was born in Marseille to Algerian parents, and for most of her childhood she felt she had to choose."
+    },
+    {
+      "index": 2,
+      "text": "At home, she spoke Arabic, ate her grandmother's couscous and celebrated Eid."
+    },
+    {
+      "index": 3,
+      "text": "At school, she spoke French, studied Molière and was occasionally asked where she was 'really' from."
+    },
+    {
+      "index": 4,
+      "text": "The thing is, she never felt entirely French in France or entirely Algerian in Algeria."
+    },
+    {
+      "index": 5,
+      "text": "When she visited her cousins in Oran, they teased her about her accent and called her 'the French girl'."
+    },
+    {
+      "index": 6,
+      "text": "What she found most painful was not rejection itself but the constant sense of having to justify her identity."
+    },
+    {
+      "index": 7,
+      "text": "It wasn't until she went to university and met other students with mixed backgrounds that she began to see things differently."
+    },
+    {
+      "index": 8,
+      "text": "It's not that she belongs nowhere, she realised; it's that she belongs to more than one place at once."
+    },
+    {
+      "index": 9,
+      "text": "All she had needed was permission to stop choosing."
+    },
+    {
+      "index": 10,
+      "text": "Today, Amina works as a translator and writes a blog about growing up between cultures, which has attracted thousands of readers."
+    },
+    {
+      "index": 11,
+      "text": "'People used to ask me which side I was on,' she says."
+    },
+    {
+      "index": 12,
+      "text": "'Now I tell them that identity isn't a football match."
+    },
+    {
+      "index": 13,
+      "text": "You don't have to support one team.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

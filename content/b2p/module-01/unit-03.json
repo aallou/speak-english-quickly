@@ -1,0 +1,239 @@
+{
+  "level": "B2+",
+  "module": 1,
+  "module_title_fr": "Identités",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m01-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "DNA surprises",
+  "theme_fr": "Découvrir ses origines",
+  "passage": {
+    "title": "DNA surprises",
+    "text": "For his fortieth birthday, Marco's wife gave him a DNA test kit. He spat into a tube, posted it to a laboratory and forgot about it. Six weeks later, the results arrived, and they turned his sense of self upside down. Marco had always been proud of his Italian heritage; his grandparents had emigrated from Sicily, and the family told endless stories about their village. According to the test, however, he was only twenty percent Italian. The rest of his ancestry came from Greece, North Africa and, astonishingly, Scandinavia. More startling still was a message informing him that he had a half-brother living in Sweden. After weeks of hesitation, Marco contacted him. It emerged that his late father had had a relationship with a Swedish student before he married. The two men have since met twice and get on remarkably well. Geneticists caution that ancestry percentages are estimates based on comparisons with modern populations, and that results can vary considerably between companies. Privacy advocates also warn that users are handing over highly sensitive data. Marco understands the risks but has no regrets. 'I thought my identity was written in my blood,' he says. 'It turns out it's written in the choices we make. I've gained a brother, and that matters more than percentages.'",
+    "word_count": 213
+  },
+  "grammar": {
+    "title_fr": "Les adverbes de phrase et l'emphase",
+    "explanation_fr": "Certains adverbes commentent toute la phrase et donnent le point de vue du locuteur : astonishingly (chose étonnante), surprisingly, fortunately, admittedly. More + adjectif + still (plus… encore) renforce une comparaison, souvent en tête de phrase avec inversion.",
+    "examples_en": [
+      "His ancestry came, astonishingly, from Scandinavia.",
+      "More startling still was a message about a half-brother.",
+      "The two men get on remarkably well."
+    ],
+    "tip_fr": "Placez l'adverbe de phrase en tête, suivi d'une virgule, ou entre virgules au milieu."
+  },
+  "vocabulary": [
+    {
+      "word": "kit",
+      "part_of_speech": "n.",
+      "form_in_text": "kit",
+      "definition_en": "a set of tools or items for a purpose",
+      "translation_fr": "kit",
+      "example_en": "I bought a first-aid kit."
+    },
+    {
+      "word": "spit",
+      "part_of_speech": "v.",
+      "form_in_text": "spat",
+      "definition_en": "to force liquid out of your mouth",
+      "translation_fr": "cracher",
+      "example_en": "He spat out the fish bone."
+    },
+    {
+      "word": "laboratory",
+      "part_of_speech": "n.",
+      "form_in_text": "laboratory",
+      "definition_en": "a room where scientific tests are done",
+      "translation_fr": "laboratoire",
+      "example_en": "The samples were sent to a laboratory."
+    },
+    {
+      "word": "upside down",
+      "part_of_speech": "expr.",
+      "form_in_text": "upside down",
+      "definition_en": "completely changed or in disorder",
+      "translation_fr": "sens dessus dessous",
+      "example_en": "The news turned her life upside down."
+    },
+    {
+      "word": "heritage",
+      "part_of_speech": "n.",
+      "form_in_text": "heritage",
+      "definition_en": "traditions and culture passed down from the past",
+      "translation_fr": "héritage, patrimoine",
+      "example_en": "We're proud of our cultural heritage."
+    },
+    {
+      "word": "emigrate",
+      "part_of_speech": "v.",
+      "form_in_text": "emigrated",
+      "definition_en": "to leave your country to live in another",
+      "translation_fr": "émigrer",
+      "example_en": "They emigrated to Australia."
+    },
+    {
+      "word": "ancestry",
+      "part_of_speech": "n.",
+      "form_in_text": "ancestry",
+      "definition_en": "your family origins",
+      "translation_fr": "ascendance, origines",
+      "example_en": "She has Irish ancestry."
+    },
+    {
+      "word": "astonishingly",
+      "part_of_speech": "adv.",
+      "form_in_text": "astonishingly",
+      "definition_en": "in a very surprising way",
+      "translation_fr": "étonnamment",
+      "example_en": "Astonishingly, nobody was hurt."
+    },
+    {
+      "word": "startling",
+      "part_of_speech": "adj.",
+      "form_in_text": "startling",
+      "definition_en": "very surprising",
+      "translation_fr": "saisissant, surprenant",
+      "example_en": "The results were startling."
+    },
+    {
+      "word": "half-brother",
+      "part_of_speech": "n.",
+      "form_in_text": "half-brother",
+      "definition_en": "a brother with only one parent in common",
+      "translation_fr": "demi-frère",
+      "example_en": "My half-brother lives in Canada."
+    },
+    {
+      "word": "late",
+      "part_of_speech": "adj.",
+      "form_in_text": "late",
+      "definition_en": "dead (used respectfully)",
+      "translation_fr": "défunt, feu",
+      "example_en": "Her late husband was a doctor."
+    },
+    {
+      "word": "geneticist",
+      "part_of_speech": "n.",
+      "form_in_text": "Geneticists",
+      "definition_en": "a scientist who studies genes",
+      "translation_fr": "généticien",
+      "example_en": "Geneticists study inherited diseases."
+    },
+    {
+      "word": "caution",
+      "part_of_speech": "v.",
+      "form_in_text": "caution",
+      "definition_en": "to warn",
+      "translation_fr": "mettre en garde",
+      "example_en": "Experts caution against drinking the water."
+    },
+    {
+      "word": "advocate",
+      "part_of_speech": "n.",
+      "form_in_text": "advocates",
+      "definition_en": "a person who publicly supports a cause",
+      "translation_fr": "défenseur",
+      "example_en": "She's an advocate for children's rights."
+    },
+    {
+      "word": "sensitive",
+      "part_of_speech": "adj.",
+      "form_in_text": "sensitive",
+      "definition_en": "private and needing careful handling",
+      "translation_fr": "sensible, confidentiel",
+      "example_en": "Medical data is very sensitive."
+    }
+  ],
+  "speaking_prompts": [
+    "Would you take a DNA test? Why or why not?",
+    "Tell a surprising story using sentence adverbs like astonishingly, fortunately and admittedly.",
+    "Describe what you know about your family's origins.",
+    "Is our identity defined by our origins or our choices? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "For his fortieth birthday, Marco's wife gave him a DNA test kit."
+    },
+    {
+      "index": 2,
+      "text": "He spat into a tube, posted it to a laboratory and forgot about it."
+    },
+    {
+      "index": 3,
+      "text": "Six weeks later, the results arrived, and they turned his sense of self upside down."
+    },
+    {
+      "index": 4,
+      "text": "Marco had always been proud of his Italian heritage; his grandparents had emigrated from Sicily, and the family told endless stories about their village."
+    },
+    {
+      "index": 5,
+      "text": "According to the test, however, he was only twenty percent Italian."
+    },
+    {
+      "index": 6,
+      "text": "The rest of his ancestry came from Greece, North Africa and, astonishingly, Scandinavia."
+    },
+    {
+      "index": 7,
+      "text": "More startling still was a message informing him that he had a half-brother living in Sweden."
+    },
+    {
+      "index": 8,
+      "text": "After weeks of hesitation, Marco contacted him."
+    },
+    {
+      "index": 9,
+      "text": "It emerged that his late father had had a relationship with a Swedish student before he married."
+    },
+    {
+      "index": 10,
+      "text": "The two men have since met twice and get on remarkably well."
+    },
+    {
+      "index": 11,
+      "text": "Geneticists caution that ancestry percentages are estimates based on comparisons with modern populations, and that results can vary considerably between companies."
+    },
+    {
+      "index": 12,
+      "text": "Privacy advocates also warn that users are handing over highly sensitive data."
+    },
+    {
+      "index": 13,
+      "text": "Marco understands the risks but has no regrets."
+    },
+    {
+      "index": 14,
+      "text": "'I thought my identity was written in my blood,' he says."
+    },
+    {
+      "index": 15,
+      "text": "'It turns out it's written in the choices we make."
+    },
+    {
+      "index": 16,
+      "text": "I've gained a brother, and that matters more than percentages.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

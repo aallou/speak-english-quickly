@@ -1,0 +1,227 @@
+{
+  "level": "B2+",
+  "module": 11,
+  "module_title_fr": "Relations humaines",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m11-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "The neighbours",
+  "theme_fr": "Bien vivre ensemble",
+  "passage": {
+    "title": "The neighbours",
+    "text": "When Hugo and Inès moved into their flat in Lyon, they didn't know a single neighbour. After three years, they still knew almost nobody, apart from the elderly man downstairs who complained about the noise of their footsteps. It was the pandemic that changed everything. During the first lockdown, a woman on the fourth floor slipped a note under every door, offering to do shopping for anyone who couldn't go out. Within a week, the building had a group chat. People swapped recipes, lent each other tools and organised a weekly concert from their balconies. Even the elderly man downstairs, it turned out, had once been a professional violinist, and he became the star of the Friday evening performances. Researchers have found that strong neighbourhood ties are linked to better mental health, lower crime and greater resilience during emergencies. Yet in many cities, people are less likely to know their neighbours than previous generations were, partly because they move more often and spend more time online. Several cities now support initiatives such as neighbours' days and shared gardens to encourage contact. In Hugo's building, the concerts have ended, but the group chat is still active. 'The funny thing is,' says Inès, 'all it took was one note. Somebody just had to go first.'",
+    "word_count": 213
+  },
+  "grammar": {
+    "title_fr": "Révision des structures d'emphase et de concession",
+    "explanation_fr": "Pour conclure ou insister, on combine des structures vues dans ce niveau : phrases clivées (It was… that), all it took was (« il a suffi de »), it turned out (« il s'est avéré que »), et yet ou even pour la concession.",
+    "examples_en": [
+      "It was the pandemic that changed everything.",
+      "All it took was one note.",
+      "Even the elderly man downstairs, it turned out, had been a violinist."
+    ],
+    "tip_fr": "Turn out + to be ou that : He turned out to be a musician. / It turned out that he was a musician."
+  },
+  "vocabulary": [
+    {
+      "word": "footstep",
+      "part_of_speech": "n.",
+      "form_in_text": "footsteps",
+      "definition_en": "the sound of a person walking",
+      "translation_fr": "bruit de pas",
+      "example_en": "I heard footsteps upstairs."
+    },
+    {
+      "word": "pandemic",
+      "part_of_speech": "n.",
+      "form_in_text": "pandemic",
+      "definition_en": "a disease that spreads across the world",
+      "translation_fr": "pandémie",
+      "example_en": "The pandemic changed how we work."
+    },
+    {
+      "word": "lockdown",
+      "part_of_speech": "n.",
+      "form_in_text": "lockdown",
+      "definition_en": "an official order to stay at home",
+      "translation_fr": "confinement",
+      "example_en": "We spent the lockdown at home."
+    },
+    {
+      "word": "slip",
+      "part_of_speech": "v.",
+      "form_in_text": "slipped",
+      "definition_en": "to put something somewhere quietly",
+      "translation_fr": "glisser",
+      "example_en": "He slipped a note into my pocket."
+    },
+    {
+      "word": "group chat",
+      "part_of_speech": "n.",
+      "form_in_text": "group chat",
+      "definition_en": "an online conversation with several people",
+      "translation_fr": "groupe de discussion",
+      "example_en": "Our family has a group chat."
+    },
+    {
+      "word": "swap",
+      "part_of_speech": "v.",
+      "form_in_text": "swapped",
+      "definition_en": "to exchange",
+      "translation_fr": "échanger",
+      "example_en": "We swapped phone numbers."
+    },
+    {
+      "word": "balcony",
+      "part_of_speech": "n.",
+      "form_in_text": "balconies",
+      "definition_en": "a platform outside an upper window",
+      "translation_fr": "balcon",
+      "example_en": "We had breakfast on the balcony."
+    },
+    {
+      "word": "turn out",
+      "part_of_speech": "v.",
+      "form_in_text": "turned out",
+      "definition_en": "to be discovered to be",
+      "translation_fr": "s'avérer",
+      "example_en": "The weather turned out fine."
+    },
+    {
+      "word": "violinist",
+      "part_of_speech": "n.",
+      "form_in_text": "violinist",
+      "definition_en": "a person who plays the violin",
+      "translation_fr": "violoniste",
+      "example_en": "She's a talented violinist."
+    },
+    {
+      "word": "tie",
+      "part_of_speech": "n.",
+      "form_in_text": "ties",
+      "definition_en": "a connection between people",
+      "translation_fr": "lien",
+      "example_en": "We have strong family ties."
+    },
+    {
+      "word": "resilience",
+      "part_of_speech": "n.",
+      "form_in_text": "resilience",
+      "definition_en": "the ability to recover from difficulty",
+      "translation_fr": "résilience",
+      "example_en": "The community showed great resilience."
+    },
+    {
+      "word": "emergency",
+      "part_of_speech": "n.",
+      "form_in_text": "emergencies",
+      "definition_en": "a dangerous situation needing quick action",
+      "translation_fr": "urgence",
+      "example_en": "Call this number in emergencies."
+    },
+    {
+      "word": "shared garden",
+      "part_of_speech": "n.",
+      "form_in_text": "shared gardens",
+      "definition_en": "a garden used by several households",
+      "translation_fr": "jardin partagé",
+      "example_en": "We grow vegetables in a shared garden."
+    },
+    {
+      "word": "active",
+      "part_of_speech": "adj.",
+      "form_in_text": "active",
+      "definition_en": "still working, in use",
+      "translation_fr": "actif",
+      "example_en": "The account is still active."
+    },
+    {
+      "word": "all it took",
+      "part_of_speech": "expr.",
+      "form_in_text": "all it took",
+      "definition_en": "the only thing needed",
+      "translation_fr": "il a suffi de",
+      "example_en": "All it took was a smile."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you know your neighbours? How well?",
+    "Describe a small action that changed something, using All it took was…",
+    "Describe a moment when your community came together.",
+    "Should cities do more to help neighbours meet? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Hugo and Inès moved into their flat in Lyon, they didn't know a single neighbour."
+    },
+    {
+      "index": 2,
+      "text": "After three years, they still knew almost nobody, apart from the elderly man downstairs who complained about the noise of their footsteps."
+    },
+    {
+      "index": 3,
+      "text": "It was the pandemic that changed everything."
+    },
+    {
+      "index": 4,
+      "text": "During the first lockdown, a woman on the fourth floor slipped a note under every door, offering to do shopping for anyone who couldn't go out."
+    },
+    {
+      "index": 5,
+      "text": "Within a week, the building had a group chat."
+    },
+    {
+      "index": 6,
+      "text": "People swapped recipes, lent each other tools and organised a weekly concert from their balconies."
+    },
+    {
+      "index": 7,
+      "text": "Even the elderly man downstairs, it turned out, had once been a professional violinist, and he became the star of the Friday evening performances."
+    },
+    {
+      "index": 8,
+      "text": "Researchers have found that strong neighbourhood ties are linked to better mental health, lower crime and greater resilience during emergencies."
+    },
+    {
+      "index": 9,
+      "text": "Yet in many cities, people are less likely to know their neighbours than previous generations were, partly because they move more often and spend more time online."
+    },
+    {
+      "index": 10,
+      "text": "Several cities now support initiatives such as neighbours' days and shared gardens to encourage contact."
+    },
+    {
+      "index": 11,
+      "text": "In Hugo's building, the concerts have ended, but the group chat is still active."
+    },
+    {
+      "index": 12,
+      "text": "'The funny thing is,' says Inès, 'all it took was one note."
+    },
+    {
+      "index": 13,
+      "text": "Somebody just had to go first.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

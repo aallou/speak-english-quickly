@@ -1,0 +1,241 @@
+{
+  "level": "B2+",
+  "module": 1,
+  "module_title_fr": "Identités",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m01-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The name change",
+  "theme_fr": "Changer de nom",
+  "passage": {
+    "title": "The name change",
+    "text": "When Sung-min moved to Toronto at the age of twelve, his teacher suggested, with the best of intentions, that he choose an English name. 'It'll make things easier for everyone,' she said. So he became Simon. For almost twenty years, he introduced himself as Simon at work, at parties and on his business cards. His Korean name was reserved for his family. Last year, however, something shifted. At his grandmother's funeral in Seoul, he heard dozens of relatives call him Sung-min, and he felt an unexpected sense of loss. He realised that by adopting an English name, he had been quietly editing a part of himself to make others comfortable. When he got back to Toronto, he emailed his colleagues to announce that he would now be using his birth name. The reactions varied. Most people adjusted quickly, some mispronounced it for weeks, and one manager asked, half-jokingly, whether it was really necessary. It was, Sung-min insists. Research suggests that people with non-Western names sometimes face discrimination in job applications, which partly explains why many immigrants anglicise their names. 'I understand why people do it,' he says. 'But a name isn't a costume. I'd rather people make the effort to learn mine.'",
+    "word_count": 202
+  },
+  "grammar": {
+    "title_fr": "Would rather et had better",
+    "explanation_fr": "Would rather + base verbale exprime une préférence personnelle. Would rather + sujet + prétérit exprime ce qu'on préfèrerait que quelqu'un d'autre fasse. Had better + base verbale donne un conseil fort ou un avertissement.",
+    "examples_en": [
+      "I'd rather people make the effort to learn mine. (langue courante)",
+      "I'd rather you called me Sung-min.",
+      "You'd better check how to pronounce it."
+    ],
+    "tip_fr": "En anglais soutenu : I'd rather people made the effort (prétérit), mais le présent est très courant à l'oral."
+  },
+  "vocabulary": [
+    {
+      "word": "with the best of intentions",
+      "part_of_speech": "expr.",
+      "form_in_text": "with the best of intentions",
+      "definition_en": "trying to help, even if the result is bad",
+      "translation_fr": "avec les meilleures intentions",
+      "example_en": "She did it with the best of intentions."
+    },
+    {
+      "word": "introduce yourself",
+      "part_of_speech": "v.",
+      "form_in_text": "introduced himself",
+      "definition_en": "to tell someone your name when you meet",
+      "translation_fr": "se présenter",
+      "example_en": "Let me introduce myself."
+    },
+    {
+      "word": "business card",
+      "part_of_speech": "n.",
+      "form_in_text": "business cards",
+      "definition_en": "a small card with your name and job",
+      "translation_fr": "carte de visite",
+      "example_en": "Here's my business card."
+    },
+    {
+      "word": "reserve",
+      "part_of_speech": "v.",
+      "form_in_text": "reserved",
+      "definition_en": "to keep something for a particular use",
+      "translation_fr": "réserver",
+      "example_en": "This table is reserved for guests."
+    },
+    {
+      "word": "shift",
+      "part_of_speech": "v.",
+      "form_in_text": "shifted",
+      "definition_en": "to change slightly",
+      "translation_fr": "changer, évoluer",
+      "example_en": "Public opinion has shifted."
+    },
+    {
+      "word": "funeral",
+      "part_of_speech": "n.",
+      "form_in_text": "funeral",
+      "definition_en": "a ceremony for a person who has died",
+      "translation_fr": "enterrement, obsèques",
+      "example_en": "The funeral was on Monday."
+    },
+    {
+      "word": "relative",
+      "part_of_speech": "n.",
+      "form_in_text": "relatives",
+      "definition_en": "a member of your family",
+      "translation_fr": "parent, proche",
+      "example_en": "All my relatives came to the wedding."
+    },
+    {
+      "word": "adopt",
+      "part_of_speech": "v.",
+      "form_in_text": "adopting",
+      "definition_en": "to start to use something",
+      "translation_fr": "adopter",
+      "example_en": "They adopted a new approach."
+    },
+    {
+      "word": "vary",
+      "part_of_speech": "v.",
+      "form_in_text": "varied",
+      "definition_en": "to be different",
+      "translation_fr": "varier",
+      "example_en": "Prices vary from shop to shop."
+    },
+    {
+      "word": "adjust",
+      "part_of_speech": "v.",
+      "form_in_text": "adjusted",
+      "definition_en": "to get used to a new situation",
+      "translation_fr": "s'adapter",
+      "example_en": "It took me a week to adjust."
+    },
+    {
+      "word": "mispronounce",
+      "part_of_speech": "v.",
+      "form_in_text": "mispronounced",
+      "definition_en": "to say a word incorrectly",
+      "translation_fr": "mal prononcer",
+      "example_en": "Everyone mispronounces my surname."
+    },
+    {
+      "word": "half-jokingly",
+      "part_of_speech": "adv.",
+      "form_in_text": "half-jokingly",
+      "definition_en": "partly joking and partly serious",
+      "translation_fr": "à moitié en plaisantant",
+      "example_en": "He said it half-jokingly."
+    },
+    {
+      "word": "discrimination",
+      "part_of_speech": "n.",
+      "form_in_text": "discrimination",
+      "definition_en": "unfair treatment because of who you are",
+      "translation_fr": "discrimination",
+      "example_en": "Discrimination at work is illegal."
+    },
+    {
+      "word": "anglicise",
+      "part_of_speech": "v.",
+      "form_in_text": "anglicise",
+      "definition_en": "to make something more English",
+      "translation_fr": "angliciser",
+      "example_en": "Many immigrants anglicised their names.",
+      "variant_us": "anglicize",
+      "variant_uk": "anglicise"
+    },
+    {
+      "word": "costume",
+      "part_of_speech": "n.",
+      "form_in_text": "costume",
+      "definition_en": "clothes worn to look like someone else",
+      "translation_fr": "costume, déguisement",
+      "example_en": "She wore a pirate costume."
+    }
+  ],
+  "speaking_prompts": [
+    "What does your name mean to you?",
+    "Tell me three things you would rather do and one thing people had better not do.",
+    "Describe someone who changed their name or identity.",
+    "Should immigrants adapt their names to their new country? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Sung-min moved to Toronto at the age of twelve, his teacher suggested, with the best of intentions, that he choose an English name."
+    },
+    {
+      "index": 2,
+      "text": "'It'll make things easier for everyone,' she said."
+    },
+    {
+      "index": 3,
+      "text": "So he became Simon."
+    },
+    {
+      "index": 4,
+      "text": "For almost twenty years, he introduced himself as Simon at work, at parties and on his business cards."
+    },
+    {
+      "index": 5,
+      "text": "His Korean name was reserved for his family."
+    },
+    {
+      "index": 6,
+      "text": "Last year, however, something shifted."
+    },
+    {
+      "index": 7,
+      "text": "At his grandmother's funeral in Seoul, he heard dozens of relatives call him Sung-min, and he felt an unexpected sense of loss."
+    },
+    {
+      "index": 8,
+      "text": "He realised that by adopting an English name, he had been quietly editing a part of himself to make others comfortable."
+    },
+    {
+      "index": 9,
+      "text": "When he got back to Toronto, he emailed his colleagues to announce that he would now be using his birth name."
+    },
+    {
+      "index": 10,
+      "text": "The reactions varied."
+    },
+    {
+      "index": 11,
+      "text": "Most people adjusted quickly, some mispronounced it for weeks, and one manager asked, half-jokingly, whether it was really necessary."
+    },
+    {
+      "index": 12,
+      "text": "It was, Sung-min insists."
+    },
+    {
+      "index": 13,
+      "text": "Research suggests that people with non-Western names sometimes face discrimination in job applications, which partly explains why many immigrants anglicise their names."
+    },
+    {
+      "index": 14,
+      "text": "'I understand why people do it,' he says."
+    },
+    {
+      "index": 15,
+      "text": "'But a name isn't a costume."
+    },
+    {
+      "index": 16,
+      "text": "I'd rather people make the effort to learn mine.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

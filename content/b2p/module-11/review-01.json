@@ -1,0 +1,239 @@
+{
+  "level": "B2+",
+  "module": 11,
+  "module_title_fr": "Relations humaines",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m11-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Bridges between people",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Bridges between people",
+    "text": "It was during the lockdown that I finally got to know my neighbours. No sooner had someone created a group chat than people started swapping recipes and offering help. The man downstairs, who used to complain about footsteps, turned out to be a retired violinist, and his balcony concerts revived the whole street. All it took was one note under a door. That experience taught me how much our wellbeing depends on human ties. It also helped me repair an old friendship. A school friend and I had grown apart after a silly argument, and for years I had been waiting for her to apologise. What I had underestimated was how much relief an apology can bring. I finally called her and acknowledged my part, without any justification. Never have I felt so light. Rarely does a reunion feel so natural: within minutes, the old familiarity was back, as if nothing had happened. We now meet in person every month. Resentment, I've learnt the hard way, only hurts the person who holds on to it.",
+    "word_count": 175
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "lockdown",
+      "from_unit": 3
+    },
+    {
+      "word": "no sooner… than",
+      "from_unit": 1
+    },
+    {
+      "word": "group chat",
+      "from_unit": 3
+    },
+    {
+      "word": "swap",
+      "from_unit": 3
+    },
+    {
+      "word": "footstep",
+      "from_unit": 3
+    },
+    {
+      "word": "turn out",
+      "from_unit": 3
+    },
+    {
+      "word": "violinist",
+      "from_unit": 3
+    },
+    {
+      "word": "balcony",
+      "from_unit": 3
+    },
+    {
+      "word": "revive",
+      "from_unit": 1
+    },
+    {
+      "word": "all it took",
+      "from_unit": 3
+    },
+    {
+      "word": "wellbeing",
+      "from_unit": 1
+    },
+    {
+      "word": "tie",
+      "from_unit": 3
+    },
+    {
+      "word": "repair",
+      "from_unit": 2
+    },
+    {
+      "word": "grow apart",
+      "from_unit": 1
+    },
+    {
+      "word": "apologise",
+      "from_unit": 2
+    },
+    {
+      "word": "underestimate",
+      "from_unit": 2
+    },
+    {
+      "word": "relief",
+      "from_unit": 2
+    },
+    {
+      "word": "acknowledge",
+      "from_unit": 2
+    },
+    {
+      "word": "justification",
+      "from_unit": 2
+    },
+    {
+      "word": "reunion",
+      "from_unit": 1
+    },
+    {
+      "word": "familiarity",
+      "from_unit": 1
+    },
+    {
+      "word": "in person",
+      "from_unit": 1
+    },
+    {
+      "word": "resentment",
+      "from_unit": 2
+    },
+    {
+      "word": "the hard way",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Phrases clivées",
+      "items": [
+        {
+          "sentence": "The lockdown helped me know my neighbours. → It was the lockdown ___ helped me.",
+          "answer": "that"
+        },
+        {
+          "sentence": "I underestimated the relief. → What I underestimated ___ the relief.",
+          "answer": "was"
+        }
+      ]
+    },
+    {
+      "point": "Inversion négative",
+      "items": [
+        {
+          "sentence": "I have never felt so light. → Never ___ I felt so light.",
+          "answer": "have"
+        },
+        {
+          "sentence": "A reunion rarely feels so natural. → Rarely ___ a reunion feel so natural.",
+          "answer": "does"
+        }
+      ]
+    },
+    {
+      "point": "No sooner et all it took",
+      "items": [
+        {
+          "sentence": "No sooner had she called ___ we were laughing.",
+          "answer": "than"
+        },
+        {
+          "sentence": "___ it took was one note.",
+          "answer": "All"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a relationship that changed your life. Use at least four words from this module.",
+    "Emphasise the most important moment using It was… that and What… was.",
+    "Describe a time when you made peace with someone.",
+    "What makes a good neighbour or a good friend? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "It was during the lockdown that I finally got to know my neighbours."
+    },
+    {
+      "index": 2,
+      "text": "No sooner had someone created a group chat than people started swapping recipes and offering help."
+    },
+    {
+      "index": 3,
+      "text": "The man downstairs, who used to complain about footsteps, turned out to be a retired violinist, and his balcony concerts revived the whole street."
+    },
+    {
+      "index": 4,
+      "text": "All it took was one note under a door."
+    },
+    {
+      "index": 5,
+      "text": "That experience taught me how much our wellbeing depends on human ties."
+    },
+    {
+      "index": 6,
+      "text": "It also helped me repair an old friendship."
+    },
+    {
+      "index": 7,
+      "text": "A school friend and I had grown apart after a silly argument, and for years I had been waiting for her to apologise."
+    },
+    {
+      "index": 8,
+      "text": "What I had underestimated was how much relief an apology can bring."
+    },
+    {
+      "index": 9,
+      "text": "I finally called her and acknowledged my part, without any justification."
+    },
+    {
+      "index": 10,
+      "text": "Never have I felt so light."
+    },
+    {
+      "index": 11,
+      "text": "Rarely does a reunion feel so natural: within minutes, the old familiarity was back, as if nothing had happened."
+    },
+    {
+      "index": 12,
+      "text": "We now meet in person every month."
+    },
+    {
+      "index": 13,
+      "text": "Resentment, I've learnt the hard way, only hurts the person who holds on to it."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

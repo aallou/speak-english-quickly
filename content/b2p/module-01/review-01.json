@@ -1,0 +1,203 @@
+{
+  "level": "B2+",
+  "module": 1,
+  "module_title_fr": "Identités",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m01-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Who we really are",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Who we really are",
+    "text": "It wasn't until my aunt took a DNA test that our family started talking seriously about identity. The results turned her sense of self upside down. Astonishingly, she discovered that her ancestry was partly Scandinavian, and more startling still, that she had a half-brother in Norway. What shocked her most was not the percentages but the secret her late father had kept. At first, she hesitated, but she eventually contacted him, and the two of them get on remarkably well. Meanwhile, my cousin, who was born in London to Nigerian parents, has started using her birth name again instead of the English one she had adopted as a child. The thing is, she had always felt she had to justify her background. She would rather people learnt to pronounce her name than pretend it didn't exist. These stories made me realise that identity is never simple. It's not that we lose our heritage when we move or mix; it's that we keep adding to it. We all belong to more than one story.",
+    "word_count": 173
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "it wasn't until",
+      "from_unit": 1
+    },
+    {
+      "word": "upside down",
+      "from_unit": 3
+    },
+    {
+      "word": "astonishingly",
+      "from_unit": 3
+    },
+    {
+      "word": "ancestry",
+      "from_unit": 3
+    },
+    {
+      "word": "startling",
+      "from_unit": 3
+    },
+    {
+      "word": "half-brother",
+      "from_unit": 3
+    },
+    {
+      "word": "late",
+      "from_unit": 3
+    },
+    {
+      "word": "hesitate",
+      "from_unit": 3
+    },
+    {
+      "word": "remarkably",
+      "from_unit": 3
+    },
+    {
+      "word": "adopt",
+      "from_unit": 2
+    },
+    {
+      "word": "the thing is",
+      "from_unit": 1
+    },
+    {
+      "word": "justify",
+      "from_unit": 1
+    },
+    {
+      "word": "background",
+      "from_unit": 1
+    },
+    {
+      "word": "would rather",
+      "from_unit": 2
+    },
+    {
+      "word": "heritage",
+      "from_unit": 3
+    },
+    {
+      "word": "belong",
+      "from_unit": 1
+    },
+    {
+      "word": "identity",
+      "from_unit": 1
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "La mise en relief",
+      "items": [
+        {
+          "sentence": "She understood only when she met her brother. → It wasn't ___ she met her brother that she understood.",
+          "answer": "until"
+        },
+        {
+          "sentence": "___ shocked her most was the secret.",
+          "answer": "What"
+        }
+      ]
+    },
+    {
+      "point": "Would rather / had better",
+      "items": [
+        {
+          "sentence": "She would rather people ___ (learn) her name.",
+          "answer": "learnt"
+        },
+        {
+          "sentence": "You'd ___ ask before you take a photo.",
+          "answer": "better"
+        }
+      ]
+    },
+    {
+      "point": "Adverbes de phrase",
+      "items": [
+        {
+          "sentence": "___ , nobody knew about her sister. (étonnamment)",
+          "answer": "Astonishingly"
+        },
+        {
+          "sentence": "More startling ___ was the secret.",
+          "answer": "still"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about something you discovered about your family or your identity. Use at least four words from this module.",
+    "Explain what makes you who you are, using What… is and It wasn't until.",
+    "Describe a tradition you have inherited.",
+    "Are we shaped more by our family or by our environment? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "It wasn't until my aunt took a DNA test that our family started talking seriously about identity."
+    },
+    {
+      "index": 2,
+      "text": "The results turned her sense of self upside down."
+    },
+    {
+      "index": 3,
+      "text": "Astonishingly, she discovered that her ancestry was partly Scandinavian, and more startling still, that she had a half-brother in Norway."
+    },
+    {
+      "index": 4,
+      "text": "What shocked her most was not the percentages but the secret her late father had kept."
+    },
+    {
+      "index": 5,
+      "text": "At first, she hesitated, but she eventually contacted him, and the two of them get on remarkably well."
+    },
+    {
+      "index": 6,
+      "text": "Meanwhile, my cousin, who was born in London to Nigerian parents, has started using her birth name again instead of the English one she had adopted as a child."
+    },
+    {
+      "index": 7,
+      "text": "The thing is, she had always felt she had to justify her background."
+    },
+    {
+      "index": 8,
+      "text": "She would rather people learnt to pronounce her name than pretend it didn't exist."
+    },
+    {
+      "index": 9,
+      "text": "These stories made me realise that identity is never simple."
+    },
+    {
+      "index": 10,
+      "text": "It's not that we lose our heritage when we move or mix; it's that we keep adding to it."
+    },
+    {
+      "index": 11,
+      "text": "We all belong to more than one story."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

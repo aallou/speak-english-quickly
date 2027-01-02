@@ -1,0 +1,237 @@
+{
+  "level": "B2+",
+  "module": 3,
+  "module_title_fr": "Justice et société",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m03-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Getting caught",
+  "theme_fr": "Petites infractions et grandes conséquences",
+  "passage": {
+    "title": "Getting caught",
+    "text": "Last summer, nineteen-year-old Oscar got caught shoplifting a pair of headphones from an electronics store. It was the first time he had stolen anything, and he still can't fully explain why he did it. 'I think I wanted to see if I could get away with it,' he admits. He couldn't. A security guard stopped him at the exit, and the police were called. Oscar got arrested, fingerprinted and held at the station for six hours. Because it was a first offence and the item was worth less than a hundred euros, he was offered an alternative to prosecution: a restorative justice programme. Instead of going to court, he met the store manager face to face, listened to how theft affects small staff teams who are sometimes blamed for losses, and apologised. He also did forty hours of community service at a food bank. Research suggests that restorative approaches can reduce reoffending, particularly among young people, because they force offenders to confront the human consequences of their actions. Critics argue that they can be seen as a soft option. Oscar disagrees. 'Prison would have been easier in some ways,' he says. 'Looking that woman in the eye was the hardest thing I've ever done. I never want to feel that ashamed again.'",
+    "word_count": 212
+  },
+  "grammar": {
+    "title_fr": "Le passif avec get",
+    "explanation_fr": "Dans la langue parlée, get + participe passé remplace souvent be au passif, surtout pour des événements soudains, inattendus ou négatifs : get caught, get arrested, get fired, get hurt. Il insiste sur le changement de situation.",
+    "examples_en": [
+      "Oscar got caught shoplifting a pair of headphones.",
+      "Oscar got arrested and fingerprinted.",
+      "Staff are sometimes blamed for losses. (passif avec be)"
+    ],
+    "tip_fr": "Get away with something signifie « s'en tirer sans punition » : He thought he could get away with it."
+  },
+  "vocabulary": [
+    {
+      "word": "get caught",
+      "part_of_speech": "v.",
+      "form_in_text": "got caught",
+      "definition_en": "to be discovered doing something wrong",
+      "translation_fr": "se faire prendre",
+      "example_en": "He got caught cheating in the exam."
+    },
+    {
+      "word": "shoplift",
+      "part_of_speech": "v.",
+      "form_in_text": "shoplifting",
+      "definition_en": "to steal from a shop",
+      "translation_fr": "voler à l'étalage",
+      "example_en": "Shoplifting is a crime."
+    },
+    {
+      "word": "get away with",
+      "part_of_speech": "v.",
+      "form_in_text": "get away with",
+      "definition_en": "to do something wrong without being punished",
+      "translation_fr": "s'en tirer sans punition",
+      "example_en": "He cheated and got away with it."
+    },
+    {
+      "word": "security guard",
+      "part_of_speech": "n.",
+      "form_in_text": "security guard",
+      "definition_en": "a person employed to protect a building",
+      "translation_fr": "agent de sécurité",
+      "example_en": "The security guard checked my bag."
+    },
+    {
+      "word": "get arrested",
+      "part_of_speech": "v.",
+      "form_in_text": "got arrested",
+      "definition_en": "to be taken by the police",
+      "translation_fr": "se faire arrêter",
+      "example_en": "He got arrested at the airport."
+    },
+    {
+      "word": "fingerprint",
+      "part_of_speech": "v.",
+      "form_in_text": "fingerprinted",
+      "definition_en": "to record someone's fingerprints",
+      "translation_fr": "relever les empreintes",
+      "example_en": "The suspect was fingerprinted."
+    },
+    {
+      "word": "offence",
+      "part_of_speech": "n.",
+      "form_in_text": "offence",
+      "definition_en": "a crime or illegal act",
+      "translation_fr": "délit, infraction",
+      "example_en": "Speeding is an offence.",
+      "variant_us": "offense",
+      "variant_uk": "offence"
+    },
+    {
+      "word": "prosecution",
+      "part_of_speech": "n.",
+      "form_in_text": "prosecution",
+      "definition_en": "the process of taking someone to court",
+      "translation_fr": "poursuites judiciaires",
+      "example_en": "He avoided prosecution."
+    },
+    {
+      "word": "restorative justice",
+      "part_of_speech": "n.",
+      "form_in_text": "restorative justice",
+      "definition_en": "a system where offenders meet victims to repair harm",
+      "translation_fr": "justice réparatrice",
+      "example_en": "Restorative justice brings victims and offenders together."
+    },
+    {
+      "word": "face to face",
+      "part_of_speech": "expr.",
+      "form_in_text": "face to face",
+      "definition_en": "in the same place, in person",
+      "translation_fr": "en face à face",
+      "example_en": "We finally met face to face."
+    },
+    {
+      "word": "theft",
+      "part_of_speech": "n.",
+      "form_in_text": "theft",
+      "definition_en": "the crime of stealing",
+      "translation_fr": "vol",
+      "example_en": "Car theft is common in this area."
+    },
+    {
+      "word": "community service",
+      "part_of_speech": "n.",
+      "form_in_text": "community service",
+      "definition_en": "unpaid work as a punishment",
+      "translation_fr": "travaux d'intérêt général",
+      "example_en": "He was sentenced to community service."
+    },
+    {
+      "word": "offender",
+      "part_of_speech": "n.",
+      "form_in_text": "offenders",
+      "definition_en": "a person who has committed a crime",
+      "translation_fr": "délinquant, contrevenant",
+      "example_en": "Young offenders need support."
+    },
+    {
+      "word": "confront",
+      "part_of_speech": "v.",
+      "form_in_text": "confront",
+      "definition_en": "to face a difficult situation",
+      "translation_fr": "affronter, faire face à",
+      "example_en": "You need to confront your fears."
+    },
+    {
+      "word": "soft option",
+      "part_of_speech": "n.",
+      "form_in_text": "soft option",
+      "definition_en": "an easier choice that avoids difficulty",
+      "translation_fr": "solution de facilité",
+      "example_en": "Some see community service as a soft option."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever seen someone get caught doing something wrong?",
+    "Tell a short story with get caught, get arrested or get fired.",
+    "Describe a punishment you think is fair for a small crime.",
+    "Is restorative justice better than prison for young offenders? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last summer, nineteen-year-old Oscar got caught shoplifting a pair of headphones from an electronics store."
+    },
+    {
+      "index": 2,
+      "text": "It was the first time he had stolen anything, and he still can't fully explain why he did it."
+    },
+    {
+      "index": 3,
+      "text": "'I think I wanted to see if I could get away with it,' he admits."
+    },
+    {
+      "index": 4,
+      "text": "He couldn't."
+    },
+    {
+      "index": 5,
+      "text": "A security guard stopped him at the exit, and the police were called."
+    },
+    {
+      "index": 6,
+      "text": "Oscar got arrested, fingerprinted and held at the station for six hours."
+    },
+    {
+      "index": 7,
+      "text": "Because it was a first offence and the item was worth less than a hundred euros, he was offered an alternative to prosecution: a restorative justice programme."
+    },
+    {
+      "index": 8,
+      "text": "Instead of going to court, he met the store manager face to face, listened to how theft affects small staff teams who are sometimes blamed for losses, and apologised."
+    },
+    {
+      "index": 9,
+      "text": "He also did forty hours of community service at a food bank."
+    },
+    {
+      "index": 10,
+      "text": "Research suggests that restorative approaches can reduce reoffending, particularly among young people, because they force offenders to confront the human consequences of their actions."
+    },
+    {
+      "index": 11,
+      "text": "Critics argue that they can be seen as a soft option."
+    },
+    {
+      "index": 12,
+      "text": "Oscar disagrees."
+    },
+    {
+      "index": 13,
+      "text": "'Prison would have been easier in some ways,' he says."
+    },
+    {
+      "index": 14,
+      "text": "'Looking that woman in the eye was the hardest thing I've ever done."
+    },
+    {
+      "index": 15,
+      "text": "I never want to feel that ashamed again.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

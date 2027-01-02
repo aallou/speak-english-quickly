@@ -1,0 +1,211 @@
+{
+  "level": "B2+",
+  "module": 4,
+  "module_title_fr": "Mémoire et histoire",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m04-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "What we remember",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "What we remember",
+    "text": "When my grandmother's house was cleared out last spring, we found a bundle of faded photographs in the attic. On the back of one was written a name none of us recognised. Hardly had my mother seen it when she burst into tears. It turned out to be her older brother, who had died as a baby and whom nobody had ever mentioned. My mother had vivid memories of a happy childhood, but as she recalled more details, she began to wonder whether they were accurate. Her siblings remembered things differently, each convinced they were right. Memory, we realised, is not so much a record as a reconstruction, distorted by time and by what we choose to forget. Just because a story is told with confidence doesn't mean it's true. We donated some of the belongings to a local archive and kept the photograph. For my mother, discovering the truth was heartbreaking but also brought a kind of closure. 'We would do well to talk more about the past,' she says, 'before it disappears with the people who lived it.'",
+    "word_count": 180
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "clear out",
+      "from_unit": 1
+    },
+    {
+      "word": "bundle",
+      "from_unit": 1
+    },
+    {
+      "word": "faded",
+      "from_unit": 1
+    },
+    {
+      "word": "attic",
+      "from_unit": 1
+    },
+    {
+      "word": "hardly… when",
+      "from_unit": 1
+    },
+    {
+      "word": "vivid",
+      "from_unit": 3
+    },
+    {
+      "word": "recall",
+      "from_unit": 3
+    },
+    {
+      "word": "accurately",
+      "from_unit": 3
+    },
+    {
+      "word": "sibling",
+      "from_unit": 3
+    },
+    {
+      "word": "not so much… as",
+      "from_unit": 3
+    },
+    {
+      "word": "reconstruction",
+      "from_unit": 3
+    },
+    {
+      "word": "distort",
+      "from_unit": 3
+    },
+    {
+      "word": "just because",
+      "from_unit": 3
+    },
+    {
+      "word": "donate",
+      "from_unit": 2
+    },
+    {
+      "word": "belongings",
+      "from_unit": 2
+    },
+    {
+      "word": "archive",
+      "from_unit": 1
+    },
+    {
+      "word": "heartbreaking",
+      "from_unit": 1
+    },
+    {
+      "word": "closure",
+      "from_unit": 2
+    },
+    {
+      "word": "would do well to",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Futur dans le passé et hardly",
+      "items": [
+        {
+          "sentence": "___ had she seen it when she burst into tears.",
+          "answer": "Hardly"
+        },
+        {
+          "sentence": "He promised he ___ come back.",
+          "answer": "would"
+        }
+      ]
+    },
+    {
+      "point": "Inversion après un lieu",
+      "items": [
+        {
+          "sentence": "A name was written on the back. → On the back ___ written a name.",
+          "answer": "was"
+        },
+        {
+          "sentence": "A museum stands in the palace. → In the palace ___ a museum.",
+          "answer": "stands"
+        }
+      ]
+    },
+    {
+      "point": "Comparaisons avancées",
+      "items": [
+        {
+          "sentence": "Memory is not so much a record ___ a reconstruction.",
+          "answer": "as"
+        },
+        {
+          "sentence": "Just ___ you remember it doesn't mean it's true.",
+          "answer": "because"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a family secret or a surprising discovery. Use at least four words from this module.",
+    "Describe a memory you are sure of, and one you are less sure of.",
+    "Describe an object that holds a strong memory for you.",
+    "Should we try to remember everything, or is forgetting healthy? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When my grandmother's house was cleared out last spring, we found a bundle of faded photographs in the attic."
+    },
+    {
+      "index": 2,
+      "text": "On the back of one was written a name none of us recognised."
+    },
+    {
+      "index": 3,
+      "text": "Hardly had my mother seen it when she burst into tears."
+    },
+    {
+      "index": 4,
+      "text": "It turned out to be her older brother, who had died as a baby and whom nobody had ever mentioned."
+    },
+    {
+      "index": 5,
+      "text": "My mother had vivid memories of a happy childhood, but as she recalled more details, she began to wonder whether they were accurate."
+    },
+    {
+      "index": 6,
+      "text": "Her siblings remembered things differently, each convinced they were right."
+    },
+    {
+      "index": 7,
+      "text": "Memory, we realised, is not so much a record as a reconstruction, distorted by time and by what we choose to forget."
+    },
+    {
+      "index": 8,
+      "text": "Just because a story is told with confidence doesn't mean it's true."
+    },
+    {
+      "index": 9,
+      "text": "We donated some of the belongings to a local archive and kept the photograph."
+    },
+    {
+      "index": 10,
+      "text": "For my mother, discovering the truth was heartbreaking but also brought a kind of closure."
+    },
+    {
+      "index": 11,
+      "text": "'We would do well to talk more about the past,' she says, 'before it disappears with the people who lived it.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

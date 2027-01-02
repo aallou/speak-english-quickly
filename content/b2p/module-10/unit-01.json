@@ -1,0 +1,231 @@
+{
+  "level": "B2+",
+  "module": 10,
+  "module_title_fr": "Nature et risques",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m10-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The flood",
+  "theme_fr": "Vivre avec les inondations",
+  "passage": {
+    "title": "The flood",
+    "text": "The rain began on a Tuesday and didn't stop for three days. By Friday morning, the river that runs through the small town of Ahrweiler had risen by several metres, and water was pouring into the streets. Anna and her husband had just enough time to carry their children to the upper floor before the ground floor of their house disappeared under brown, muddy water. But for a neighbour who arrived in a rowing boat, they might have been trapped for days. Their home was badly damaged, but they were among the lucky ones. The floods that hit Germany and Belgium in July 2021 killed over two hundred people. Scientists later concluded that climate change had made such extreme rainfall significantly more likely. Investigations also found that warnings had been issued, but many residents had not received them in time, or had not understood how serious they were. Since then, the region has invested in better alert systems and flood defences, and many homes have been rebuilt with electrical systems on upper floors in case the water returns. Anna's family considered moving away, but decided to stay. 'If it weren't for our neighbours, we'd have left,' she says. 'This community carried us. Otherwise, we would never have had the strength to start again.'",
+    "word_count": 213
+  },
+  "grammar": {
+    "title_fr": "But for, if it weren't for, otherwise et in case",
+    "explanation_fr": "But for + nom (style soutenu) et if it weren't for / if it hadn't been for + nom expriment « sans… ». Otherwise signifie « sinon ». In case + présent exprime une précaution (« au cas où »), à ne pas confondre avec if.",
+    "examples_en": [
+      "But for a neighbour, they might have been trapped.",
+      "If it weren't for our neighbours, we'd have left.",
+      "Homes have been rebuilt in case the water returns."
+    ],
+    "tip_fr": "In case ≠ if : Take an umbrella in case it rains (par précaution) / If it rains, we'll stay home (condition)."
+  },
+  "vocabulary": [
+    {
+      "word": "pour",
+      "part_of_speech": "v.",
+      "form_in_text": "pouring",
+      "definition_en": "to flow quickly in large amounts",
+      "translation_fr": "se déverser, couler à flots",
+      "example_en": "Water was pouring through the roof."
+    },
+    {
+      "word": "upper",
+      "part_of_speech": "adj.",
+      "form_in_text": "upper",
+      "definition_en": "higher",
+      "translation_fr": "supérieur",
+      "example_en": "They live on an upper floor."
+    },
+    {
+      "word": "but for",
+      "part_of_speech": "prep.",
+      "form_in_text": "But for",
+      "definition_en": "without, if it were not for",
+      "translation_fr": "sans",
+      "example_en": "But for your help, I would have failed."
+    },
+    {
+      "word": "rowing boat",
+      "part_of_speech": "n.",
+      "form_in_text": "rowing boat",
+      "definition_en": "a small boat moved with oars",
+      "translation_fr": "barque",
+      "example_en": "We hired a rowing boat on the lake.",
+      "variant_us": "rowboat",
+      "variant_uk": "rowing boat"
+    },
+    {
+      "word": "trapped",
+      "part_of_speech": "adj.",
+      "form_in_text": "trapped",
+      "definition_en": "unable to escape",
+      "translation_fr": "pris au piège",
+      "example_en": "They were trapped in the lift."
+    },
+    {
+      "word": "extreme",
+      "part_of_speech": "adj.",
+      "form_in_text": "extreme",
+      "definition_en": "very great or severe",
+      "translation_fr": "extrême",
+      "example_en": "The region faces extreme weather."
+    },
+    {
+      "word": "rainfall",
+      "part_of_speech": "n.",
+      "form_in_text": "rainfall",
+      "definition_en": "the amount of rain that falls",
+      "translation_fr": "précipitations",
+      "example_en": "Rainfall was very heavy this year."
+    },
+    {
+      "word": "warning",
+      "part_of_speech": "n.",
+      "form_in_text": "warnings",
+      "definition_en": "information about danger",
+      "translation_fr": "avertissement, alerte",
+      "example_en": "The government issued a flood warning."
+    },
+    {
+      "word": "issue",
+      "part_of_speech": "v.",
+      "form_in_text": "issued",
+      "definition_en": "to officially give or announce",
+      "translation_fr": "émettre",
+      "example_en": "The police issued a statement."
+    },
+    {
+      "word": "alert",
+      "part_of_speech": "n.",
+      "form_in_text": "alert",
+      "definition_en": "a warning of danger",
+      "translation_fr": "alerte",
+      "example_en": "The phone sent an emergency alert."
+    },
+    {
+      "word": "flood defence",
+      "part_of_speech": "n.",
+      "form_in_text": "flood defences",
+      "definition_en": "a barrier built to stop floods",
+      "translation_fr": "ouvrage de protection contre les crues",
+      "example_en": "The town built new flood defences.",
+      "variant_us": "flood defense",
+      "variant_uk": "flood defence"
+    },
+    {
+      "word": "in case",
+      "part_of_speech": "conj.",
+      "form_in_text": "in case",
+      "definition_en": "as a precaution if",
+      "translation_fr": "au cas où",
+      "example_en": "Take a coat in case it gets cold."
+    },
+    {
+      "word": "if it weren't for",
+      "part_of_speech": "expr.",
+      "form_in_text": "If it weren't for",
+      "definition_en": "without",
+      "translation_fr": "si ce n'était pas pour, sans",
+      "example_en": "If it weren't for her, I'd be lost."
+    },
+    {
+      "word": "otherwise",
+      "part_of_speech": "adv.",
+      "form_in_text": "Otherwise",
+      "definition_en": "if not, or else",
+      "translation_fr": "sinon",
+      "example_en": "Hurry up, otherwise we'll be late."
+    },
+    {
+      "word": "strength",
+      "part_of_speech": "n.",
+      "form_in_text": "strength",
+      "definition_en": "the ability to deal with difficulty",
+      "translation_fr": "force",
+      "example_en": "She found the strength to continue."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever experienced extreme weather? What happened?",
+    "Describe three precautions you take, using in case.",
+    "Tell me about a person without whom your life would be different, using If it weren't for…",
+    "Should people be allowed to rebuild in areas at risk of flooding? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "The rain began on a Tuesday and didn't stop for three days."
+    },
+    {
+      "index": 2,
+      "text": "By Friday morning, the river that runs through the small town of Ahrweiler had risen by several metres, and water was pouring into the streets."
+    },
+    {
+      "index": 3,
+      "text": "Anna and her husband had just enough time to carry their children to the upper floor before the ground floor of their house disappeared under brown, muddy water."
+    },
+    {
+      "index": 4,
+      "text": "But for a neighbour who arrived in a rowing boat, they might have been trapped for days."
+    },
+    {
+      "index": 5,
+      "text": "Their home was badly damaged, but they were among the lucky ones."
+    },
+    {
+      "index": 6,
+      "text": "The floods that hit Germany and Belgium in July 2021 killed over two hundred people."
+    },
+    {
+      "index": 7,
+      "text": "Scientists later concluded that climate change had made such extreme rainfall significantly more likely."
+    },
+    {
+      "index": 8,
+      "text": "Investigations also found that warnings had been issued, but many residents had not received them in time, or had not understood how serious they were."
+    },
+    {
+      "index": 9,
+      "text": "Since then, the region has invested in better alert systems and flood defences, and many homes have been rebuilt with electrical systems on upper floors in case the water returns."
+    },
+    {
+      "index": 10,
+      "text": "Anna's family considered moving away, but decided to stay."
+    },
+    {
+      "index": 11,
+      "text": "'If it weren't for our neighbours, we'd have left,' she says."
+    },
+    {
+      "index": 12,
+      "text": "'This community carried us."
+    },
+    {
+      "index": 13,
+      "text": "Otherwise, we would never have had the strength to start again.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

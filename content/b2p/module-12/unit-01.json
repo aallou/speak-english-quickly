@@ -1,0 +1,223 @@
+{
+  "level": "B2+",
+  "module": 12,
+  "module_title_fr": "Choisir sa vie",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m12-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The gap year at forty",
+  "theme_fr": "Faire une pause à mi-carrière",
+  "passage": {
+    "title": "The gap year at forty",
+    "text": "At forty-two, Sophie had a well-paid job in finance, a flat in Paris and a growing sense that something was missing. 'It's high time I did something for myself,' she told her manager one morning, surprising herself as much as him. Six months later, she had negotiated a year of unpaid leave and was on a plane to South America with a backpack and a list of places she had dreamt about since university. Career breaks in mid-life, sometimes called adult gap years, are becoming more common. Some people use them to travel, others to study, volunteer or care for relatives. Supposing you could take a year off tomorrow, what would you do with it? For many, the obstacle is not imagination but fear: fear of losing income, falling behind professionally or struggling to find work again. Career coaches say these fears are often exaggerated. Employers increasingly value the skills people gain during a break, such as adaptability, languages or leadership in volunteer projects, provided candidates can explain clearly what they did and why. Sophie returned to her company after the year, but not to the same role. She now leads a team working on sustainable investment, something she discovered while volunteering in Peru. 'Whatever happens next,' she says, 'I'll never again wait twenty years to ask myself what I really want.'",
+    "word_count": 222
+  },
+  "grammar": {
+    "title_fr": "Révision : hypothèses et structures avancées",
+    "explanation_fr": "It's high time + prétérit exprime qu'il est grand temps de faire quelque chose. Supposing / Suppose / What if + prétérit introduisent une hypothèse. Whatever, whoever, wherever signifient « quoi que, qui que, où que ». Provided (that) signifie « à condition que ».",
+    "examples_en": [
+      "It's high time I did something for myself.",
+      "Supposing you could take a year off, what would you do?",
+      "Whatever happens next, I'll never wait twenty years again."
+    ],
+    "tip_fr": "Après it's high time, on utilise le prétérit même si le sens est présent : It's high time we left."
+  },
+  "vocabulary": [
+    {
+      "word": "well-paid",
+      "part_of_speech": "adj.",
+      "form_in_text": "well-paid",
+      "definition_en": "earning a lot of money",
+      "translation_fr": "bien payé",
+      "example_en": "She has a well-paid job."
+    },
+    {
+      "word": "it's high time",
+      "part_of_speech": "expr.",
+      "form_in_text": "It's high time",
+      "definition_en": "it is urgent or overdue",
+      "translation_fr": "il est grand temps",
+      "example_en": "It's high time you found a job."
+    },
+    {
+      "word": "negotiate",
+      "part_of_speech": "v.",
+      "form_in_text": "negotiated",
+      "definition_en": "to discuss to reach an agreement",
+      "translation_fr": "négocier",
+      "example_en": "He negotiated a better salary."
+    },
+    {
+      "word": "unpaid leave",
+      "part_of_speech": "n.",
+      "form_in_text": "unpaid leave",
+      "definition_en": "time off work without salary",
+      "translation_fr": "congé sans solde",
+      "example_en": "She took six months' unpaid leave."
+    },
+    {
+      "word": "backpack",
+      "part_of_speech": "n.",
+      "form_in_text": "backpack",
+      "definition_en": "a bag carried on the back",
+      "translation_fr": "sac à dos",
+      "example_en": "He travelled with just a backpack."
+    },
+    {
+      "word": "career break",
+      "part_of_speech": "n.",
+      "form_in_text": "Career breaks",
+      "definition_en": "a period away from work",
+      "translation_fr": "pause dans la carrière",
+      "example_en": "She took a career break to travel."
+    },
+    {
+      "word": "supposing",
+      "part_of_speech": "conj.",
+      "form_in_text": "Supposing",
+      "definition_en": "if, imagine that",
+      "translation_fr": "à supposer que",
+      "example_en": "Supposing you won the lottery, what would you do?"
+    },
+    {
+      "word": "income",
+      "part_of_speech": "n.",
+      "form_in_text": "income",
+      "definition_en": "money received regularly",
+      "translation_fr": "revenus",
+      "example_en": "Their income has increased."
+    },
+    {
+      "word": "fall behind",
+      "part_of_speech": "v.",
+      "form_in_text": "falling behind",
+      "definition_en": "to fail to keep up",
+      "translation_fr": "prendre du retard",
+      "example_en": "He's falling behind at school."
+    },
+    {
+      "word": "exaggerated",
+      "part_of_speech": "adj.",
+      "form_in_text": "exaggerated",
+      "definition_en": "made bigger than reality",
+      "translation_fr": "exagéré",
+      "example_en": "The reports were exaggerated."
+    },
+    {
+      "word": "adaptability",
+      "part_of_speech": "n.",
+      "form_in_text": "adaptability",
+      "definition_en": "the ability to change easily",
+      "translation_fr": "capacité d'adaptation",
+      "example_en": "Adaptability is a key skill."
+    },
+    {
+      "word": "leadership",
+      "part_of_speech": "n.",
+      "form_in_text": "leadership",
+      "definition_en": "the ability to lead a group",
+      "translation_fr": "leadership",
+      "example_en": "She showed great leadership."
+    },
+    {
+      "word": "provided",
+      "part_of_speech": "conj.",
+      "form_in_text": "provided",
+      "definition_en": "on condition that",
+      "translation_fr": "à condition que",
+      "example_en": "You can go provided you're back by ten."
+    },
+    {
+      "word": "investment",
+      "part_of_speech": "n.",
+      "form_in_text": "investment",
+      "definition_en": "putting money into something to make profit",
+      "translation_fr": "investissement",
+      "example_en": "Property is a good investment."
+    },
+    {
+      "word": "whatever",
+      "part_of_speech": "pron.",
+      "form_in_text": "Whatever",
+      "definition_en": "no matter what",
+      "translation_fr": "quoi que",
+      "example_en": "Whatever you decide, I'll support you."
+    }
+  ],
+  "speaking_prompts": [
+    "If you could take a year off, what would you do?",
+    "Tell me three things it's high time you did.",
+    "Describe a big decision you made and how you feel about it now.",
+    "Should everyone take a career break at some point? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "At forty-two, Sophie had a well-paid job in finance, a flat in Paris and a growing sense that something was missing."
+    },
+    {
+      "index": 2,
+      "text": "'It's high time I did something for myself,' she told her manager one morning, surprising herself as much as him."
+    },
+    {
+      "index": 3,
+      "text": "Six months later, she had negotiated a year of unpaid leave and was on a plane to South America with a backpack and a list of places she had dreamt about since university."
+    },
+    {
+      "index": 4,
+      "text": "Career breaks in mid-life, sometimes called adult gap years, are becoming more common."
+    },
+    {
+      "index": 5,
+      "text": "Some people use them to travel, others to study, volunteer or care for relatives."
+    },
+    {
+      "index": 6,
+      "text": "Supposing you could take a year off tomorrow, what would you do with it?"
+    },
+    {
+      "index": 7,
+      "text": "For many, the obstacle is not imagination but fear: fear of losing income, falling behind professionally or struggling to find work again."
+    },
+    {
+      "index": 8,
+      "text": "Career coaches say these fears are often exaggerated."
+    },
+    {
+      "index": 9,
+      "text": "Employers increasingly value the skills people gain during a break, such as adaptability, languages or leadership in volunteer projects, provided candidates can explain clearly what they did and why."
+    },
+    {
+      "index": 10,
+      "text": "Sophie returned to her company after the year, but not to the same role."
+    },
+    {
+      "index": 11,
+      "text": "She now leads a team working on sustainable investment, something she discovered while volunteering in Peru."
+    },
+    {
+      "index": 12,
+      "text": "'Whatever happens next,' she says, 'I'll never again wait twenty years to ask myself what I really want.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

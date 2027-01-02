@@ -1,0 +1,231 @@
+{
+  "level": "B2+",
+  "module": 3,
+  "module_title_fr": "Justice et société",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m03-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The wrongful conviction",
+  "theme_fr": "Réparer une erreur judiciaire",
+  "passage": {
+    "title": "The wrongful conviction",
+    "text": "In 1998, Daniel Reyes was convicted of a robbery he had always insisted he did not commit. The case against him rested largely on the testimony of a single eyewitness, who picked him out of a line-up weeks after the crime. He was sentenced to twenty-five years in prison. Throughout his imprisonment, Daniel kept writing to lawyers, journalists and charities. It was not until 2019 that a non-profit organisation agreed to review his case. Its investigators discovered that crucial evidence had never been tested, and DNA analysis of a glove found at the scene pointed to another man, who is alleged to have committed similar crimes. Daniel was released last spring after twenty-one years behind bars. He is to receive compensation from the state, although no sum can give him back the years he lost. Researchers estimate that eyewitness misidentification plays a role in the majority of wrongful convictions later overturned by DNA evidence. Human memory, it turns out, is far less reliable than juries tend to assume. Daniel now campaigns for reforms, including recording all police line-ups. 'I'm not bitter,' he says quietly. 'But the system is to blame, not just the individuals. If it happened to me, it could happen to anyone.'",
+    "word_count": 204
+  },
+  "grammar": {
+    "title_fr": "Be to + base verbale et le passif impersonnel",
+    "explanation_fr": "Be to + base verbale exprime un événement officiellement prévu, un ordre ou une décision (« doit, est censé »). Dans la presse judiciaire, on utilise souvent le passif impersonnel : be alleged / believed / said + to + base verbale (ou to have + participe passé pour le passé).",
+    "examples_en": [
+      "He is to receive compensation from the state.",
+      "Another man is alleged to have committed similar crimes.",
+      "The system is to blame."
+    ],
+    "tip_fr": "To blame s'utilise avec be dans le sens « être responsable » : Who is to blame?"
+  },
+  "vocabulary": [
+    {
+      "word": "convict",
+      "part_of_speech": "v.",
+      "form_in_text": "convicted",
+      "definition_en": "to officially decide in court that someone is guilty",
+      "translation_fr": "condamner, déclarer coupable",
+      "example_en": "He was convicted of fraud."
+    },
+    {
+      "word": "robbery",
+      "part_of_speech": "n.",
+      "form_in_text": "robbery",
+      "definition_en": "the crime of stealing with force",
+      "translation_fr": "vol, braquage",
+      "example_en": "The robbery happened at night."
+    },
+    {
+      "word": "testimony",
+      "part_of_speech": "n.",
+      "form_in_text": "testimony",
+      "definition_en": "a statement made in court",
+      "translation_fr": "témoignage",
+      "example_en": "Her testimony was crucial."
+    },
+    {
+      "word": "eyewitness",
+      "part_of_speech": "n.",
+      "form_in_text": "eyewitness",
+      "definition_en": "a person who saw an event",
+      "translation_fr": "témoin oculaire",
+      "example_en": "An eyewitness described the car."
+    },
+    {
+      "word": "line-up",
+      "part_of_speech": "n.",
+      "form_in_text": "line-up",
+      "definition_en": "a row of people shown to a witness to identify a suspect",
+      "translation_fr": "séance d'identification",
+      "example_en": "The witness picked him out of a line-up."
+    },
+    {
+      "word": "sentence",
+      "part_of_speech": "v.",
+      "form_in_text": "sentenced",
+      "definition_en": "to officially give a punishment in court",
+      "translation_fr": "condamner (à une peine)",
+      "example_en": "He was sentenced to five years."
+    },
+    {
+      "word": "imprisonment",
+      "part_of_speech": "n.",
+      "form_in_text": "imprisonment",
+      "definition_en": "the state of being in prison",
+      "translation_fr": "emprisonnement",
+      "example_en": "He faced life imprisonment."
+    },
+    {
+      "word": "non-profit",
+      "part_of_speech": "adj.",
+      "form_in_text": "non-profit",
+      "definition_en": "not intended to make money",
+      "translation_fr": "à but non lucratif",
+      "example_en": "She works for a non-profit organisation."
+    },
+    {
+      "word": "crucial",
+      "part_of_speech": "adj.",
+      "form_in_text": "crucial",
+      "definition_en": "extremely important",
+      "translation_fr": "crucial",
+      "example_en": "This decision is crucial."
+    },
+    {
+      "word": "allege",
+      "part_of_speech": "v.",
+      "form_in_text": "alleged",
+      "definition_en": "to claim without proof",
+      "translation_fr": "alléguer, présumer",
+      "example_en": "He is alleged to have stolen the money."
+    },
+    {
+      "word": "behind bars",
+      "part_of_speech": "expr.",
+      "form_in_text": "behind bars",
+      "definition_en": "in prison",
+      "translation_fr": "derrière les barreaux",
+      "example_en": "He spent ten years behind bars."
+    },
+    {
+      "word": "compensation",
+      "part_of_speech": "n.",
+      "form_in_text": "compensation",
+      "definition_en": "money paid for loss or damage",
+      "translation_fr": "indemnisation",
+      "example_en": "She received compensation for the accident."
+    },
+    {
+      "word": "overturn",
+      "part_of_speech": "v.",
+      "form_in_text": "overturned",
+      "definition_en": "to officially change a legal decision",
+      "translation_fr": "annuler, casser",
+      "example_en": "The court overturned the verdict."
+    },
+    {
+      "word": "jury",
+      "part_of_speech": "n.",
+      "form_in_text": "juries",
+      "definition_en": "a group of citizens who decide a verdict",
+      "translation_fr": "jury",
+      "example_en": "The jury found him guilty."
+    },
+    {
+      "word": "bitter",
+      "part_of_speech": "adj.",
+      "form_in_text": "bitter",
+      "definition_en": "angry and resentful",
+      "translation_fr": "amer",
+      "example_en": "She felt bitter about losing her job."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you know of any famous miscarriage of justice?",
+    "Report a news story using be alleged to, be believed to and be to.",
+    "Describe how justice works in your country.",
+    "Should eyewitness testimony be enough to convict someone? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "In 1998, Daniel Reyes was convicted of a robbery he had always insisted he did not commit."
+    },
+    {
+      "index": 2,
+      "text": "The case against him rested largely on the testimony of a single eyewitness, who picked him out of a line-up weeks after the crime."
+    },
+    {
+      "index": 3,
+      "text": "He was sentenced to twenty-five years in prison."
+    },
+    {
+      "index": 4,
+      "text": "Throughout his imprisonment, Daniel kept writing to lawyers, journalists and charities."
+    },
+    {
+      "index": 5,
+      "text": "It was not until 2019 that a non-profit organisation agreed to review his case."
+    },
+    {
+      "index": 6,
+      "text": "Its investigators discovered that crucial evidence had never been tested, and DNA analysis of a glove found at the scene pointed to another man, who is alleged to have committed similar crimes."
+    },
+    {
+      "index": 7,
+      "text": "Daniel was released last spring after twenty-one years behind bars."
+    },
+    {
+      "index": 8,
+      "text": "He is to receive compensation from the state, although no sum can give him back the years he lost."
+    },
+    {
+      "index": 9,
+      "text": "Researchers estimate that eyewitness misidentification plays a role in the majority of wrongful convictions later overturned by DNA evidence."
+    },
+    {
+      "index": 10,
+      "text": "Human memory, it turns out, is far less reliable than juries tend to assume."
+    },
+    {
+      "index": 11,
+      "text": "Daniel now campaigns for reforms, including recording all police line-ups."
+    },
+    {
+      "index": 12,
+      "text": "'I'm not bitter,' he says quietly."
+    },
+    {
+      "index": 13,
+      "text": "'But the system is to blame, not just the individuals."
+    },
+    {
+      "index": 14,
+      "text": "If it happened to me, it could happen to anyone.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "level": "B2+",
+  "module": 5,
+  "module_title_fr": "Publicité et influence",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m05-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Nudge",
+  "theme_fr": "Influencer les comportements en douceur",
+  "passage": {
+    "title": "Nudge",
+    "text": "In a school canteen in Denmark, fruit is placed at eye level near the till, while desserts are moved to a less visible shelf. Nobody is forbidden from choosing chocolate cake, yet fruit consumption rises by a third. This is an example of a 'nudge', a concept popularised by the economists Richard Thaler and Cass Sunstein. The idea is that small, inexpensive changes to the way choices are presented can steer people towards better decisions without restricting their freedom. Nudges are now used by governments around the world. Some countries have increased organ donation dramatically by making people donors by default unless they opt out. Tax authorities have found that letters telling people that most of their neighbours pay on time significantly increase payment rates. Supporters praise nudges as a cheap and respectful alternative to bans and taxes. Critics, however, are deeply uneasy. Who decides what the 'right' choice is? And if governments can nudge us towards healthy eating, companies can just as easily nudge us towards spending more. Indeed, much online design is built on exactly these principles, from countdown timers on booking sites to autoplay on streaming platforms. Thaler himself insists that nudges should be transparent and easy to avoid. 'Nudge for good,' he likes to say.",
+    "word_count": 209
+  },
+  "grammar": {
+    "title_fr": "Les verbes et leurs compléments : forbid, prevent, steer, stop",
+    "explanation_fr": "Certains verbes de contrôle se construisent avec une préposition : forbid someone from doing (ou to do), prevent / stop someone from doing, steer someone towards something, encourage someone to do. La préposition from introduit ce qu'on empêche.",
+    "examples_en": [
+      "Nobody is forbidden from choosing chocolate cake.",
+      "Small changes can steer people towards better decisions.",
+      "Nothing prevents you from opting out."
+    ],
+    "tip_fr": "By default veut dire « par défaut », opt out « choisir de ne pas participer », opt in « choisir de participer »."
+  },
+  "vocabulary": [
+    {
+      "word": "canteen",
+      "part_of_speech": "n.",
+      "form_in_text": "canteen",
+      "definition_en": "a restaurant in a school or workplace",
+      "translation_fr": "cantine",
+      "example_en": "We eat in the canteen at noon.",
+      "variant_us": "cafeteria",
+      "variant_uk": "canteen"
+    },
+    {
+      "word": "eye level",
+      "part_of_speech": "n.",
+      "form_in_text": "eye level",
+      "definition_en": "the height of your eyes",
+      "translation_fr": "hauteur des yeux",
+      "example_en": "Products at eye level sell better."
+    },
+    {
+      "word": "forbid",
+      "part_of_speech": "v.",
+      "form_in_text": "forbidden",
+      "definition_en": "to not allow",
+      "translation_fr": "interdire",
+      "example_en": "Smoking is forbidden here."
+    },
+    {
+      "word": "consumption",
+      "part_of_speech": "n.",
+      "form_in_text": "consumption",
+      "definition_en": "the amount used or eaten",
+      "translation_fr": "consommation",
+      "example_en": "Meat consumption is falling."
+    },
+    {
+      "word": "nudge",
+      "part_of_speech": "n.",
+      "form_in_text": "nudge",
+      "definition_en": "a small push to influence behaviour",
+      "translation_fr": "coup de pouce, incitation douce",
+      "example_en": "A reminder is a useful nudge."
+    },
+    {
+      "word": "inexpensive",
+      "part_of_speech": "adj.",
+      "form_in_text": "inexpensive",
+      "definition_en": "cheap",
+      "translation_fr": "bon marché",
+      "example_en": "It's an inexpensive restaurant."
+    },
+    {
+      "word": "steer",
+      "part_of_speech": "v.",
+      "form_in_text": "steer",
+      "definition_en": "to guide in a direction",
+      "translation_fr": "orienter, guider",
+      "example_en": "She steered the conversation towards work."
+    },
+    {
+      "word": "organ donation",
+      "part_of_speech": "n.",
+      "form_in_text": "organ donation",
+      "definition_en": "giving body parts for transplant after death",
+      "translation_fr": "don d'organes",
+      "example_en": "Organ donation saves lives."
+    },
+    {
+      "word": "by default",
+      "part_of_speech": "expr.",
+      "form_in_text": "by default",
+      "definition_en": "automatically, unless changed",
+      "translation_fr": "par défaut",
+      "example_en": "The app is set to English by default."
+    },
+    {
+      "word": "opt out",
+      "part_of_speech": "v.",
+      "form_in_text": "opt out",
+      "definition_en": "to choose not to take part",
+      "translation_fr": "se désinscrire, refuser",
+      "example_en": "You can opt out at any time."
+    },
+    {
+      "word": "uneasy",
+      "part_of_speech": "adj.",
+      "form_in_text": "uneasy",
+      "definition_en": "worried or uncomfortable",
+      "translation_fr": "mal à l'aise",
+      "example_en": "I felt uneasy about the plan."
+    },
+    {
+      "word": "indeed",
+      "part_of_speech": "adv.",
+      "form_in_text": "Indeed",
+      "definition_en": "used to confirm or add emphasis",
+      "translation_fr": "en effet",
+      "example_en": "It was indeed a great idea."
+    },
+    {
+      "word": "countdown",
+      "part_of_speech": "n.",
+      "form_in_text": "countdown",
+      "definition_en": "counting backwards to zero",
+      "translation_fr": "compte à rebours",
+      "example_en": "The countdown to Christmas has begun."
+    },
+    {
+      "word": "autoplay",
+      "part_of_speech": "n.",
+      "form_in_text": "autoplay",
+      "definition_en": "automatic playing of the next video",
+      "translation_fr": "lecture automatique",
+      "example_en": "I turned off autoplay."
+    },
+    {
+      "word": "transparent",
+      "part_of_speech": "adj.",
+      "form_in_text": "transparent",
+      "definition_en": "open and easy to understand",
+      "translation_fr": "transparent",
+      "example_en": "The process should be transparent."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you noticed nudges in shops, apps or websites?",
+    "Describe three things that prevent, stop or forbid people from doing something in your town.",
+    "Describe a design that influences how people behave.",
+    "Is it acceptable for governments to nudge citizens? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "In a school canteen in Denmark, fruit is placed at eye level near the till, while desserts are moved to a less visible shelf."
+    },
+    {
+      "index": 2,
+      "text": "Nobody is forbidden from choosing chocolate cake, yet fruit consumption rises by a third."
+    },
+    {
+      "index": 3,
+      "text": "This is an example of a 'nudge', a concept popularised by the economists Richard Thaler and Cass Sunstein."
+    },
+    {
+      "index": 4,
+      "text": "The idea is that small, inexpensive changes to the way choices are presented can steer people towards better decisions without restricting their freedom."
+    },
+    {
+      "index": 5,
+      "text": "Nudges are now used by governments around the world."
+    },
+    {
+      "index": 6,
+      "text": "Some countries have increased organ donation dramatically by making people donors by default unless they opt out."
+    },
+    {
+      "index": 7,
+      "text": "Tax authorities have found that letters telling people that most of their neighbours pay on time significantly increase payment rates."
+    },
+    {
+      "index": 8,
+      "text": "Supporters praise nudges as a cheap and respectful alternative to bans and taxes."
+    },
+    {
+      "index": 9,
+      "text": "Critics, however, are deeply uneasy."
+    },
+    {
+      "index": 10,
+      "text": "Who decides what the 'right' choice is?"
+    },
+    {
+      "index": 11,
+      "text": "And if governments can nudge us towards healthy eating, companies can just as easily nudge us towards spending more."
+    },
+    {
+      "index": 12,
+      "text": "Indeed, much online design is built on exactly these principles, from countdown timers on booking sites to autoplay on streaming platforms."
+    },
+    {
+      "index": 13,
+      "text": "Thaler himself insists that nudges should be transparent and easy to avoid."
+    },
+    {
+      "index": 14,
+      "text": "'Nudge for good,' he likes to say."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

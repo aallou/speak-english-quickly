@@ -1,0 +1,227 @@
+{
+  "level": "B2+",
+  "module": 10,
+  "module_title_fr": "Nature et risques",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m10-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Living with bears",
+  "theme_fr": "Partager le territoire",
+  "passage": {
+    "title": "Living with bears",
+    "text": "For almost a century, there were no bears in the Pyrenees mountains on the French side, apart from a handful of survivors. In the 1990s, the French government began reintroducing brown bears from Slovenia, and today the population has grown to around eighty. For conservationists, this is a remarkable success story. For many sheep farmers, it is a disaster. Every summer, bears kill several hundred sheep, and although farmers receive compensation for each animal lost, many argue that no payment can make up for the stress and the extra work involved. Some have been known to fire warning shots, and tensions occasionally turn violent, with protests and even threats against officials. Supporters of the bears point out that far more sheep die each year from disease, accidents and wild dogs than from bear attacks. They argue that large predators play an essential role in healthy ecosystems. Solutions do exist: specially trained guard dogs, electric fences and shepherds who stay with their flocks at night have significantly reduced attacks in some valleys. But they require money, effort and a change of habits. Jean, a shepherd whose family has farmed here for generations, has reluctantly adapted. 'I'll never love the bear,' he admits. 'But I've accepted that the mountain belongs to him as well as to me.'",
+    "word_count": 215
+  },
+  "grammar": {
+    "title_fr": "Les expressions de l'habitude et de la réputation",
+    "explanation_fr": "Have been known to + base verbale signifie « il est arrivé que ». As well as signifie « ainsi que, aussi bien que ». Far more… than renforce une comparaison de quantité.",
+    "examples_en": [
+      "Some have been known to fire warning shots.",
+      "Far more sheep die from disease than from bear attacks.",
+      "The mountain belongs to him as well as to me."
+    ],
+    "tip_fr": "Make up for something = compenser : Nothing can make up for the loss."
+  },
+  "vocabulary": [
+    {
+      "word": "reintroduce",
+      "part_of_speech": "v.",
+      "form_in_text": "reintroducing",
+      "definition_en": "to bring an animal back to a place",
+      "translation_fr": "réintroduire",
+      "example_en": "Wolves were reintroduced to the park."
+    },
+    {
+      "word": "conservationist",
+      "part_of_speech": "n.",
+      "form_in_text": "conservationists",
+      "definition_en": "a person who protects nature",
+      "translation_fr": "défenseur de l'environnement",
+      "example_en": "Conservationists welcomed the decision."
+    },
+    {
+      "word": "remarkable",
+      "part_of_speech": "adj.",
+      "form_in_text": "remarkable",
+      "definition_en": "unusual and impressive",
+      "translation_fr": "remarquable",
+      "example_en": "It was a remarkable achievement."
+    },
+    {
+      "word": "make up for",
+      "part_of_speech": "v.",
+      "form_in_text": "make up for",
+      "definition_en": "to compensate for",
+      "translation_fr": "compenser",
+      "example_en": "Nothing can make up for the loss."
+    },
+    {
+      "word": "have been known to",
+      "part_of_speech": "expr.",
+      "form_in_text": "have been known to",
+      "definition_en": "to have done something occasionally",
+      "translation_fr": "il est arrivé que",
+      "example_en": "He has been known to sleep at work."
+    },
+    {
+      "word": "warning shot",
+      "part_of_speech": "n.",
+      "form_in_text": "warning shots",
+      "definition_en": "a shot fired to frighten, not hit",
+      "translation_fr": "coup de semonce",
+      "example_en": "The guard fired a warning shot."
+    },
+    {
+      "word": "tension",
+      "part_of_speech": "n.",
+      "form_in_text": "tensions",
+      "definition_en": "a feeling of conflict",
+      "translation_fr": "tension",
+      "example_en": "There are tensions between the groups."
+    },
+    {
+      "word": "threat",
+      "part_of_speech": "n.",
+      "form_in_text": "threats",
+      "definition_en": "a statement that you will cause harm",
+      "translation_fr": "menace",
+      "example_en": "She received threats online."
+    },
+    {
+      "word": "predator",
+      "part_of_speech": "n.",
+      "form_in_text": "predators",
+      "definition_en": "an animal that kills other animals",
+      "translation_fr": "prédateur",
+      "example_en": "Wolves are predators."
+    },
+    {
+      "word": "guard dog",
+      "part_of_speech": "n.",
+      "form_in_text": "guard dogs",
+      "definition_en": "a dog trained to protect",
+      "translation_fr": "chien de garde",
+      "example_en": "They have two guard dogs."
+    },
+    {
+      "word": "electric fence",
+      "part_of_speech": "n.",
+      "form_in_text": "electric fences",
+      "definition_en": "a fence with an electric current",
+      "translation_fr": "clôture électrique",
+      "example_en": "Electric fences protect the flock."
+    },
+    {
+      "word": "shepherd",
+      "part_of_speech": "n.",
+      "form_in_text": "shepherds",
+      "definition_en": "a person who looks after sheep",
+      "translation_fr": "berger",
+      "example_en": "The shepherd counted his sheep."
+    },
+    {
+      "word": "flock",
+      "part_of_speech": "n.",
+      "form_in_text": "flocks",
+      "definition_en": "a group of sheep or birds",
+      "translation_fr": "troupeau",
+      "example_en": "A flock of sheep crossed the road."
+    },
+    {
+      "word": "reluctantly",
+      "part_of_speech": "adv.",
+      "form_in_text": "reluctantly",
+      "definition_en": "unwillingly",
+      "translation_fr": "à contrecœur",
+      "example_en": "He reluctantly agreed."
+    },
+    {
+      "word": "as well as",
+      "part_of_speech": "expr.",
+      "form_in_text": "as well as",
+      "definition_en": "and also",
+      "translation_fr": "ainsi que",
+      "example_en": "She speaks French as well as English."
+    }
+  ],
+  "speaking_prompts": [
+    "Are there wild animals near where you live?",
+    "Describe someone's surprising habits using has been known to.",
+    "Describe a conflict between people and nature in your country.",
+    "Should dangerous predators be reintroduced into the wild? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "For almost a century, there were no bears in the Pyrenees mountains on the French side, apart from a handful of survivors."
+    },
+    {
+      "index": 2,
+      "text": "In the 1990s, the French government began reintroducing brown bears from Slovenia, and today the population has grown to around eighty."
+    },
+    {
+      "index": 3,
+      "text": "For conservationists, this is a remarkable success story."
+    },
+    {
+      "index": 4,
+      "text": "For many sheep farmers, it is a disaster."
+    },
+    {
+      "index": 5,
+      "text": "Every summer, bears kill several hundred sheep, and although farmers receive compensation for each animal lost, many argue that no payment can make up for the stress and the extra work involved."
+    },
+    {
+      "index": 6,
+      "text": "Some have been known to fire warning shots, and tensions occasionally turn violent, with protests and even threats against officials."
+    },
+    {
+      "index": 7,
+      "text": "Supporters of the bears point out that far more sheep die each year from disease, accidents and wild dogs than from bear attacks."
+    },
+    {
+      "index": 8,
+      "text": "They argue that large predators play an essential role in healthy ecosystems."
+    },
+    {
+      "index": 9,
+      "text": "Solutions do exist: specially trained guard dogs, electric fences and shepherds who stay with their flocks at night have significantly reduced attacks in some valleys."
+    },
+    {
+      "index": 10,
+      "text": "But they require money, effort and a change of habits."
+    },
+    {
+      "index": 11,
+      "text": "Jean, a shepherd whose family has farmed here for generations, has reluctantly adapted."
+    },
+    {
+      "index": 12,
+      "text": "'I'll never love the bear,' he admits."
+    },
+    {
+      "index": 13,
+      "text": "'But I've accepted that the mountain belongs to him as well as to me.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

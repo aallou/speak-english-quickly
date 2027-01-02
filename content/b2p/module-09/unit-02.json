@@ -1,0 +1,231 @@
+{
+  "level": "B2+",
+  "module": 9,
+  "module_title_fr": "Innovation",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m09-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Pay as you go",
+  "theme_fr": "Partager plutôt que posséder",
+  "passage": {
+    "title": "Pay as you go",
+    "text": "Ten years ago, Lucas owned a car, a drill he used twice a year and a collection of several hundred DVDs. Today, he owns none of them. He watches films on a streaming platform, borrows tools from a neighbourhood library and, when he needs a car, books one through a sharing scheme whereby members pay by the hour. He estimates that he saves over three thousand euros a year. Lucas is part of a broader shift sometimes called the access economy, in which people pay to use things rather than own them. From clothes rental to office space, businesses increasingly offer subscriptions in place of sales. Advocates argue that this model makes better use of resources: the average private car, for instance, sits unused for around ninety-five per cent of the time. Sharing could, in theory, mean fewer goods being manufactured. Critics are more sceptical. Some studies suggest that cheap access encourages people to consume more, not less, and that subscriptions can quietly add up to more than buying would have cost. There are also questions about who ultimately controls the products we depend on. If a company decides to withdraw a film from its catalogue, subscribers simply lose access to it. 'I don't miss owning things,' Lucas says. 'But I do read the terms and conditions much more carefully now.'",
+    "word_count": 221
+  },
+  "grammar": {
+    "title_fr": "Les relatifs formels : whereby, in which, by which",
+    "explanation_fr": "Whereby signifie « par lequel, selon lequel » et décrit un système ou une méthode. In which, by which, through which sont plus formels que where ou that. La préposition se place devant which dans le registre soutenu.",
+    "examples_en": [
+      "He books a car through a scheme whereby members pay by the hour.",
+      "It is a shift in which people pay to use things.",
+      "The method by which they calculate prices is unclear."
+    ],
+    "tip_fr": "À l'oral, on dira plutôt : the scheme where you pay by the hour."
+  },
+  "vocabulary": [
+    {
+      "word": "drill",
+      "part_of_speech": "n.",
+      "form_in_text": "drill",
+      "definition_en": "a tool for making holes",
+      "translation_fr": "perceuse",
+      "example_en": "I need a drill to hang the picture."
+    },
+    {
+      "word": "streaming",
+      "part_of_speech": "adj.",
+      "form_in_text": "streaming",
+      "definition_en": "watching or listening online without downloading",
+      "translation_fr": "de diffusion en ligne",
+      "example_en": "I use a streaming service."
+    },
+    {
+      "word": "whereby",
+      "part_of_speech": "conj.",
+      "form_in_text": "whereby",
+      "definition_en": "by which, according to which",
+      "translation_fr": "par lequel, selon lequel",
+      "example_en": "They set up a system whereby everyone shares the costs."
+    },
+    {
+      "word": "estimate",
+      "part_of_speech": "v.",
+      "form_in_text": "estimates",
+      "definition_en": "to calculate roughly",
+      "translation_fr": "estimer",
+      "example_en": "I estimate it will take two hours."
+    },
+    {
+      "word": "shift",
+      "part_of_speech": "n.",
+      "form_in_text": "shift",
+      "definition_en": "a change",
+      "translation_fr": "changement, évolution",
+      "example_en": "There's been a shift in public opinion."
+    },
+    {
+      "word": "rental",
+      "part_of_speech": "n.",
+      "form_in_text": "rental",
+      "definition_en": "the act of renting something",
+      "translation_fr": "location",
+      "example_en": "Car rental is expensive here."
+    },
+    {
+      "word": "subscription",
+      "part_of_speech": "n.",
+      "form_in_text": "subscriptions",
+      "definition_en": "a regular payment for a service",
+      "translation_fr": "abonnement",
+      "example_en": "I cancelled my gym subscription."
+    },
+    {
+      "word": "in place of",
+      "part_of_speech": "prep.",
+      "form_in_text": "in place of",
+      "definition_en": "instead of",
+      "translation_fr": "à la place de",
+      "example_en": "Use honey in place of sugar."
+    },
+    {
+      "word": "advocate",
+      "part_of_speech": "n.",
+      "form_in_text": "Advocates",
+      "definition_en": "a person who publicly supports an idea",
+      "translation_fr": "défenseur, partisan",
+      "example_en": "She is an advocate of renewable energy."
+    },
+    {
+      "word": "resource",
+      "part_of_speech": "n.",
+      "form_in_text": "resources",
+      "definition_en": "a supply of materials or money",
+      "translation_fr": "ressource",
+      "example_en": "We must protect natural resources."
+    },
+    {
+      "word": "manufacture",
+      "part_of_speech": "v.",
+      "form_in_text": "manufactured",
+      "definition_en": "to produce in a factory",
+      "translation_fr": "fabriquer",
+      "example_en": "Cars are manufactured here."
+    },
+    {
+      "word": "add up to",
+      "part_of_speech": "v.",
+      "form_in_text": "add up to",
+      "definition_en": "to make a total of",
+      "translation_fr": "représenter au total",
+      "example_en": "Small costs add up to a lot."
+    },
+    {
+      "word": "ultimately",
+      "part_of_speech": "adv.",
+      "form_in_text": "ultimately",
+      "definition_en": "in the end",
+      "translation_fr": "en fin de compte",
+      "example_en": "Ultimately, it's your decision."
+    },
+    {
+      "word": "withdraw",
+      "part_of_speech": "v.",
+      "form_in_text": "withdraw",
+      "definition_en": "to remove",
+      "translation_fr": "retirer",
+      "example_en": "The company withdrew the product."
+    },
+    {
+      "word": "terms and conditions",
+      "part_of_speech": "n.",
+      "form_in_text": "terms and conditions",
+      "definition_en": "the rules of a contract",
+      "translation_fr": "conditions générales",
+      "example_en": "Read the terms and conditions."
+    }
+  ],
+  "speaking_prompts": [
+    "What things do you rent or share instead of owning?",
+    "Describe three systems using whereby and in which.",
+    "Describe a subscription you couldn't live without.",
+    "Is it better to own things or to have access to them? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Ten years ago, Lucas owned a car, a drill he used twice a year and a collection of several hundred DVDs."
+    },
+    {
+      "index": 2,
+      "text": "Today, he owns none of them."
+    },
+    {
+      "index": 3,
+      "text": "He watches films on a streaming platform, borrows tools from a neighbourhood library and, when he needs a car, books one through a sharing scheme whereby members pay by the hour."
+    },
+    {
+      "index": 4,
+      "text": "He estimates that he saves over three thousand euros a year."
+    },
+    {
+      "index": 5,
+      "text": "Lucas is part of a broader shift sometimes called the access economy, in which people pay to use things rather than own them."
+    },
+    {
+      "index": 6,
+      "text": "From clothes rental to office space, businesses increasingly offer subscriptions in place of sales."
+    },
+    {
+      "index": 7,
+      "text": "Advocates argue that this model makes better use of resources: the average private car, for instance, sits unused for around ninety-five per cent of the time."
+    },
+    {
+      "index": 8,
+      "text": "Sharing could, in theory, mean fewer goods being manufactured."
+    },
+    {
+      "index": 9,
+      "text": "Critics are more sceptical."
+    },
+    {
+      "index": 10,
+      "text": "Some studies suggest that cheap access encourages people to consume more, not less, and that subscriptions can quietly add up to more than buying would have cost."
+    },
+    {
+      "index": 11,
+      "text": "There are also questions about who ultimately controls the products we depend on."
+    },
+    {
+      "index": 12,
+      "text": "If a company decides to withdraw a film from its catalogue, subscribers simply lose access to it."
+    },
+    {
+      "index": 13,
+      "text": "'I don't miss owning things,' Lucas says."
+    },
+    {
+      "index": 14,
+      "text": "'But I do read the terms and conditions much more carefully now.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

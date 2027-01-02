@@ -1,0 +1,239 @@
+{
+  "level": "B2+",
+  "module": 2,
+  "module_title_fr": "Entreprendre",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m02-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The social enterprise",
+  "theme_fr": "Concilier profit et utilité",
+  "passage": {
+    "title": "The social enterprise",
+    "text": "When Nadia founded her company, she had two goals that many investors considered incompatible: making a profit and solving a social problem. Her business employs former prisoners to refurbish second-hand laptops, which are then sold at affordable prices to students and schools. 'People leaving prison face enormous barriers to employment,' she explains. 'Meanwhile, millions of perfectly usable computers end up in landfill. It seemed obvious to connect the two.' The early years were tough. Banks were reluctant to lend money to a company whose workforce had criminal records, and some customers were initially wary. But Nadia persisted, and the results have been impressive. Reoffending rates among her employees are a fraction of the national average, and the company now refurbishes over twenty thousand laptops a year. Social enterprises like Nadia's occupy a middle ground between charities and traditional businesses. Unlike charities, they aim to be financially self-sustaining; unlike conventional companies, they reinvest most of their profits in their mission. Critics argue that the label is sometimes used as a marketing tool by companies that do very little good. Nadia welcomes scrutiny. 'Measure us,' she says. 'Look at the numbers. Doing good shouldn't be an excuse for being inefficient, and making money shouldn't be an excuse for doing harm.'",
+    "word_count": 208
+  },
+  "grammar": {
+    "title_fr": "Les préfixes et suffixes de sens",
+    "explanation_fr": "Les préfixes et suffixes permettent de créer des mots précis : re- (refaire : refurbish, reinvest, reoffend), self- (self-sustaining), in- / un- (incompatible, inefficient), -able (affordable, usable), -ship, -ment (employment). Reconnaître ces éléments aide à deviner le sens de mots nouveaux.",
+    "examples_en": [
+      "Laptops are sold at affordable prices.",
+      "They aim to be financially self-sustaining.",
+      "Reoffending rates are a fraction of the national average."
+    ],
+    "tip_fr": "Attention aux faux amis : actually (en fait) n'est pas « actuellement »."
+  },
+  "vocabulary": [
+    {
+      "word": "found",
+      "part_of_speech": "v.",
+      "form_in_text": "founded",
+      "definition_en": "to start an organisation",
+      "translation_fr": "fonder",
+      "example_en": "The company was founded in 1998."
+    },
+    {
+      "word": "investor",
+      "part_of_speech": "n.",
+      "form_in_text": "investors",
+      "definition_en": "a person who puts money into a business",
+      "translation_fr": "investisseur",
+      "example_en": "The start-up attracted several investors."
+    },
+    {
+      "word": "former",
+      "part_of_speech": "adj.",
+      "form_in_text": "former",
+      "definition_en": "having been something in the past",
+      "translation_fr": "ancien",
+      "example_en": "She's a former teacher."
+    },
+    {
+      "word": "refurbish",
+      "part_of_speech": "v.",
+      "form_in_text": "refurbish",
+      "definition_en": "to repair and improve something",
+      "translation_fr": "remettre à neuf",
+      "example_en": "They refurbish old phones."
+    },
+    {
+      "word": "affordable",
+      "part_of_speech": "adj.",
+      "form_in_text": "affordable",
+      "definition_en": "not too expensive",
+      "translation_fr": "abordable",
+      "example_en": "We need more affordable housing."
+    },
+    {
+      "word": "barrier",
+      "part_of_speech": "n.",
+      "form_in_text": "barriers",
+      "definition_en": "something that stops progress",
+      "translation_fr": "obstacle, frein",
+      "example_en": "Language can be a barrier to employment."
+    },
+    {
+      "word": "workforce",
+      "part_of_speech": "n.",
+      "form_in_text": "workforce",
+      "definition_en": "all the workers in a company",
+      "translation_fr": "effectifs, main-d'œuvre",
+      "example_en": "Half the workforce are women."
+    },
+    {
+      "word": "criminal record",
+      "part_of_speech": "n.",
+      "form_in_text": "criminal records",
+      "definition_en": "an official record of crimes a person committed",
+      "translation_fr": "casier judiciaire",
+      "example_en": "He has no criminal record."
+    },
+    {
+      "word": "wary",
+      "part_of_speech": "adj.",
+      "form_in_text": "wary",
+      "definition_en": "careful because of possible danger",
+      "translation_fr": "méfiant",
+      "example_en": "Be wary of strangers online."
+    },
+    {
+      "word": "persist",
+      "part_of_speech": "v.",
+      "form_in_text": "persisted",
+      "definition_en": "to continue despite difficulties",
+      "translation_fr": "persévérer",
+      "example_en": "She persisted and finally succeeded."
+    },
+    {
+      "word": "reoffend",
+      "part_of_speech": "v.",
+      "form_in_text": "Reoffending",
+      "definition_en": "to commit a crime again",
+      "translation_fr": "récidiver",
+      "example_en": "Education reduces the risk of reoffending."
+    },
+    {
+      "word": "a fraction of",
+      "part_of_speech": "expr.",
+      "form_in_text": "a fraction of",
+      "definition_en": "a very small part of",
+      "translation_fr": "une fraction de",
+      "example_en": "It costs a fraction of the price."
+    },
+    {
+      "word": "self-sustaining",
+      "part_of_speech": "adj.",
+      "form_in_text": "self-sustaining",
+      "definition_en": "able to continue without outside help",
+      "translation_fr": "autonome, autofinancé",
+      "example_en": "The project is now self-sustaining."
+    },
+    {
+      "word": "scrutiny",
+      "part_of_speech": "n.",
+      "form_in_text": "scrutiny",
+      "definition_en": "careful and detailed examination",
+      "translation_fr": "examen minutieux",
+      "example_en": "The government is under scrutiny."
+    },
+    {
+      "word": "inefficient",
+      "part_of_speech": "adj.",
+      "form_in_text": "inefficient",
+      "definition_en": "not working well, wasting time or money",
+      "translation_fr": "inefficace",
+      "example_en": "The old system was inefficient."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you know any company that tries to do good?",
+    "Create new words with re-, self-, un- and -able and use them in sentences.",
+    "Describe a project that helps people in your community.",
+    "Can a company be both profitable and ethical? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Nadia founded her company, she had two goals that many investors considered incompatible: making a profit and solving a social problem."
+    },
+    {
+      "index": 2,
+      "text": "Her business employs former prisoners to refurbish second-hand laptops, which are then sold at affordable prices to students and schools."
+    },
+    {
+      "index": 3,
+      "text": "'People leaving prison face enormous barriers to employment,' she explains."
+    },
+    {
+      "index": 4,
+      "text": "'Meanwhile, millions of perfectly usable computers end up in landfill."
+    },
+    {
+      "index": 5,
+      "text": "It seemed obvious to connect the two.'"
+    },
+    {
+      "index": 6,
+      "text": "The early years were tough."
+    },
+    {
+      "index": 7,
+      "text": "Banks were reluctant to lend money to a company whose workforce had criminal records, and some customers were initially wary."
+    },
+    {
+      "index": 8,
+      "text": "But Nadia persisted, and the results have been impressive."
+    },
+    {
+      "index": 9,
+      "text": "Reoffending rates among her employees are a fraction of the national average, and the company now refurbishes over twenty thousand laptops a year."
+    },
+    {
+      "index": 10,
+      "text": "Social enterprises like Nadia's occupy a middle ground between charities and traditional businesses."
+    },
+    {
+      "index": 11,
+      "text": "Unlike charities, they aim to be financially self-sustaining; unlike conventional companies, they reinvest most of their profits in their mission."
+    },
+    {
+      "index": 12,
+      "text": "Critics argue that the label is sometimes used as a marketing tool by companies that do very little good."
+    },
+    {
+      "index": 13,
+      "text": "Nadia welcomes scrutiny."
+    },
+    {
+      "index": 14,
+      "text": "'Measure us,' she says."
+    },
+    {
+      "index": 15,
+      "text": "'Look at the numbers."
+    },
+    {
+      "index": 16,
+      "text": "Doing good shouldn't be an excuse for being inefficient, and making money shouldn't be an excuse for doing harm.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

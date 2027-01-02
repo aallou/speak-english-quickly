@@ -1,0 +1,231 @@
+{
+  "level": "B2+",
+  "module": 5,
+  "module_title_fr": "Publicité et influence",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m05-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The influencer",
+  "theme_fr": "Vivre de son image",
+  "passage": {
+    "title": "The influencer",
+    "text": "At twenty-four, Chloé earns more from posting videos about skincare than her parents do from their full-time jobs combined. With almost two million followers, she is approached by brands almost daily, and a single sponsored post can bring in several thousand euros. It sounds like a dream job, and in many ways it is. But Chloé is refreshingly honest about the downsides. She often finds herself filming the same ten-second clip thirty times, and she admits that the pressure to post every day is utterly exhausting. Last year, she caught herself editing a photo to make her skin look smoother, despite her channel being built on the message that 'real skin has texture'. 'That was a wake-up call,' she says. Regulators have also started paying closer attention. In France, a law passed in 2023 requires influencers to clearly label sponsored content and bans them from promoting certain risky products, such as cosmetic surgery. Critics argue that the industry may well be harming young people's self-image, and that followers could easily mistake advertising for genuine advice. Chloé agrees that rules are necessary. She now turns down any brand she wouldn't use herself. 'My followers trust me,' she says. 'The moment I sell that trust, I've got nothing left.'",
+    "word_count": 207
+  },
+  "grammar": {
+    "title_fr": "Spéculer et nuancer : may well, could easily, be bound to",
+    "explanation_fr": "Pour exprimer une forte probabilité, on utilise may well ou might well + base verbale (« il se pourrait bien que »). Could easily insiste sur la facilité d'une possibilité. Be bound to exprime une quasi-certitude. Les collocations d'intensité (utterly exhausting, highly unlikely, deeply concerned) donnent de la précision.",
+    "examples_en": [
+      "The industry may well be harming young people's self-image.",
+      "Followers could easily mistake advertising for genuine advice.",
+      "The pressure is utterly exhausting."
+    ],
+    "tip_fr": "Find oneself / catch oneself + -ing exprime qu'on se surprend à faire quelque chose : She caught herself editing a photo."
+  },
+  "vocabulary": [
+    {
+      "word": "skincare",
+      "part_of_speech": "n.",
+      "form_in_text": "skincare",
+      "definition_en": "products and routines for looking after the skin",
+      "translation_fr": "soins de la peau",
+      "example_en": "She spends a lot on skincare."
+    },
+    {
+      "word": "approach",
+      "part_of_speech": "v.",
+      "form_in_text": "approached",
+      "definition_en": "to contact someone with an offer",
+      "translation_fr": "solliciter, approcher",
+      "example_en": "He was approached by a football club."
+    },
+    {
+      "word": "sponsored",
+      "part_of_speech": "adj.",
+      "form_in_text": "sponsored",
+      "definition_en": "paid for by a company",
+      "translation_fr": "sponsorisé",
+      "example_en": "This is a sponsored post."
+    },
+    {
+      "word": "refreshingly",
+      "part_of_speech": "adv.",
+      "form_in_text": "refreshingly",
+      "definition_en": "in a pleasantly new and different way",
+      "translation_fr": "agréablement",
+      "example_en": "She was refreshingly direct."
+    },
+    {
+      "word": "downside",
+      "part_of_speech": "n.",
+      "form_in_text": "downsides",
+      "definition_en": "a disadvantage",
+      "translation_fr": "inconvénient",
+      "example_en": "The downside is the price."
+    },
+    {
+      "word": "find yourself",
+      "part_of_speech": "v.",
+      "form_in_text": "finds herself",
+      "definition_en": "to realise you are doing something",
+      "translation_fr": "se retrouver à",
+      "example_en": "I found myself crying at the end of the film."
+    },
+    {
+      "word": "utterly",
+      "part_of_speech": "adv.",
+      "form_in_text": "utterly",
+      "definition_en": "completely",
+      "translation_fr": "complètement, totalement",
+      "example_en": "I was utterly exhausted."
+    },
+    {
+      "word": "catch yourself",
+      "part_of_speech": "v.",
+      "form_in_text": "caught herself",
+      "definition_en": "to suddenly notice what you are doing",
+      "translation_fr": "se surprendre à",
+      "example_en": "I caught myself talking to the cat."
+    },
+    {
+      "word": "texture",
+      "part_of_speech": "n.",
+      "form_in_text": "texture",
+      "definition_en": "the way a surface feels or looks",
+      "translation_fr": "texture, grain",
+      "example_en": "The fabric has a soft texture."
+    },
+    {
+      "word": "regulator",
+      "part_of_speech": "n.",
+      "form_in_text": "Regulators",
+      "definition_en": "an official body that controls an industry",
+      "translation_fr": "autorité de régulation",
+      "example_en": "Regulators fined the bank."
+    },
+    {
+      "word": "promote",
+      "part_of_speech": "v.",
+      "form_in_text": "promoting",
+      "definition_en": "to advertise a product",
+      "translation_fr": "promouvoir",
+      "example_en": "She promotes a clothing brand."
+    },
+    {
+      "word": "cosmetic surgery",
+      "part_of_speech": "n.",
+      "form_in_text": "cosmetic surgery",
+      "definition_en": "operations to improve appearance",
+      "translation_fr": "chirurgie esthétique",
+      "example_en": "Cosmetic surgery is becoming more common."
+    },
+    {
+      "word": "may well",
+      "part_of_speech": "expr.",
+      "form_in_text": "may well",
+      "definition_en": "it is quite likely that",
+      "translation_fr": "il se pourrait bien que",
+      "example_en": "It may well rain this afternoon."
+    },
+    {
+      "word": "self-image",
+      "part_of_speech": "n.",
+      "form_in_text": "self-image",
+      "definition_en": "the way you see yourself",
+      "translation_fr": "image de soi",
+      "example_en": "Social media can affect your self-image."
+    },
+    {
+      "word": "mistake for",
+      "part_of_speech": "v.",
+      "form_in_text": "mistake advertising for",
+      "definition_en": "to confuse one thing with another",
+      "translation_fr": "confondre avec",
+      "example_en": "I mistook him for his brother."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you follow any influencers? Do you trust them?",
+    "Make three predictions about social media using may well, could easily and be bound to.",
+    "Describe an advert that convinced you to buy something.",
+    "Should influencers be regulated like advertisers? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "At twenty-four, Chloé earns more from posting videos about skincare than her parents do from their full-time jobs combined."
+    },
+    {
+      "index": 2,
+      "text": "With almost two million followers, she is approached by brands almost daily, and a single sponsored post can bring in several thousand euros."
+    },
+    {
+      "index": 3,
+      "text": "It sounds like a dream job, and in many ways it is."
+    },
+    {
+      "index": 4,
+      "text": "But Chloé is refreshingly honest about the downsides."
+    },
+    {
+      "index": 5,
+      "text": "She often finds herself filming the same ten-second clip thirty times, and she admits that the pressure to post every day is utterly exhausting."
+    },
+    {
+      "index": 6,
+      "text": "Last year, she caught herself editing a photo to make her skin look smoother, despite her channel being built on the message that 'real skin has texture'."
+    },
+    {
+      "index": 7,
+      "text": "'That was a wake-up call,' she says."
+    },
+    {
+      "index": 8,
+      "text": "Regulators have also started paying closer attention."
+    },
+    {
+      "index": 9,
+      "text": "In France, a law passed in 2023 requires influencers to clearly label sponsored content and bans them from promoting certain risky products, such as cosmetic surgery."
+    },
+    {
+      "index": 10,
+      "text": "Critics argue that the industry may well be harming young people's self-image, and that followers could easily mistake advertising for genuine advice."
+    },
+    {
+      "index": 11,
+      "text": "Chloé agrees that rules are necessary."
+    },
+    {
+      "index": 12,
+      "text": "She now turns down any brand she wouldn't use herself."
+    },
+    {
+      "index": 13,
+      "text": "'My followers trust me,' she says."
+    },
+    {
+      "index": 14,
+      "text": "'The moment I sell that trust, I've got nothing left.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

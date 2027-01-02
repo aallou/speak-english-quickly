@@ -1,0 +1,237 @@
+{
+  "level": "B2+",
+  "module": 7,
+  "module_title_fr": "Médias et pouvoir",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m07-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The local newspaper",
+  "theme_fr": "La fin de la presse locale",
+  "passage": {
+    "title": "The local newspaper",
+    "text": "For over a century, the Harbour Gazette reported on everything that happened in its small coastal town: council meetings, court cases, school plays and the price of fish. Last year, after decades of falling advertising revenue, it printed its final edition. Admittedly, few young residents had ever bought a copy. But within months, the consequences became visible. Nobody attended council meetings to report on decisions any more, and a controversial planning project was approved with almost no public debate. Researchers in the United States have studied what happens when local papers close, creating what they call 'news deserts'. Their findings are striking. Arguably the most worrying is that local government borrowing costs tend to rise, apparently because officials feel less scrutinised and spending becomes less efficient. Fewer candidates stand in local elections, and voter turnout falls. Social media groups have partly filled the gap, but they tend to spread rumours as easily as facts, and nobody is paid to check them. Some communities are fighting back. In the Harbour Gazette's town, two former reporters have launched a non-profit news website funded by readers' donations. 'It would appear that people only realise the value of journalism once it's gone,' says one of them. 'We're trying to prove that it's worth paying for.'",
+    "word_count": 211
+  },
+  "grammar": {
+    "title_fr": "Les adverbes de commentaire et la prudence",
+    "explanation_fr": "Des adverbes comme admittedly (certes), arguably (on peut soutenir que), apparently (apparemment) ou presumably (vraisemblablement) permettent de commenter une affirmation et de la nuancer. It would appear that et seem to / appear to atténuent aussi une affirmation (hedging).",
+    "examples_en": [
+      "Admittedly, few young residents had ever bought a copy.",
+      "Arguably the most worrying finding is that costs rise.",
+      "It would appear that people only realise the value of journalism once it's gone."
+    ],
+    "tip_fr": "Admittedly introduit souvent une concession, suivie de but : Admittedly, it's expensive, but it's worth it."
+  },
+  "vocabulary": [
+    {
+      "word": "coastal",
+      "part_of_speech": "adj.",
+      "form_in_text": "coastal",
+      "definition_en": "near the sea",
+      "translation_fr": "côtier",
+      "example_en": "They live in a coastal village."
+    },
+    {
+      "word": "council",
+      "part_of_speech": "n.",
+      "form_in_text": "council",
+      "definition_en": "a group elected to run a town",
+      "translation_fr": "conseil municipal",
+      "example_en": "The council approved the new park."
+    },
+    {
+      "word": "revenue",
+      "part_of_speech": "n.",
+      "form_in_text": "revenue",
+      "definition_en": "money received by a business",
+      "translation_fr": "recettes, revenus",
+      "example_en": "Advertising revenue has fallen."
+    },
+    {
+      "word": "edition",
+      "part_of_speech": "n.",
+      "form_in_text": "edition",
+      "definition_en": "one printing of a newspaper or book",
+      "translation_fr": "édition, numéro",
+      "example_en": "The final edition was printed yesterday."
+    },
+    {
+      "word": "admittedly",
+      "part_of_speech": "adv.",
+      "form_in_text": "Admittedly",
+      "definition_en": "it must be admitted that",
+      "translation_fr": "certes, il faut l'admettre",
+      "example_en": "Admittedly, I was wrong."
+    },
+    {
+      "word": "controversial",
+      "part_of_speech": "adj.",
+      "form_in_text": "controversial",
+      "definition_en": "causing strong disagreement",
+      "translation_fr": "controversé",
+      "example_en": "It was a controversial decision."
+    },
+    {
+      "word": "striking",
+      "part_of_speech": "adj.",
+      "form_in_text": "striking",
+      "definition_en": "very noticeable",
+      "translation_fr": "frappant",
+      "example_en": "There's a striking difference."
+    },
+    {
+      "word": "arguably",
+      "part_of_speech": "adv.",
+      "form_in_text": "Arguably",
+      "definition_en": "it can be argued that",
+      "translation_fr": "on peut soutenir que",
+      "example_en": "She is arguably the best player."
+    },
+    {
+      "word": "borrowing",
+      "part_of_speech": "n.",
+      "form_in_text": "borrowing",
+      "definition_en": "taking money as a loan",
+      "translation_fr": "emprunt",
+      "example_en": "Government borrowing has increased."
+    },
+    {
+      "word": "scrutinise",
+      "part_of_speech": "v.",
+      "form_in_text": "scrutinised",
+      "definition_en": "to examine carefully",
+      "translation_fr": "examiner de près",
+      "example_en": "The accounts were scrutinised.",
+      "variant_us": "scrutinized",
+      "variant_uk": "scrutinised"
+    },
+    {
+      "word": "stand",
+      "part_of_speech": "v.",
+      "form_in_text": "stand",
+      "definition_en": "to be a candidate in an election",
+      "translation_fr": "se présenter",
+      "example_en": "She will stand for mayor.",
+      "variant_us": "run",
+      "variant_uk": "stand"
+    },
+    {
+      "word": "turnout",
+      "part_of_speech": "n.",
+      "form_in_text": "turnout",
+      "definition_en": "the number of people who vote",
+      "translation_fr": "taux de participation",
+      "example_en": "Turnout was very low."
+    },
+    {
+      "word": "rumour",
+      "part_of_speech": "n.",
+      "form_in_text": "rumours",
+      "definition_en": "a story that may not be true",
+      "translation_fr": "rumeur",
+      "example_en": "There are rumours about a new job.",
+      "variant_us": "rumor",
+      "variant_uk": "rumour"
+    },
+    {
+      "word": "fight back",
+      "part_of_speech": "v.",
+      "form_in_text": "fighting back",
+      "definition_en": "to defend yourself",
+      "translation_fr": "riposter, se défendre",
+      "example_en": "The town is fighting back."
+    },
+    {
+      "word": "it would appear",
+      "part_of_speech": "expr.",
+      "form_in_text": "It would appear",
+      "definition_en": "it seems (cautious)",
+      "translation_fr": "il semblerait",
+      "example_en": "It would appear that he left early."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you read local news? Where do you get it?",
+    "Give three opinions about the media using admittedly, arguably and it would appear that.",
+    "Describe how you get information about your town or city.",
+    "Should local journalism be funded by the state? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "For over a century, the Harbour Gazette reported on everything that happened in its small coastal town: council meetings, court cases, school plays and the price of fish."
+    },
+    {
+      "index": 2,
+      "text": "Last year, after decades of falling advertising revenue, it printed its final edition."
+    },
+    {
+      "index": 3,
+      "text": "Admittedly, few young residents had ever bought a copy."
+    },
+    {
+      "index": 4,
+      "text": "But within months, the consequences became visible."
+    },
+    {
+      "index": 5,
+      "text": "Nobody attended council meetings to report on decisions any more, and a controversial planning project was approved with almost no public debate."
+    },
+    {
+      "index": 6,
+      "text": "Researchers in the United States have studied what happens when local papers close, creating what they call 'news deserts'."
+    },
+    {
+      "index": 7,
+      "text": "Their findings are striking."
+    },
+    {
+      "index": 8,
+      "text": "Arguably the most worrying is that local government borrowing costs tend to rise, apparently because officials feel less scrutinised and spending becomes less efficient."
+    },
+    {
+      "index": 9,
+      "text": "Fewer candidates stand in local elections, and voter turnout falls."
+    },
+    {
+      "index": 10,
+      "text": "Social media groups have partly filled the gap, but they tend to spread rumours as easily as facts, and nobody is paid to check them."
+    },
+    {
+      "index": 11,
+      "text": "Some communities are fighting back."
+    },
+    {
+      "index": 12,
+      "text": "In the Harbour Gazette's town, two former reporters have launched a non-profit news website funded by readers' donations."
+    },
+    {
+      "index": 13,
+      "text": "'It would appear that people only realise the value of journalism once it's gone,' says one of them."
+    },
+    {
+      "index": 14,
+      "text": "'We're trying to prove that it's worth paying for.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

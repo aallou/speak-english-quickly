@@ -1,0 +1,233 @@
+{
+  "level": "B2+",
+  "module": 11,
+  "module_title_fr": "Relations humaines",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m11-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Saying sorry",
+  "theme_fr": "L'art de s'excuser",
+  "passage": {
+    "title": "Saying sorry",
+    "text": "Most of us think we know how to apologise, yet research suggests that many apologies fail. What goes wrong? According to psychologists who have studied thousands of apologies, the most common mistake is adding a justification. 'I'm sorry, but I was exhausted' shifts attention from the person who was hurt to the person who did the hurting. Equally damaging is the so-called non-apology, such as 'I'm sorry if you were offended', which implies that the problem lies with the other person's sensitivity. So what makes an apology effective? Studies point to several key elements: naming the specific behaviour, acknowledging its impact, taking responsibility without excuses, and offering to repair the damage where possible. Of these, acknowledging responsibility seems to matter most. Timing matters too: apologising too quickly can seem insincere, while waiting too long can allow resentment to build. Interestingly, people often overestimate how humiliating it will feel to apologise and underestimate how much relief it will bring, to both sides. Marta, a primary school teacher, learnt this the hard way after a bitter argument with her sister left them not speaking for two years. 'I kept waiting for her to say sorry first,' she admits. 'In the end, I went first. Never have I regretted anything less.'",
+    "word_count": 208
+  },
+  "grammar": {
+    "title_fr": "L'inversion après une expression négative",
+    "explanation_fr": "Never, rarely, seldom, not once, at no time, under no circumstances en tête de phrase entraînent une inversion sujet-auxiliaire. C'est un procédé d'insistance, fréquent à l'écrit et dans les discours.",
+    "examples_en": [
+      "Never have I regretted anything less.",
+      "Rarely does a justification help an apology.",
+      "Under no circumstances should you say 'I'm sorry if…'."
+    ],
+    "tip_fr": "Forme neutre : I have never regretted anything less."
+  },
+  "vocabulary": [
+    {
+      "word": "apologise",
+      "part_of_speech": "v.",
+      "form_in_text": "apologise",
+      "definition_en": "to say sorry",
+      "translation_fr": "s'excuser",
+      "example_en": "You should apologise to her.",
+      "variant_us": "apologize",
+      "variant_uk": "apologise"
+    },
+    {
+      "word": "justification",
+      "part_of_speech": "n.",
+      "form_in_text": "justification",
+      "definition_en": "a reason given to explain an action",
+      "translation_fr": "justification",
+      "example_en": "There's no justification for violence."
+    },
+    {
+      "word": "so-called",
+      "part_of_speech": "adj.",
+      "form_in_text": "so-called",
+      "definition_en": "named like this, often wrongly",
+      "translation_fr": "soi-disant, prétendu",
+      "example_en": "The so-called expert was wrong."
+    },
+    {
+      "word": "offended",
+      "part_of_speech": "adj.",
+      "form_in_text": "offended",
+      "definition_en": "upset by something said or done",
+      "translation_fr": "vexé, offensé",
+      "example_en": "She was offended by his comment."
+    },
+    {
+      "word": "imply",
+      "part_of_speech": "v.",
+      "form_in_text": "implies",
+      "definition_en": "to suggest without saying directly",
+      "translation_fr": "sous-entendre",
+      "example_en": "Are you implying that I lied?"
+    },
+    {
+      "word": "sensitivity",
+      "part_of_speech": "n.",
+      "form_in_text": "sensitivity",
+      "definition_en": "the quality of being easily upset",
+      "translation_fr": "sensibilité",
+      "example_en": "He lacks sensitivity."
+    },
+    {
+      "word": "acknowledge",
+      "part_of_speech": "v.",
+      "form_in_text": "acknowledging",
+      "definition_en": "to accept that something is true",
+      "translation_fr": "reconnaître",
+      "example_en": "He acknowledged his mistake."
+    },
+    {
+      "word": "repair",
+      "part_of_speech": "v.",
+      "form_in_text": "repair",
+      "definition_en": "to fix or improve a situation",
+      "translation_fr": "réparer",
+      "example_en": "They tried to repair their relationship."
+    },
+    {
+      "word": "insincere",
+      "part_of_speech": "adj.",
+      "form_in_text": "insincere",
+      "definition_en": "not honest about feelings",
+      "translation_fr": "peu sincère",
+      "example_en": "His smile seemed insincere."
+    },
+    {
+      "word": "resentment",
+      "part_of_speech": "n.",
+      "form_in_text": "resentment",
+      "definition_en": "a feeling of anger about unfair treatment",
+      "translation_fr": "rancœur",
+      "example_en": "She felt resentment towards her boss."
+    },
+    {
+      "word": "overestimate",
+      "part_of_speech": "v.",
+      "form_in_text": "overestimate",
+      "definition_en": "to think something is bigger than it is",
+      "translation_fr": "surestimer",
+      "example_en": "Don't overestimate your abilities."
+    },
+    {
+      "word": "humiliating",
+      "part_of_speech": "adj.",
+      "form_in_text": "humiliating",
+      "definition_en": "making you feel ashamed",
+      "translation_fr": "humiliant",
+      "example_en": "It was a humiliating defeat."
+    },
+    {
+      "word": "underestimate",
+      "part_of_speech": "v.",
+      "form_in_text": "underestimate",
+      "definition_en": "to think something is smaller than it is",
+      "translation_fr": "sous-estimer",
+      "example_en": "Never underestimate your opponent."
+    },
+    {
+      "word": "relief",
+      "part_of_speech": "n.",
+      "form_in_text": "relief",
+      "definition_en": "a feeling of comfort after worry",
+      "translation_fr": "soulagement",
+      "example_en": "It was a relief to hear the news."
+    },
+    {
+      "word": "the hard way",
+      "part_of_speech": "expr.",
+      "form_in_text": "the hard way",
+      "definition_en": "by unpleasant experience",
+      "translation_fr": "à ses dépens",
+      "example_en": "She learnt the hard way."
+    }
+  ],
+  "speaking_prompts": [
+    "When did you last apologise to someone? How did it go?",
+    "Give three pieces of advice using Never…, Rarely… and Under no circumstances…",
+    "Describe a bad apology you have heard.",
+    "Is it always right to apologise first? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Most of us think we know how to apologise, yet research suggests that many apologies fail."
+    },
+    {
+      "index": 2,
+      "text": "What goes wrong?"
+    },
+    {
+      "index": 3,
+      "text": "According to psychologists who have studied thousands of apologies, the most common mistake is adding a justification."
+    },
+    {
+      "index": 4,
+      "text": "'I'm sorry, but I was exhausted' shifts attention from the person who was hurt to the person who did the hurting."
+    },
+    {
+      "index": 5,
+      "text": "Equally damaging is the so-called non-apology, such as 'I'm sorry if you were offended', which implies that the problem lies with the other person's sensitivity."
+    },
+    {
+      "index": 6,
+      "text": "So what makes an apology effective?"
+    },
+    {
+      "index": 7,
+      "text": "Studies point to several key elements: naming the specific behaviour, acknowledging its impact, taking responsibility without excuses, and offering to repair the damage where possible."
+    },
+    {
+      "index": 8,
+      "text": "Of these, acknowledging responsibility seems to matter most."
+    },
+    {
+      "index": 9,
+      "text": "Timing matters too: apologising too quickly can seem insincere, while waiting too long can allow resentment to build."
+    },
+    {
+      "index": 10,
+      "text": "Interestingly, people often overestimate how humiliating it will feel to apologise and underestimate how much relief it will bring, to both sides."
+    },
+    {
+      "index": 11,
+      "text": "Marta, a primary school teacher, learnt this the hard way after a bitter argument with her sister left them not speaking for two years."
+    },
+    {
+      "index": 12,
+      "text": "'I kept waiting for her to say sorry first,' she admits."
+    },
+    {
+      "index": 13,
+      "text": "'In the end, I went first."
+    },
+    {
+      "index": 14,
+      "text": "Never have I regretted anything less.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

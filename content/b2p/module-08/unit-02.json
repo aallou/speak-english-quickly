@@ -1,0 +1,219 @@
+{
+  "level": "B2+",
+  "module": 8,
+  "module_title_fr": "Sport et société",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m08-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Money on the pitch",
+  "theme_fr": "L'argent dans le football",
+  "passage": {
+    "title": "Money on the pitch",
+    "text": "When a top European football club recently paid over a hundred million euros for a nineteen-year-old forward, fans were divided. Some celebrated the signing; others wondered how any player could be worth that much. Transfer fees and salaries have risen dramatically since the 1990s, driven largely by television rights. The biggest clubs now earn several times more than their smaller rivals, which makes it increasingly difficult for them to compete. In several leagues, the same one or two clubs win the title year after year. Critics argue that the sport is becoming less a competition than a business, with wealthy owners, sometimes backed by governments, treating clubs as investments or tools for improving their image. Meanwhile, ticket prices have risen much faster than wages, pricing out many of the working-class supporters who built the game. Defenders of the system point out that football has never been more popular or more international, and that the money funds better stadiums, academies and women's teams. Several governing bodies have introduced spending rules, though enforcing them has proved difficult. For Tom, who has supported his local lower-league club for forty years, the answer is simple. 'I'd rather watch a muddy match with real passion,' he says, 'than pay a fortune to watch millionaires on a screen.'",
+    "word_count": 212
+  },
+  "grammar": {
+    "title_fr": "Comparer des idées : less… than, more… than, never + comparatif",
+    "explanation_fr": "Less a + nom + than + nom signifie « moins… que… ». Never + comparatif (never been more popular) est une forme d'emphase pour dire « plus que jamais ». Much, far et several times renforcent un comparatif.",
+    "examples_en": [
+      "The sport is becoming less a competition than a business.",
+      "Football has never been more popular.",
+      "The biggest clubs earn several times more than their rivals."
+    ],
+    "tip_fr": "Price someone out signifie « rendre trop cher pour quelqu'un » : Rising rents are pricing young people out."
+  },
+  "vocabulary": [
+    {
+      "word": "forward",
+      "part_of_speech": "n.",
+      "form_in_text": "forward",
+      "definition_en": "an attacking player",
+      "translation_fr": "attaquant",
+      "example_en": "The forward scored twice."
+    },
+    {
+      "word": "signing",
+      "part_of_speech": "n.",
+      "form_in_text": "signing",
+      "definition_en": "a player who has just joined a club",
+      "translation_fr": "recrue, transfert",
+      "example_en": "He's the club's best signing."
+    },
+    {
+      "word": "transfer fee",
+      "part_of_speech": "n.",
+      "form_in_text": "Transfer fees",
+      "definition_en": "money paid to move a player to a new club",
+      "translation_fr": "indemnité de transfert",
+      "example_en": "The transfer fee was a record."
+    },
+    {
+      "word": "television rights",
+      "part_of_speech": "n.",
+      "form_in_text": "television rights",
+      "definition_en": "the right to broadcast events",
+      "translation_fr": "droits télévisés",
+      "example_en": "The league sold its television rights."
+    },
+    {
+      "word": "league",
+      "part_of_speech": "n.",
+      "form_in_text": "leagues",
+      "definition_en": "a group of teams that play each other",
+      "translation_fr": "championnat, ligue",
+      "example_en": "They play in the top league."
+    },
+    {
+      "word": "title",
+      "part_of_speech": "n.",
+      "form_in_text": "title",
+      "definition_en": "the position of winner in a competition",
+      "translation_fr": "titre",
+      "example_en": "They won the title again."
+    },
+    {
+      "word": "wealthy",
+      "part_of_speech": "adj.",
+      "form_in_text": "wealthy",
+      "definition_en": "rich",
+      "translation_fr": "riche, aisé",
+      "example_en": "He comes from a wealthy family."
+    },
+    {
+      "word": "back",
+      "part_of_speech": "v.",
+      "form_in_text": "backed",
+      "definition_en": "to support, often financially",
+      "translation_fr": "soutenir, financer",
+      "example_en": "The project is backed by the government."
+    },
+    {
+      "word": "price out",
+      "part_of_speech": "v.",
+      "form_in_text": "pricing out",
+      "definition_en": "to make something too expensive for someone",
+      "translation_fr": "évincer par les prix",
+      "example_en": "High rents are pricing out families."
+    },
+    {
+      "word": "working-class",
+      "part_of_speech": "adj.",
+      "form_in_text": "working-class",
+      "definition_en": "from a social group doing manual jobs",
+      "translation_fr": "ouvrier, populaire",
+      "example_en": "He grew up in a working-class area."
+    },
+    {
+      "word": "supporter",
+      "part_of_speech": "n.",
+      "form_in_text": "supporters",
+      "definition_en": "a fan of a team",
+      "translation_fr": "supporter",
+      "example_en": "The supporters sang all match."
+    },
+    {
+      "word": "academy",
+      "part_of_speech": "n.",
+      "form_in_text": "academies",
+      "definition_en": "a school that trains young players",
+      "translation_fr": "centre de formation",
+      "example_en": "He joined the club's academy at ten."
+    },
+    {
+      "word": "governing body",
+      "part_of_speech": "n.",
+      "form_in_text": "governing bodies",
+      "definition_en": "an organisation that controls a sport",
+      "translation_fr": "instance dirigeante",
+      "example_en": "The governing body changed the rules."
+    },
+    {
+      "word": "muddy",
+      "part_of_speech": "adj.",
+      "form_in_text": "muddy",
+      "definition_en": "covered in mud",
+      "translation_fr": "boueux",
+      "example_en": "The pitch was very muddy."
+    },
+    {
+      "word": "millionaire",
+      "part_of_speech": "n.",
+      "form_in_text": "millionaires",
+      "definition_en": "a very rich person",
+      "translation_fr": "millionnaire",
+      "example_en": "Many footballers are millionaires."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you follow a sports team? Why?",
+    "Compare modern football with the past using less… than and never + comparative.",
+    "Describe a sporting event you attended or watched.",
+    "Are top footballers paid too much? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When a top European football club recently paid over a hundred million euros for a nineteen-year-old forward, fans were divided."
+    },
+    {
+      "index": 2,
+      "text": "Some celebrated the signing; others wondered how any player could be worth that much."
+    },
+    {
+      "index": 3,
+      "text": "Transfer fees and salaries have risen dramatically since the 1990s, driven largely by television rights."
+    },
+    {
+      "index": 4,
+      "text": "The biggest clubs now earn several times more than their smaller rivals, which makes it increasingly difficult for them to compete."
+    },
+    {
+      "index": 5,
+      "text": "In several leagues, the same one or two clubs win the title year after year."
+    },
+    {
+      "index": 6,
+      "text": "Critics argue that the sport is becoming less a competition than a business, with wealthy owners, sometimes backed by governments, treating clubs as investments or tools for improving their image."
+    },
+    {
+      "index": 7,
+      "text": "Meanwhile, ticket prices have risen much faster than wages, pricing out many of the working-class supporters who built the game."
+    },
+    {
+      "index": 8,
+      "text": "Defenders of the system point out that football has never been more popular or more international, and that the money funds better stadiums, academies and women's teams."
+    },
+    {
+      "index": 9,
+      "text": "Several governing bodies have introduced spending rules, though enforcing them has proved difficult."
+    },
+    {
+      "index": 10,
+      "text": "For Tom, who has supported his local lower-league club for forty years, the answer is simple."
+    },
+    {
+      "index": 11,
+      "text": "'I'd rather watch a muddy match with real passion,' he says, 'than pay a fortune to watch millionaires on a screen.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}
