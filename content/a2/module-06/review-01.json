@@ -1,0 +1,203 @@
+{
+  "level": "A2",
+  "module": 6,
+  "module_title_fr": "En ville",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m06-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "A day in Barcelona",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "A day in Barcelona",
+    "text": "Last year, I went on a city break to Barcelona with my sister. On the first day, we got lost. I stopped a man and said, 'Excuse me, where is the beach?' He gave us directions: 'Go straight on, turn left at the traffic lights and walk past the church.' The beach was opposite a big hotel. It wasn't far, only ten minutes on foot. Barcelona is the liveliest city I know, and it has the most beautiful buildings. In the afternoon, we visited the public library, because it was very hot. You don't have to pay, but you have to be quiet. We booked our next trip that evening!",
+    "word_count": 110
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "city break",
+      "from_unit": 2
+    },
+    {
+      "word": "excuse me",
+      "from_unit": 1
+    },
+    {
+      "word": "directions",
+      "from_unit": 1
+    },
+    {
+      "word": "go straight on",
+      "from_unit": 1
+    },
+    {
+      "word": "turn left",
+      "from_unit": 1
+    },
+    {
+      "word": "traffic lights",
+      "from_unit": 1
+    },
+    {
+      "word": "past",
+      "from_unit": 1
+    },
+    {
+      "word": "church",
+      "from_unit": 1
+    },
+    {
+      "word": "opposite",
+      "from_unit": 1
+    },
+    {
+      "word": "far",
+      "from_unit": 1
+    },
+    {
+      "word": "on foot",
+      "from_unit": 1
+    },
+    {
+      "word": "lively",
+      "from_unit": 2
+    },
+    {
+      "word": "beautiful",
+      "from_unit": 2
+    },
+    {
+      "word": "building",
+      "from_unit": 2
+    },
+    {
+      "word": "public library",
+      "from_unit": 3
+    },
+    {
+      "word": "quiet",
+      "from_unit": 3
+    },
+    {
+      "word": "book",
+      "from_unit": 2
+    },
+    {
+      "word": "beach",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "L'impératif",
+      "items": [
+        {
+          "sentence": "___ straight on.",
+          "answer": "Go"
+        },
+        {
+          "sentence": "___ forget your ticket. (négatif)",
+          "answer": "Don't"
+        }
+      ]
+    },
+    {
+      "point": "Le superlatif",
+      "items": [
+        {
+          "sentence": "It's the ___ (lively) city I know.",
+          "answer": "liveliest"
+        },
+        {
+          "sentence": "It has the ___ (beautiful) buildings.",
+          "answer": "most beautiful"
+        }
+      ]
+    },
+    {
+      "point": "Have to, don't have to",
+      "items": [
+        {
+          "sentence": "You ___ pay. It's free.",
+          "answer": "don't have to"
+        },
+        {
+          "sentence": "You ___ be quiet in the library.",
+          "answer": "have to"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a city you visited. Use at least three words from this module.",
+    "Give directions from your home to the nearest park.",
+    "Describe the most interesting place in your town.",
+    "Is it better to visit a city alone or with friends? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last year, I went on a city break to Barcelona with my sister."
+    },
+    {
+      "index": 2,
+      "text": "On the first day, we got lost."
+    },
+    {
+      "index": 3,
+      "text": "I stopped a man and said, 'Excuse me, where is the beach?'"
+    },
+    {
+      "index": 4,
+      "text": "He gave us directions: 'Go straight on, turn left at the traffic lights and walk past the church.'"
+    },
+    {
+      "index": 5,
+      "text": "The beach was opposite a big hotel."
+    },
+    {
+      "index": 6,
+      "text": "It wasn't far, only ten minutes on foot."
+    },
+    {
+      "index": 7,
+      "text": "Barcelona is the liveliest city I know, and it has the most beautiful buildings."
+    },
+    {
+      "index": 8,
+      "text": "In the afternoon, we visited the public library, because it was very hot."
+    },
+    {
+      "index": 9,
+      "text": "You don't have to pay, but you have to be quiet."
+    },
+    {
+      "index": 10,
+      "text": "We booked our next trip that evening!"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

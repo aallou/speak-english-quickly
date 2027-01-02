@@ -1,0 +1,215 @@
+{
+  "level": "A2",
+  "module": 11,
+  "module_title_fr": "Loisirs",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m11-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Too tired",
+  "theme_fr": "Exprimer l'excès",
+  "passage": {
+    "title": "Too tired",
+    "text": "On Friday evening, Leo's friends invited him to a party, but he was too tired to go. He had a very long week at work. 'Come on, it's only ten o'clock!' said his friend Sara on the phone. 'Sorry, I'm too sleepy,' Leo answered. On Saturday, they wanted to go hiking, but the mountain was too far and the weather was very cold. So they went to a café instead. Leo ordered a hot chocolate, but it was too hot to drink immediately. They talked and laughed for hours. 'This is very nice,' said Sara. 'Much better than hiking in the cold!'",
+    "word_count": 102
+  },
+  "grammar": {
+    "title_fr": "Too et very",
+    "explanation_fr": "Very renforce un adjectif (« très ») : c'est une simple intensité. Too exprime un excès, un problème (« trop ») : on ne peut pas faire quelque chose. On utilise souvent too + adjectif + to + base verbale.",
+    "examples_en": [
+      "He was too tired to go.",
+      "The weather was very cold.",
+      "It was too hot to drink immediately."
+    ],
+    "tip_fr": "It's very hot (il fait très chaud, c'est un fait) ; It's too hot (il fait trop chaud, c'est un problème)."
+  },
+  "vocabulary": [
+    {
+      "word": "invite",
+      "part_of_speech": "v.",
+      "form_in_text": "invited",
+      "definition_en": "to ask someone to come",
+      "translation_fr": "inviter",
+      "example_en": "She invited me to dinner."
+    },
+    {
+      "word": "too",
+      "part_of_speech": "adv.",
+      "form_in_text": "too",
+      "definition_en": "more than is good",
+      "translation_fr": "trop",
+      "example_en": "This coffee is too sweet."
+    },
+    {
+      "word": "very",
+      "part_of_speech": "adv.",
+      "form_in_text": "very",
+      "definition_en": "a lot (with adjectives)",
+      "translation_fr": "très",
+      "example_en": "It's very cold."
+    },
+    {
+      "word": "long",
+      "part_of_speech": "adj.",
+      "form_in_text": "long",
+      "definition_en": "lasting a lot of time",
+      "translation_fr": "long",
+      "example_en": "It was a long day."
+    },
+    {
+      "word": "come on",
+      "part_of_speech": "expr.",
+      "form_in_text": "Come on",
+      "definition_en": "used to encourage someone",
+      "translation_fr": "allez !",
+      "example_en": "Come on, we're late!"
+    },
+    {
+      "word": "sorry",
+      "part_of_speech": "adj.",
+      "form_in_text": "Sorry",
+      "definition_en": "used to apologise",
+      "translation_fr": "désolé",
+      "example_en": "Sorry, I can't come."
+    },
+    {
+      "word": "sleepy",
+      "part_of_speech": "adj.",
+      "form_in_text": "sleepy",
+      "definition_en": "wanting to sleep",
+      "translation_fr": "somnolent, avoir sommeil",
+      "example_en": "I'm sleepy after lunch."
+    },
+    {
+      "word": "go hiking",
+      "part_of_speech": "v.",
+      "form_in_text": "go hiking",
+      "definition_en": "to walk for a long time in nature",
+      "translation_fr": "faire de la randonnée",
+      "example_en": "We go hiking in the Alps."
+    },
+    {
+      "word": "mountain",
+      "part_of_speech": "n.",
+      "form_in_text": "mountain",
+      "definition_en": "a very high hill",
+      "translation_fr": "montagne",
+      "example_en": "We climbed the mountain."
+    },
+    {
+      "word": "far",
+      "part_of_speech": "adj.",
+      "form_in_text": "far",
+      "definition_en": "at a long distance",
+      "translation_fr": "loin",
+      "example_en": "The station is too far to walk."
+    },
+    {
+      "word": "cold",
+      "part_of_speech": "adj.",
+      "form_in_text": "cold",
+      "definition_en": "not warm",
+      "translation_fr": "froid",
+      "example_en": "The water is cold."
+    },
+    {
+      "word": "order",
+      "part_of_speech": "v.",
+      "form_in_text": "ordered",
+      "definition_en": "to ask for food or drink in a café",
+      "translation_fr": "commander",
+      "example_en": "I ordered a pizza."
+    },
+    {
+      "word": "hot chocolate",
+      "part_of_speech": "n.",
+      "form_in_text": "hot chocolate",
+      "definition_en": "a hot drink made with chocolate",
+      "translation_fr": "chocolat chaud",
+      "example_en": "A hot chocolate, please."
+    },
+    {
+      "word": "laugh",
+      "part_of_speech": "v.",
+      "form_in_text": "laughed",
+      "definition_en": "to make a sound when something is funny",
+      "translation_fr": "rire",
+      "example_en": "We laughed a lot."
+    },
+    {
+      "word": "for hours",
+      "part_of_speech": "expr.",
+      "form_in_text": "for hours",
+      "definition_en": "for a long time",
+      "translation_fr": "pendant des heures",
+      "example_en": "We talked for hours."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever been too tired to go out?",
+    "Tell me about things that are too expensive, too difficult or very easy for you.",
+    "Describe your favourite café.",
+    "Is it OK to say no to friends when you are tired? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "On Friday evening, Leo's friends invited him to a party, but he was too tired to go."
+    },
+    {
+      "index": 2,
+      "text": "He had a very long week at work."
+    },
+    {
+      "index": 3,
+      "text": "'Come on, it's only ten o'clock!' said his friend Sara on the phone."
+    },
+    {
+      "index": 4,
+      "text": "'Sorry, I'm too sleepy,' Leo answered."
+    },
+    {
+      "index": 5,
+      "text": "On Saturday, they wanted to go hiking, but the mountain was too far and the weather was very cold."
+    },
+    {
+      "index": 6,
+      "text": "So they went to a café instead."
+    },
+    {
+      "index": 7,
+      "text": "Leo ordered a hot chocolate, but it was too hot to drink immediately."
+    },
+    {
+      "index": 8,
+      "text": "They talked and laughed for hours."
+    },
+    {
+      "index": 9,
+      "text": "'This is very nice,' said Sara."
+    },
+    {
+      "index": 10,
+      "text": "'Much better than hiking in the cold!'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "level": "A2",
+  "module": 12,
+  "module_title_fr": "Souvenirs",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m12-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "The day we met",
+  "theme_fr": "Raconter un souvenir marquant",
+  "passage": {
+    "title": "The day we met",
+    "text": "Anna and David met twenty years ago in a train station. When Anna arrived, the station was very crowded. She was looking for her platform when she dropped her bag. All her papers fell on the floor. A young man stopped and helped her. When he gave her the last paper, he smiled. 'Where are you going?' he asked. 'To Brussels,' she said. 'Me too!' They sat together on the train and talked for three hours. When they arrived in Brussels, it was raining. David gave her his umbrella and his phone number. She called him the next day. Today, they have two children and the same old umbrella.",
+    "word_count": 109
+  },
+  "grammar": {
+    "title_fr": "When + prétérit",
+    "explanation_fr": "When peut relier deux actions au passé. Avec deux prétérits, les actions se suivent : l'une arrive, puis l'autre. Avec un prétérit continu (was + -ing), on décrit une action en cours interrompue par une autre.",
+    "examples_en": [
+      "When Anna arrived, the station was very crowded.",
+      "She was looking for her platform when she dropped her bag.",
+      "When they arrived in Brussels, it was raining."
+    ],
+    "tip_fr": "When peut être au début ou au milieu de la phrase ; au début, on met une virgule."
+  },
+  "vocabulary": [
+    {
+      "word": "meet",
+      "part_of_speech": "v.",
+      "form_in_text": "met",
+      "definition_en": "to see someone for the first time",
+      "translation_fr": "rencontrer",
+      "example_en": "We met at a party."
+    },
+    {
+      "word": "train station",
+      "part_of_speech": "n.",
+      "form_in_text": "train station",
+      "definition_en": "a place where trains stop",
+      "translation_fr": "gare",
+      "example_en": "I'll meet you at the train station."
+    },
+    {
+      "word": "crowded",
+      "part_of_speech": "adj.",
+      "form_in_text": "crowded",
+      "definition_en": "full of people",
+      "translation_fr": "bondé",
+      "example_en": "The bus was crowded."
+    },
+    {
+      "word": "platform",
+      "part_of_speech": "n.",
+      "form_in_text": "platform",
+      "definition_en": "the place where you get on a train",
+      "translation_fr": "quai",
+      "example_en": "The train leaves from platform 3."
+    },
+    {
+      "word": "drop",
+      "part_of_speech": "v.",
+      "form_in_text": "dropped",
+      "definition_en": "to let something fall",
+      "translation_fr": "faire tomber",
+      "example_en": "I dropped my phone."
+    },
+    {
+      "word": "paper",
+      "part_of_speech": "n.",
+      "form_in_text": "papers",
+      "definition_en": "a sheet of paper with writing",
+      "translation_fr": "papier, document",
+      "example_en": "Sign these papers, please."
+    },
+    {
+      "word": "fall",
+      "part_of_speech": "v.",
+      "form_in_text": "fell",
+      "definition_en": "to go down to the ground",
+      "translation_fr": "tomber",
+      "example_en": "The glass fell on the floor."
+    },
+    {
+      "word": "young",
+      "part_of_speech": "adj.",
+      "form_in_text": "young",
+      "definition_en": "not old",
+      "translation_fr": "jeune",
+      "example_en": "He was a young teacher."
+    },
+    {
+      "word": "smile",
+      "part_of_speech": "v.",
+      "form_in_text": "smiled",
+      "definition_en": "to make a happy face",
+      "translation_fr": "sourire",
+      "example_en": "She smiled at me."
+    },
+    {
+      "word": "me too",
+      "part_of_speech": "expr.",
+      "form_in_text": "Me too",
+      "definition_en": "the same for me",
+      "translation_fr": "moi aussi",
+      "example_en": "I'm hungry. Me too!"
+    },
+    {
+      "word": "together",
+      "part_of_speech": "adv.",
+      "form_in_text": "together",
+      "definition_en": "with each other",
+      "translation_fr": "ensemble",
+      "example_en": "We had lunch together."
+    },
+    {
+      "word": "umbrella",
+      "part_of_speech": "n.",
+      "form_in_text": "umbrella",
+      "definition_en": "a thing that protects you from rain",
+      "translation_fr": "parapluie",
+      "example_en": "Take an umbrella."
+    },
+    {
+      "word": "phone number",
+      "part_of_speech": "n.",
+      "form_in_text": "phone number",
+      "definition_en": "the numbers you use to call someone",
+      "translation_fr": "numéro de téléphone",
+      "example_en": "What's your phone number?"
+    },
+    {
+      "word": "the next day",
+      "part_of_speech": "expr.",
+      "form_in_text": "the next day",
+      "definition_en": "the day after",
+      "translation_fr": "le lendemain",
+      "example_en": "We left the next day."
+    },
+    {
+      "word": "the same",
+      "part_of_speech": "expr.",
+      "form_in_text": "the same",
+      "definition_en": "not different",
+      "translation_fr": "le même",
+      "example_en": "We have the same shoes."
+    }
+  ],
+  "speaking_prompts": [
+    "How did you meet your best friend or your partner?",
+    "Tell me about a moment when something surprising happened, using when.",
+    "Describe an object that reminds you of someone.",
+    "Do you believe in love at first sight? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Anna and David met twenty years ago in a train station."
+    },
+    {
+      "index": 2,
+      "text": "When Anna arrived, the station was very crowded."
+    },
+    {
+      "index": 3,
+      "text": "She was looking for her platform when she dropped her bag."
+    },
+    {
+      "index": 4,
+      "text": "All her papers fell on the floor."
+    },
+    {
+      "index": 5,
+      "text": "A young man stopped and helped her."
+    },
+    {
+      "index": 6,
+      "text": "When he gave her the last paper, he smiled."
+    },
+    {
+      "index": 7,
+      "text": "'Where are you going?' he asked."
+    },
+    {
+      "index": 8,
+      "text": "'To Brussels,' she said."
+    },
+    {
+      "index": 9,
+      "text": "'Me too!'"
+    },
+    {
+      "index": 10,
+      "text": "They sat together on the train and talked for three hours."
+    },
+    {
+      "index": 11,
+      "text": "When they arrived in Brussels, it was raining."
+    },
+    {
+      "index": 12,
+      "text": "David gave her his umbrella and his phone number."
+    },
+    {
+      "index": 13,
+      "text": "She called him the next day."
+    },
+    {
+      "index": 14,
+      "text": "Today, they have two children and the same old umbrella."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

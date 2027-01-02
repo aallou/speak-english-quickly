@@ -1,0 +1,229 @@
+{
+  "level": "A2",
+  "module": 2,
+  "module_title_fr": "Ma journée",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m02-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Can you help me?",
+  "theme_fr": "Parler de ses capacités",
+  "passage": {
+    "title": "Can you help me?",
+    "text": "Omar is sixteen, and he wants a summer job. Today he has an interview at a sports centre, and the manager asks him some questions. 'Can you swim?' 'Yes, I can, and I swim very well.' 'Can you speak other languages?' 'I can speak Arabic and French, and a little English.' 'Can you drive?' 'No, I can't, because I'm too young.' The manager smiles and asks if he can work at weekends. 'Yes, I can work on Saturdays and Sundays.' 'Great, can you start next Monday?' Omar is very happy, and he calls his mother immediately. 'I've got the job!' he says.",
+    "word_count": 102
+  },
+  "grammar": {
+    "title_fr": "Can et can't",
+    "explanation_fr": "Can + base verbale exprime une capacité (savoir faire) ou une possibilité (pouvoir). Can ne prend jamais de -s et n'est jamais suivi de to. La forme négative est can't (cannot). Pour poser une question, on inverse : Can you… ?",
+    "examples_en": [
+      "Can you swim?",
+      "I can speak Arabic and French.",
+      "No, I can't, because I'm too young."
+    ],
+    "tip_fr": "On dit she can swim, jamais she cans swim ni she can to swim."
+  },
+  "vocabulary": [
+    {
+      "word": "summer job",
+      "part_of_speech": "n.",
+      "form_in_text": "summer job",
+      "definition_en": "work you do during the summer holidays",
+      "translation_fr": "job d'été",
+      "example_en": "I had a summer job in a hotel."
+    },
+    {
+      "word": "interview",
+      "part_of_speech": "n.",
+      "form_in_text": "interview",
+      "definition_en": "a meeting to see if someone is right for a job",
+      "translation_fr": "entretien",
+      "example_en": "I have a job interview today."
+    },
+    {
+      "word": "sports centre",
+      "part_of_speech": "n.",
+      "form_in_text": "sports centre",
+      "definition_en": "a building for doing sports",
+      "translation_fr": "centre sportif",
+      "example_en": "The sports centre has a pool.",
+      "variant_us": "sports center",
+      "variant_uk": "sports centre"
+    },
+    {
+      "word": "manager",
+      "part_of_speech": "n.",
+      "form_in_text": "manager",
+      "definition_en": "the person in charge of a business",
+      "translation_fr": "directeur, responsable",
+      "example_en": "I want to speak to the manager."
+    },
+    {
+      "word": "ask",
+      "part_of_speech": "v.",
+      "form_in_text": "asks",
+      "definition_en": "to say a question",
+      "translation_fr": "demander, poser (une question)",
+      "example_en": "Can I ask you something?"
+    },
+    {
+      "word": "swim",
+      "part_of_speech": "v.",
+      "form_in_text": "swim",
+      "definition_en": "to move in water",
+      "translation_fr": "nager",
+      "example_en": "Can you swim?"
+    },
+    {
+      "word": "language",
+      "part_of_speech": "n.",
+      "form_in_text": "languages",
+      "definition_en": "a system of words used by people",
+      "translation_fr": "langue",
+      "example_en": "She speaks three languages."
+    },
+    {
+      "word": "a little",
+      "part_of_speech": "expr.",
+      "form_in_text": "a little",
+      "definition_en": "a small amount",
+      "translation_fr": "un peu",
+      "example_en": "I speak a little Spanish."
+    },
+    {
+      "word": "drive",
+      "part_of_speech": "v.",
+      "form_in_text": "drive",
+      "definition_en": "to control a car",
+      "translation_fr": "conduire",
+      "example_en": "My mother can't drive."
+    },
+    {
+      "word": "too",
+      "part_of_speech": "adv.",
+      "form_in_text": "too",
+      "definition_en": "more than is right",
+      "translation_fr": "trop",
+      "example_en": "It's too hot today."
+    },
+    {
+      "word": "young",
+      "part_of_speech": "adj.",
+      "form_in_text": "young",
+      "definition_en": "not old",
+      "translation_fr": "jeune",
+      "example_en": "He's too young to vote."
+    },
+    {
+      "word": "smile",
+      "part_of_speech": "v.",
+      "form_in_text": "smiles",
+      "definition_en": "to make a happy face",
+      "translation_fr": "sourire",
+      "example_en": "She smiles all the time."
+    },
+    {
+      "word": "next",
+      "part_of_speech": "adj.",
+      "form_in_text": "next",
+      "definition_en": "coming after this one",
+      "translation_fr": "prochain",
+      "example_en": "See you next week."
+    },
+    {
+      "word": "immediately",
+      "part_of_speech": "adv.",
+      "form_in_text": "immediately",
+      "definition_en": "now, at once",
+      "translation_fr": "immédiatement",
+      "example_en": "Call me immediately."
+    },
+    {
+      "word": "get the job",
+      "part_of_speech": "expr.",
+      "form_in_text": "got the job",
+      "definition_en": "to be chosen for a job",
+      "translation_fr": "obtenir le poste",
+      "example_en": "She got the job!"
+    }
+  ],
+  "speaking_prompts": [
+    "What can you do well? What can't you do?",
+    "Ask me three questions with Can you… ?",
+    "Describe a job you would like to do in the summer.",
+    "Should teenagers work in the summer? Why or why not?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Omar is sixteen, and he wants a summer job."
+    },
+    {
+      "index": 2,
+      "text": "Today he has an interview at a sports centre, and the manager asks him some questions."
+    },
+    {
+      "index": 3,
+      "text": "'Can you swim?'"
+    },
+    {
+      "index": 4,
+      "text": "'Yes, I can, and I swim very well.'"
+    },
+    {
+      "index": 5,
+      "text": "'Can you speak other languages?'"
+    },
+    {
+      "index": 6,
+      "text": "'I can speak Arabic and French, and a little English.'"
+    },
+    {
+      "index": 7,
+      "text": "'Can you drive?'"
+    },
+    {
+      "index": 8,
+      "text": "'No, I can't, because I'm too young.'"
+    },
+    {
+      "index": 9,
+      "text": "The manager smiles and asks if he can work at weekends."
+    },
+    {
+      "index": 10,
+      "text": "'Yes, I can work on Saturdays and Sundays.'"
+    },
+    {
+      "index": 11,
+      "text": "'Great, can you start next Monday?'"
+    },
+    {
+      "index": 12,
+      "text": "Omar is very happy, and he calls his mother immediately."
+    },
+    {
+      "index": 13,
+      "text": "'I've got the job!' he says."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

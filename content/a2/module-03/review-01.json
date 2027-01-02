@@ -1,0 +1,207 @@
+{
+  "level": "A2",
+  "module": 3,
+  "module_title_fr": "Chez moi",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m03-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Welcome home",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Welcome home",
+    "text": "Last week, my brother moved into a small flat in the city centre. Yesterday, I visited him. There is a bright living room with a comfortable sofa, a kitchen and one bedroom. There isn't a balcony, but there are some plants next to the window. He doesn't have many things yet. There aren't any pictures on the walls, and there is only one chair in the kitchen. His books are on the floor, between the sofa and the door. We cleaned the flat together, because there was a lot of dust. I washed the dishes, and he looked for his keys, as always. They were under a cushion!",
+    "word_count": 108
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "move into",
+      "from_unit": 1
+    },
+    {
+      "word": "city centre",
+      "from_unit": 1
+    },
+    {
+      "word": "bright",
+      "from_unit": 1
+    },
+    {
+      "word": "living room",
+      "from_unit": 1
+    },
+    {
+      "word": "comfortable",
+      "from_unit": 1
+    },
+    {
+      "word": "bedroom",
+      "from_unit": 1
+    },
+    {
+      "word": "kitchen",
+      "from_unit": 1
+    },
+    {
+      "word": "balcony",
+      "from_unit": 1
+    },
+    {
+      "word": "next to",
+      "from_unit": 2
+    },
+    {
+      "word": "yet",
+      "from_unit": 1
+    },
+    {
+      "word": "chair",
+      "from_unit": 3
+    },
+    {
+      "word": "floor",
+      "from_unit": 3
+    },
+    {
+      "word": "between",
+      "from_unit": 2
+    },
+    {
+      "word": "clean",
+      "from_unit": 3
+    },
+    {
+      "word": "dust",
+      "from_unit": 3
+    },
+    {
+      "word": "wash the dishes",
+      "from_unit": 3
+    },
+    {
+      "word": "look for",
+      "from_unit": 2
+    },
+    {
+      "word": "key",
+      "from_unit": 2
+    },
+    {
+      "word": "under",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "There is, there are",
+      "items": [
+        {
+          "sentence": "___ a sofa in the living room.",
+          "answer": "There is"
+        },
+        {
+          "sentence": "There aren't ___ pictures on the walls.",
+          "answer": "any"
+        }
+      ]
+    },
+    {
+      "point": "Les prépositions de lieu",
+      "items": [
+        {
+          "sentence": "The books are ___ the floor.",
+          "answer": "on"
+        },
+        {
+          "sentence": "The keys were ___ a cushion. (sous)",
+          "answer": "under"
+        }
+      ]
+    },
+    {
+      "point": "Much, many",
+      "items": [
+        {
+          "sentence": "He doesn't have ___ things.",
+          "answer": "many"
+        },
+        {
+          "sentence": "How ___ money do you need?",
+          "answer": "much"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a home you visited recently. Use at least three words from this module.",
+    "What is there in your living room?",
+    "Describe the perfect flat for a student.",
+    "Is it important to have a big home? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last week, my brother moved into a small flat in the city centre."
+    },
+    {
+      "index": 2,
+      "text": "Yesterday, I visited him."
+    },
+    {
+      "index": 3,
+      "text": "There is a bright living room with a comfortable sofa, a kitchen and one bedroom."
+    },
+    {
+      "index": 4,
+      "text": "There isn't a balcony, but there are some plants next to the window."
+    },
+    {
+      "index": 5,
+      "text": "He doesn't have many things yet."
+    },
+    {
+      "index": 6,
+      "text": "There aren't any pictures on the walls, and there is only one chair in the kitchen."
+    },
+    {
+      "index": 7,
+      "text": "His books are on the floor, between the sofa and the door."
+    },
+    {
+      "index": 8,
+      "text": "We cleaned the flat together, because there was a lot of dust."
+    },
+    {
+      "index": 9,
+      "text": "I washed the dishes, and he looked for his keys, as always."
+    },
+    {
+      "index": 10,
+      "text": "They were under a cushion!"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

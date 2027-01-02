@@ -1,0 +1,227 @@
+{
+  "level": "A2",
+  "module": 6,
+  "module_title_fr": "En ville",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m06-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Rules at the library",
+  "theme_fr": "Comprendre les règles",
+  "passage": {
+    "title": "Rules at the library",
+    "text": "Adam is new in town, and today he is joining the public library. The librarian explains the rules. 'You have to show an ID card to get a library card. You can borrow six books for three weeks. You have to bring them back on time, or you have to pay a small fine.' Adam asks about the computers. 'You don't have to pay for the computers, but you have to book them at the desk.' In the study room, people have to be quiet. You can't eat there, but you can drink water. Adam chooses three books and a film. 'Do I have to pay for films?' 'No, you don't. Everything is free!'",
+    "word_count": 114
+  },
+  "grammar": {
+    "title_fr": "Have to et don't have to",
+    "explanation_fr": "Have to + base verbale exprime une obligation (« devoir, être obligé de »). Don't have to exprime une absence d'obligation (« ne pas être obligé de ») : on a le choix. À la troisième personne, on dit has to et doesn't have to.",
+    "examples_en": [
+      "You have to show an ID card.",
+      "You don't have to pay for the computers.",
+      "Do I have to pay for films?"
+    ],
+    "tip_fr": "Don't have to ne veut pas dire « ne pas avoir le droit » : pour une interdiction, on dit can't ou mustn't."
+  },
+  "vocabulary": [
+    {
+      "word": "join",
+      "part_of_speech": "v.",
+      "form_in_text": "joining",
+      "definition_en": "to become a member",
+      "translation_fr": "s'inscrire à",
+      "example_en": "I joined a gym."
+    },
+    {
+      "word": "public library",
+      "part_of_speech": "n.",
+      "form_in_text": "public library",
+      "definition_en": "a building with free books for everyone",
+      "translation_fr": "bibliothèque municipale",
+      "example_en": "I borrow books from the public library."
+    },
+    {
+      "word": "librarian",
+      "part_of_speech": "n.",
+      "form_in_text": "librarian",
+      "definition_en": "a person who works in a library",
+      "translation_fr": "bibliothécaire",
+      "example_en": "The librarian helped me find a book."
+    },
+    {
+      "word": "rule",
+      "part_of_speech": "n.",
+      "form_in_text": "rules",
+      "definition_en": "what you must or mustn't do",
+      "translation_fr": "règle",
+      "example_en": "Those are the rules."
+    },
+    {
+      "word": "ID card",
+      "part_of_speech": "n.",
+      "form_in_text": "ID card",
+      "definition_en": "a card that shows who you are",
+      "translation_fr": "carte d'identité",
+      "example_en": "Show your ID card, please."
+    },
+    {
+      "word": "library card",
+      "part_of_speech": "n.",
+      "form_in_text": "library card",
+      "definition_en": "a card that lets you borrow books",
+      "translation_fr": "carte de bibliothèque",
+      "example_en": "I lost my library card."
+    },
+    {
+      "word": "borrow",
+      "part_of_speech": "v.",
+      "form_in_text": "borrow",
+      "definition_en": "to take something and give it back later",
+      "translation_fr": "emprunter",
+      "example_en": "Can I borrow your pen?"
+    },
+    {
+      "word": "bring back",
+      "part_of_speech": "v.",
+      "form_in_text": "bring them back",
+      "definition_en": "to return something",
+      "translation_fr": "rapporter, rendre",
+      "example_en": "Bring the book back next week."
+    },
+    {
+      "word": "on time",
+      "part_of_speech": "expr.",
+      "form_in_text": "on time",
+      "definition_en": "not late",
+      "translation_fr": "à l'heure",
+      "example_en": "The train arrived on time."
+    },
+    {
+      "word": "fine",
+      "part_of_speech": "n.",
+      "form_in_text": "fine",
+      "definition_en": "money you pay when you break a rule",
+      "translation_fr": "amende",
+      "example_en": "I paid a parking fine."
+    },
+    {
+      "word": "computer",
+      "part_of_speech": "n.",
+      "form_in_text": "computers",
+      "definition_en": "an electronic machine",
+      "translation_fr": "ordinateur",
+      "example_en": "I work on a computer."
+    },
+    {
+      "word": "desk",
+      "part_of_speech": "n.",
+      "form_in_text": "desk",
+      "definition_en": "a table where you work or ask for information",
+      "translation_fr": "bureau, comptoir",
+      "example_en": "Ask at the front desk."
+    },
+    {
+      "word": "quiet",
+      "part_of_speech": "adj.",
+      "form_in_text": "quiet",
+      "definition_en": "not making noise",
+      "translation_fr": "silencieux",
+      "example_en": "Please be quiet."
+    },
+    {
+      "word": "choose",
+      "part_of_speech": "v.",
+      "form_in_text": "chooses",
+      "definition_en": "to decide which one you want",
+      "translation_fr": "choisir",
+      "example_en": "Choose a colour."
+    },
+    {
+      "word": "free",
+      "part_of_speech": "adj.",
+      "form_in_text": "free",
+      "definition_en": "costing no money",
+      "translation_fr": "gratuit",
+      "example_en": "The concert is free."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you go to a library? Why or why not?",
+    "Tell me what you have to do and what you don't have to do at work or school.",
+    "Describe a public place in your town.",
+    "Should museums and libraries be free? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Adam is new in town, and today he is joining the public library."
+    },
+    {
+      "index": 2,
+      "text": "The librarian explains the rules."
+    },
+    {
+      "index": 3,
+      "text": "'You have to show an ID card to get a library card."
+    },
+    {
+      "index": 4,
+      "text": "You can borrow six books for three weeks."
+    },
+    {
+      "index": 5,
+      "text": "You have to bring them back on time, or you have to pay a small fine.'"
+    },
+    {
+      "index": 6,
+      "text": "Adam asks about the computers."
+    },
+    {
+      "index": 7,
+      "text": "'You don't have to pay for the computers, but you have to book them at the desk.'"
+    },
+    {
+      "index": 8,
+      "text": "In the study room, people have to be quiet."
+    },
+    {
+      "index": 9,
+      "text": "You can't eat there, but you can drink water."
+    },
+    {
+      "index": 10,
+      "text": "Adam chooses three books and a film."
+    },
+    {
+      "index": 11,
+      "text": "'Do I have to pay for films?'"
+    },
+    {
+      "index": 12,
+      "text": "'No, you don't."
+    },
+    {
+      "index": 13,
+      "text": "Everything is free!'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

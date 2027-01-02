@@ -1,0 +1,217 @@
+{
+  "level": "A2",
+  "module": 3,
+  "module_title_fr": "Chez moi",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m03-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "My new flat",
+  "theme_fr": "Décrire un logement",
+  "passage": {
+    "title": "My new flat",
+    "text": "Last month, Hana moved into a new flat in the city centre. It isn't very big, but it's bright and quiet. There is a living room with a big window and a comfortable sofa. There are two bedrooms, a small kitchen and a bathroom with a shower. There isn't a garden, but there is a balcony with some plants. In the kitchen, there are some new cupboards, but there aren't any chairs yet. Are there any shops near the flat? Yes, there are a lot. There is a bakery downstairs, so every morning the flat smells of fresh bread. Hana loves her new home.",
+    "word_count": 104
+  },
+  "grammar": {
+    "title_fr": "There is, there are + some, any",
+    "explanation_fr": "There is s'utilise avec un nom singulier, there are avec un nom pluriel (« il y a »). Some s'utilise dans les phrases affirmatives, any dans les phrases négatives et les questions.",
+    "examples_en": [
+      "There is a living room with a big window.",
+      "There are some new cupboards.",
+      "There aren't any chairs yet."
+    ],
+    "tip_fr": "Pour proposer ou demander poliment, on utilise some même dans une question : Would you like some tea?"
+  },
+  "vocabulary": [
+    {
+      "word": "move into",
+      "part_of_speech": "v.",
+      "form_in_text": "moved into",
+      "definition_en": "to start living in a new home",
+      "translation_fr": "emménager dans",
+      "example_en": "We moved into a new house."
+    },
+    {
+      "word": "city centre",
+      "part_of_speech": "n.",
+      "form_in_text": "city centre",
+      "definition_en": "the main part of a town",
+      "translation_fr": "centre-ville",
+      "example_en": "The museum is in the city centre.",
+      "variant_us": "downtown",
+      "variant_uk": "city centre"
+    },
+    {
+      "word": "bright",
+      "part_of_speech": "adj.",
+      "form_in_text": "bright",
+      "definition_en": "full of light",
+      "translation_fr": "lumineux",
+      "example_en": "The room is very bright."
+    },
+    {
+      "word": "quiet",
+      "part_of_speech": "adj.",
+      "form_in_text": "quiet",
+      "definition_en": "with little noise",
+      "translation_fr": "calme",
+      "example_en": "It's a quiet street."
+    },
+    {
+      "word": "living room",
+      "part_of_speech": "n.",
+      "form_in_text": "living room",
+      "definition_en": "the room where you relax",
+      "translation_fr": "salon",
+      "example_en": "We watch TV in the living room."
+    },
+    {
+      "word": "comfortable",
+      "part_of_speech": "adj.",
+      "form_in_text": "comfortable",
+      "definition_en": "nice to sit or lie on",
+      "translation_fr": "confortable",
+      "example_en": "This bed is very comfortable."
+    },
+    {
+      "word": "bedroom",
+      "part_of_speech": "n.",
+      "form_in_text": "bedrooms",
+      "definition_en": "a room for sleeping",
+      "translation_fr": "chambre",
+      "example_en": "The flat has three bedrooms."
+    },
+    {
+      "word": "kitchen",
+      "part_of_speech": "n.",
+      "form_in_text": "kitchen",
+      "definition_en": "the room where you cook",
+      "translation_fr": "cuisine",
+      "example_en": "The kitchen is small."
+    },
+    {
+      "word": "bathroom",
+      "part_of_speech": "n.",
+      "form_in_text": "bathroom",
+      "definition_en": "a room with a bath or shower",
+      "translation_fr": "salle de bains",
+      "example_en": "The bathroom is upstairs."
+    },
+    {
+      "word": "shower",
+      "part_of_speech": "n.",
+      "form_in_text": "shower",
+      "definition_en": "a place where water falls on you to wash",
+      "translation_fr": "douche",
+      "example_en": "I have a shower every morning."
+    },
+    {
+      "word": "balcony",
+      "part_of_speech": "n.",
+      "form_in_text": "balcony",
+      "definition_en": "a small area outside a window, higher than the ground",
+      "translation_fr": "balcon",
+      "example_en": "We eat on the balcony in summer."
+    },
+    {
+      "word": "cupboard",
+      "part_of_speech": "n.",
+      "form_in_text": "cupboards",
+      "definition_en": "a piece of furniture with doors for storing things",
+      "translation_fr": "placard",
+      "example_en": "The cups are in the cupboard."
+    },
+    {
+      "word": "yet",
+      "part_of_speech": "adv.",
+      "form_in_text": "yet",
+      "definition_en": "until now",
+      "translation_fr": "encore (pas encore)",
+      "example_en": "I haven't got a car yet."
+    },
+    {
+      "word": "downstairs",
+      "part_of_speech": "adv.",
+      "form_in_text": "downstairs",
+      "definition_en": "on a lower floor",
+      "translation_fr": "en bas",
+      "example_en": "The kitchen is downstairs."
+    },
+    {
+      "word": "fresh",
+      "part_of_speech": "adj.",
+      "form_in_text": "fresh",
+      "definition_en": "just made",
+      "translation_fr": "frais",
+      "example_en": "I love fresh bread."
+    }
+  ],
+  "speaking_prompts": [
+    "Describe your home.",
+    "Tell me what there is and what there isn't in your bedroom.",
+    "Describe your favourite room.",
+    "Is it better to live in a flat or a house? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last month, Hana moved into a new flat in the city centre."
+    },
+    {
+      "index": 2,
+      "text": "It isn't very big, but it's bright and quiet."
+    },
+    {
+      "index": 3,
+      "text": "There is a living room with a big window and a comfortable sofa."
+    },
+    {
+      "index": 4,
+      "text": "There are two bedrooms, a small kitchen and a bathroom with a shower."
+    },
+    {
+      "index": 5,
+      "text": "There isn't a garden, but there is a balcony with some plants."
+    },
+    {
+      "index": 6,
+      "text": "In the kitchen, there are some new cupboards, but there aren't any chairs yet."
+    },
+    {
+      "index": 7,
+      "text": "Are there any shops near the flat?"
+    },
+    {
+      "index": 8,
+      "text": "Yes, there are a lot."
+    },
+    {
+      "index": 9,
+      "text": "There is a bakery downstairs, so every morning the flat smells of fresh bread."
+    },
+    {
+      "index": 10,
+      "text": "Hana loves her new home."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

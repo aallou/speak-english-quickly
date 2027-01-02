@@ -1,0 +1,217 @@
+{
+  "level": "A2",
+  "module": 2,
+  "module_title_fr": "Ma journée",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m02-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "What time?",
+  "theme_fr": "Organiser son emploi du temps",
+  "passage": {
+    "title": "What time?",
+    "text": "Mia is a student, and her week is very busy. On Monday, she has classes at nine in the morning. In the afternoon, she works in a bookshop. On Tuesday and Thursday, she goes swimming at seven in the evening. On Wednesday, she has lunch with her mother at twelve thirty. She doesn't have classes on Friday, so she sleeps late. At the weekend, she sees her friends. Her birthday is in June, on the twenty-first, and she wants to have a party in the park. In summer, she usually goes to the seaside with her family. 'My week is full,' she says, 'but I love it.'",
+    "word_count": 107
+  },
+  "grammar": {
+    "title_fr": "Les prépositions de temps : at, on, in",
+    "explanation_fr": "At s'utilise avec les heures et certains moments (at nine, at the weekend, at night). On s'utilise avec les jours et les dates (on Monday, on the twenty-first). In s'utilise avec les parties de la journée, les mois, les saisons et les années (in the morning, in June, in summer).",
+    "examples_en": [
+      "She has classes at nine in the morning.",
+      "On Wednesday, she has lunch with her mother.",
+      "Her birthday is in June, on the twenty-first."
+    ],
+    "tip_fr": "Attention : in the morning, in the afternoon, mais at night."
+  },
+  "vocabulary": [
+    {
+      "word": "student",
+      "part_of_speech": "n.",
+      "form_in_text": "student",
+      "definition_en": "a person who studies",
+      "translation_fr": "étudiant",
+      "example_en": "He's a student at the university."
+    },
+    {
+      "word": "week",
+      "part_of_speech": "n.",
+      "form_in_text": "week",
+      "definition_en": "seven days",
+      "translation_fr": "semaine",
+      "example_en": "I work five days a week."
+    },
+    {
+      "word": "class",
+      "part_of_speech": "n.",
+      "form_in_text": "classes",
+      "definition_en": "a lesson",
+      "translation_fr": "cours",
+      "example_en": "My English class starts at ten."
+    },
+    {
+      "word": "afternoon",
+      "part_of_speech": "n.",
+      "form_in_text": "afternoon",
+      "definition_en": "the time between twelve and evening",
+      "translation_fr": "après-midi",
+      "example_en": "See you this afternoon."
+    },
+    {
+      "word": "bookshop",
+      "part_of_speech": "n.",
+      "form_in_text": "bookshop",
+      "definition_en": "a shop that sells books",
+      "translation_fr": "librairie",
+      "example_en": "There's a good bookshop in town.",
+      "variant_us": "bookstore",
+      "variant_uk": "bookshop"
+    },
+    {
+      "word": "go swimming",
+      "part_of_speech": "v.",
+      "form_in_text": "goes swimming",
+      "definition_en": "to swim for sport or fun",
+      "translation_fr": "aller nager",
+      "example_en": "We go swimming every Sunday."
+    },
+    {
+      "word": "evening",
+      "part_of_speech": "n.",
+      "form_in_text": "evening",
+      "definition_en": "the end of the day, before night",
+      "translation_fr": "soir",
+      "example_en": "What are you doing this evening?"
+    },
+    {
+      "word": "lunch",
+      "part_of_speech": "n.",
+      "form_in_text": "lunch",
+      "definition_en": "the meal in the middle of the day",
+      "translation_fr": "déjeuner",
+      "example_en": "We have lunch at one."
+    },
+    {
+      "word": "sleep late",
+      "part_of_speech": "v.",
+      "form_in_text": "sleeps late",
+      "definition_en": "to sleep longer than usual in the morning",
+      "translation_fr": "faire la grasse matinée",
+      "example_en": "I sleep late on Sundays."
+    },
+    {
+      "word": "birthday",
+      "part_of_speech": "n.",
+      "form_in_text": "birthday",
+      "definition_en": "the day you were born",
+      "translation_fr": "anniversaire",
+      "example_en": "Happy birthday!"
+    },
+    {
+      "word": "party",
+      "part_of_speech": "n.",
+      "form_in_text": "party",
+      "definition_en": "a social event with music and food",
+      "translation_fr": "fête",
+      "example_en": "We're having a party on Saturday."
+    },
+    {
+      "word": "park",
+      "part_of_speech": "n.",
+      "form_in_text": "park",
+      "definition_en": "a public garden in a town",
+      "translation_fr": "parc",
+      "example_en": "The children play in the park."
+    },
+    {
+      "word": "summer",
+      "part_of_speech": "n.",
+      "form_in_text": "summer",
+      "definition_en": "the hottest season",
+      "translation_fr": "été",
+      "example_en": "We go to Spain in summer."
+    },
+    {
+      "word": "seaside",
+      "part_of_speech": "n.",
+      "form_in_text": "seaside",
+      "definition_en": "a place by the sea",
+      "translation_fr": "bord de mer",
+      "example_en": "We spent a week at the seaside."
+    },
+    {
+      "word": "full",
+      "part_of_speech": "adj.",
+      "form_in_text": "full",
+      "definition_en": "with no empty space or time",
+      "translation_fr": "plein, rempli",
+      "example_en": "The bus is full."
+    }
+  ],
+  "speaking_prompts": [
+    "What do you do on Mondays?",
+    "Tell me about your week with at, on and in.",
+    "Describe your perfect weekend.",
+    "Is it good to have a very busy week? Why or why not?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Mia is a student, and her week is very busy."
+    },
+    {
+      "index": 2,
+      "text": "On Monday, she has classes at nine in the morning."
+    },
+    {
+      "index": 3,
+      "text": "In the afternoon, she works in a bookshop."
+    },
+    {
+      "index": 4,
+      "text": "On Tuesday and Thursday, she goes swimming at seven in the evening."
+    },
+    {
+      "index": 5,
+      "text": "On Wednesday, she has lunch with her mother at twelve thirty."
+    },
+    {
+      "index": 6,
+      "text": "She doesn't have classes on Friday, so she sleeps late."
+    },
+    {
+      "index": 7,
+      "text": "At the weekend, she sees her friends."
+    },
+    {
+      "index": 8,
+      "text": "Her birthday is in June, on the twenty-first, and she wants to have a party in the park."
+    },
+    {
+      "index": 9,
+      "text": "In summer, she usually goes to the seaside with her family."
+    },
+    {
+      "index": 10,
+      "text": "'My week is full,' she says, 'but I love it.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

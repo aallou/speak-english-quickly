@@ -1,0 +1,219 @@
+{
+  "level": "A2",
+  "module": 5,
+  "module_title_fr": "Le week-end dernier",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m05-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The concert",
+  "theme_fr": "Raconter une sortie",
+  "passage": {
+    "title": "The concert",
+    "text": "On Saturday, Karim went to a rock concert with his friends. They took the train to the city at six o'clock. The concert hall was huge, and there were thousands of people. They bought drinks and found a place near the stage. The band began at nine. Karim knew all the songs, so he sang very loudly. At the end, the singer threw his guitar pick into the crowd, and Karim caught it! After the concert, they ate pizza in a small restaurant. They got home at two in the morning. Karim slept until midday on Sunday. He put the guitar pick in a small box on his desk.",
+    "word_count": 109
+  },
+  "grammar": {
+    "title_fr": "Le prétérit des verbes irréguliers",
+    "explanation_fr": "Beaucoup de verbes fréquents ont un prétérit irrégulier, qu'il faut apprendre par cœur : go → went, take → took, buy → bought, find → found, begin → began, know → knew, sing → sang, eat → ate, get → got.",
+    "examples_en": [
+      "Karim went to a rock concert.",
+      "They bought drinks and found a place near the stage.",
+      "He sang very loudly."
+    ],
+    "tip_fr": "Apprenez les verbes irréguliers par petits groupes qui se ressemblent : buy, bought ; think, thought ; bring, brought."
+  },
+  "vocabulary": [
+    {
+      "word": "concert",
+      "part_of_speech": "n.",
+      "form_in_text": "concert",
+      "definition_en": "a performance of music",
+      "translation_fr": "concert",
+      "example_en": "We went to a jazz concert."
+    },
+    {
+      "word": "train",
+      "part_of_speech": "n.",
+      "form_in_text": "train",
+      "definition_en": "a vehicle that moves on rails",
+      "translation_fr": "train",
+      "example_en": "I go to work by train."
+    },
+    {
+      "word": "concert hall",
+      "part_of_speech": "n.",
+      "form_in_text": "concert hall",
+      "definition_en": "a big building for concerts",
+      "translation_fr": "salle de concert",
+      "example_en": "The concert hall was full."
+    },
+    {
+      "word": "huge",
+      "part_of_speech": "adj.",
+      "form_in_text": "huge",
+      "definition_en": "very big",
+      "translation_fr": "énorme",
+      "example_en": "They live in a huge house."
+    },
+    {
+      "word": "thousands",
+      "part_of_speech": "n.",
+      "form_in_text": "thousands",
+      "definition_en": "many thousands, a very large number",
+      "translation_fr": "des milliers",
+      "example_en": "Thousands of people came."
+    },
+    {
+      "word": "drink",
+      "part_of_speech": "n.",
+      "form_in_text": "drinks",
+      "definition_en": "something you drink",
+      "translation_fr": "boisson",
+      "example_en": "Would you like a drink?"
+    },
+    {
+      "word": "stage",
+      "part_of_speech": "n.",
+      "form_in_text": "stage",
+      "definition_en": "the place where musicians play in a concert",
+      "translation_fr": "scène",
+      "example_en": "The band is on the stage."
+    },
+    {
+      "word": "band",
+      "part_of_speech": "n.",
+      "form_in_text": "band",
+      "definition_en": "a group of musicians",
+      "translation_fr": "groupe",
+      "example_en": "What's your favourite band?"
+    },
+    {
+      "word": "song",
+      "part_of_speech": "n.",
+      "form_in_text": "songs",
+      "definition_en": "music with words",
+      "translation_fr": "chanson",
+      "example_en": "I love this song."
+    },
+    {
+      "word": "loudly",
+      "part_of_speech": "adv.",
+      "form_in_text": "loudly",
+      "definition_en": "with a lot of noise",
+      "translation_fr": "fort",
+      "example_en": "Don't speak so loudly."
+    },
+    {
+      "word": "singer",
+      "part_of_speech": "n.",
+      "form_in_text": "singer",
+      "definition_en": "a person who sings",
+      "translation_fr": "chanteur",
+      "example_en": "She's a famous singer."
+    },
+    {
+      "word": "throw",
+      "part_of_speech": "v.",
+      "form_in_text": "threw",
+      "definition_en": "to send something through the air with your hand",
+      "translation_fr": "lancer",
+      "example_en": "He threw the ball to me."
+    },
+    {
+      "word": "crowd",
+      "part_of_speech": "n.",
+      "form_in_text": "crowd",
+      "definition_en": "a lot of people together",
+      "translation_fr": "foule",
+      "example_en": "The crowd was very happy."
+    },
+    {
+      "word": "catch",
+      "part_of_speech": "v.",
+      "form_in_text": "caught",
+      "definition_en": "to take something that is moving in the air",
+      "translation_fr": "attraper",
+      "example_en": "I caught the ball."
+    },
+    {
+      "word": "midday",
+      "part_of_speech": "n.",
+      "form_in_text": "midday",
+      "definition_en": "twelve o'clock in the day",
+      "translation_fr": "midi",
+      "example_en": "We have lunch at midday."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever been to a concert? Tell me about it.",
+    "Tell me about your last evening out, using irregular verbs.",
+    "Describe your favourite singer or band.",
+    "Is it better to listen to music at home or at a concert? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "On Saturday, Karim went to a rock concert with his friends."
+    },
+    {
+      "index": 2,
+      "text": "They took the train to the city at six o'clock."
+    },
+    {
+      "index": 3,
+      "text": "The concert hall was huge, and there were thousands of people."
+    },
+    {
+      "index": 4,
+      "text": "They bought drinks and found a place near the stage."
+    },
+    {
+      "index": 5,
+      "text": "The band began at nine."
+    },
+    {
+      "index": 6,
+      "text": "Karim knew all the songs, so he sang very loudly."
+    },
+    {
+      "index": 7,
+      "text": "At the end, the singer threw his guitar pick into the crowd, and Karim caught it!"
+    },
+    {
+      "index": 8,
+      "text": "After the concert, they ate pizza in a small restaurant."
+    },
+    {
+      "index": 9,
+      "text": "They got home at two in the morning."
+    },
+    {
+      "index": 10,
+      "text": "Karim slept until midday on Sunday."
+    },
+    {
+      "index": 11,
+      "text": "He put the guitar pick in a small box on his desk."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

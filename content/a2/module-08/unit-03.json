@@ -1,0 +1,235 @@
+{
+  "level": "A2",
+  "module": 8,
+  "module_title_fr": "La santé",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m08-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "A healthy life",
+  "theme_fr": "Adopter de bonnes habitudes",
+  "passage": {
+    "title": "A healthy life",
+    "text": "Last year, Pedro didn't feel healthy. He ate badly, slept poorly and worked too much. Now, things are different. He gets up early and goes for a walk in the park. He eats slowly and chooses fresh food. He doesn't drink coffee after four o'clock, so he sleeps well. He cycles to work, and he breathes deeply when he feels stressed. On Sundays, he cooks carefully for the whole week. His friends are surprised. 'You look great!' they say. Pedro laughs. 'I feel great too. It's easy: small changes every day.' His only problem is chocolate. He still eats a little every evening, happily.",
+    "word_count": 104
+  },
+  "grammar": {
+    "title_fr": "Les adverbes de manière",
+    "explanation_fr": "Les adverbes de manière décrivent comment on fait une action. On les forme souvent en ajoutant -ly à l'adjectif (slow → slowly, careful → carefully). Les adjectifs en -y deviennent -ily (happy → happily). Ils se placent généralement après le verbe ou le complément.",
+    "examples_en": [
+      "He eats slowly.",
+      "He sleeps well.",
+      "He cooks carefully for the whole week."
+    ],
+    "tip_fr": "Irréguliers : good → well, fast → fast, hard → hard. On dit he works hard, pas hardly (qui veut dire « à peine »)."
+  },
+  "vocabulary": [
+    {
+      "word": "healthy",
+      "part_of_speech": "adj.",
+      "form_in_text": "healthy",
+      "definition_en": "good for your body, or in good health",
+      "translation_fr": "en bonne santé, sain",
+      "example_en": "She eats healthy food."
+    },
+    {
+      "word": "badly",
+      "part_of_speech": "adv.",
+      "form_in_text": "badly",
+      "definition_en": "not well",
+      "translation_fr": "mal",
+      "example_en": "He plays the guitar badly."
+    },
+    {
+      "word": "poorly",
+      "part_of_speech": "adv.",
+      "form_in_text": "poorly",
+      "definition_en": "badly, not well",
+      "translation_fr": "mal",
+      "example_en": "I slept poorly last night."
+    },
+    {
+      "word": "different",
+      "part_of_speech": "adj.",
+      "form_in_text": "different",
+      "definition_en": "not the same",
+      "translation_fr": "différent",
+      "example_en": "My life is very different now."
+    },
+    {
+      "word": "get up",
+      "part_of_speech": "v.",
+      "form_in_text": "gets up",
+      "definition_en": "to leave your bed",
+      "translation_fr": "se lever",
+      "example_en": "I get up at seven."
+    },
+    {
+      "word": "go for a walk",
+      "part_of_speech": "v.",
+      "form_in_text": "goes for a walk",
+      "definition_en": "to walk for pleasure",
+      "translation_fr": "se promener",
+      "example_en": "Let's go for a walk."
+    },
+    {
+      "word": "choose",
+      "part_of_speech": "v.",
+      "form_in_text": "chooses",
+      "definition_en": "to decide what you want",
+      "translation_fr": "choisir",
+      "example_en": "I always choose the fish."
+    },
+    {
+      "word": "well",
+      "part_of_speech": "adv.",
+      "form_in_text": "well",
+      "definition_en": "in a good way",
+      "translation_fr": "bien",
+      "example_en": "She speaks English well."
+    },
+    {
+      "word": "cycle",
+      "part_of_speech": "v.",
+      "form_in_text": "cycles",
+      "definition_en": "to ride a bicycle",
+      "translation_fr": "faire du vélo",
+      "example_en": "I cycle to school."
+    },
+    {
+      "word": "breathe",
+      "part_of_speech": "v.",
+      "form_in_text": "breathes",
+      "definition_en": "to take air in and out",
+      "translation_fr": "respirer",
+      "example_en": "Breathe slowly."
+    },
+    {
+      "word": "deeply",
+      "part_of_speech": "adv.",
+      "form_in_text": "deeply",
+      "definition_en": "in a strong or long way",
+      "translation_fr": "profondément",
+      "example_en": "Breathe deeply."
+    },
+    {
+      "word": "stressed",
+      "part_of_speech": "adj.",
+      "form_in_text": "stressed",
+      "definition_en": "worried and nervous",
+      "translation_fr": "stressé",
+      "example_en": "I feel stressed before exams."
+    },
+    {
+      "word": "surprised",
+      "part_of_speech": "adj.",
+      "form_in_text": "surprised",
+      "definition_en": "feeling that something is unexpected",
+      "translation_fr": "surpris",
+      "example_en": "I was surprised to see him."
+    },
+    {
+      "word": "change",
+      "part_of_speech": "n.",
+      "form_in_text": "changes",
+      "definition_en": "something that is different",
+      "translation_fr": "changement",
+      "example_en": "I made some changes to my diet."
+    },
+    {
+      "word": "happily",
+      "part_of_speech": "adv.",
+      "form_in_text": "happily",
+      "definition_en": "in a happy way",
+      "translation_fr": "joyeusement, avec bonheur",
+      "example_en": "The children played happily."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you have a healthy life? Why or why not?",
+    "Tell me how you do things: eat, sleep, work, drive. Use adverbs.",
+    "Describe your perfect healthy day.",
+    "Is it easy to change your habits? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last year, Pedro didn't feel healthy."
+    },
+    {
+      "index": 2,
+      "text": "He ate badly, slept poorly and worked too much."
+    },
+    {
+      "index": 3,
+      "text": "Now, things are different."
+    },
+    {
+      "index": 4,
+      "text": "He gets up early and goes for a walk in the park."
+    },
+    {
+      "index": 5,
+      "text": "He eats slowly and chooses fresh food."
+    },
+    {
+      "index": 6,
+      "text": "He doesn't drink coffee after four o'clock, so he sleeps well."
+    },
+    {
+      "index": 7,
+      "text": "He cycles to work, and he breathes deeply when he feels stressed."
+    },
+    {
+      "index": 8,
+      "text": "On Sundays, he cooks carefully for the whole week."
+    },
+    {
+      "index": 9,
+      "text": "His friends are surprised."
+    },
+    {
+      "index": 10,
+      "text": "'You look great!' they say."
+    },
+    {
+      "index": 11,
+      "text": "Pedro laughs."
+    },
+    {
+      "index": 12,
+      "text": "'I feel great too."
+    },
+    {
+      "index": 13,
+      "text": "It's easy: small changes every day.'"
+    },
+    {
+      "index": 14,
+      "text": "His only problem is chocolate."
+    },
+    {
+      "index": 15,
+      "text": "He still eats a little every evening, happily."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

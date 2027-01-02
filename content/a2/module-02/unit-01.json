@@ -1,0 +1,223 @@
+{
+  "level": "A2",
+  "module": 2,
+  "module_title_fr": "Ma journée",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m02-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "A day at the café",
+  "theme_fr": "Raconter une journée de travail",
+  "passage": {
+    "title": "A day at the café",
+    "text": "Leo works in a small café near the station. He usually starts at seven, but today he is starting at six because his colleague is ill. Right now, it's eight o'clock, and the café is very busy. Leo is making coffee, and a woman is waiting for her breakfast. Two students are sitting by the window. They are studying for an exam. Every day, Leo makes about two hundred coffees. He likes his job because he meets a lot of people. Some customers come every morning, and he knows their names. Today, an old man is reading the newspaper at his usual table. 'The same as always, Mr Brown?' Leo asks.",
+    "word_count": 111
+  },
+  "grammar": {
+    "title_fr": "Présent simple ou présent continu",
+    "explanation_fr": "Le présent simple parle des habitudes et des faits réguliers (every day, usually). Le présent continu (am, is, are + verbe en -ing) parle de ce qui se passe maintenant ou en ce moment (now, right now, today).",
+    "examples_en": [
+      "He usually starts at seven.",
+      "Right now, Leo is making coffee.",
+      "Today, he is starting at six."
+    ],
+    "tip_fr": "Les verbes comme like, know, want ne se mettent presque jamais au présent continu : on dit I know, pas I'm knowing."
+  },
+  "vocabulary": [
+    {
+      "word": "café",
+      "part_of_speech": "n.",
+      "form_in_text": "café",
+      "definition_en": "a small restaurant for drinks and light meals",
+      "translation_fr": "café",
+      "example_en": "Let's meet at the café."
+    },
+    {
+      "word": "station",
+      "part_of_speech": "n.",
+      "form_in_text": "station",
+      "definition_en": "a place where trains stop",
+      "translation_fr": "gare",
+      "example_en": "The station is near my house."
+    },
+    {
+      "word": "start",
+      "part_of_speech": "v.",
+      "form_in_text": "starts",
+      "definition_en": "to begin",
+      "translation_fr": "commencer",
+      "example_en": "The film starts at eight."
+    },
+    {
+      "word": "colleague",
+      "part_of_speech": "n.",
+      "form_in_text": "colleague",
+      "definition_en": "a person you work with",
+      "translation_fr": "collègue",
+      "example_en": "My colleague is on holiday."
+    },
+    {
+      "word": "ill",
+      "part_of_speech": "adj.",
+      "form_in_text": "ill",
+      "definition_en": "sick, not well",
+      "translation_fr": "malade",
+      "example_en": "She can't come, she's ill."
+    },
+    {
+      "word": "right now",
+      "part_of_speech": "adv.",
+      "form_in_text": "Right now",
+      "definition_en": "at this moment",
+      "translation_fr": "en ce moment même",
+      "example_en": "I'm busy right now."
+    },
+    {
+      "word": "busy",
+      "part_of_speech": "adj.",
+      "form_in_text": "busy",
+      "definition_en": "with a lot of people or things to do",
+      "translation_fr": "animé, occupé",
+      "example_en": "The shop is busy on Saturdays."
+    },
+    {
+      "word": "wait for",
+      "part_of_speech": "v.",
+      "form_in_text": "waiting for",
+      "definition_en": "to stay until someone or something comes",
+      "translation_fr": "attendre",
+      "example_en": "I'm waiting for the bus."
+    },
+    {
+      "word": "breakfast",
+      "part_of_speech": "n.",
+      "form_in_text": "breakfast",
+      "definition_en": "the first meal of the day",
+      "translation_fr": "petit-déjeuner",
+      "example_en": "I have breakfast at seven."
+    },
+    {
+      "word": "window",
+      "part_of_speech": "n.",
+      "form_in_text": "window",
+      "definition_en": "an opening in a wall with glass",
+      "translation_fr": "fenêtre",
+      "example_en": "Open the window, please."
+    },
+    {
+      "word": "study",
+      "part_of_speech": "v.",
+      "form_in_text": "studying",
+      "definition_en": "to learn about a subject",
+      "translation_fr": "étudier",
+      "example_en": "She's studying law."
+    },
+    {
+      "word": "exam",
+      "part_of_speech": "n.",
+      "form_in_text": "exam",
+      "definition_en": "a test at school or university",
+      "translation_fr": "examen",
+      "example_en": "I have an exam tomorrow."
+    },
+    {
+      "word": "customer",
+      "part_of_speech": "n.",
+      "form_in_text": "customers",
+      "definition_en": "a person who buys something",
+      "translation_fr": "client",
+      "example_en": "The customer wants a tea."
+    },
+    {
+      "word": "newspaper",
+      "part_of_speech": "n.",
+      "form_in_text": "newspaper",
+      "definition_en": "printed pages with news",
+      "translation_fr": "journal",
+      "example_en": "My father reads the newspaper every day."
+    },
+    {
+      "word": "the same as",
+      "part_of_speech": "expr.",
+      "form_in_text": "The same as",
+      "definition_en": "not different from",
+      "translation_fr": "la même chose que",
+      "example_en": "I'll have the same as you."
+    }
+  ],
+  "speaking_prompts": [
+    "What do you usually do in the morning?",
+    "What are you doing right now? And what are your friends doing?",
+    "Describe your favourite café.",
+    "Do you prefer working in the morning or in the evening? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Leo works in a small café near the station."
+    },
+    {
+      "index": 2,
+      "text": "He usually starts at seven, but today he is starting at six because his colleague is ill."
+    },
+    {
+      "index": 3,
+      "text": "Right now, it's eight o'clock, and the café is very busy."
+    },
+    {
+      "index": 4,
+      "text": "Leo is making coffee, and a woman is waiting for her breakfast."
+    },
+    {
+      "index": 5,
+      "text": "Two students are sitting by the window."
+    },
+    {
+      "index": 6,
+      "text": "They are studying for an exam."
+    },
+    {
+      "index": 7,
+      "text": "Every day, Leo makes about two hundred coffees."
+    },
+    {
+      "index": 8,
+      "text": "He likes his job because he meets a lot of people."
+    },
+    {
+      "index": 9,
+      "text": "Some customers come every morning, and he knows their names."
+    },
+    {
+      "index": 10,
+      "text": "Today, an old man is reading the newspaper at his usual table."
+    },
+    {
+      "index": 11,
+      "text": "'The same as always, Mr Brown?'"
+    },
+    {
+      "index": 12,
+      "text": "Leo asks."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

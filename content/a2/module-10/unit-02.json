@@ -1,0 +1,233 @@
+{
+  "level": "A2",
+  "module": 10,
+  "module_title_fr": "Le travail",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m10-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Maybe tomorrow",
+  "theme_fr": "Exprimer une possibilité",
+  "passage": {
+    "title": "Maybe tomorrow",
+    "text": "It's Friday afternoon, and Sophie is talking to her colleague Adam about the weekend. 'What are your plans?' he asks. 'I'm not sure,' says Sophie. 'I might visit my sister in Brighton, but it depends on the weather. It might rain.' Adam has a lot of work. 'I might come to the office on Saturday morning, because I have a big presentation on Monday.' Sophie thinks he works too hard. 'You might feel better if you rest,' she says. Adam laughs. 'Maybe you're right. I might go to the cinema instead.' On Monday, Sophie asks him about his weekend. He slept for twelve hours!",
+    "word_count": 104
+  },
+  "grammar": {
+    "title_fr": "Might pour la possibilité",
+    "explanation_fr": "Might + base verbale exprime une possibilité, quelque chose qui n'est pas sûr (« peut-être que… »). La forme négative est might not. Might ne change pas à la troisième personne. On peut aussi utiliser maybe + will.",
+    "examples_en": [
+      "I might visit my sister in Brighton.",
+      "It might rain.",
+      "I might go to the cinema instead."
+    ],
+    "tip_fr": "Comparez : I will go (c'est sûr) et I might go (c'est possible, mais pas sûr)."
+  },
+  "vocabulary": [
+    {
+      "word": "afternoon",
+      "part_of_speech": "n.",
+      "form_in_text": "afternoon",
+      "definition_en": "the part of the day after lunch",
+      "translation_fr": "après-midi",
+      "example_en": "See you this afternoon."
+    },
+    {
+      "word": "plan",
+      "part_of_speech": "n.",
+      "form_in_text": "plans",
+      "definition_en": "something you intend to do",
+      "translation_fr": "projet",
+      "example_en": "Do you have any plans for tonight?"
+    },
+    {
+      "word": "sure",
+      "part_of_speech": "adj.",
+      "form_in_text": "sure",
+      "definition_en": "certain",
+      "translation_fr": "sûr",
+      "example_en": "Are you sure?"
+    },
+    {
+      "word": "might",
+      "part_of_speech": "mod.",
+      "form_in_text": "might",
+      "definition_en": "possibly will",
+      "translation_fr": "pourrait, peut-être",
+      "example_en": "It might snow tonight."
+    },
+    {
+      "word": "sister",
+      "part_of_speech": "n.",
+      "form_in_text": "sister",
+      "definition_en": "a girl with the same parents as you",
+      "translation_fr": "sœur",
+      "example_en": "My sister lives in London."
+    },
+    {
+      "word": "depend on",
+      "part_of_speech": "v.",
+      "form_in_text": "depends on",
+      "definition_en": "to change because of something",
+      "translation_fr": "dépendre de",
+      "example_en": "It depends on the price."
+    },
+    {
+      "word": "weather",
+      "part_of_speech": "n.",
+      "form_in_text": "weather",
+      "definition_en": "how the sky is: sunny, rainy, cold",
+      "translation_fr": "temps",
+      "example_en": "The weather is terrible today."
+    },
+    {
+      "word": "presentation",
+      "part_of_speech": "n.",
+      "form_in_text": "presentation",
+      "definition_en": "a talk to show information to a group",
+      "translation_fr": "présentation",
+      "example_en": "I have a presentation at ten."
+    },
+    {
+      "word": "work hard",
+      "part_of_speech": "v.",
+      "form_in_text": "works too hard",
+      "definition_en": "to work a lot",
+      "translation_fr": "travailler dur",
+      "example_en": "She works very hard."
+    },
+    {
+      "word": "feel better",
+      "part_of_speech": "v.",
+      "form_in_text": "feel better",
+      "definition_en": "to be less tired or ill",
+      "translation_fr": "se sentir mieux",
+      "example_en": "Drink some tea, you'll feel better."
+    },
+    {
+      "word": "maybe",
+      "part_of_speech": "adv.",
+      "form_in_text": "Maybe",
+      "definition_en": "perhaps",
+      "translation_fr": "peut-être",
+      "example_en": "Maybe it will rain."
+    },
+    {
+      "word": "right",
+      "part_of_speech": "adj.",
+      "form_in_text": "right",
+      "definition_en": "correct",
+      "translation_fr": "raison (avoir raison)",
+      "example_en": "You're right."
+    },
+    {
+      "word": "cinema",
+      "part_of_speech": "n.",
+      "form_in_text": "cinema",
+      "definition_en": "a place where you watch films",
+      "translation_fr": "cinéma",
+      "example_en": "Let's go to the cinema.",
+      "variant_us": "movie theater",
+      "variant_uk": "cinema"
+    },
+    {
+      "word": "instead",
+      "part_of_speech": "adv.",
+      "form_in_text": "instead",
+      "definition_en": "in place of something else",
+      "translation_fr": "à la place",
+      "example_en": "I didn't go out. I stayed home instead."
+    },
+    {
+      "word": "sleep",
+      "part_of_speech": "v.",
+      "form_in_text": "slept",
+      "definition_en": "to rest with your eyes closed",
+      "translation_fr": "dormir",
+      "example_en": "I slept very well."
+    }
+  ],
+  "speaking_prompts": [
+    "What are your plans for next weekend? Are you sure?",
+    "Tell me three things you might do this year.",
+    "Describe a weekend when you didn't do anything special.",
+    "Do people work too much today? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "It's Friday afternoon, and Sophie is talking to her colleague Adam about the weekend."
+    },
+    {
+      "index": 2,
+      "text": "'What are your plans?' he asks."
+    },
+    {
+      "index": 3,
+      "text": "'I'm not sure,' says Sophie."
+    },
+    {
+      "index": 4,
+      "text": "'I might visit my sister in Brighton, but it depends on the weather."
+    },
+    {
+      "index": 5,
+      "text": "It might rain.'"
+    },
+    {
+      "index": 6,
+      "text": "Adam has a lot of work."
+    },
+    {
+      "index": 7,
+      "text": "'I might come to the office on Saturday morning, because I have a big presentation on Monday.'"
+    },
+    {
+      "index": 8,
+      "text": "Sophie thinks he works too hard."
+    },
+    {
+      "index": 9,
+      "text": "'You might feel better if you rest,' she says."
+    },
+    {
+      "index": 10,
+      "text": "Adam laughs."
+    },
+    {
+      "index": 11,
+      "text": "'Maybe you're right."
+    },
+    {
+      "index": 12,
+      "text": "I might go to the cinema instead.'"
+    },
+    {
+      "index": 13,
+      "text": "On Monday, Sophie asks him about his weekend."
+    },
+    {
+      "index": 14,
+      "text": "He slept for twelve hours!"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "level": "A2",
+  "module": 12,
+  "module_title_fr": "Souvenirs",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m12-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "When I was a child",
+  "theme_fr": "Évoquer son enfance",
+  "passage": {
+    "title": "When I was a child",
+    "text": "My grandmother was born in a small village in Portugal in 1950. When she was a child, life was very different. Her family was poor, and there were eight children in the house. There wasn't any electricity, so they read by candlelight. The school was five kilometres away, and she walked there every day. She was a very good student, and her teacher was very proud of her. Her favourite subject was geography, because she wanted to see the world. At sixteen, she moved to Lisbon to work in a shop. 'Those years were hard,' she says, 'but we were happy.'",
+    "word_count": 101
+  },
+  "grammar": {
+    "title_fr": "Was et were",
+    "explanation_fr": "Was et were sont le prétérit du verbe be. On utilise was avec I, he, she, it, et were avec you, we, they. À la forme négative : wasn't, weren't. There was et there were veulent dire « il y avait ».",
+    "examples_en": [
+      "When she was a child, life was very different.",
+      "There wasn't any electricity.",
+      "Those years were hard, but we were happy."
+    ],
+    "tip_fr": "Pour une date de naissance, on dit I was born in 1990 (au passif), jamais I born."
+  },
+  "vocabulary": [
+    {
+      "word": "be born",
+      "part_of_speech": "v.",
+      "form_in_text": "was born",
+      "definition_en": "to start your life",
+      "translation_fr": "naître",
+      "example_en": "I was born in Lyon."
+    },
+    {
+      "word": "child",
+      "part_of_speech": "n.",
+      "form_in_text": "child",
+      "definition_en": "a young person",
+      "translation_fr": "enfant",
+      "example_en": "When I was a child, I loved drawing."
+    },
+    {
+      "word": "life",
+      "part_of_speech": "n.",
+      "form_in_text": "life",
+      "definition_en": "the way a person lives",
+      "translation_fr": "vie",
+      "example_en": "Life in the city is busy."
+    },
+    {
+      "word": "poor",
+      "part_of_speech": "adj.",
+      "form_in_text": "poor",
+      "definition_en": "having very little money",
+      "translation_fr": "pauvre",
+      "example_en": "They were a poor family."
+    },
+    {
+      "word": "electricity",
+      "part_of_speech": "n.",
+      "form_in_text": "electricity",
+      "definition_en": "energy for lights and machines",
+      "translation_fr": "électricité",
+      "example_en": "The electricity is off."
+    },
+    {
+      "word": "candlelight",
+      "part_of_speech": "n.",
+      "form_in_text": "candlelight",
+      "definition_en": "light from a candle",
+      "translation_fr": "lueur des bougies",
+      "example_en": "We had dinner by candlelight."
+    },
+    {
+      "word": "kilometre",
+      "part_of_speech": "n.",
+      "form_in_text": "kilometres",
+      "definition_en": "a thousand metres",
+      "translation_fr": "kilomètre",
+      "example_en": "I run five kilometres every day.",
+      "variant_us": "kilometer",
+      "variant_uk": "kilometre"
+    },
+    {
+      "word": "away",
+      "part_of_speech": "adv.",
+      "form_in_text": "away",
+      "definition_en": "at a distance from a place",
+      "translation_fr": "loin, à une distance de",
+      "example_en": "The beach is two kilometres away."
+    },
+    {
+      "word": "walk",
+      "part_of_speech": "v.",
+      "form_in_text": "walked",
+      "definition_en": "to go on foot",
+      "translation_fr": "marcher",
+      "example_en": "I walked to work."
+    },
+    {
+      "word": "proud of",
+      "part_of_speech": "adj.",
+      "form_in_text": "proud of",
+      "definition_en": "happy about someone's success",
+      "translation_fr": "fier de",
+      "example_en": "My parents are proud of me."
+    },
+    {
+      "word": "subject",
+      "part_of_speech": "n.",
+      "form_in_text": "subject",
+      "definition_en": "something you study at school",
+      "translation_fr": "matière",
+      "example_en": "Maths is my favourite subject."
+    },
+    {
+      "word": "geography",
+      "part_of_speech": "n.",
+      "form_in_text": "geography",
+      "definition_en": "the study of countries and places",
+      "translation_fr": "géographie",
+      "example_en": "I was good at geography."
+    },
+    {
+      "word": "want",
+      "part_of_speech": "v.",
+      "form_in_text": "wanted",
+      "definition_en": "to wish for something",
+      "translation_fr": "vouloir",
+      "example_en": "I wanted a dog."
+    },
+    {
+      "word": "move",
+      "part_of_speech": "v.",
+      "form_in_text": "moved",
+      "definition_en": "to go to live in a new place",
+      "translation_fr": "déménager",
+      "example_en": "We moved to Paris in 2010."
+    },
+    {
+      "word": "hard",
+      "part_of_speech": "adj.",
+      "form_in_text": "hard",
+      "definition_en": "difficult",
+      "translation_fr": "difficile",
+      "example_en": "Life was hard."
+    }
+  ],
+  "speaking_prompts": [
+    "Where were you born? What was your town like?",
+    "Tell me about your school when you were a child, using was and were.",
+    "Describe an old person's childhood.",
+    "Was life better in the past? Why or why not?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "My grandmother was born in a small village in Portugal in 1950."
+    },
+    {
+      "index": 2,
+      "text": "When she was a child, life was very different."
+    },
+    {
+      "index": 3,
+      "text": "Her family was poor, and there were eight children in the house."
+    },
+    {
+      "index": 4,
+      "text": "There wasn't any electricity, so they read by candlelight."
+    },
+    {
+      "index": 5,
+      "text": "The school was five kilometres away, and she walked there every day."
+    },
+    {
+      "index": 6,
+      "text": "She was a very good student, and her teacher was very proud of her."
+    },
+    {
+      "index": 7,
+      "text": "Her favourite subject was geography, because she wanted to see the world."
+    },
+    {
+      "index": 8,
+      "text": "At sixteen, she moved to Lisbon to work in a shop."
+    },
+    {
+      "index": 9,
+      "text": "'Those years were hard,' she says, 'but we were happy.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

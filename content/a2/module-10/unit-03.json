@@ -1,0 +1,233 @@
+{
+  "level": "A2",
+  "module": 10,
+  "module_title_fr": "Le travail",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m10-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Why do you work?",
+  "theme_fr": "Expliquer un but",
+  "passage": {
+    "title": "Why do you work?",
+    "text": "Four people tell us why they work. Rosa is a bus driver. 'I work to pay for my children's studies. I get up at five to start my first bus at six.' Tom is a student and works in a shop at the weekend. 'I work to have some money for my free time. I want to buy a guitar.' Amira is a doctor. 'I work to help people. It's hard, but it's important.' Finally, Pierre is sixty-five and still works in his bakery. 'I'm not working for money now. I work to see my customers every morning. They are like a family to me.'",
+    "word_count": 105
+  },
+  "grammar": {
+    "title_fr": "To + base verbale pour exprimer un but",
+    "explanation_fr": "Pour dire pourquoi on fait quelque chose, on utilise to + base verbale (« pour »). En français, on dit « pour + infinitif » : en anglais, pas de for devant un verbe. On peut aussi utiliser in order to, plus formel.",
+    "examples_en": [
+      "I work to pay for my children's studies.",
+      "I get up at five to start my first bus at six.",
+      "I work to help people."
+    ],
+    "tip_fr": "On dit I came here to learn English, jamais for learn ni for to learn. For s'utilise devant un nom : I work for money."
+  },
+  "vocabulary": [
+    {
+      "word": "bus driver",
+      "part_of_speech": "n.",
+      "form_in_text": "bus driver",
+      "definition_en": "a person who drives a bus",
+      "translation_fr": "chauffeur de bus",
+      "example_en": "The bus driver was very kind."
+    },
+    {
+      "word": "pay for",
+      "part_of_speech": "v.",
+      "form_in_text": "pay for",
+      "definition_en": "to give money for something",
+      "translation_fr": "payer",
+      "example_en": "I'll pay for dinner."
+    },
+    {
+      "word": "studies",
+      "part_of_speech": "n.",
+      "form_in_text": "studies",
+      "definition_en": "the work of a student",
+      "translation_fr": "études",
+      "example_en": "She finished her studies last year."
+    },
+    {
+      "word": "get up",
+      "part_of_speech": "v.",
+      "form_in_text": "get up",
+      "definition_en": "to leave your bed",
+      "translation_fr": "se lever",
+      "example_en": "I get up early."
+    },
+    {
+      "word": "student",
+      "part_of_speech": "n.",
+      "form_in_text": "student",
+      "definition_en": "a person who studies",
+      "translation_fr": "étudiant",
+      "example_en": "He is a student in Lyon."
+    },
+    {
+      "word": "at the weekend",
+      "part_of_speech": "expr.",
+      "form_in_text": "at the weekend",
+      "definition_en": "on Saturday and Sunday",
+      "translation_fr": "le week-end",
+      "example_en": "I relax at the weekend.",
+      "variant_us": "on the weekend",
+      "variant_uk": "at the weekend"
+    },
+    {
+      "word": "guitar",
+      "part_of_speech": "n.",
+      "form_in_text": "guitar",
+      "definition_en": "a musical instrument with strings",
+      "translation_fr": "guitare",
+      "example_en": "He plays the guitar."
+    },
+    {
+      "word": "help",
+      "part_of_speech": "v.",
+      "form_in_text": "help",
+      "definition_en": "to make things easier for someone",
+      "translation_fr": "aider",
+      "example_en": "Can I help you?"
+    },
+    {
+      "word": "important",
+      "part_of_speech": "adj.",
+      "form_in_text": "important",
+      "definition_en": "mattering a lot",
+      "translation_fr": "important",
+      "example_en": "Health is very important."
+    },
+    {
+      "word": "finally",
+      "part_of_speech": "adv.",
+      "form_in_text": "Finally",
+      "definition_en": "at the end of a list",
+      "translation_fr": "enfin",
+      "example_en": "Finally, thank you all."
+    },
+    {
+      "word": "still",
+      "part_of_speech": "adv.",
+      "form_in_text": "still",
+      "definition_en": "continuing until now",
+      "translation_fr": "toujours, encore",
+      "example_en": "He still lives with his parents."
+    },
+    {
+      "word": "bakery",
+      "part_of_speech": "n.",
+      "form_in_text": "bakery",
+      "definition_en": "a shop that makes and sells bread",
+      "translation_fr": "boulangerie",
+      "example_en": "The bakery opens at seven."
+    },
+    {
+      "word": "customer",
+      "part_of_speech": "n.",
+      "form_in_text": "customers",
+      "definition_en": "a person who buys things",
+      "translation_fr": "client",
+      "example_en": "The shop has many customers."
+    },
+    {
+      "word": "every morning",
+      "part_of_speech": "expr.",
+      "form_in_text": "every morning",
+      "definition_en": "each morning",
+      "translation_fr": "tous les matins",
+      "example_en": "I run every morning."
+    },
+    {
+      "word": "like a family",
+      "part_of_speech": "expr.",
+      "form_in_text": "like a family",
+      "definition_en": "very close, as if related",
+      "translation_fr": "comme une famille",
+      "example_en": "My colleagues are like a family."
+    }
+  ],
+  "speaking_prompts": [
+    "Why do you work or study?",
+    "Tell me three things you do and why, with to + verb.",
+    "Describe a job that helps other people.",
+    "Is money the most important reason to work? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Four people tell us why they work."
+    },
+    {
+      "index": 2,
+      "text": "Rosa is a bus driver."
+    },
+    {
+      "index": 3,
+      "text": "'I work to pay for my children's studies."
+    },
+    {
+      "index": 4,
+      "text": "I get up at five to start my first bus at six.'"
+    },
+    {
+      "index": 5,
+      "text": "Tom is a student and works in a shop at the weekend."
+    },
+    {
+      "index": 6,
+      "text": "'I work to have some money for my free time."
+    },
+    {
+      "index": 7,
+      "text": "I want to buy a guitar.'"
+    },
+    {
+      "index": 8,
+      "text": "Amira is a doctor."
+    },
+    {
+      "index": 9,
+      "text": "'I work to help people."
+    },
+    {
+      "index": 10,
+      "text": "It's hard, but it's important.'"
+    },
+    {
+      "index": 11,
+      "text": "Finally, Pierre is sixty-five and still works in his bakery."
+    },
+    {
+      "index": 12,
+      "text": "'I'm not working for money now."
+    },
+    {
+      "index": 13,
+      "text": "I work to see my customers every morning."
+    },
+    {
+      "index": 14,
+      "text": "They are like a family to me.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

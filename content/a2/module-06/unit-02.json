@@ -1,0 +1,227 @@
+{
+  "level": "A2",
+  "module": 6,
+  "module_title_fr": "En ville",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m06-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The best city",
+  "theme_fr": "Comparer des villes",
+  "passage": {
+    "title": "The best city",
+    "text": "Marco and Lisa are planning a city break for three days. Marco wants to go to Rome. 'It's the most beautiful city in the world,' he says. 'It has the best food and the oldest buildings.' Lisa prefers Amsterdam. 'It's the easiest city to visit by bike, and the museums are amazing.' They look at prices online. Rome is the cheapest, but Amsterdam is the nearest. Then Lisa finds a special offer for Barcelona. 'It has the biggest beach, the liveliest streets and the warmest weather in March!' she says. Marco smiles. 'OK, Barcelona is the best idea.' They book the tickets immediately.",
+    "word_count": 103
+  },
+  "grammar": {
+    "title_fr": "Le superlatif",
+    "explanation_fr": "Le superlatif sert à dire qu'une chose est « la plus… » d'un groupe. On utilise the + adjectif court + -est (the cheapest) ou the most + adjectif long (the most beautiful). Les adjectifs en -y deviennent -iest (easy → the easiest).",
+    "examples_en": [
+      "It's the most beautiful city in the world.",
+      "Rome is the cheapest, but Amsterdam is the nearest.",
+      "It has the biggest beach."
+    ],
+    "tip_fr": "Irréguliers : good → the best, bad → the worst, far → the furthest."
+  },
+  "vocabulary": [
+    {
+      "word": "plan",
+      "part_of_speech": "v.",
+      "form_in_text": "planning",
+      "definition_en": "to decide what you are going to do",
+      "translation_fr": "prévoir, organiser",
+      "example_en": "We're planning a party."
+    },
+    {
+      "word": "city break",
+      "part_of_speech": "n.",
+      "form_in_text": "city break",
+      "definition_en": "a short holiday in a city",
+      "translation_fr": "court séjour en ville",
+      "example_en": "We went on a city break to Prague."
+    },
+    {
+      "word": "beautiful",
+      "part_of_speech": "adj.",
+      "form_in_text": "beautiful",
+      "definition_en": "very nice to look at",
+      "translation_fr": "beau",
+      "example_en": "What a beautiful view!"
+    },
+    {
+      "word": "building",
+      "part_of_speech": "n.",
+      "form_in_text": "buildings",
+      "definition_en": "a structure with walls and a roof",
+      "translation_fr": "bâtiment",
+      "example_en": "That building is very old."
+    },
+    {
+      "word": "prefer",
+      "part_of_speech": "v.",
+      "form_in_text": "prefers",
+      "definition_en": "to like one thing more than another",
+      "translation_fr": "préférer",
+      "example_en": "I prefer tea to coffee."
+    },
+    {
+      "word": "easy",
+      "part_of_speech": "adj.",
+      "form_in_text": "easiest",
+      "definition_en": "not difficult",
+      "translation_fr": "facile",
+      "example_en": "English is easy!"
+    },
+    {
+      "word": "bike",
+      "part_of_speech": "n.",
+      "form_in_text": "bike",
+      "definition_en": "a bicycle",
+      "translation_fr": "vélo",
+      "example_en": "I go to work by bike."
+    },
+    {
+      "word": "amazing",
+      "part_of_speech": "adj.",
+      "form_in_text": "amazing",
+      "definition_en": "very good, surprising",
+      "translation_fr": "incroyable, génial",
+      "example_en": "The view was amazing."
+    },
+    {
+      "word": "price",
+      "part_of_speech": "n.",
+      "form_in_text": "prices",
+      "definition_en": "how much something costs",
+      "translation_fr": "prix",
+      "example_en": "Prices are high in summer."
+    },
+    {
+      "word": "near",
+      "part_of_speech": "adj.",
+      "form_in_text": "nearest",
+      "definition_en": "not far",
+      "translation_fr": "proche",
+      "example_en": "The nearest station is two kilometres away."
+    },
+    {
+      "word": "special offer",
+      "part_of_speech": "n.",
+      "form_in_text": "special offer",
+      "definition_en": "a lower price for a short time",
+      "translation_fr": "offre spéciale",
+      "example_en": "There's a special offer on flights."
+    },
+    {
+      "word": "beach",
+      "part_of_speech": "n.",
+      "form_in_text": "beach",
+      "definition_en": "land with sand by the sea",
+      "translation_fr": "plage",
+      "example_en": "Let's go to the beach."
+    },
+    {
+      "word": "lively",
+      "part_of_speech": "adj.",
+      "form_in_text": "liveliest",
+      "definition_en": "full of life and energy",
+      "translation_fr": "animé",
+      "example_en": "The old town is very lively."
+    },
+    {
+      "word": "weather",
+      "part_of_speech": "n.",
+      "form_in_text": "weather",
+      "definition_en": "the conditions in the sky",
+      "translation_fr": "temps",
+      "example_en": "The weather is nice today."
+    },
+    {
+      "word": "book",
+      "part_of_speech": "v.",
+      "form_in_text": "book",
+      "definition_en": "to reserve",
+      "translation_fr": "réserver",
+      "example_en": "I booked a hotel room."
+    }
+  ],
+  "speaking_prompts": [
+    "What is the best city you have visited?",
+    "Tell me about the biggest, the oldest and the most beautiful places in your country.",
+    "Describe your dream city break.",
+    "Is it better to visit a big city or a small town? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Marco and Lisa are planning a city break for three days."
+    },
+    {
+      "index": 2,
+      "text": "Marco wants to go to Rome."
+    },
+    {
+      "index": 3,
+      "text": "'It's the most beautiful city in the world,' he says."
+    },
+    {
+      "index": 4,
+      "text": "'It has the best food and the oldest buildings.'"
+    },
+    {
+      "index": 5,
+      "text": "Lisa prefers Amsterdam."
+    },
+    {
+      "index": 6,
+      "text": "'It's the easiest city to visit by bike, and the museums are amazing.'"
+    },
+    {
+      "index": 7,
+      "text": "They look at prices online."
+    },
+    {
+      "index": 8,
+      "text": "Rome is the cheapest, but Amsterdam is the nearest."
+    },
+    {
+      "index": 9,
+      "text": "Then Lisa finds a special offer for Barcelona."
+    },
+    {
+      "index": 10,
+      "text": "'It has the biggest beach, the liveliest streets and the warmest weather in March!' she says."
+    },
+    {
+      "index": 11,
+      "text": "Marco smiles."
+    },
+    {
+      "index": 12,
+      "text": "'OK, Barcelona is the best idea.'"
+    },
+    {
+      "index": 13,
+      "text": "They book the tickets immediately."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

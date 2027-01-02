@@ -1,0 +1,229 @@
+{
+  "level": "A2",
+  "module": 5,
+  "module_title_fr": "Le week-end dernier",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m05-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Did you have a good holiday?",
+  "theme_fr": "Poser des questions sur le passé",
+  "passage": {
+    "title": "Did you have a good holiday?",
+    "text": "After the summer holidays, Emma meets her colleague Paul at the coffee machine. 'Did you have a good holiday?' she asks. 'Yes, I did, thanks, I went to Portugal with my family.' 'Did you go to Lisbon?' 'No, we didn't, we stayed in a small town by the sea.' 'What did you do there?' 'We swam every day and we ate a lot of fish, but we didn't visit many museums, we just relaxed.' Emma asks about the weather, and Paul says it was very hot. 'Where did you go?' 'I didn't go anywhere, I painted my kitchen!' Paul laughs and asks if she liked it. 'Not really,' says Emma. 'Next year, I'm going to Portugal too.'",
+    "word_count": 117
+  },
+  "grammar": {
+    "title_fr": "Questions et négations au prétérit",
+    "explanation_fr": "Pour poser une question au prétérit, on utilise did + sujet + base verbale. Pour la négation, on utilise didn't + base verbale. Le verbe principal ne se met pas au prétérit, car did porte déjà le passé.",
+    "examples_en": [
+      "Did you have a good holiday?",
+      "We didn't visit many museums.",
+      "What did you do there?"
+    ],
+    "tip_fr": "On dit Did you go?, jamais Did you went?. Le verbe be est une exception : Was it hot? It wasn't cold."
+  },
+  "vocabulary": [
+    {
+      "word": "holiday",
+      "part_of_speech": "n.",
+      "form_in_text": "holidays",
+      "definition_en": "time when you don't work or go to school",
+      "translation_fr": "vacances",
+      "example_en": "Where did you go on holiday?",
+      "variant_us": "vacation",
+      "variant_uk": "holiday"
+    },
+    {
+      "word": "coffee machine",
+      "part_of_speech": "n.",
+      "form_in_text": "coffee machine",
+      "definition_en": "a machine that makes coffee",
+      "translation_fr": "machine à café",
+      "example_en": "We chat at the coffee machine."
+    },
+    {
+      "word": "family",
+      "part_of_speech": "n.",
+      "form_in_text": "family",
+      "definition_en": "parents, children, brothers and sisters",
+      "translation_fr": "famille",
+      "example_en": "I spent Christmas with my family."
+    },
+    {
+      "word": "small town",
+      "part_of_speech": "n.",
+      "form_in_text": "small town",
+      "definition_en": "a town that is not big",
+      "translation_fr": "petite ville",
+      "example_en": "I grew up in a small town."
+    },
+    {
+      "word": "sea",
+      "part_of_speech": "n.",
+      "form_in_text": "sea",
+      "definition_en": "the salt water that covers most of the Earth",
+      "translation_fr": "mer",
+      "example_en": "We swam in the sea."
+    },
+    {
+      "word": "swim",
+      "part_of_speech": "v.",
+      "form_in_text": "swam",
+      "definition_en": "to move through water",
+      "translation_fr": "nager",
+      "example_en": "We swam in the lake."
+    },
+    {
+      "word": "fish",
+      "part_of_speech": "n.",
+      "form_in_text": "fish",
+      "definition_en": "an animal that lives in water, also used as food",
+      "translation_fr": "poisson",
+      "example_en": "I had fish for dinner."
+    },
+    {
+      "word": "museum",
+      "part_of_speech": "n.",
+      "form_in_text": "museums",
+      "definition_en": "a building where you can see art or history",
+      "translation_fr": "musée",
+      "example_en": "The museum is free on Sundays."
+    },
+    {
+      "word": "relax",
+      "part_of_speech": "v.",
+      "form_in_text": "relaxed",
+      "definition_en": "to rest and feel calm",
+      "translation_fr": "se détendre",
+      "example_en": "I relaxed on the beach."
+    },
+    {
+      "word": "weather",
+      "part_of_speech": "n.",
+      "form_in_text": "weather",
+      "definition_en": "how hot, cold, sunny or rainy it is",
+      "translation_fr": "temps, météo",
+      "example_en": "The weather was terrible."
+    },
+    {
+      "word": "hot",
+      "part_of_speech": "adj.",
+      "form_in_text": "hot",
+      "definition_en": "very warm",
+      "translation_fr": "chaud",
+      "example_en": "It's very hot today."
+    },
+    {
+      "word": "anywhere",
+      "part_of_speech": "adv.",
+      "form_in_text": "anywhere",
+      "definition_en": "not to any place",
+      "translation_fr": "nulle part (négatif)",
+      "example_en": "I didn't go anywhere."
+    },
+    {
+      "word": "paint",
+      "part_of_speech": "v.",
+      "form_in_text": "painted",
+      "definition_en": "to put colour on a wall",
+      "translation_fr": "peindre",
+      "example_en": "We painted the bedroom blue."
+    },
+    {
+      "word": "not really",
+      "part_of_speech": "expr.",
+      "form_in_text": "Not really",
+      "definition_en": "not very much",
+      "translation_fr": "pas vraiment",
+      "example_en": "Did you like it? Not really."
+    },
+    {
+      "word": "next year",
+      "part_of_speech": "expr.",
+      "form_in_text": "Next year",
+      "definition_en": "the year after this one",
+      "translation_fr": "l'année prochaine",
+      "example_en": "Next year, I want to learn Spanish."
+    }
+  ],
+  "speaking_prompts": [
+    "Did you have a good holiday last year? Where did you go?",
+    "Ask me five questions about my last holiday with Did you… ?",
+    "Describe a holiday you remember.",
+    "Is it better to relax or to visit a lot of places on holiday? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "After the summer holidays, Emma meets her colleague Paul at the coffee machine."
+    },
+    {
+      "index": 2,
+      "text": "'Did you have a good holiday?' she asks."
+    },
+    {
+      "index": 3,
+      "text": "'Yes, I did, thanks, I went to Portugal with my family.'"
+    },
+    {
+      "index": 4,
+      "text": "'Did you go to Lisbon?'"
+    },
+    {
+      "index": 5,
+      "text": "'No, we didn't, we stayed in a small town by the sea.'"
+    },
+    {
+      "index": 6,
+      "text": "'What did you do there?'"
+    },
+    {
+      "index": 7,
+      "text": "'We swam every day and we ate a lot of fish, but we didn't visit many museums, we just relaxed.'"
+    },
+    {
+      "index": 8,
+      "text": "Emma asks about the weather, and Paul says it was very hot."
+    },
+    {
+      "index": 9,
+      "text": "'Where did you go?'"
+    },
+    {
+      "index": 10,
+      "text": "'I didn't go anywhere, I painted my kitchen!'"
+    },
+    {
+      "index": 11,
+      "text": "Paul laughs and asks if she liked it."
+    },
+    {
+      "index": 12,
+      "text": "'Not really,' says Emma."
+    },
+    {
+      "index": 13,
+      "text": "'Next year, I'm going to Portugal too.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "level": "A2",
+  "module": 7,
+  "module_title_fr": "Projets",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m07-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "My dream job",
+  "theme_fr": "Parler de ses envies",
+  "passage": {
+    "title": "My dream job",
+    "text": "Lina is fifteen, and her teacher asks the class about their dream jobs. Lina wants to be a pilot. 'I would like to fly big planes and see the world,' she says. Her friend Noah wants to be a chef, because he loves cooking. 'One day, I'd like to open my own restaurant,' he says. Another student, Ella, doesn't want to work in an office. She wants to be a farmer and look after animals. The teacher smiles. 'What would you like to study?' Lina wants to study science at university. 'It's hard,' says the teacher, 'but if you work hard, you can do it.' Lina hopes she is right.",
+    "word_count": 110
+  },
+  "grammar": {
+    "title_fr": "Want to et would like to",
+    "explanation_fr": "Want to + base verbale exprime un désir (« vouloir »). Would like to (souvent I'd like to) exprime aussi un désir, mais de manière plus polie ou plus rêveuse. Pour poser une question poliment, on dit Would you like to… ?",
+    "examples_en": [
+      "Lina wants to be a pilot.",
+      "I would like to fly big planes.",
+      "What would you like to study?"
+    ],
+    "tip_fr": "On dit I want to go, jamais I want go. Et I'd like a coffee (nom) / I'd like to drink a coffee (verbe)."
+  },
+  "vocabulary": [
+    {
+      "word": "dream job",
+      "part_of_speech": "n.",
+      "form_in_text": "dream jobs",
+      "definition_en": "the job you would love to do",
+      "translation_fr": "métier de rêve",
+      "example_en": "My dream job is to be a photographer."
+    },
+    {
+      "word": "teacher",
+      "part_of_speech": "n.",
+      "form_in_text": "teacher",
+      "definition_en": "a person who teaches",
+      "translation_fr": "professeur",
+      "example_en": "Our teacher is very kind."
+    },
+    {
+      "word": "pilot",
+      "part_of_speech": "n.",
+      "form_in_text": "pilot",
+      "definition_en": "a person who flies a plane",
+      "translation_fr": "pilote",
+      "example_en": "The pilot spoke to the passengers."
+    },
+    {
+      "word": "fly",
+      "part_of_speech": "v.",
+      "form_in_text": "fly",
+      "definition_en": "to move through the air",
+      "translation_fr": "voler, piloter",
+      "example_en": "Birds fly south in winter."
+    },
+    {
+      "word": "see the world",
+      "part_of_speech": "expr.",
+      "form_in_text": "see the world",
+      "definition_en": "to travel to many countries",
+      "translation_fr": "voir le monde",
+      "example_en": "I want to see the world."
+    },
+    {
+      "word": "chef",
+      "part_of_speech": "n.",
+      "form_in_text": "chef",
+      "definition_en": "a professional cook",
+      "translation_fr": "chef cuisinier",
+      "example_en": "The chef made a delicious meal."
+    },
+    {
+      "word": "cooking",
+      "part_of_speech": "n.",
+      "form_in_text": "cooking",
+      "definition_en": "preparing food",
+      "translation_fr": "cuisine (l'activité)",
+      "example_en": "I love cooking."
+    },
+    {
+      "word": "one day",
+      "part_of_speech": "expr.",
+      "form_in_text": "One day",
+      "definition_en": "at some time in the future",
+      "translation_fr": "un jour",
+      "example_en": "One day, I'll visit Japan."
+    },
+    {
+      "word": "own",
+      "part_of_speech": "adj.",
+      "form_in_text": "own",
+      "definition_en": "belonging to you",
+      "translation_fr": "propre (à soi)",
+      "example_en": "I want my own room."
+    },
+    {
+      "word": "restaurant",
+      "part_of_speech": "n.",
+      "form_in_text": "restaurant",
+      "definition_en": "a place where you pay to eat",
+      "translation_fr": "restaurant",
+      "example_en": "Let's go to a restaurant."
+    },
+    {
+      "word": "farmer",
+      "part_of_speech": "n.",
+      "form_in_text": "farmer",
+      "definition_en": "a person who works on a farm",
+      "translation_fr": "agriculteur",
+      "example_en": "The farmer has a lot of cows."
+    },
+    {
+      "word": "look after",
+      "part_of_speech": "v.",
+      "form_in_text": "look after",
+      "definition_en": "to take care of",
+      "translation_fr": "s'occuper de",
+      "example_en": "Can you look after my cat?"
+    },
+    {
+      "word": "science",
+      "part_of_speech": "n.",
+      "form_in_text": "science",
+      "definition_en": "the study of nature, like biology or physics",
+      "translation_fr": "sciences",
+      "example_en": "She loves science."
+    },
+    {
+      "word": "hard",
+      "part_of_speech": "adj.",
+      "form_in_text": "hard",
+      "definition_en": "difficult",
+      "translation_fr": "difficile",
+      "example_en": "The exam was hard."
+    },
+    {
+      "word": "hope",
+      "part_of_speech": "v.",
+      "form_in_text": "hopes",
+      "definition_en": "to want something to happen",
+      "translation_fr": "espérer",
+      "example_en": "I hope it's sunny tomorrow."
+    }
+  ],
+  "speaking_prompts": [
+    "What was your dream job as a child?",
+    "Tell me three things you want to do and three things you would like to do one day.",
+    "Describe a job you admire.",
+    "Is it important to love your job? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Lina is fifteen, and her teacher asks the class about their dream jobs."
+    },
+    {
+      "index": 2,
+      "text": "Lina wants to be a pilot."
+    },
+    {
+      "index": 3,
+      "text": "'I would like to fly big planes and see the world,' she says."
+    },
+    {
+      "index": 4,
+      "text": "Her friend Noah wants to be a chef, because he loves cooking."
+    },
+    {
+      "index": 5,
+      "text": "'One day, I'd like to open my own restaurant,' he says."
+    },
+    {
+      "index": 6,
+      "text": "Another student, Ella, doesn't want to work in an office."
+    },
+    {
+      "index": 7,
+      "text": "She wants to be a farmer and look after animals."
+    },
+    {
+      "index": 8,
+      "text": "The teacher smiles."
+    },
+    {
+      "index": 9,
+      "text": "'What would you like to study?'"
+    },
+    {
+      "index": 10,
+      "text": "Lina wants to study science at university."
+    },
+    {
+      "index": 11,
+      "text": "'It's hard,' says the teacher, 'but if you work hard, you can do it.'"
+    },
+    {
+      "index": 12,
+      "text": "Lina hopes she is right."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

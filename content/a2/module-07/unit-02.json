@@ -1,0 +1,235 @@
+{
+  "level": "A2",
+  "module": 7,
+  "module_title_fr": "Projets",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m07-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "A busy week",
+  "theme_fr": "Organiser des rendez-vous",
+  "passage": {
+    "title": "A busy week",
+    "text": "Tom is looking at his diary. Next week is very busy. On Monday, he is meeting a new client at ten o'clock. On Tuesday evening, he is having dinner with his parents. On Wednesday, he is going to the dentist at eight in the morning, so he is starting work late. On Thursday, he is playing tennis with his colleague after work. On Friday, his girlfriend is arriving from Berlin, and they are going to the theatre. His friend Ben calls him. 'Are you doing anything on Saturday? We're having a barbecue.' Tom checks his diary again. 'Saturday? No, I'm not doing anything. I'd love to come!'",
+    "word_count": 107
+  },
+  "grammar": {
+    "title_fr": "Le présent continu pour le futur",
+    "explanation_fr": "On utilise le présent continu (am, is, are + -ing) pour parler d'un rendez-vous ou d'un projet déjà organisé dans le futur, souvent avec une date ou une heure. Be going to insiste plutôt sur l'intention.",
+    "examples_en": [
+      "On Monday, he is meeting a new client at ten o'clock.",
+      "On Friday, his girlfriend is arriving from Berlin.",
+      "Are you doing anything on Saturday?"
+    ],
+    "tip_fr": "Si c'est dans l'agenda, utilisez le présent continu : I'm seeing the doctor tomorrow."
+  },
+  "vocabulary": [
+    {
+      "word": "diary",
+      "part_of_speech": "n.",
+      "form_in_text": "diary",
+      "definition_en": "a book where you write your appointments",
+      "translation_fr": "agenda",
+      "example_en": "I write everything in my diary.",
+      "variant_us": "planner",
+      "variant_uk": "diary"
+    },
+    {
+      "word": "client",
+      "part_of_speech": "n.",
+      "form_in_text": "client",
+      "definition_en": "a person who pays for a service",
+      "translation_fr": "client",
+      "example_en": "I have a meeting with a client."
+    },
+    {
+      "word": "dinner",
+      "part_of_speech": "n.",
+      "form_in_text": "dinner",
+      "definition_en": "the evening meal",
+      "translation_fr": "dîner",
+      "example_en": "We have dinner at eight."
+    },
+    {
+      "word": "parents",
+      "part_of_speech": "n.",
+      "form_in_text": "parents",
+      "definition_en": "your mother and father",
+      "translation_fr": "parents",
+      "example_en": "My parents live in Nice."
+    },
+    {
+      "word": "dentist",
+      "part_of_speech": "n.",
+      "form_in_text": "dentist",
+      "definition_en": "a doctor for your teeth",
+      "translation_fr": "dentiste",
+      "example_en": "I go to the dentist twice a year."
+    },
+    {
+      "word": "late",
+      "part_of_speech": "adv.",
+      "form_in_text": "late",
+      "definition_en": "after the usual time",
+      "translation_fr": "tard",
+      "example_en": "I got up late."
+    },
+    {
+      "word": "tennis",
+      "part_of_speech": "n.",
+      "form_in_text": "tennis",
+      "definition_en": "a sport with a ball and rackets",
+      "translation_fr": "tennis",
+      "example_en": "Do you play tennis?"
+    },
+    {
+      "word": "after work",
+      "part_of_speech": "expr.",
+      "form_in_text": "after work",
+      "definition_en": "when work finishes",
+      "translation_fr": "après le travail",
+      "example_en": "Let's have a drink after work."
+    },
+    {
+      "word": "girlfriend",
+      "part_of_speech": "n.",
+      "form_in_text": "girlfriend",
+      "definition_en": "a woman you have a romantic relationship with",
+      "translation_fr": "petite amie",
+      "example_en": "His girlfriend is Spanish."
+    },
+    {
+      "word": "theatre",
+      "part_of_speech": "n.",
+      "form_in_text": "theatre",
+      "definition_en": "a building where you watch plays",
+      "translation_fr": "théâtre",
+      "example_en": "We went to the theatre last night.",
+      "variant_us": "theater",
+      "variant_uk": "theatre"
+    },
+    {
+      "word": "call",
+      "part_of_speech": "v.",
+      "form_in_text": "calls",
+      "definition_en": "to phone",
+      "translation_fr": "appeler",
+      "example_en": "I'll call you tomorrow."
+    },
+    {
+      "word": "anything",
+      "part_of_speech": "pron.",
+      "form_in_text": "anything",
+      "definition_en": "something, in questions",
+      "translation_fr": "quelque chose (question)",
+      "example_en": "Do you need anything?"
+    },
+    {
+      "word": "barbecue",
+      "part_of_speech": "n.",
+      "form_in_text": "barbecue",
+      "definition_en": "a meal cooked outside on a fire",
+      "translation_fr": "barbecue",
+      "example_en": "We're having a barbecue on Sunday."
+    },
+    {
+      "word": "check",
+      "part_of_speech": "v.",
+      "form_in_text": "checks",
+      "definition_en": "to look at something to be sure",
+      "translation_fr": "vérifier",
+      "example_en": "Check your email."
+    },
+    {
+      "word": "I'd love to",
+      "part_of_speech": "expr.",
+      "form_in_text": "I'd love to",
+      "definition_en": "yes, I really want to",
+      "translation_fr": "avec plaisir",
+      "example_en": "Would you like to come? I'd love to!"
+    }
+  ],
+  "speaking_prompts": [
+    "What are you doing this weekend?",
+    "Tell me about your appointments next week.",
+    "Describe a busy day in your diary.",
+    "Do you prefer to plan everything or be spontaneous? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Tom is looking at his diary."
+    },
+    {
+      "index": 2,
+      "text": "Next week is very busy."
+    },
+    {
+      "index": 3,
+      "text": "On Monday, he is meeting a new client at ten o'clock."
+    },
+    {
+      "index": 4,
+      "text": "On Tuesday evening, he is having dinner with his parents."
+    },
+    {
+      "index": 5,
+      "text": "On Wednesday, he is going to the dentist at eight in the morning, so he is starting work late."
+    },
+    {
+      "index": 6,
+      "text": "On Thursday, he is playing tennis with his colleague after work."
+    },
+    {
+      "index": 7,
+      "text": "On Friday, his girlfriend is arriving from Berlin, and they are going to the theatre."
+    },
+    {
+      "index": 8,
+      "text": "His friend Ben calls him."
+    },
+    {
+      "index": 9,
+      "text": "'Are you doing anything on Saturday?"
+    },
+    {
+      "index": 10,
+      "text": "We're having a barbecue.'"
+    },
+    {
+      "index": 11,
+      "text": "Tom checks his diary again."
+    },
+    {
+      "index": 12,
+      "text": "'Saturday?"
+    },
+    {
+      "index": 13,
+      "text": "No, I'm not doing anything."
+    },
+    {
+      "index": 14,
+      "text": "I'd love to come!'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "level": "A2",
+  "module": 4,
+  "module_title_fr": "Faire les courses",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m04-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "At the market",
+  "theme_fr": "Acheter au marché",
+  "passage": {
+    "title": "At the market",
+    "text": "Every Saturday morning, Inès goes to the market with her little brother. The market is in the main square, and it's always busy. First, they buy vegetables: carrots, potatoes and a big cabbage. 'How much are the tomatoes?' Inès asks. 'Three euros a kilo,' says the seller. 'I'd like two kilos, please.' Then they go to the fruit stall. Her brother wants some strawberries, but they are expensive today. 'How many apples would you like?' asks the woman. 'Six, please.' At the end, they buy some cheese and warm bread. Their bags are heavy, but they are happy. Lunch is going to be delicious.",
+    "word_count": 104
+  },
+  "grammar": {
+    "title_fr": "How much, how many et I'd like",
+    "explanation_fr": "How much… ? s'utilise pour demander un prix ou une quantité indénombrable. How many… ? demande un nombre. Pour demander poliment quelque chose, on dit I'd like (I would like), plus poli que I want.",
+    "examples_en": [
+      "How much are the tomatoes?",
+      "How many apples would you like?",
+      "I'd like two kilos, please."
+    ],
+    "tip_fr": "Would you like… ? sert à proposer : Would you like a bag?"
+  },
+  "vocabulary": [
+    {
+      "word": "market",
+      "part_of_speech": "n.",
+      "form_in_text": "market",
+      "definition_en": "a place outside where people sell food and other things",
+      "translation_fr": "marché",
+      "example_en": "I buy fruit at the market."
+    },
+    {
+      "word": "main square",
+      "part_of_speech": "n.",
+      "form_in_text": "main square",
+      "definition_en": "the most important square in a town",
+      "translation_fr": "place principale",
+      "example_en": "There's a fountain in the main square."
+    },
+    {
+      "word": "vegetables",
+      "part_of_speech": "n.",
+      "form_in_text": "vegetables",
+      "definition_en": "plants you eat, like carrots",
+      "translation_fr": "légumes",
+      "example_en": "Eat more vegetables."
+    },
+    {
+      "word": "carrot",
+      "part_of_speech": "n.",
+      "form_in_text": "carrots",
+      "definition_en": "a long orange vegetable",
+      "translation_fr": "carotte",
+      "example_en": "Rabbits love carrots."
+    },
+    {
+      "word": "potato",
+      "part_of_speech": "n.",
+      "form_in_text": "potatoes",
+      "definition_en": "a round vegetable that grows under the ground",
+      "translation_fr": "pomme de terre",
+      "example_en": "I'd like some potatoes."
+    },
+    {
+      "word": "cabbage",
+      "part_of_speech": "n.",
+      "form_in_text": "cabbage",
+      "definition_en": "a large round green vegetable",
+      "translation_fr": "chou",
+      "example_en": "We had cabbage soup."
+    },
+    {
+      "word": "kilo",
+      "part_of_speech": "n.",
+      "form_in_text": "kilo",
+      "definition_en": "a thousand grams",
+      "translation_fr": "kilo",
+      "example_en": "A kilo of apples, please."
+    },
+    {
+      "word": "seller",
+      "part_of_speech": "n.",
+      "form_in_text": "seller",
+      "definition_en": "a person who sells things",
+      "translation_fr": "vendeur",
+      "example_en": "The seller was very friendly."
+    },
+    {
+      "word": "stall",
+      "part_of_speech": "n.",
+      "form_in_text": "stall",
+      "definition_en": "a table where things are sold at a market",
+      "translation_fr": "étal, stand",
+      "example_en": "There's a cheese stall at the market."
+    },
+    {
+      "word": "strawberry",
+      "part_of_speech": "n.",
+      "form_in_text": "strawberries",
+      "definition_en": "a small red fruit",
+      "translation_fr": "fraise",
+      "example_en": "I love strawberries with cream."
+    },
+    {
+      "word": "expensive",
+      "part_of_speech": "adj.",
+      "form_in_text": "expensive",
+      "definition_en": "costing a lot of money",
+      "translation_fr": "cher",
+      "example_en": "This bag is too expensive."
+    },
+    {
+      "word": "apple",
+      "part_of_speech": "n.",
+      "form_in_text": "apples",
+      "definition_en": "a round red or green fruit",
+      "translation_fr": "pomme",
+      "example_en": "An apple a day is good for you."
+    },
+    {
+      "word": "cheese",
+      "part_of_speech": "n.",
+      "form_in_text": "cheese",
+      "definition_en": "food made from milk",
+      "translation_fr": "fromage",
+      "example_en": "France has many kinds of cheese."
+    },
+    {
+      "word": "warm",
+      "part_of_speech": "adj.",
+      "form_in_text": "warm",
+      "definition_en": "a little hot",
+      "translation_fr": "chaud",
+      "example_en": "The bread is still warm."
+    },
+    {
+      "word": "heavy",
+      "part_of_speech": "adj.",
+      "form_in_text": "heavy",
+      "definition_en": "difficult to carry",
+      "translation_fr": "lourd",
+      "example_en": "This box is very heavy."
+    }
+  ],
+  "speaking_prompts": [
+    "Where do you buy your food?",
+    "Role play: buy fruit at a market using How much, How many and I'd like.",
+    "Describe a market in your town.",
+    "Is food better at the market or at the supermarket? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Every Saturday morning, Inès goes to the market with her little brother."
+    },
+    {
+      "index": 2,
+      "text": "The market is in the main square, and it's always busy."
+    },
+    {
+      "index": 3,
+      "text": "First, they buy vegetables: carrots, potatoes and a big cabbage."
+    },
+    {
+      "index": 4,
+      "text": "'How much are the tomatoes?'"
+    },
+    {
+      "index": 5,
+      "text": "Inès asks."
+    },
+    {
+      "index": 6,
+      "text": "'Three euros a kilo,' says the seller."
+    },
+    {
+      "index": 7,
+      "text": "'I'd like two kilos, please.'"
+    },
+    {
+      "index": 8,
+      "text": "Then they go to the fruit stall."
+    },
+    {
+      "index": 9,
+      "text": "Her brother wants some strawberries, but they are expensive today."
+    },
+    {
+      "index": 10,
+      "text": "'How many apples would you like?' asks the woman."
+    },
+    {
+      "index": 11,
+      "text": "'Six, please.'"
+    },
+    {
+      "index": 12,
+      "text": "At the end, they buy some cheese and warm bread."
+    },
+    {
+      "index": 13,
+      "text": "Their bags are heavy, but they are happy."
+    },
+    {
+      "index": 14,
+      "text": "Lunch is going to be delicious."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

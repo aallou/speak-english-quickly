@@ -1,0 +1,207 @@
+{
+  "level": "A2",
+  "module": 9,
+  "module_title_fr": "Voyages",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m09-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "My travel diary",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "My travel diary",
+    "text": "I've just come back from a trip to Scotland with my sister. We've always wanted to go there. It was the first time I've ever flown alone with her. At the airport, we checked in online, but our flight was delayed. In Edinburgh, we visited the castle on the hill, and a guide told us its history. It was magical! I've never seen such a beautiful city. The weather was windy, so I bought a warm scarf. We ate in pubs and talked to friendly people. I haven't shown my photos to my parents yet. I'm going to send them to them tonight.",
+    "word_count": 103
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "just",
+      "from_unit": 2
+    },
+    {
+      "word": "ever",
+      "from_unit": 1
+    },
+    {
+      "word": "fly",
+      "from_unit": 1
+    },
+    {
+      "word": "airport",
+      "from_unit": 2
+    },
+    {
+      "word": "check in",
+      "from_unit": 2
+    },
+    {
+      "word": "online",
+      "from_unit": 2
+    },
+    {
+      "word": "delay",
+      "from_unit": 2
+    },
+    {
+      "word": "castle",
+      "from_unit": 3
+    },
+    {
+      "word": "hill",
+      "from_unit": 3
+    },
+    {
+      "word": "guide",
+      "from_unit": 3
+    },
+    {
+      "word": "history",
+      "from_unit": 3
+    },
+    {
+      "word": "magical",
+      "from_unit": 1
+    },
+    {
+      "word": "never",
+      "from_unit": 1
+    },
+    {
+      "word": "windy",
+      "from_unit": 3
+    },
+    {
+      "word": "scarf",
+      "from_unit": 3
+    },
+    {
+      "word": "talk to",
+      "from_unit": 3
+    },
+    {
+      "word": "yet",
+      "from_unit": 2
+    },
+    {
+      "word": "send",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Ever et never",
+      "items": [
+        {
+          "sentence": "Have you ___ been to Scotland?",
+          "answer": "ever"
+        },
+        {
+          "sentence": "I've ___ seen such a beautiful city.",
+          "answer": "never"
+        }
+      ]
+    },
+    {
+      "point": "Just, already, yet",
+      "items": [
+        {
+          "sentence": "I've ___ come back. (il y a très peu de temps)",
+          "answer": "just"
+        },
+        {
+          "sentence": "I haven't shown my photos ___ .",
+          "answer": "yet"
+        }
+      ]
+    },
+    {
+      "point": "Les pronoms compléments",
+      "items": [
+        {
+          "sentence": "The castle was beautiful. We visited ___ .",
+          "answer": "it"
+        },
+        {
+          "sentence": "I'm going to send the photos to my parents. → I'm going to send them to ___ .",
+          "answer": "them"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a trip you made. Use at least three words from this module.",
+    "What have you done this month? What haven't you done yet?",
+    "Describe a souvenir you brought back from a trip.",
+    "Is it better to travel alone or with family? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "I've just come back from a trip to Scotland with my sister."
+    },
+    {
+      "index": 2,
+      "text": "We've always wanted to go there."
+    },
+    {
+      "index": 3,
+      "text": "It was the first time I've ever flown alone with her."
+    },
+    {
+      "index": 4,
+      "text": "At the airport, we checked in online, but our flight was delayed."
+    },
+    {
+      "index": 5,
+      "text": "In Edinburgh, we visited the castle on the hill, and a guide told us its history."
+    },
+    {
+      "index": 6,
+      "text": "It was magical!"
+    },
+    {
+      "index": 7,
+      "text": "I've never seen such a beautiful city."
+    },
+    {
+      "index": 8,
+      "text": "The weather was windy, so I bought a warm scarf."
+    },
+    {
+      "index": 9,
+      "text": "We ate in pubs and talked to friendly people."
+    },
+    {
+      "index": 10,
+      "text": "I haven't shown my photos to my parents yet."
+    },
+    {
+      "index": 11,
+      "text": "I'm going to send them to them tonight."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

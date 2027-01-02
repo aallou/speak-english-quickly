@@ -1,0 +1,221 @@
+{
+  "level": "A2",
+  "module": 1,
+  "module_title_fr": "Moi et mes proches",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m01-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "A busy family",
+  "theme_fr": "Présenter sa famille",
+  "passage": {
+    "title": "A busy family",
+    "text": "My name is Lucas, and I live in a small flat in Lyon with my wife, Sara, and our two children. Sara is a nurse, so she often works at night. I work in an office, and I usually finish at five. Every morning, I take the children to school. Our son, Max, is eight, and he loves football. He plays every Wednesday and every Saturday. Our daughter, Emma, is five. She never stops talking! At the weekend, we always have lunch with my parents. My mother cooks, and my father tells funny stories. We don't have a lot of free time, but we are a happy family.",
+    "word_count": 108
+  },
+  "grammar": {
+    "title_fr": "Le présent simple",
+    "explanation_fr": "On utilise le présent simple pour parler des habitudes, des faits et de ce qui est toujours vrai. À la troisième personne du singulier (he, she, it), on ajoute -s au verbe. À la forme négative, on utilise don't ou doesn't + base verbale.",
+    "examples_en": [
+      "I work in an office.",
+      "He plays every Wednesday.",
+      "We don't have a lot of free time."
+    ],
+    "tip_fr": "Attention aux verbes en -o, -ch, -sh : go → goes, watch → watches. Et have → has."
+  },
+  "vocabulary": [
+    {
+      "word": "flat",
+      "part_of_speech": "n.",
+      "form_in_text": "flat",
+      "definition_en": "a home on one floor of a building",
+      "translation_fr": "appartement",
+      "example_en": "They live in a big flat.",
+      "variant_us": "apartment",
+      "variant_uk": "flat"
+    },
+    {
+      "word": "wife",
+      "part_of_speech": "n.",
+      "form_in_text": "wife",
+      "definition_en": "the woman a man is married to",
+      "translation_fr": "épouse, femme",
+      "example_en": "His wife is a teacher."
+    },
+    {
+      "word": "children",
+      "part_of_speech": "n.",
+      "form_in_text": "children",
+      "definition_en": "sons and daughters, young people",
+      "translation_fr": "enfants",
+      "example_en": "They have three children."
+    },
+    {
+      "word": "nurse",
+      "part_of_speech": "n.",
+      "form_in_text": "nurse",
+      "definition_en": "a person who looks after sick people",
+      "translation_fr": "infirmier",
+      "example_en": "My sister is a nurse."
+    },
+    {
+      "word": "often",
+      "part_of_speech": "adv.",
+      "form_in_text": "often",
+      "definition_en": "many times",
+      "translation_fr": "souvent",
+      "example_en": "I often go to the cinema."
+    },
+    {
+      "word": "office",
+      "part_of_speech": "n.",
+      "form_in_text": "office",
+      "definition_en": "a room or building where people work at desks",
+      "translation_fr": "bureau",
+      "example_en": "Her office is on the fifth floor."
+    },
+    {
+      "word": "usually",
+      "part_of_speech": "adv.",
+      "form_in_text": "usually",
+      "definition_en": "most of the time",
+      "translation_fr": "d'habitude",
+      "example_en": "I usually get up at seven."
+    },
+    {
+      "word": "finish",
+      "part_of_speech": "v.",
+      "form_in_text": "finish",
+      "definition_en": "to end",
+      "translation_fr": "finir",
+      "example_en": "School finishes at four."
+    },
+    {
+      "word": "take",
+      "part_of_speech": "v.",
+      "form_in_text": "take",
+      "definition_en": "to go with someone to a place",
+      "translation_fr": "emmener",
+      "example_en": "I take my son to the park."
+    },
+    {
+      "word": "son",
+      "part_of_speech": "n.",
+      "form_in_text": "son",
+      "definition_en": "a male child",
+      "translation_fr": "fils",
+      "example_en": "Their son is ten."
+    },
+    {
+      "word": "daughter",
+      "part_of_speech": "n.",
+      "form_in_text": "daughter",
+      "definition_en": "a female child",
+      "translation_fr": "fille",
+      "example_en": "She has one daughter."
+    },
+    {
+      "word": "never",
+      "part_of_speech": "adv.",
+      "form_in_text": "never",
+      "definition_en": "not at any time",
+      "translation_fr": "jamais",
+      "example_en": "He never eats meat."
+    },
+    {
+      "word": "weekend",
+      "part_of_speech": "n.",
+      "form_in_text": "weekend",
+      "definition_en": "Saturday and Sunday",
+      "translation_fr": "week-end",
+      "example_en": "What do you do at the weekend?"
+    },
+    {
+      "word": "funny",
+      "part_of_speech": "adj.",
+      "form_in_text": "funny",
+      "definition_en": "making people laugh",
+      "translation_fr": "drôle",
+      "example_en": "He tells funny jokes."
+    },
+    {
+      "word": "free time",
+      "part_of_speech": "n.",
+      "form_in_text": "free time",
+      "definition_en": "time when you don't work",
+      "translation_fr": "temps libre",
+      "example_en": "I read in my free time."
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about your family.",
+    "What do you usually do on Saturdays?",
+    "Describe a person in your family.",
+    "Is it better to have a big family or a small family? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "My name is Lucas, and I live in a small flat in Lyon with my wife, Sara, and our two children."
+    },
+    {
+      "index": 2,
+      "text": "Sara is a nurse, so she often works at night."
+    },
+    {
+      "index": 3,
+      "text": "I work in an office, and I usually finish at five."
+    },
+    {
+      "index": 4,
+      "text": "Every morning, I take the children to school."
+    },
+    {
+      "index": 5,
+      "text": "Our son, Max, is eight, and he loves football."
+    },
+    {
+      "index": 6,
+      "text": "He plays every Wednesday and every Saturday."
+    },
+    {
+      "index": 7,
+      "text": "Our daughter, Emma, is five."
+    },
+    {
+      "index": 8,
+      "text": "She never stops talking!"
+    },
+    {
+      "index": 9,
+      "text": "At the weekend, we always have lunch with my parents."
+    },
+    {
+      "index": 10,
+      "text": "My mother cooks, and my father tells funny stories."
+    },
+    {
+      "index": 11,
+      "text": "We don't have a lot of free time, but we are a happy family."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

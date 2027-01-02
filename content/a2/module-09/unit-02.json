@@ -1,0 +1,235 @@
+{
+  "level": "A2",
+  "module": 9,
+  "module_title_fr": "Voyages",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m09-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "At the airport",
+  "theme_fr": "Prendre l'avion",
+  "passage": {
+    "title": "At the airport",
+    "text": "Jack is at the airport. He has just arrived, and he is a little nervous. He has already checked in online, so he goes to the bag drop. 'Have you packed your bag yourself?' the woman asks. 'Yes, I have.' Then he goes through security. He has just taken off his shoes and his belt when his phone rings. It's his mother. 'Have you found your gate yet?' 'Not yet, Mum!' He hasn't eaten yet, so he buys a sandwich. He looks at the screen. His flight has been delayed by one hour. Jack sighs and sits down. He has already read half of his book.",
+    "word_count": 106
+  },
+  "grammar": {
+    "title_fr": "Le present perfect : just, already, yet",
+    "explanation_fr": "Avec le present perfect, just veut dire « venir de », already veut dire « déjà » (plus tôt que prévu), et yet veut dire « déjà » dans une question ou « pas encore » dans une phrase négative. Just et already se placent entre have et le participe, yet à la fin de la phrase.",
+    "examples_en": [
+      "He has just arrived.",
+      "He has already checked in online.",
+      "Have you found your gate yet? Not yet!"
+    ],
+    "tip_fr": "On dit I haven't eaten yet (pas encore), et Have you eaten yet? (déjà ?)."
+  },
+  "vocabulary": [
+    {
+      "word": "airport",
+      "part_of_speech": "n.",
+      "form_in_text": "airport",
+      "definition_en": "a place where planes land and take off",
+      "translation_fr": "aéroport",
+      "example_en": "The airport is far from the city."
+    },
+    {
+      "word": "just",
+      "part_of_speech": "adv.",
+      "form_in_text": "just",
+      "definition_en": "a very short time ago",
+      "translation_fr": "juste, venir de",
+      "example_en": "I've just finished."
+    },
+    {
+      "word": "nervous",
+      "part_of_speech": "adj.",
+      "form_in_text": "nervous",
+      "definition_en": "a little afraid",
+      "translation_fr": "nerveux",
+      "example_en": "I'm nervous about the exam."
+    },
+    {
+      "word": "check in",
+      "part_of_speech": "v.",
+      "form_in_text": "checked in",
+      "definition_en": "to register at an airport or hotel",
+      "translation_fr": "s'enregistrer",
+      "example_en": "We checked in at the hotel."
+    },
+    {
+      "word": "online",
+      "part_of_speech": "adv.",
+      "form_in_text": "online",
+      "definition_en": "on the internet",
+      "translation_fr": "en ligne",
+      "example_en": "I bought the tickets online."
+    },
+    {
+      "word": "bag drop",
+      "part_of_speech": "n.",
+      "form_in_text": "bag drop",
+      "definition_en": "the place where you leave your suitcase at an airport",
+      "translation_fr": "dépôt des bagages",
+      "example_en": "The bag drop is on the left."
+    },
+    {
+      "word": "pack",
+      "part_of_speech": "v.",
+      "form_in_text": "packed",
+      "definition_en": "to put things in a bag for a trip",
+      "translation_fr": "faire sa valise",
+      "example_en": "Have you packed your suitcase?"
+    },
+    {
+      "word": "security",
+      "part_of_speech": "n.",
+      "form_in_text": "security",
+      "definition_en": "the place where they check your bags at an airport",
+      "translation_fr": "contrôle de sécurité",
+      "example_en": "There was a long queue at security."
+    },
+    {
+      "word": "take off",
+      "part_of_speech": "v.",
+      "form_in_text": "taken off",
+      "definition_en": "to remove clothes or shoes",
+      "translation_fr": "enlever",
+      "example_en": "Take off your shoes, please."
+    },
+    {
+      "word": "belt",
+      "part_of_speech": "n.",
+      "form_in_text": "belt",
+      "definition_en": "a band you wear around your waist",
+      "translation_fr": "ceinture",
+      "example_en": "I need a new belt."
+    },
+    {
+      "word": "gate",
+      "part_of_speech": "n.",
+      "form_in_text": "gate",
+      "definition_en": "the door where you get on a plane",
+      "translation_fr": "porte d'embarquement",
+      "example_en": "Our flight leaves from gate 12."
+    },
+    {
+      "word": "yet",
+      "part_of_speech": "adv.",
+      "form_in_text": "yet",
+      "definition_en": "until now (in questions and negatives)",
+      "translation_fr": "déjà, encore",
+      "example_en": "Has the film started yet?"
+    },
+    {
+      "word": "screen",
+      "part_of_speech": "n.",
+      "form_in_text": "screen",
+      "definition_en": "a flat surface showing information",
+      "translation_fr": "écran",
+      "example_en": "Look at the screen."
+    },
+    {
+      "word": "delay",
+      "part_of_speech": "v.",
+      "form_in_text": "delayed",
+      "definition_en": "to make something late",
+      "translation_fr": "retarder",
+      "example_en": "The train was delayed."
+    },
+    {
+      "word": "half",
+      "part_of_speech": "n.",
+      "form_in_text": "half",
+      "definition_en": "fifty percent",
+      "translation_fr": "moitié",
+      "example_en": "I ate half of the pizza."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you like airports? Why or why not?",
+    "Tell me three things you have already done today and two things you haven't done yet.",
+    "Describe your last journey by plane or train.",
+    "What is the best way to travel long distances? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Jack is at the airport."
+    },
+    {
+      "index": 2,
+      "text": "He has just arrived, and he is a little nervous."
+    },
+    {
+      "index": 3,
+      "text": "He has already checked in online, so he goes to the bag drop."
+    },
+    {
+      "index": 4,
+      "text": "'Have you packed your bag yourself?' the woman asks."
+    },
+    {
+      "index": 5,
+      "text": "'Yes, I have.'"
+    },
+    {
+      "index": 6,
+      "text": "Then he goes through security."
+    },
+    {
+      "index": 7,
+      "text": "He has just taken off his shoes and his belt when his phone rings."
+    },
+    {
+      "index": 8,
+      "text": "It's his mother."
+    },
+    {
+      "index": 9,
+      "text": "'Have you found your gate yet?'"
+    },
+    {
+      "index": 10,
+      "text": "'Not yet, Mum!'"
+    },
+    {
+      "index": 11,
+      "text": "He hasn't eaten yet, so he buys a sandwich."
+    },
+    {
+      "index": 12,
+      "text": "He looks at the screen."
+    },
+    {
+      "index": 13,
+      "text": "His flight has been delayed by one hour."
+    },
+    {
+      "index": 14,
+      "text": "Jack sighs and sits down."
+    },
+    {
+      "index": 15,
+      "text": "He has already read half of his book."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "level": "A2",
+  "module": 4,
+  "module_title_fr": "Faire les courses",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m04-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "The supermarket list",
+  "theme_fr": "Faire une liste de courses",
+  "passage": {
+    "title": "The supermarket list",
+    "text": "On Friday evening, Paul writes a shopping list for the weekend. His friends are coming for dinner on Saturday. He needs some rice, some chicken, six eggs and a bottle of olive oil. There isn't any milk in the fridge, so he adds milk too. At the supermarket, he can't find the rice. He asks a young man in a green uniform. 'It's in aisle four, next to the pasta,' the man says. Paul also buys a cake for dessert, because he can't bake. At the checkout, there is a long queue. He waits for ten minutes. When he gets home, he checks his list. Oh no! He forgot the chicken.",
+    "word_count": 111
+  },
+  "grammar": {
+    "title_fr": "Some, any et les noms de quantité",
+    "explanation_fr": "Pour parler de quantités, on utilise some (affirmatif) et any (négatif et questions), ou des mots comme a bottle of, a packet of, a kilo of. Ces expressions permettent de compter les noms indénombrables.",
+    "examples_en": [
+      "He needs some rice and some chicken.",
+      "There isn't any milk in the fridge.",
+      "He needs a bottle of olive oil."
+    ],
+    "tip_fr": "Autres expressions utiles : a loaf of bread, a carton of milk, a can of soup, a piece of cake."
+  },
+  "vocabulary": [
+    {
+      "word": "shopping list",
+      "part_of_speech": "n.",
+      "form_in_text": "shopping list",
+      "definition_en": "a list of things to buy",
+      "translation_fr": "liste de courses",
+      "example_en": "Don't forget the shopping list."
+    },
+    {
+      "word": "dinner",
+      "part_of_speech": "n.",
+      "form_in_text": "dinner",
+      "definition_en": "the evening meal",
+      "translation_fr": "dîner",
+      "example_en": "We have dinner at eight."
+    },
+    {
+      "word": "rice",
+      "part_of_speech": "n.",
+      "form_in_text": "rice",
+      "definition_en": "small white grains you cook and eat",
+      "translation_fr": "riz",
+      "example_en": "I'd like chicken with rice."
+    },
+    {
+      "word": "chicken",
+      "part_of_speech": "n.",
+      "form_in_text": "chicken",
+      "definition_en": "meat from a farm bird",
+      "translation_fr": "poulet",
+      "example_en": "We're having roast chicken."
+    },
+    {
+      "word": "egg",
+      "part_of_speech": "n.",
+      "form_in_text": "eggs",
+      "definition_en": "a round thing laid by birds, used as food",
+      "translation_fr": "œuf",
+      "example_en": "I eat two eggs for breakfast."
+    },
+    {
+      "word": "bottle",
+      "part_of_speech": "n.",
+      "form_in_text": "bottle",
+      "definition_en": "a glass or plastic container for liquids",
+      "translation_fr": "bouteille",
+      "example_en": "A bottle of water, please."
+    },
+    {
+      "word": "fridge",
+      "part_of_speech": "n.",
+      "form_in_text": "fridge",
+      "definition_en": "a cold box for keeping food",
+      "translation_fr": "réfrigérateur",
+      "example_en": "Put the milk in the fridge."
+    },
+    {
+      "word": "add",
+      "part_of_speech": "v.",
+      "form_in_text": "adds",
+      "definition_en": "to put with something else",
+      "translation_fr": "ajouter",
+      "example_en": "Add some sugar."
+    },
+    {
+      "word": "uniform",
+      "part_of_speech": "n.",
+      "form_in_text": "uniform",
+      "definition_en": "special clothes for a job or school",
+      "translation_fr": "uniforme",
+      "example_en": "The staff wear a blue uniform."
+    },
+    {
+      "word": "aisle",
+      "part_of_speech": "n.",
+      "form_in_text": "aisle",
+      "definition_en": "a passage between shelves in a shop",
+      "translation_fr": "rayon, allée",
+      "example_en": "The bread is in aisle two."
+    },
+    {
+      "word": "pasta",
+      "part_of_speech": "n.",
+      "form_in_text": "pasta",
+      "definition_en": "Italian food made from flour and water",
+      "translation_fr": "pâtes",
+      "example_en": "We're having pasta tonight."
+    },
+    {
+      "word": "dessert",
+      "part_of_speech": "n.",
+      "form_in_text": "dessert",
+      "definition_en": "sweet food at the end of a meal",
+      "translation_fr": "dessert",
+      "example_en": "What's for dessert?"
+    },
+    {
+      "word": "checkout",
+      "part_of_speech": "n.",
+      "form_in_text": "checkout",
+      "definition_en": "the place where you pay in a shop",
+      "translation_fr": "caisse",
+      "example_en": "Pay at the checkout."
+    },
+    {
+      "word": "queue",
+      "part_of_speech": "n.",
+      "form_in_text": "queue",
+      "definition_en": "a line of people waiting",
+      "translation_fr": "file d'attente",
+      "example_en": "There's a long queue.",
+      "variant_us": "line",
+      "variant_uk": "queue"
+    },
+    {
+      "word": "forget",
+      "part_of_speech": "v.",
+      "form_in_text": "forgot",
+      "definition_en": "to not remember",
+      "translation_fr": "oublier",
+      "example_en": "I forgot my umbrella."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you write a shopping list? What is on it this week?",
+    "Tell me what there is and isn't in your fridge, using some and any.",
+    "Describe your supermarket.",
+    "Do you prefer shopping online or in a shop? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "On Friday evening, Paul writes a shopping list for the weekend."
+    },
+    {
+      "index": 2,
+      "text": "His friends are coming for dinner on Saturday."
+    },
+    {
+      "index": 3,
+      "text": "He needs some rice, some chicken, six eggs and a bottle of olive oil."
+    },
+    {
+      "index": 4,
+      "text": "There isn't any milk in the fridge, so he adds milk too."
+    },
+    {
+      "index": 5,
+      "text": "At the supermarket, he can't find the rice."
+    },
+    {
+      "index": 6,
+      "text": "He asks a young man in a green uniform."
+    },
+    {
+      "index": 7,
+      "text": "'It's in aisle four, next to the pasta,' the man says."
+    },
+    {
+      "index": 8,
+      "text": "Paul also buys a cake for dessert, because he can't bake."
+    },
+    {
+      "index": 9,
+      "text": "At the checkout, there is a long queue."
+    },
+    {
+      "index": 10,
+      "text": "He waits for ten minutes."
+    },
+    {
+      "index": 11,
+      "text": "When he gets home, he checks his list."
+    },
+    {
+      "index": 12,
+      "text": "Oh no!"
+    },
+    {
+      "index": 13,
+      "text": "He forgot the chicken."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

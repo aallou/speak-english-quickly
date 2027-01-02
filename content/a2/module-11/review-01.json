@@ -1,0 +1,215 @@
+{
+  "level": "A2",
+  "module": 11,
+  "module_title_fr": "Loisirs",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m11-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "A weekend of hobbies",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "A weekend of hobbies",
+    "text": "My friend Alice loves dancing, and she enjoys trying new activities. Last Saturday, she invited me to a salsa class. I was a bit nervous because I hate dancing in public. The class was very difficult, and I was too slow for the music, so the teacher helped me. We laughed for hours! On Sunday, it was raining, so we stayed at home. We didn't want to go hiking because the mountain was too far. Instead, we made a cake, but it was a disaster: we forgot the sugar! Then we played video games and ate popcorn. We had a lot of fun.",
+    "word_count": 103
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "love",
+      "from_unit": 1
+    },
+    {
+      "word": "dance",
+      "from_unit": 1
+    },
+    {
+      "word": "enjoy",
+      "from_unit": 1
+    },
+    {
+      "word": "invite",
+      "from_unit": 3
+    },
+    {
+      "word": "class",
+      "from_unit": 1
+    },
+    {
+      "word": "because",
+      "from_unit": 2
+    },
+    {
+      "word": "hate",
+      "from_unit": 1
+    },
+    {
+      "word": "very",
+      "from_unit": 3
+    },
+    {
+      "word": "too",
+      "from_unit": 3
+    },
+    {
+      "word": "so",
+      "from_unit": 2
+    },
+    {
+      "word": "laugh",
+      "from_unit": 3
+    },
+    {
+      "word": "for hours",
+      "from_unit": 3
+    },
+    {
+      "word": "rain",
+      "from_unit": 2
+    },
+    {
+      "word": "go hiking",
+      "from_unit": 3
+    },
+    {
+      "word": "mountain",
+      "from_unit": 3
+    },
+    {
+      "word": "far",
+      "from_unit": 3
+    },
+    {
+      "word": "disaster",
+      "from_unit": 2
+    },
+    {
+      "word": "sugar",
+      "from_unit": 2
+    },
+    {
+      "word": "video game",
+      "from_unit": 1
+    },
+    {
+      "word": "popcorn",
+      "from_unit": 2
+    },
+    {
+      "word": "have fun",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Like, love, hate + -ing",
+      "items": [
+        {
+          "sentence": "Alice loves ___ (dance).",
+          "answer": "dancing"
+        },
+        {
+          "sentence": "I hate ___ (run).",
+          "answer": "running"
+        }
+      ]
+    },
+    {
+      "point": "Because et so",
+      "items": [
+        {
+          "sentence": "It was raining, ___ we stayed at home.",
+          "answer": "so"
+        },
+        {
+          "sentence": "I was nervous ___ I hate dancing.",
+          "answer": "because"
+        }
+      ]
+    },
+    {
+      "point": "Too et very",
+      "items": [
+        {
+          "sentence": "The mountain was ___ far to walk.",
+          "answer": "too"
+        },
+        {
+          "sentence": "The class was ___ fun.",
+          "answer": "very"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a weekend with friends. Use at least three words from this module.",
+    "What do you enjoy doing on Sundays, and why?",
+    "Describe a new activity you tried.",
+    "Should adults try new hobbies? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "My friend Alice loves dancing, and she enjoys trying new activities."
+    },
+    {
+      "index": 2,
+      "text": "Last Saturday, she invited me to a salsa class."
+    },
+    {
+      "index": 3,
+      "text": "I was a bit nervous because I hate dancing in public."
+    },
+    {
+      "index": 4,
+      "text": "The class was very difficult, and I was too slow for the music, so the teacher helped me."
+    },
+    {
+      "index": 5,
+      "text": "We laughed for hours!"
+    },
+    {
+      "index": 6,
+      "text": "On Sunday, it was raining, so we stayed at home."
+    },
+    {
+      "index": 7,
+      "text": "We didn't want to go hiking because the mountain was too far."
+    },
+    {
+      "index": 8,
+      "text": "Instead, we made a cake, but it was a disaster: we forgot the sugar!"
+    },
+    {
+      "index": 9,
+      "text": "Then we played video games and ate popcorn."
+    },
+    {
+      "index": 10,
+      "text": "We had a lot of fun."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "level": "A2",
+  "module": 2,
+  "module_title_fr": "Ma journée",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m02-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "A new job",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "A new job",
+    "text": "My sister Lina has a new summer job at a café near the station. Every day, she starts at seven and finishes at three in the afternoon. On Saturdays, the café is very busy. Right now, she is working, and I am waiting for her at a table by the window. She is making coffee for a customer. Lina can speak three languages, so she talks to a lot of tourists. She can't cook very well, but the manager is happy with her. In the evening, she goes swimming, and at the weekend she sleeps late. In September, she starts university. 'I love my summer job,' she says.",
+    "word_count": 108
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "summer job",
+      "from_unit": 3
+    },
+    {
+      "word": "café",
+      "from_unit": 1
+    },
+    {
+      "word": "station",
+      "from_unit": 1
+    },
+    {
+      "word": "start",
+      "from_unit": 1
+    },
+    {
+      "word": "afternoon",
+      "from_unit": 2
+    },
+    {
+      "word": "busy",
+      "from_unit": 1
+    },
+    {
+      "word": "right now",
+      "from_unit": 1
+    },
+    {
+      "word": "wait for",
+      "from_unit": 1
+    },
+    {
+      "word": "window",
+      "from_unit": 1
+    },
+    {
+      "word": "customer",
+      "from_unit": 1
+    },
+    {
+      "word": "language",
+      "from_unit": 3
+    },
+    {
+      "word": "manager",
+      "from_unit": 3
+    },
+    {
+      "word": "evening",
+      "from_unit": 2
+    },
+    {
+      "word": "go swimming",
+      "from_unit": 2
+    },
+    {
+      "word": "sleep late",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Présent simple ou continu",
+      "items": [
+        {
+          "sentence": "Every day, she ___ (start) at seven.",
+          "answer": "starts"
+        },
+        {
+          "sentence": "Right now, she ___ (work).",
+          "answer": "is working"
+        }
+      ]
+    },
+    {
+      "point": "At, on, in",
+      "items": [
+        {
+          "sentence": "She finishes ___ three o'clock.",
+          "answer": "at"
+        },
+        {
+          "sentence": "She starts university ___ September.",
+          "answer": "in"
+        }
+      ]
+    },
+    {
+      "point": "Can et can't",
+      "items": [
+        {
+          "sentence": "Lina ___ speak three languages.",
+          "answer": "can"
+        },
+        {
+          "sentence": "She ___ cook very well.",
+          "answer": "can't"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a job you had or would like to have. Use at least three words from this module.",
+    "What are you doing today, and what do you usually do on this day?",
+    "Describe your daily routine.",
+    "What is the best age to get a first job? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "My sister Lina has a new summer job at a café near the station."
+    },
+    {
+      "index": 2,
+      "text": "Every day, she starts at seven and finishes at three in the afternoon."
+    },
+    {
+      "index": 3,
+      "text": "On Saturdays, the café is very busy."
+    },
+    {
+      "index": 4,
+      "text": "Right now, she is working, and I am waiting for her at a table by the window."
+    },
+    {
+      "index": 5,
+      "text": "She is making coffee for a customer."
+    },
+    {
+      "index": 6,
+      "text": "Lina can speak three languages, so she talks to a lot of tourists."
+    },
+    {
+      "index": 7,
+      "text": "She can't cook very well, but the manager is happy with her."
+    },
+    {
+      "index": 8,
+      "text": "In the evening, she goes swimming, and at the weekend she sleeps late."
+    },
+    {
+      "index": 9,
+      "text": "In September, she starts university."
+    },
+    {
+      "index": 10,
+      "text": "'I love my summer job,' she says."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

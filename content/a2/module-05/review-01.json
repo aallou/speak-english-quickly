@@ -1,0 +1,223 @@
+{
+  "level": "A2",
+  "module": 5,
+  "module_title_fr": "Le week-end dernier",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m05-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "A great weekend",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "A great weekend",
+    "text": "Last weekend, I visited my friend Julie in a small town by the sea. I arrived on Friday, and we had dinner in a restaurant. We ate fish and talked for hours. On Saturday, it started to rain, so we stayed inside and played board games. In the evening, we went to a rock concert. The concert hall was huge, and the band was great. We sang loudly with the crowd. On Sunday, the sun came back. We swam in the sea and had a picnic. I didn't want to go home! 'Did you enjoy it?' Julie asked. 'Yes, I did. It was perfect.'",
+    "word_count": 104
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "last weekend",
+      "from_unit": 1
+    },
+    {
+      "word": "small town",
+      "from_unit": 3
+    },
+    {
+      "word": "sea",
+      "from_unit": 3
+    },
+    {
+      "word": "arrive",
+      "from_unit": 1
+    },
+    {
+      "word": "fish",
+      "from_unit": 3
+    },
+    {
+      "word": "rain",
+      "from_unit": 1
+    },
+    {
+      "word": "stay",
+      "from_unit": 1
+    },
+    {
+      "word": "inside",
+      "from_unit": 1
+    },
+    {
+      "word": "board game",
+      "from_unit": 1
+    },
+    {
+      "word": "concert",
+      "from_unit": 2
+    },
+    {
+      "word": "concert hall",
+      "from_unit": 2
+    },
+    {
+      "word": "huge",
+      "from_unit": 2
+    },
+    {
+      "word": "band",
+      "from_unit": 2
+    },
+    {
+      "word": "loudly",
+      "from_unit": 2
+    },
+    {
+      "word": "crowd",
+      "from_unit": 2
+    },
+    {
+      "word": "sun",
+      "from_unit": 1
+    },
+    {
+      "word": "swim",
+      "from_unit": 3
+    },
+    {
+      "word": "picnic",
+      "from_unit": 1
+    },
+    {
+      "word": "enjoy",
+      "from_unit": 1
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Prétérit régulier",
+      "items": [
+        {
+          "sentence": "We ___ (stay) inside.",
+          "answer": "stayed"
+        },
+        {
+          "sentence": "It ___ (start) to rain.",
+          "answer": "started"
+        }
+      ]
+    },
+    {
+      "point": "Prétérit irrégulier",
+      "items": [
+        {
+          "sentence": "We ___ (go) to a concert.",
+          "answer": "went"
+        },
+        {
+          "sentence": "We ___ (sing) loudly.",
+          "answer": "sang"
+        }
+      ]
+    },
+    {
+      "point": "Questions et négations",
+      "items": [
+        {
+          "sentence": "___ you enjoy it?",
+          "answer": "Did"
+        },
+        {
+          "sentence": "I ___ want to go home.",
+          "answer": "didn't"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a great weekend you had. Use at least three words from this module.",
+    "Ask a friend about their last weekend: what questions do you ask?",
+    "Describe the best concert or party you went to.",
+    "What is the perfect weekend for you? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last weekend, I visited my friend Julie in a small town by the sea."
+    },
+    {
+      "index": 2,
+      "text": "I arrived on Friday, and we had dinner in a restaurant."
+    },
+    {
+      "index": 3,
+      "text": "We ate fish and talked for hours."
+    },
+    {
+      "index": 4,
+      "text": "On Saturday, it started to rain, so we stayed inside and played board games."
+    },
+    {
+      "index": 5,
+      "text": "In the evening, we went to a rock concert."
+    },
+    {
+      "index": 6,
+      "text": "The concert hall was huge, and the band was great."
+    },
+    {
+      "index": 7,
+      "text": "We sang loudly with the crowd."
+    },
+    {
+      "index": 8,
+      "text": "On Sunday, the sun came back."
+    },
+    {
+      "index": 9,
+      "text": "We swam in the sea and had a picnic."
+    },
+    {
+      "index": 10,
+      "text": "I didn't want to go home!"
+    },
+    {
+      "index": 11,
+      "text": "'Did you enjoy it?'"
+    },
+    {
+      "index": 12,
+      "text": "Julie asked."
+    },
+    {
+      "index": 13,
+      "text": "'Yes, I did."
+    },
+    {
+      "index": 14,
+      "text": "It was perfect.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}
