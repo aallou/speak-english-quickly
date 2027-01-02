@@ -50,20 +50,20 @@ describe.skipIf(!process.env.DATABASE_URL)('catalogue (base réelle)', () => {
   const statuses = (d: Awaited<ReturnType<typeof level>>) =>
     d.modules.flatMap((m) => m.units.map((u) => u.status));
 
-  it('liste les 6 niveaux, B1 ayant un module rédigé', async () => {
+  it('liste les 6 niveaux, B1 ayant trois modules rédigés', async () => {
     const res = await app.inject({ method: 'GET', url: '/v1/levels' });
     const levels = levelCardSchema.array().parse(res.json());
     expect(levels.map((l) => l.code)).toEqual(['A2', 'B1', 'B1+', 'B2', 'B2+', 'C1']);
     expect(levels.find((l) => l.code === 'B1')).toMatchObject({
-      modulesAvailable: 1,
-      unitsAvailable: 4,
+      modulesAvailable: 3,
+      unitsAvailable: 12,
       hasAccess: false,
     });
   });
 
   it('sans compte : la première unité est ouverte, les autres verrouillées', async () => {
     const d = await level();
-    expect(statuses(d)).toEqual(['available', 'locked_access', 'locked_access', 'locked_access']);
+    expect(statuses(d)).toEqual(['available', ...Array(11).fill('locked_access')]);
     expect(d.nextUnitSlug).toBe('b1-m01-unit-01');
   });
 
@@ -81,7 +81,7 @@ describe.skipIf(!process.env.DATABASE_URL)('catalogue (base réelle)', () => {
     });
     const d = await level(auth);
     expect(d.hasAccess).toBe(true);
-    expect(statuses(d)).toEqual(['completed', 'available', 'locked_order', 'locked_order']);
+    expect(statuses(d)).toEqual(['completed', 'available', ...Array(10).fill('locked_order')]);
     expect(d.nextUnitSlug).toBe('b1-m01-unit-02');
     expect(d.completedUnits).toBe(1);
   });
