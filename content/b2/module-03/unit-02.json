@@ -1,0 +1,229 @@
+{
+  "level": "B2",
+  "module": 3,
+  "module_title_fr": "Société et opinions",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m03-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Tipping culture",
+  "theme_fr": "Comparer des coutumes",
+  "passage": {
+    "title": "Tipping culture",
+    "text": "On her first trip to New York, Camille made what she later called 'an unforgivable mistake'. After a delicious meal in a small diner, she left a tip of about five percent, as she might have done in Paris. The waitress followed her onto the pavement to ask, quite politely, whether something had been wrong with the service. Camille was mortified. It was only then that she learnt that in the United States, tipping between eighteen and twenty percent is not a reward for exceptional service but an essential part of a waiter's income. In many states, restaurant staff are paid a lower minimum wage, on the assumption that customers will make up the difference. In Japan, by contrast, leaving a tip can cause confusion or even offence, since good service is considered a matter of professional pride. Some travellers find these differences exhausting, whereas others enjoy learning the unwritten rules of each country. Meanwhile, a growing number of restaurants in the US are adding a fixed service charge to the bill, which critics say simply hides the problem. Camille now researches tipping customs before every trip. 'It's not just about money,' she says. 'It's about respect. Getting it wrong can really hurt someone.'",
+    "word_count": 204
+  },
+  "grammar": {
+    "title_fr": "Exprimer le contraste",
+    "explanation_fr": "Pour opposer deux idées, on utilise whereas ou while entre deux propositions, by contrast ou on the other hand en début de phrase, et meanwhile pour deux situations simultanées. However et nevertheless introduisent une idée qui contredit ce qui précède.",
+    "examples_en": [
+      "In Japan, by contrast, leaving a tip can cause confusion.",
+      "Some travellers find these differences exhausting, whereas others enjoy learning the rules.",
+      "Meanwhile, a growing number of restaurants are adding a fixed service charge."
+    ],
+    "tip_fr": "Whereas compare deux faits de même importance ; although introduit une concession."
+  },
+  "vocabulary": [
+    {
+      "word": "unforgivable",
+      "part_of_speech": "adj.",
+      "form_in_text": "unforgivable",
+      "definition_en": "too bad to be forgiven",
+      "translation_fr": "impardonnable",
+      "example_en": "Forgetting her birthday was unforgivable."
+    },
+    {
+      "word": "diner",
+      "part_of_speech": "n.",
+      "form_in_text": "diner",
+      "definition_en": "a small, simple American restaurant",
+      "translation_fr": "petit restaurant (américain)",
+      "example_en": "We had pancakes at a diner."
+    },
+    {
+      "word": "tip",
+      "part_of_speech": "n.",
+      "form_in_text": "tip",
+      "definition_en": "extra money given to a waiter or driver",
+      "translation_fr": "pourboire",
+      "example_en": "We left a generous tip."
+    },
+    {
+      "word": "mortified",
+      "part_of_speech": "adj.",
+      "form_in_text": "mortified",
+      "definition_en": "extremely embarrassed",
+      "translation_fr": "mortifié, très gêné",
+      "example_en": "I was mortified when I realised my mistake."
+    },
+    {
+      "word": "reward",
+      "part_of_speech": "n.",
+      "form_in_text": "reward",
+      "definition_en": "something given in return for good work",
+      "translation_fr": "récompense",
+      "example_en": "The reward for finding the dog is €100."
+    },
+    {
+      "word": "income",
+      "part_of_speech": "n.",
+      "form_in_text": "income",
+      "definition_en": "the money a person earns",
+      "translation_fr": "revenu",
+      "example_en": "Her income has doubled."
+    },
+    {
+      "word": "minimum wage",
+      "part_of_speech": "n.",
+      "form_in_text": "minimum wage",
+      "definition_en": "the lowest pay allowed by law",
+      "translation_fr": "salaire minimum",
+      "example_en": "The minimum wage went up this year."
+    },
+    {
+      "word": "assumption",
+      "part_of_speech": "n.",
+      "form_in_text": "assumption",
+      "definition_en": "something believed to be true without proof",
+      "translation_fr": "supposition",
+      "example_en": "That's a dangerous assumption."
+    },
+    {
+      "word": "make up the difference",
+      "part_of_speech": "expr.",
+      "form_in_text": "make up the difference",
+      "definition_en": "to pay the extra amount needed",
+      "translation_fr": "compléter, combler l'écart",
+      "example_en": "If the ticket costs more, I'll make up the difference."
+    },
+    {
+      "word": "by contrast",
+      "part_of_speech": "expr.",
+      "form_in_text": "by contrast",
+      "definition_en": "used to show a strong difference",
+      "translation_fr": "en revanche, par contraste",
+      "example_en": "Summers are hot. By contrast, winters are mild."
+    },
+    {
+      "word": "offence",
+      "part_of_speech": "n.",
+      "form_in_text": "offence",
+      "definition_en": "a feeling of being insulted",
+      "translation_fr": "vexation",
+      "example_en": "I didn't mean to cause offence.",
+      "variant_us": "offense",
+      "variant_uk": "offence"
+    },
+    {
+      "word": "pride",
+      "part_of_speech": "n.",
+      "form_in_text": "pride",
+      "definition_en": "a feeling of satisfaction and self-respect",
+      "translation_fr": "fierté",
+      "example_en": "He takes pride in his work."
+    },
+    {
+      "word": "meanwhile",
+      "part_of_speech": "adv.",
+      "form_in_text": "Meanwhile",
+      "definition_en": "at the same time",
+      "translation_fr": "pendant ce temps",
+      "example_en": "Meanwhile, the children were sleeping."
+    },
+    {
+      "word": "service charge",
+      "part_of_speech": "n.",
+      "form_in_text": "service charge",
+      "definition_en": "an amount added to a bill for service",
+      "translation_fr": "frais de service",
+      "example_en": "A 10% service charge is included."
+    },
+    {
+      "word": "custom",
+      "part_of_speech": "n.",
+      "form_in_text": "customs",
+      "definition_en": "a traditional way of behaving",
+      "translation_fr": "coutume",
+      "example_en": "It's a local custom to bring flowers."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you usually leave a tip? How much?",
+    "Compare a custom in your country with another country, using whereas, by contrast and meanwhile.",
+    "Describe an embarrassing cultural mistake you made or heard about.",
+    "Should tipping be replaced by higher wages? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "On her first trip to New York, Camille made what she later called 'an unforgivable mistake'."
+    },
+    {
+      "index": 2,
+      "text": "After a delicious meal in a small diner, she left a tip of about five percent, as she might have done in Paris."
+    },
+    {
+      "index": 3,
+      "text": "The waitress followed her onto the pavement to ask, quite politely, whether something had been wrong with the service."
+    },
+    {
+      "index": 4,
+      "text": "Camille was mortified."
+    },
+    {
+      "index": 5,
+      "text": "It was only then that she learnt that in the United States, tipping between eighteen and twenty percent is not a reward for exceptional service but an essential part of a waiter's income."
+    },
+    {
+      "index": 6,
+      "text": "In many states, restaurant staff are paid a lower minimum wage, on the assumption that customers will make up the difference."
+    },
+    {
+      "index": 7,
+      "text": "In Japan, by contrast, leaving a tip can cause confusion or even offence, since good service is considered a matter of professional pride."
+    },
+    {
+      "index": 8,
+      "text": "Some travellers find these differences exhausting, whereas others enjoy learning the unwritten rules of each country."
+    },
+    {
+      "index": 9,
+      "text": "Meanwhile, a growing number of restaurants in the US are adding a fixed service charge to the bill, which critics say simply hides the problem."
+    },
+    {
+      "index": 10,
+      "text": "Camille now researches tipping customs before every trip."
+    },
+    {
+      "index": 11,
+      "text": "'It's not just about money,' she says."
+    },
+    {
+      "index": 12,
+      "text": "'It's about respect."
+    },
+    {
+      "index": 13,
+      "text": "Getting it wrong can really hurt someone.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

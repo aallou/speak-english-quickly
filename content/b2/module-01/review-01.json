@@ -1,0 +1,235 @@
+{
+  "level": "B2",
+  "module": 1,
+  "module_title_fr": "Caractères",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m01-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "People we live with",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "People we live with",
+    "text": "When I moved into a shared house in Leeds, I assumed my flatmates would be easy to live with. I was somewhat naive. Tom, an introverted engineer, rarely got a word in during house meetings, but he was genuinely kind. Maya, on the other hand, was charming but relentless: she was always borrowing my clothes, and my headphones would vanish for weeks. At first, I dropped hints. Then, after a particularly chaotic week, I lost my temper. It turned out that Maya was simply unaware of her habits, and she was genuinely embarrassed. We sat down together and, instead of dwelling on the problem, we came up with a few house rules. Tom, who tends to reflect before he speaks, contributed some outstanding ideas, like a shared calendar for the bathroom. Things improved noticeably. Looking back, that year taught me that most annoying habits aren't deliberate. People just need someone to tell them, kindly but directly. I've made a point of doing that ever since, and my relationships are far less stressful as a result.",
+    "word_count": 175
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "shared house",
+      "from_unit": 1
+    },
+    {
+      "word": "assume",
+      "from_unit": 3
+    },
+    {
+      "word": "somewhat",
+      "from_unit": 2
+    },
+    {
+      "word": "introverted",
+      "from_unit": 2
+    },
+    {
+      "word": "get a word in",
+      "from_unit": 2
+    },
+    {
+      "word": "genuinely",
+      "from_unit": 1
+    },
+    {
+      "word": "charming",
+      "from_unit": 1
+    },
+    {
+      "word": "relentless",
+      "from_unit": 3
+    },
+    {
+      "word": "borrow",
+      "from_unit": 1
+    },
+    {
+      "word": "vanish",
+      "from_unit": 1
+    },
+    {
+      "word": "drop a hint",
+      "from_unit": 1
+    },
+    {
+      "word": "chaotic",
+      "from_unit": 2
+    },
+    {
+      "word": "lose your temper",
+      "from_unit": 1
+    },
+    {
+      "word": "it turned out",
+      "from_unit": 1
+    },
+    {
+      "word": "aware",
+      "from_unit": 3
+    },
+    {
+      "word": "dwell on",
+      "from_unit": 3
+    },
+    {
+      "word": "tend to",
+      "from_unit": 1
+    },
+    {
+      "word": "reflect",
+      "from_unit": 2
+    },
+    {
+      "word": "contribute",
+      "from_unit": 2
+    },
+    {
+      "word": "outstanding",
+      "from_unit": 2
+    },
+    {
+      "word": "noticeably",
+      "from_unit": 2
+    },
+    {
+      "word": "deliberate",
+      "from_unit": 3
+    },
+    {
+      "word": "make a point of",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Habitudes agaçantes",
+      "items": [
+        {
+          "sentence": "Maya ___ always ___ (borrow) my clothes.",
+          "answer": "was / borrowing"
+        },
+        {
+          "sentence": "My headphones ___ vanish for weeks. (habitude passée)",
+          "answer": "would"
+        }
+      ]
+    },
+    {
+      "point": "Adjectifs composés",
+      "items": [
+        {
+          "sentence": "a meeting that lasts two hours → a ___ meeting",
+          "answer": "two-hour"
+        },
+        {
+          "sentence": "a person with an open mind → an ___ person",
+          "answer": "open-minded"
+        }
+      ]
+    },
+    {
+      "point": "Adjectif + préposition",
+      "items": [
+        {
+          "sentence": "She was unaware ___ her habits.",
+          "answer": "of"
+        },
+        {
+          "sentence": "He is famous ___ his optimism.",
+          "answer": "for"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a person you have lived or worked with. Use at least four words from this module.",
+    "Describe someone's typical behaviour, using would, tend to and always + -ing.",
+    "Describe the personality of your best friend with compound adjectives.",
+    "Is it possible to change someone's personality? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When I moved into a shared house in Leeds, I assumed my flatmates would be easy to live with."
+    },
+    {
+      "index": 2,
+      "text": "I was somewhat naive."
+    },
+    {
+      "index": 3,
+      "text": "Tom, an introverted engineer, rarely got a word in during house meetings, but he was genuinely kind."
+    },
+    {
+      "index": 4,
+      "text": "Maya, on the other hand, was charming but relentless: she was always borrowing my clothes, and my headphones would vanish for weeks."
+    },
+    {
+      "index": 5,
+      "text": "At first, I dropped hints."
+    },
+    {
+      "index": 6,
+      "text": "Then, after a particularly chaotic week, I lost my temper."
+    },
+    {
+      "index": 7,
+      "text": "It turned out that Maya was simply unaware of her habits, and she was genuinely embarrassed."
+    },
+    {
+      "index": 8,
+      "text": "We sat down together and, instead of dwelling on the problem, we came up with a few house rules."
+    },
+    {
+      "index": 9,
+      "text": "Tom, who tends to reflect before he speaks, contributed some outstanding ideas, like a shared calendar for the bathroom."
+    },
+    {
+      "index": 10,
+      "text": "Things improved noticeably."
+    },
+    {
+      "index": 11,
+      "text": "Looking back, that year taught me that most annoying habits aren't deliberate."
+    },
+    {
+      "index": 12,
+      "text": "People just need someone to tell them, kindly but directly."
+    },
+    {
+      "index": 13,
+      "text": "I've made a point of doing that ever since, and my relationships are far less stressful as a result."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "level": "B2",
+  "module": 2,
+  "module_title_fr": "Travail et carrière",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m02-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Fired by an algorithm",
+  "theme_fr": "Le travail à l'ère des plateformes",
+  "passage": {
+    "title": "Fired by an algorithm",
+    "text": "Sandra had been delivering food for an app-based company for two years when she received an automated message telling her that her account had been deactivated. There was no explanation, no phone number, and no human being to speak to. It later emerged that her rating had dropped slightly after a week of bad weather, when several deliveries had been delayed. It is estimated that millions of people around the world now work for platforms that manage them almost entirely through algorithms. It is often claimed that this gives workers flexibility: they can choose their own hours and work as much or as little as they like. However, critics argue that the system transfers all the risk to the workers. They are not entitled to sick pay or holidays, and they can be dismissed instantly. Sandra contacted a union, which helped her challenge the decision. After three months, her account was reinstated, and the company is reported to be reviewing its policies. She still delivers food, but she has joined a campaign for better protection. 'I don't mind working hard,' she says. 'I mind being treated like a number. At the very least, a person should tell you why you've lost your job.'",
+    "word_count": 203
+  },
+  "grammar": {
+    "title_fr": "Le passif de rapport : it is said that…",
+    "explanation_fr": "Pour rapporter une opinion générale ou une information sans citer sa source, on utilise it is said / believed / estimated / claimed + that. Une autre construction met le sujet en avant : he is said to be…, the company is reported to be + -ing. Ce style est fréquent dans la presse.",
+    "examples_en": [
+      "It is estimated that millions of people now work for platforms.",
+      "It is often claimed that this gives workers flexibility.",
+      "The company is reported to be reviewing its policies."
+    ],
+    "tip_fr": "Pour le passé : he is believed to have left the country (to have + participe passé)."
+  },
+  "vocabulary": [
+    {
+      "word": "deliver",
+      "part_of_speech": "v.",
+      "form_in_text": "delivering",
+      "definition_en": "to take goods to a person or place",
+      "translation_fr": "livrer",
+      "example_en": "They deliver pizzas until midnight."
+    },
+    {
+      "word": "automated",
+      "part_of_speech": "adj.",
+      "form_in_text": "automated",
+      "definition_en": "done by machines or computers",
+      "translation_fr": "automatisé",
+      "example_en": "You'll receive an automated reply."
+    },
+    {
+      "word": "deactivate",
+      "part_of_speech": "v.",
+      "form_in_text": "deactivated",
+      "definition_en": "to make something stop working",
+      "translation_fr": "désactiver",
+      "example_en": "My account was deactivated."
+    },
+    {
+      "word": "emerge",
+      "part_of_speech": "v.",
+      "form_in_text": "emerged",
+      "definition_en": "to become known",
+      "translation_fr": "apparaître, se révéler",
+      "example_en": "New details emerged yesterday."
+    },
+    {
+      "word": "rating",
+      "part_of_speech": "n.",
+      "form_in_text": "rating",
+      "definition_en": "a score that shows quality",
+      "translation_fr": "note, évaluation",
+      "example_en": "The hotel has a high rating."
+    },
+    {
+      "word": "estimate",
+      "part_of_speech": "v.",
+      "form_in_text": "estimated",
+      "definition_en": "to guess a number or amount",
+      "translation_fr": "estimer",
+      "example_en": "It is estimated that 2,000 people came."
+    },
+    {
+      "word": "platform",
+      "part_of_speech": "n.",
+      "form_in_text": "platforms",
+      "definition_en": "a system or website that connects people",
+      "translation_fr": "plateforme",
+      "example_en": "The platform connects drivers and customers."
+    },
+    {
+      "word": "algorithm",
+      "part_of_speech": "n.",
+      "form_in_text": "algorithms",
+      "definition_en": "a set of rules followed by a computer",
+      "translation_fr": "algorithme",
+      "example_en": "The algorithm chooses which videos you see."
+    },
+    {
+      "word": "flexibility",
+      "part_of_speech": "n.",
+      "form_in_text": "flexibility",
+      "definition_en": "the ability to change easily",
+      "translation_fr": "flexibilité",
+      "example_en": "I like the flexibility of freelance work."
+    },
+    {
+      "word": "critic",
+      "part_of_speech": "n.",
+      "form_in_text": "critics",
+      "definition_en": "a person who says something is bad",
+      "translation_fr": "détracteur, critique",
+      "example_en": "Critics say the plan is too expensive."
+    },
+    {
+      "word": "be entitled to",
+      "part_of_speech": "expr.",
+      "form_in_text": "entitled to",
+      "definition_en": "to have the right to something",
+      "translation_fr": "avoir droit à",
+      "example_en": "You're entitled to a refund."
+    },
+    {
+      "word": "dismiss",
+      "part_of_speech": "v.",
+      "form_in_text": "dismissed",
+      "definition_en": "to remove someone from their job",
+      "translation_fr": "licencier",
+      "example_en": "He was dismissed for being late."
+    },
+    {
+      "word": "union",
+      "part_of_speech": "n.",
+      "form_in_text": "union",
+      "definition_en": "an organisation that protects workers' rights",
+      "translation_fr": "syndicat",
+      "example_en": "She joined a union."
+    },
+    {
+      "word": "reinstate",
+      "part_of_speech": "v.",
+      "form_in_text": "reinstated",
+      "definition_en": "to give someone their job back",
+      "translation_fr": "réintégrer",
+      "example_en": "The worker was reinstated after the appeal."
+    },
+    {
+      "word": "at the very least",
+      "part_of_speech": "expr.",
+      "form_in_text": "At the very least",
+      "definition_en": "as a minimum",
+      "translation_fr": "au minimum, le moins qu'on puisse faire",
+      "example_en": "At the very least, you should apologise."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever used a delivery app? What do you think of the workers' conditions?",
+    "Rewrite three facts you know about your city using it is said / estimated / believed that.",
+    "Describe a job that has changed because of technology.",
+    "Should platform workers have the same rights as employees? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Sandra had been delivering food for an app-based company for two years when she received an automated message telling her that her account had been deactivated."
+    },
+    {
+      "index": 2,
+      "text": "There was no explanation, no phone number, and no human being to speak to."
+    },
+    {
+      "index": 3,
+      "text": "It later emerged that her rating had dropped slightly after a week of bad weather, when several deliveries had been delayed."
+    },
+    {
+      "index": 4,
+      "text": "It is estimated that millions of people around the world now work for platforms that manage them almost entirely through algorithms."
+    },
+    {
+      "index": 5,
+      "text": "It is often claimed that this gives workers flexibility: they can choose their own hours and work as much or as little as they like."
+    },
+    {
+      "index": 6,
+      "text": "However, critics argue that the system transfers all the risk to the workers."
+    },
+    {
+      "index": 7,
+      "text": "They are not entitled to sick pay or holidays, and they can be dismissed instantly."
+    },
+    {
+      "index": 8,
+      "text": "Sandra contacted a union, which helped her challenge the decision."
+    },
+    {
+      "index": 9,
+      "text": "After three months, her account was reinstated, and the company is reported to be reviewing its policies."
+    },
+    {
+      "index": 10,
+      "text": "She still delivers food, but she has joined a campaign for better protection."
+    },
+    {
+      "index": 11,
+      "text": "'I don't mind working hard,' she says."
+    },
+    {
+      "index": 12,
+      "text": "'I mind being treated like a number."
+    },
+    {
+      "index": 13,
+      "text": "At the very least, a person should tell you why you've lost your job.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

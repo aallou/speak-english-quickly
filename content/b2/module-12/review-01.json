@@ -1,0 +1,215 @@
+{
+  "level": "B2",
+  "module": 12,
+  "module_title_fr": "Rencontres et cultures",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m12-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Crossing borders",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Crossing borders",
+    "text": "When my friend Sara set off to teach English in Vietnam, she expected a challenge. What she hadn't anticipated was the warmth of the people she met. Not only did her neighbours invite her to family feasts, but they also insisted on teaching her to cook. Never had she felt so welcome. Of course, there was culture shock. No matter how hard she tried, she couldn't get used to the traffic, and she was disoriented by customs she didn't understand. A colleague took her under her wing and explained the unwritten rules. Sara picked up Vietnamese slang at a weekly language exchange, where she got on particularly well with a shy engineering student. She acknowledges that she romanticised the country at first and that her reality as a foreigner was privileged. Still, rarely has a year changed her so much. She is now fluent enough to joke in Vietnamese. 'Whatever the news says,' she says, 'people everywhere want the same things: respect, friendship and a good meal.'",
+    "word_count": 167
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "set off",
+      "from_unit": 1
+    },
+    {
+      "word": "anticipate",
+      "from_unit": 2
+    },
+    {
+      "word": "warmth",
+      "from_unit": 2
+    },
+    {
+      "word": "not only",
+      "from_unit": 1
+    },
+    {
+      "word": "feast",
+      "from_unit": 1
+    },
+    {
+      "word": "insist on",
+      "from_unit": 1
+    },
+    {
+      "word": "culture shock",
+      "from_unit": 2
+    },
+    {
+      "word": "no matter",
+      "from_unit": 2
+    },
+    {
+      "word": "custom",
+      "from_unit": 1
+    },
+    {
+      "word": "take someone under your wing",
+      "from_unit": 2
+    },
+    {
+      "word": "pick up",
+      "from_unit": 3
+    },
+    {
+      "word": "slang",
+      "from_unit": 3
+    },
+    {
+      "word": "language exchange",
+      "from_unit": 3
+    },
+    {
+      "word": "get on",
+      "from_unit": 3
+    },
+    {
+      "word": "acknowledge",
+      "from_unit": 1
+    },
+    {
+      "word": "romanticise",
+      "from_unit": 1
+    },
+    {
+      "word": "reality",
+      "from_unit": 1
+    },
+    {
+      "word": "rarely",
+      "from_unit": 1
+    },
+    {
+      "word": "fluent",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "L'inversion",
+      "items": [
+        {
+          "sentence": "She had never felt so welcome. → Never ___ she felt so welcome.",
+          "answer": "had"
+        },
+        {
+          "sentence": "Not only ___ they invite her, but they also taught her to cook.",
+          "answer": "did"
+        }
+      ]
+    },
+    {
+      "point": "No matter / whatever",
+      "items": [
+        {
+          "sentence": "No matter ___ hard she tried, she couldn't get used to it.",
+          "answer": "how"
+        },
+        {
+          "sentence": "___ the news says, people are kind.",
+          "answer": "Whatever"
+        }
+      ]
+    },
+    {
+      "point": "Phrasal verbs",
+      "items": [
+        {
+          "sentence": "She picked ___ some slang.",
+          "answer": "up"
+        },
+        {
+          "sentence": "She got ___ well with her partner.",
+          "answer": "on"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about an experience of living or travelling abroad. Use at least four words from this module.",
+    "Tell me about a memorable journey using inversion: Rarely… / Never…",
+    "Describe the most hospitable place you have visited.",
+    "Does travel really broaden the mind? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When my friend Sara set off to teach English in Vietnam, she expected a challenge."
+    },
+    {
+      "index": 2,
+      "text": "What she hadn't anticipated was the warmth of the people she met."
+    },
+    {
+      "index": 3,
+      "text": "Not only did her neighbours invite her to family feasts, but they also insisted on teaching her to cook."
+    },
+    {
+      "index": 4,
+      "text": "Never had she felt so welcome."
+    },
+    {
+      "index": 5,
+      "text": "Of course, there was culture shock."
+    },
+    {
+      "index": 6,
+      "text": "No matter how hard she tried, she couldn't get used to the traffic, and she was disoriented by customs she didn't understand."
+    },
+    {
+      "index": 7,
+      "text": "A colleague took her under her wing and explained the unwritten rules."
+    },
+    {
+      "index": 8,
+      "text": "Sara picked up Vietnamese slang at a weekly language exchange, where she got on particularly well with a shy engineering student."
+    },
+    {
+      "index": 9,
+      "text": "She acknowledges that she romanticised the country at first and that her reality as a foreigner was privileged."
+    },
+    {
+      "index": 10,
+      "text": "Still, rarely has a year changed her so much."
+    },
+    {
+      "index": 11,
+      "text": "She is now fluent enough to joke in Vietnamese."
+    },
+    {
+      "index": 12,
+      "text": "'Whatever the news says,' she says, 'people everywhere want the same things: respect, friendship and a good meal.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

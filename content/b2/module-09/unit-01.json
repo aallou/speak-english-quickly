@@ -1,0 +1,217 @@
+{
+  "level": "B2",
+  "module": 9,
+  "module_title_fr": "La ville de demain",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m09-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The fifteen-minute city",
+  "theme_fr": "Repenser les quartiers",
+  "passage": {
+    "title": "The fifteen-minute city",
+    "text": "Imagine being able to reach everything you need, from your doctor to your children's school, within a fifteen-minute walk or bike ride from home. This is the idea behind the 'fifteen-minute city', a concept popularised by the urban planner Carlos Moreno and adopted, at least in part, by cities such as Paris, Melbourne and Barcelona. Supporters argue that it reduces traffic and pollution, strengthens local communities and gives residents more free time. Moreover, it can revive small shops that have struggled to compete with out-of-town shopping centres. Furthermore, children and the elderly, who are often the most dependent on their neighbourhood, gain independence. Critics, however, point out that the model works best in dense, wealthy districts and may be unrealistic in sprawling suburbs with poor public transport. What's more, the idea has attracted wild conspiracy theories online, with some claiming that it is a secret plan to restrict people's movements. Planners insist that nobody will be prevented from travelling; the aim is simply to make long journeys optional rather than necessary. In Paris, the mayor has had hundreds of kilometres of cycle lanes built and got schools to open their playgrounds to the public at weekends. The results so far are encouraging, though the debate is far from over.",
+    "word_count": 209
+  },
+  "grammar": {
+    "title_fr": "Ajouter des arguments et le causatif",
+    "explanation_fr": "Pour ajouter un argument, on utilise moreover, furthermore, what's more ou in addition, surtout à l'écrit. Pour dire qu'on fait faire quelque chose, on utilise have + objet + participe passé (have something built) ou get + personne + to + base verbale (get someone to do something).",
+    "examples_en": [
+      "Moreover, it can revive small shops.",
+      "The mayor has had hundreds of kilometres of cycle lanes built.",
+      "She got schools to open their playgrounds to the public."
+    ],
+    "tip_fr": "Have someone do something existe aussi : I had the mechanic check the brakes."
+  },
+  "vocabulary": [
+    {
+      "word": "reach",
+      "part_of_speech": "v.",
+      "form_in_text": "reach",
+      "definition_en": "to arrive at a place",
+      "translation_fr": "atteindre, se rendre à",
+      "example_en": "You can reach the beach in ten minutes."
+    },
+    {
+      "word": "concept",
+      "part_of_speech": "n.",
+      "form_in_text": "concept",
+      "definition_en": "an idea or principle",
+      "translation_fr": "concept",
+      "example_en": "The concept is simple."
+    },
+    {
+      "word": "popularise",
+      "part_of_speech": "v.",
+      "form_in_text": "popularised",
+      "definition_en": "to make something known by many people",
+      "translation_fr": "populariser",
+      "example_en": "The film popularised the song.",
+      "variant_us": "popularize",
+      "variant_uk": "popularise"
+    },
+    {
+      "word": "urban planner",
+      "part_of_speech": "n.",
+      "form_in_text": "urban planner",
+      "definition_en": "a person who designs how cities develop",
+      "translation_fr": "urbaniste",
+      "example_en": "Urban planners designed the new district."
+    },
+    {
+      "word": "moreover",
+      "part_of_speech": "adv.",
+      "form_in_text": "Moreover",
+      "definition_en": "in addition, and more importantly",
+      "translation_fr": "de plus, en outre",
+      "example_en": "The hotel was cheap. Moreover, it was central."
+    },
+    {
+      "word": "revive",
+      "part_of_speech": "v.",
+      "form_in_text": "revive",
+      "definition_en": "to bring back to life or activity",
+      "translation_fr": "redynamiser, ranimer",
+      "example_en": "The festival revived the village."
+    },
+    {
+      "word": "compete",
+      "part_of_speech": "v.",
+      "form_in_text": "compete",
+      "definition_en": "to try to be more successful than others",
+      "translation_fr": "rivaliser, concurrencer",
+      "example_en": "Small shops can't compete with supermarkets."
+    },
+    {
+      "word": "furthermore",
+      "part_of_speech": "adv.",
+      "form_in_text": "Furthermore",
+      "definition_en": "in addition",
+      "translation_fr": "en outre",
+      "example_en": "Furthermore, the plan is cheap."
+    },
+    {
+      "word": "dense",
+      "part_of_speech": "adj.",
+      "form_in_text": "dense",
+      "definition_en": "with many people or buildings close together",
+      "translation_fr": "dense",
+      "example_en": "Tokyo is a very dense city."
+    },
+    {
+      "word": "sprawling",
+      "part_of_speech": "adj.",
+      "form_in_text": "sprawling",
+      "definition_en": "spreading over a large area in an untidy way",
+      "translation_fr": "tentaculaire, étalé",
+      "example_en": "Los Angeles is a sprawling city."
+    },
+    {
+      "word": "suburb",
+      "part_of_speech": "n.",
+      "form_in_text": "suburbs",
+      "definition_en": "an area of houses outside the city centre",
+      "translation_fr": "banlieue",
+      "example_en": "They live in the suburbs."
+    },
+    {
+      "word": "what's more",
+      "part_of_speech": "expr.",
+      "form_in_text": "What's more",
+      "definition_en": "in addition, and even more importantly",
+      "translation_fr": "qui plus est",
+      "example_en": "It's cheap. What's more, it's delicious."
+    },
+    {
+      "word": "conspiracy theory",
+      "part_of_speech": "n.",
+      "form_in_text": "conspiracy theories",
+      "definition_en": "a belief that a secret group is behind events",
+      "translation_fr": "théorie du complot",
+      "example_en": "The internet is full of conspiracy theories."
+    },
+    {
+      "word": "restrict",
+      "part_of_speech": "v.",
+      "form_in_text": "restrict",
+      "definition_en": "to limit",
+      "translation_fr": "restreindre",
+      "example_en": "The law restricts alcohol sales."
+    },
+    {
+      "word": "optional",
+      "part_of_speech": "adj.",
+      "form_in_text": "optional",
+      "definition_en": "that you can choose to do or not",
+      "translation_fr": "facultatif",
+      "example_en": "Lunch is optional."
+    }
+  ],
+  "speaking_prompts": [
+    "What can you reach in fifteen minutes from your home?",
+    "Argue for or against a new project in your town, using moreover, furthermore and what's more.",
+    "Describe your neighbourhood and what it lacks.",
+    "Is the fifteen-minute city a good model for everyone? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Imagine being able to reach everything you need, from your doctor to your children's school, within a fifteen-minute walk or bike ride from home."
+    },
+    {
+      "index": 2,
+      "text": "This is the idea behind the 'fifteen-minute city', a concept popularised by the urban planner Carlos Moreno and adopted, at least in part, by cities such as Paris, Melbourne and Barcelona."
+    },
+    {
+      "index": 3,
+      "text": "Supporters argue that it reduces traffic and pollution, strengthens local communities and gives residents more free time."
+    },
+    {
+      "index": 4,
+      "text": "Moreover, it can revive small shops that have struggled to compete with out-of-town shopping centres."
+    },
+    {
+      "index": 5,
+      "text": "Furthermore, children and the elderly, who are often the most dependent on their neighbourhood, gain independence."
+    },
+    {
+      "index": 6,
+      "text": "Critics, however, point out that the model works best in dense, wealthy districts and may be unrealistic in sprawling suburbs with poor public transport."
+    },
+    {
+      "index": 7,
+      "text": "What's more, the idea has attracted wild conspiracy theories online, with some claiming that it is a secret plan to restrict people's movements."
+    },
+    {
+      "index": 8,
+      "text": "Planners insist that nobody will be prevented from travelling; the aim is simply to make long journeys optional rather than necessary."
+    },
+    {
+      "index": 9,
+      "text": "In Paris, the mayor has had hundreds of kilometres of cycle lanes built and got schools to open their playgrounds to the public at weekends."
+    },
+    {
+      "index": 10,
+      "text": "The results so far are encouraging, though the debate is far from over."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

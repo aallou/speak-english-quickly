@@ -1,0 +1,237 @@
+{
+  "level": "B2",
+  "module": 6,
+  "module_title_fr": "Santé et science",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m06-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The sleep clinic",
+  "theme_fr": "Comprendre le sommeil",
+  "passage": {
+    "title": "The sleep clinic",
+    "text": "For almost ten years, Omar had been sleeping badly. He would fall asleep easily, then wake up at three in the morning, his mind racing with worries about work. He tried everything he read about online: herbal teas, meditation apps, and a mattress that cost more than his first car. Nothing worked. Eventually, his doctor referred him to a sleep clinic, the waiting list for which was six months long. At the clinic, sensors attached to his head and chest recorded his brain activity, breathing and heart rate throughout the night. The results revealed that he was suffering from sleep apnoea, a condition in which breathing repeatedly stops for short periods. It is thought that millions of people have the condition without knowing it. Untreated, it can increase the risk of heart disease and depression. The specialist, to whom Omar is now enormously grateful, prescribed a small machine that keeps his airways open during the night. The first week was uncomfortable, but the improvement was remarkable. For the first time in years, he wakes up feeling rested. 'I used to think exhaustion was just part of adult life,' he says. 'It turns out I had simply never slept properly. I feel like a different person.'",
+    "word_count": 205
+  },
+  "grammar": {
+    "title_fr": "Les relatives avec préposition",
+    "explanation_fr": "Dans un registre soutenu, la préposition peut se placer avant le pronom relatif : in which, for which, to whom, with whom. Dans la langue courante, on la laisse souvent à la fin de la relative. Après une préposition, on utilise whom pour les personnes et which pour les choses, jamais that.",
+    "examples_en": [
+      "Sleep apnoea is a condition in which breathing repeatedly stops.",
+      "The specialist, to whom Omar is now enormously grateful, prescribed a machine.",
+      "The waiting list for which was six months long."
+    ],
+    "tip_fr": "Registre courant : the specialist (who) he's grateful to ; registre soutenu : the specialist to whom he is grateful."
+  },
+  "vocabulary": [
+    {
+      "word": "clinic",
+      "part_of_speech": "n.",
+      "form_in_text": "clinic",
+      "definition_en": "a place where people receive medical treatment",
+      "translation_fr": "clinique, centre médical",
+      "example_en": "She works at a dental clinic."
+    },
+    {
+      "word": "race",
+      "part_of_speech": "v.",
+      "form_in_text": "racing",
+      "definition_en": "(of thoughts) to move very fast",
+      "translation_fr": "s'emballer",
+      "example_en": "My heart was racing."
+    },
+    {
+      "word": "herbal tea",
+      "part_of_speech": "n.",
+      "form_in_text": "herbal teas",
+      "definition_en": "a drink made from plants, not tea leaves",
+      "translation_fr": "tisane",
+      "example_en": "I drink herbal tea before bed."
+    },
+    {
+      "word": "mattress",
+      "part_of_speech": "n.",
+      "form_in_text": "mattress",
+      "definition_en": "the soft part of a bed",
+      "translation_fr": "matelas",
+      "example_en": "I need a new mattress."
+    },
+    {
+      "word": "refer",
+      "part_of_speech": "v.",
+      "form_in_text": "referred",
+      "definition_en": "to send someone to a specialist",
+      "translation_fr": "orienter, adresser",
+      "example_en": "My GP referred me to a cardiologist."
+    },
+    {
+      "word": "waiting list",
+      "part_of_speech": "n.",
+      "form_in_text": "waiting list",
+      "definition_en": "a list of people waiting for something",
+      "translation_fr": "liste d'attente",
+      "example_en": "There's a long waiting list for the operation."
+    },
+    {
+      "word": "attach",
+      "part_of_speech": "v.",
+      "form_in_text": "attached",
+      "definition_en": "to fix one thing to another",
+      "translation_fr": "attacher, fixer",
+      "example_en": "Attach the file to your email."
+    },
+    {
+      "word": "heart rate",
+      "part_of_speech": "n.",
+      "form_in_text": "heart rate",
+      "definition_en": "the number of times your heart beats per minute",
+      "translation_fr": "fréquence cardiaque",
+      "example_en": "Exercise increases your heart rate."
+    },
+    {
+      "word": "reveal",
+      "part_of_speech": "v.",
+      "form_in_text": "revealed",
+      "definition_en": "to show something that was hidden",
+      "translation_fr": "révéler",
+      "example_en": "The test revealed a problem."
+    },
+    {
+      "word": "sleep apnoea",
+      "part_of_speech": "n.",
+      "form_in_text": "sleep apnoea",
+      "definition_en": "a condition where breathing stops during sleep",
+      "translation_fr": "apnée du sommeil",
+      "example_en": "Snoring can be a sign of sleep apnoea.",
+      "variant_us": "sleep apnea",
+      "variant_uk": "sleep apnoea"
+    },
+    {
+      "word": "untreated",
+      "part_of_speech": "adj.",
+      "form_in_text": "Untreated",
+      "definition_en": "not given medical care",
+      "translation_fr": "non traité",
+      "example_en": "Untreated infections can be dangerous."
+    },
+    {
+      "word": "grateful",
+      "part_of_speech": "adj.",
+      "form_in_text": "grateful",
+      "definition_en": "feeling thankful",
+      "translation_fr": "reconnaissant",
+      "example_en": "I'm grateful for your help."
+    },
+    {
+      "word": "prescribe",
+      "part_of_speech": "v.",
+      "form_in_text": "prescribed",
+      "definition_en": "(of a doctor) to say what medicine you need",
+      "translation_fr": "prescrire",
+      "example_en": "The doctor prescribed antibiotics."
+    },
+    {
+      "word": "airway",
+      "part_of_speech": "n.",
+      "form_in_text": "airways",
+      "definition_en": "the passages through which air goes to the lungs",
+      "translation_fr": "voies respiratoires",
+      "example_en": "Smoking damages your airways."
+    },
+    {
+      "word": "remarkable",
+      "part_of_speech": "adj.",
+      "form_in_text": "remarkable",
+      "definition_en": "unusual and impressive",
+      "translation_fr": "remarquable",
+      "example_en": "She made a remarkable recovery."
+    }
+  ],
+  "speaking_prompts": [
+    "How well do you sleep? What helps you?",
+    "Define three things using in which, for which or with whom.",
+    "Describe your evening routine before bed.",
+    "Do people take sleep seriously enough? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "For almost ten years, Omar had been sleeping badly."
+    },
+    {
+      "index": 2,
+      "text": "He would fall asleep easily, then wake up at three in the morning, his mind racing with worries about work."
+    },
+    {
+      "index": 3,
+      "text": "He tried everything he read about online: herbal teas, meditation apps, and a mattress that cost more than his first car."
+    },
+    {
+      "index": 4,
+      "text": "Nothing worked."
+    },
+    {
+      "index": 5,
+      "text": "Eventually, his doctor referred him to a sleep clinic, the waiting list for which was six months long."
+    },
+    {
+      "index": 6,
+      "text": "At the clinic, sensors attached to his head and chest recorded his brain activity, breathing and heart rate throughout the night."
+    },
+    {
+      "index": 7,
+      "text": "The results revealed that he was suffering from sleep apnoea, a condition in which breathing repeatedly stops for short periods."
+    },
+    {
+      "index": 8,
+      "text": "It is thought that millions of people have the condition without knowing it."
+    },
+    {
+      "index": 9,
+      "text": "Untreated, it can increase the risk of heart disease and depression."
+    },
+    {
+      "index": 10,
+      "text": "The specialist, to whom Omar is now enormously grateful, prescribed a small machine that keeps his airways open during the night."
+    },
+    {
+      "index": 11,
+      "text": "The first week was uncomfortable, but the improvement was remarkable."
+    },
+    {
+      "index": 12,
+      "text": "For the first time in years, he wakes up feeling rested."
+    },
+    {
+      "index": 13,
+      "text": "'I used to think exhaustion was just part of adult life,' he says."
+    },
+    {
+      "index": 14,
+      "text": "'It turns out I had simply never slept properly."
+    },
+    {
+      "index": 15,
+      "text": "I feel like a different person.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

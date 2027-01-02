@@ -1,0 +1,227 @@
+{
+  "level": "B2",
+  "module": 3,
+  "module_title_fr": "Société et opinions",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m03-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "The generation gap",
+  "theme_fr": "Comprendre les autres générations",
+  "passage": {
+    "title": "The generation gap",
+    "text": "At a recent family dinner, Tom's grandfather declared that young people today 'don't know the meaning of hard work'. Tom, who is twenty-three and works two jobs while studying part-time, almost choked on his dessert. What followed was a heated but surprisingly productive debate. His grandfather pointed out that at Tom's age, he had already bought a house and was supporting a family. Tom replied that house prices have risen so much that buying a home on a single salary is now almost impossible. It was his grandmother who finally calmed things down by asking each of them to describe their biggest fear. Tom's grandfather said he feared being forgotten and becoming irrelevant in a world he no longer understood. Tom said he feared never being financially secure, however hard he worked. The room fell silent. Sociologists say that tensions between generations are nothing new: it is claimed that ancient Greek philosophers complained about lazy youth. What is new, perhaps, is the speed of change, which can make the experiences of different generations feel almost incomparable. Since that dinner, Tom and his grandfather meet once a month for coffee. 'We still disagree about most things,' Tom laughs, 'but now we actually listen to each other.'",
+    "word_count": 205
+  },
+  "grammar": {
+    "title_fr": "However + adjectif / adverbe",
+    "explanation_fr": "However suivi d'un adjectif ou d'un adverbe veut dire « si… que, aussi… que » : il exprime qu'une condition ne change pas le résultat. No matter how a le même sens.",
+    "examples_en": [
+      "He feared never being financially secure, however hard he worked.",
+      "No matter how much he saves, it's never enough.",
+      "However tired she is, she always calls her grandmother."
+    ],
+    "tip_fr": "Ne confondez pas avec however en début de phrase, qui veut dire « cependant »."
+  },
+  "vocabulary": [
+    {
+      "word": "declare",
+      "part_of_speech": "v.",
+      "form_in_text": "declared",
+      "definition_en": "to say something firmly or officially",
+      "translation_fr": "déclarer",
+      "example_en": "He declared that he was innocent."
+    },
+    {
+      "word": "choke",
+      "part_of_speech": "v.",
+      "form_in_text": "choked",
+      "definition_en": "to be unable to breathe because something is in your throat",
+      "translation_fr": "s'étrangler",
+      "example_en": "He choked on a fish bone."
+    },
+    {
+      "word": "heated",
+      "part_of_speech": "adj.",
+      "form_in_text": "heated",
+      "definition_en": "full of strong emotion",
+      "translation_fr": "animé, passionné",
+      "example_en": "They had a heated discussion."
+    },
+    {
+      "word": "productive",
+      "part_of_speech": "adj.",
+      "form_in_text": "productive",
+      "definition_en": "achieving good results",
+      "translation_fr": "productif, constructif",
+      "example_en": "It was a very productive meeting."
+    },
+    {
+      "word": "point out",
+      "part_of_speech": "v.",
+      "form_in_text": "pointed out",
+      "definition_en": "to draw attention to a fact",
+      "translation_fr": "faire remarquer",
+      "example_en": "She pointed out a mistake in my report."
+    },
+    {
+      "word": "support",
+      "part_of_speech": "v.",
+      "form_in_text": "supporting",
+      "definition_en": "to provide money for someone to live",
+      "translation_fr": "subvenir aux besoins de",
+      "example_en": "He supports his elderly parents."
+    },
+    {
+      "word": "calm down",
+      "part_of_speech": "v.",
+      "form_in_text": "calmed things down",
+      "definition_en": "to make a situation less tense",
+      "translation_fr": "calmer, apaiser",
+      "example_en": "Let's calm down and talk."
+    },
+    {
+      "word": "irrelevant",
+      "part_of_speech": "adj.",
+      "form_in_text": "irrelevant",
+      "definition_en": "not important or connected",
+      "translation_fr": "dépassé, sans importance",
+      "example_en": "His comments were irrelevant."
+    },
+    {
+      "word": "secure",
+      "part_of_speech": "adj.",
+      "form_in_text": "secure",
+      "definition_en": "safe, not likely to change",
+      "translation_fr": "en sécurité, stable",
+      "example_en": "I want a secure job."
+    },
+    {
+      "word": "fall silent",
+      "part_of_speech": "v.",
+      "form_in_text": "fell silent",
+      "definition_en": "to stop talking suddenly",
+      "translation_fr": "se taire",
+      "example_en": "The audience fell silent."
+    },
+    {
+      "word": "sociologist",
+      "part_of_speech": "n.",
+      "form_in_text": "Sociologists",
+      "definition_en": "a person who studies society",
+      "translation_fr": "sociologue",
+      "example_en": "Sociologists study how people live together."
+    },
+    {
+      "word": "tension",
+      "part_of_speech": "n.",
+      "form_in_text": "tensions",
+      "definition_en": "a feeling of nervousness or conflict",
+      "translation_fr": "tension",
+      "example_en": "There's tension between the two teams."
+    },
+    {
+      "word": "lazy",
+      "part_of_speech": "adj.",
+      "form_in_text": "lazy",
+      "definition_en": "not wanting to work",
+      "translation_fr": "paresseux",
+      "example_en": "Don't be so lazy!"
+    },
+    {
+      "word": "incomparable",
+      "part_of_speech": "adj.",
+      "form_in_text": "incomparable",
+      "definition_en": "impossible to compare",
+      "translation_fr": "incomparable",
+      "example_en": "The two situations are incomparable."
+    },
+    {
+      "word": "generation",
+      "part_of_speech": "n.",
+      "form_in_text": "generations",
+      "definition_en": "all the people born around the same time",
+      "translation_fr": "génération",
+      "example_en": "My generation grew up with the internet."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you get on well with older or younger generations in your family?",
+    "Complete: However hard I try… / No matter how much…",
+    "Describe a disagreement between generations you have seen.",
+    "Is life harder for young people today than in the past? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "At a recent family dinner, Tom's grandfather declared that young people today 'don't know the meaning of hard work'."
+    },
+    {
+      "index": 2,
+      "text": "Tom, who is twenty-three and works two jobs while studying part-time, almost choked on his dessert."
+    },
+    {
+      "index": 3,
+      "text": "What followed was a heated but surprisingly productive debate."
+    },
+    {
+      "index": 4,
+      "text": "His grandfather pointed out that at Tom's age, he had already bought a house and was supporting a family."
+    },
+    {
+      "index": 5,
+      "text": "Tom replied that house prices have risen so much that buying a home on a single salary is now almost impossible."
+    },
+    {
+      "index": 6,
+      "text": "It was his grandmother who finally calmed things down by asking each of them to describe their biggest fear."
+    },
+    {
+      "index": 7,
+      "text": "Tom's grandfather said he feared being forgotten and becoming irrelevant in a world he no longer understood."
+    },
+    {
+      "index": 8,
+      "text": "Tom said he feared never being financially secure, however hard he worked."
+    },
+    {
+      "index": 9,
+      "text": "The room fell silent."
+    },
+    {
+      "index": 10,
+      "text": "Sociologists say that tensions between generations are nothing new: it is claimed that ancient Greek philosophers complained about lazy youth."
+    },
+    {
+      "index": 11,
+      "text": "What is new, perhaps, is the speed of change, which can make the experiences of different generations feel almost incomparable."
+    },
+    {
+      "index": 12,
+      "text": "Since that dinner, Tom and his grandfather meet once a month for coffee."
+    },
+    {
+      "index": 13,
+      "text": "'We still disagree about most things,' Tom laughs, 'but now we actually listen to each other.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

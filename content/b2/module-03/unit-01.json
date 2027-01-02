@@ -1,0 +1,231 @@
+{
+  "level": "B2",
+  "module": 3,
+  "module_title_fr": "Société et opinions",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m03-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The town that banned cars",
+  "theme_fr": "Débattre d'une mesure locale",
+  "passage": {
+    "title": "The town that banned cars",
+    "text": "When the mayor of a mid-sized Spanish town announced that private cars would be banned from the city centre, the reaction was furious. Shopkeepers predicted bankruptcy, older residents worried about accessibility, and a petition against the plan gathered thousands of signatures in a week. What surprised everyone was what happened next. Within two years, the centre had been transformed. Streets that had once been clogged with traffic were filled with cafés, playgrounds and trees. Air pollution fell dramatically, and the number of road accidents dropped to almost zero. It was the shopkeepers who changed their minds first. Far from going bankrupt, most of them reported higher sales, as pedestrians tended to stop and browse more than drivers had. Nevertheless, the scheme has not been without problems. Delivery vans are only allowed in early in the morning, and some people with disabilities still find it difficult to get around, despite a free electric shuttle service. What the mayor insists on is that the policy is constantly adjusted in response to residents' complaints. Whereas the original plan was imposed from above, the improvements now come from regular public consultations. 'What people fear is change,' she says. 'What they like is the result.'",
+    "word_count": 200
+  },
+  "grammar": {
+    "title_fr": "Les phrases clivées (cleft sentences)",
+    "explanation_fr": "Pour mettre en relief une information, on utilise what + proposition + is/was… (« ce qui / ce que… c'est… ») ou it is/was… who/that… (« c'est… qui / que… »). Ces structures sont très naturelles à l'oral pour insister.",
+    "examples_en": [
+      "What surprised everyone was what happened next.",
+      "It was the shopkeepers who changed their minds first.",
+      "What people fear is change."
+    ],
+    "tip_fr": "Comparez : The mayor wants safety (neutre) et What the mayor wants is safety (insistance)."
+  },
+  "vocabulary": [
+    {
+      "word": "ban",
+      "part_of_speech": "v.",
+      "form_in_text": "banned",
+      "definition_en": "to officially forbid something",
+      "translation_fr": "interdire",
+      "example_en": "Smoking is banned in restaurants."
+    },
+    {
+      "word": "reaction",
+      "part_of_speech": "n.",
+      "form_in_text": "reaction",
+      "definition_en": "a response to something",
+      "translation_fr": "réaction",
+      "example_en": "What was his reaction to the news?"
+    },
+    {
+      "word": "shopkeeper",
+      "part_of_speech": "n.",
+      "form_in_text": "Shopkeepers",
+      "definition_en": "a person who owns a small shop",
+      "translation_fr": "commerçant",
+      "example_en": "The shopkeeper was very friendly."
+    },
+    {
+      "word": "bankruptcy",
+      "part_of_speech": "n.",
+      "form_in_text": "bankruptcy",
+      "definition_en": "the state of having no money to pay debts",
+      "translation_fr": "faillite",
+      "example_en": "The company faced bankruptcy."
+    },
+    {
+      "word": "accessibility",
+      "part_of_speech": "n.",
+      "form_in_text": "accessibility",
+      "definition_en": "how easy a place is to reach or use",
+      "translation_fr": "accessibilité",
+      "example_en": "The museum improved its accessibility."
+    },
+    {
+      "word": "petition",
+      "part_of_speech": "n.",
+      "form_in_text": "petition",
+      "definition_en": "a document signed by many people asking for change",
+      "translation_fr": "pétition",
+      "example_en": "I signed a petition to save the park."
+    },
+    {
+      "word": "clogged",
+      "part_of_speech": "adj.",
+      "form_in_text": "clogged",
+      "definition_en": "blocked",
+      "translation_fr": "encombré, bouché",
+      "example_en": "The roads were clogged with traffic."
+    },
+    {
+      "word": "dramatically",
+      "part_of_speech": "adv.",
+      "form_in_text": "dramatically",
+      "definition_en": "suddenly and by a large amount",
+      "translation_fr": "de façon spectaculaire",
+      "example_en": "Prices rose dramatically."
+    },
+    {
+      "word": "pedestrian",
+      "part_of_speech": "n.",
+      "form_in_text": "pedestrians",
+      "definition_en": "a person who is walking, not driving",
+      "translation_fr": "piéton",
+      "example_en": "This street is for pedestrians only."
+    },
+    {
+      "word": "browse",
+      "part_of_speech": "v.",
+      "form_in_text": "browse",
+      "definition_en": "to look at goods in a shop without a fixed plan",
+      "translation_fr": "flâner, regarder",
+      "example_en": "I like browsing in bookshops."
+    },
+    {
+      "word": "nevertheless",
+      "part_of_speech": "adv.",
+      "form_in_text": "Nevertheless",
+      "definition_en": "despite what has just been said",
+      "translation_fr": "néanmoins",
+      "example_en": "It was raining. Nevertheless, we went out."
+    },
+    {
+      "word": "scheme",
+      "part_of_speech": "n.",
+      "form_in_text": "scheme",
+      "definition_en": "an official plan or system",
+      "translation_fr": "dispositif, projet",
+      "example_en": "The city has a bike-sharing scheme."
+    },
+    {
+      "word": "disability",
+      "part_of_speech": "n.",
+      "form_in_text": "disabilities",
+      "definition_en": "a condition that limits movement or activity",
+      "translation_fr": "handicap",
+      "example_en": "The building is accessible to people with disabilities."
+    },
+    {
+      "word": "whereas",
+      "part_of_speech": "conj.",
+      "form_in_text": "Whereas",
+      "definition_en": "used to compare two different facts",
+      "translation_fr": "alors que, tandis que",
+      "example_en": "He loves sport, whereas his sister hates it."
+    },
+    {
+      "word": "consultation",
+      "part_of_speech": "n.",
+      "form_in_text": "consultations",
+      "definition_en": "a meeting to ask people's opinions",
+      "translation_fr": "concertation, consultation",
+      "example_en": "The council held a public consultation."
+    }
+  ],
+  "speaking_prompts": [
+    "Would you like your city centre to be car-free? Why?",
+    "Tell me about your town using cleft sentences: What I love about my town is… / It was… who…",
+    "Describe a change in your town that people first hated.",
+    "Should cars be banned from all city centres? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When the mayor of a mid-sized Spanish town announced that private cars would be banned from the city centre, the reaction was furious."
+    },
+    {
+      "index": 2,
+      "text": "Shopkeepers predicted bankruptcy, older residents worried about accessibility, and a petition against the plan gathered thousands of signatures in a week."
+    },
+    {
+      "index": 3,
+      "text": "What surprised everyone was what happened next."
+    },
+    {
+      "index": 4,
+      "text": "Within two years, the centre had been transformed."
+    },
+    {
+      "index": 5,
+      "text": "Streets that had once been clogged with traffic were filled with cafés, playgrounds and trees."
+    },
+    {
+      "index": 6,
+      "text": "Air pollution fell dramatically, and the number of road accidents dropped to almost zero."
+    },
+    {
+      "index": 7,
+      "text": "It was the shopkeepers who changed their minds first."
+    },
+    {
+      "index": 8,
+      "text": "Far from going bankrupt, most of them reported higher sales, as pedestrians tended to stop and browse more than drivers had."
+    },
+    {
+      "index": 9,
+      "text": "Nevertheless, the scheme has not been without problems."
+    },
+    {
+      "index": 10,
+      "text": "Delivery vans are only allowed in early in the morning, and some people with disabilities still find it difficult to get around, despite a free electric shuttle service."
+    },
+    {
+      "index": 11,
+      "text": "What the mayor insists on is that the policy is constantly adjusted in response to residents' complaints."
+    },
+    {
+      "index": 12,
+      "text": "Whereas the original plan was imposed from above, the improvements now come from regular public consultations."
+    },
+    {
+      "index": 13,
+      "text": "'What people fear is change,' she says."
+    },
+    {
+      "index": 14,
+      "text": "'What they like is the result.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

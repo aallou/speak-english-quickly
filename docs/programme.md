@@ -2,7 +2,7 @@
 
 Généré par `python3 scripts/content/programme.py` à partir de `content/`. Ne pas modifier à la main.
 
-Total : 108 unités et 36 révisions.
+Total : 144 unités et 48 révisions.
 
 ## A2 (12 modules, 36 unités, 12 révisions)
 
@@ -162,3 +162,56 @@ Total : 108 unités et 36 révisions.
 | 12. Projets et ambitions | 2 | Hopes and expectations | Exprimer espoirs et attentes | Hope, expect, look forward to, wish |
 | 12. Projets et ambitions | 3 | The bucket list | Dresser la liste de ses rêves | Be likely to, be bound to, be about to |
 | 12. Projets et ambitions | R | The list on the fridge | Révision des unités 1 à 3 | Révision |
+
+## B2 (12 modules, 36 unités, 12 révisions)
+
+| Module | Unité | Titre | Thème | Grammaire |
+|---|---|---|---|---|
+| 1. Caractères | 1 | The flatmate from hell | Parler des habitudes agaçantes | Habitudes agaçantes et tendances |
+| 1. Caractères | 2 | Introvert at work | Comprendre les différences de personnalité | Les adjectifs composés |
+| 1. Caractères | 3 | The optimist | Réagir face à l'adversité | Adjectifs suivis d'une préposition |
+| 1. Caractères | R | People we live with | Révision des unités 1 à 3 | Révision |
+| 2. Travail et carrière | 1 | The four-day week | Repenser le temps de travail | Futur antérieur simple et continu |
+| 2. Travail et carrière | 2 | The side hustle | Mener un projet en parallèle | Whatever, whoever, wherever |
+| 2. Travail et carrière | 3 | Fired by an algorithm | Le travail à l'ère des plateformes | Le passif de rapport : it is said that… |
+| 2. Travail et carrière | R | A different kind of career | Révision des unités 1 à 3 | Révision |
+| 3. Société et opinions | 1 | The town that banned cars | Débattre d'une mesure locale | Les phrases clivées (cleft sentences) |
+| 3. Société et opinions | 2 | Tipping culture | Comparer des coutumes | Exprimer le contraste |
+| 3. Société et opinions | 3 | The generation gap | Comprendre les autres générations | However + adjectif / adverbe |
+| 3. Société et opinions | R | Changing minds | Révision des unités 1 à 3 | Révision |
+| 4. Aventures | 1 | Lost in the desert | Survivre à une situation extrême | Les propositions participiales |
+| 4. Aventures | 2 | If I had said yes | Imaginer d'autres vies | Les conditionnels mixtes |
+| 4. Aventures | 3 | The wild swimmer | Repousser ses limites | Les adjectifs et adverbes de degré |
+| 4. Aventures | R | The adventure of a lifetime | Révision des unités 1 à 3 | Révision |
+| 5. Argent et économie | 1 | Living on less | Vivre avec un budget serré | Les comparatifs nuancés et les quantifieurs |
+| 5. Argent et économie | 2 | The cashless café | Payer sans argent liquide | Les pronoms et déterminants indéfinis |
+| 5. Argent et économie | 3 | The price of fast fashion | Comprendre le coût réel des choses | Les relatives avec quantifieur |
+| 5. Argent et économie | R | A cheaper, better life | Révision des unités 1 à 3 | Révision |
+| 6. Santé et science | 1 | The sleep clinic | Comprendre le sommeil | Les relatives avec préposition |
+| 6. Santé et science | 2 | The placebo effect | Le pouvoir de l'esprit | Les relatives réduites |
+| 6. Santé et science | 3 | Could it have been prevented? | Tirer les leçons d'une crise sanitaire | Modaux au passé et passif |
+| 6. Santé et science | R | A lesson in health | Révision des unités 1 à 3 | Révision |
+| 7. Arts et créativité | 1 | The forged painting | Démêler le vrai du faux | As if, as though et l'infinitif passé |
+| 7. Arts et créativité | 2 | Writer's block | Retrouver l'inspiration | Le subjonctif et les verbes de suggestion |
+| 7. Arts et créativité | 3 | Street art or vandalism? | Débattre de l'art dans la ville | Regardless of, in spite of, however |
+| 7. Arts et créativité | R | Art in unexpected places | Révision des unités 1 à 3 | Révision |
+| 8. Vie numérique | 1 | If only he would put the phone down | Se plaindre du comportement des autres | Wish + would et expressions + -ing |
+| 8. Vie numérique | 2 | Deepfake | Se méfier des images | L'ellipse et la substitution : so, not, do so |
+| 8. Vie numérique | 3 | Growing up online | Protéger les enfants sur internet | Les noms composés et les préfixes |
+| 8. Vie numérique | R | Reconnecting | Révision des unités 1 à 3 | Révision |
+| 9. La ville de demain | 1 | The fifteen-minute city | Repenser les quartiers | Ajouter des arguments et le causatif |
+| 9. La ville de demain | 2 | The heatwave | S'adapter à la chaleur | The + adjectif pour désigner un groupe |
+| 9. La ville de demain | 3 | Vertical farms | Nourrir les villes | Les adjectifs composés avec nom |
+| 9. La ville de demain | R | My city in 2050 | Révision des unités 1 à 3 | Révision |
+| 10. Planète et climat | 1 | The rewilding project | Rendre la nature à elle-même | Les conditions sans if |
+| 10. Planète et climat | 2 | Flight shame | Voyager sans avion | Le passif aux temps continus |
+| 10. Planète et climat | 3 | The repair revolution | Lutter contre l'obsolescence | Les noms suivis d'une préposition |
+| 10. Planète et climat | R | Small changes, big difference | Révision des unités 1 à 3 | Révision |
+| 11. Apprendre autrement | 1 | The school without grades | Évaluer sans notes | Verbes introducteurs avec préposition |
+| 11. Apprendre autrement | 2 | Learning from failure | Rebondir après un échec | Le gérondif passé |
+| 11. Apprendre autrement | 3 | Learning a language at seventy | Apprendre à tout âge | Need : didn't need to ou needn't have |
+| 11. Apprendre autrement | R | Never too late to learn | Révision des unités 1 à 3 | Révision |
+| 12. Rencontres et cultures | 1 | Never have I felt so welcome | Découvrir l'hospitalité | L'inversion après un adverbe négatif |
+| 12. Rencontres et cultures | 2 | Culture shock | Vivre un choc culturel | No matter + mot interrogatif |
+| 12. Rencontres et cultures | 3 | The language exchange | Apprendre l'un de l'autre | Les phrasal verbs du quotidien |
+| 12. Rencontres et cultures | R | Crossing borders | Révision des unités 1 à 3 | Révision |

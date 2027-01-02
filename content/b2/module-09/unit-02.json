@@ -1,0 +1,223 @@
+{
+  "level": "B2",
+  "module": 9,
+  "module_title_fr": "La ville de demain",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m09-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The heatwave",
+  "theme_fr": "S'adapter à la chaleur",
+  "passage": {
+    "title": "The heatwave",
+    "text": "During the record-breaking heatwave of last July, temperatures in Seville reached forty-six degrees. The elderly, the homeless and outdoor workers were among the most affected. Hospitals reported a sharp rise in admissions for heatstroke, and several cities ordered schools to close early. For many residents, the heatwave was a wake-up call. Seville has since become one of the first cities in the world to name its heatwaves, just as meteorologists name hurricanes, in order to raise awareness of the danger. The city is also rediscovering traditional ways of keeping cool. For centuries, Andalusian towns were built with narrow streets that stay shaded, thick walls, and courtyards full of plants and fountains. Modern developments, by contrast, often feature wide avenues, dark asphalt and glass buildings that trap heat. Architects are now reviving ancient techniques, such as canvas awnings stretched across shopping streets, while planting thousands of trees. The council has also created a network of 'climate shelters', air-conditioned public buildings where the vulnerable can rest during the hottest hours. 'We can't stop the heat,' says an urban ecologist, 'but we can design cities in which people can survive it. The rich will always find a way to stay cool; we have to protect those who can't.'",
+    "word_count": 205
+  },
+  "grammar": {
+    "title_fr": "The + adjectif pour désigner un groupe",
+    "explanation_fr": "En anglais, on peut utiliser the + adjectif pour parler d'un groupe de personnes en général : the elderly (les personnes âgées), the rich, the poor, the homeless, the young, the vulnerable. Ces expressions ont un sens pluriel et ne prennent pas de s.",
+    "examples_en": [
+      "The elderly, the homeless and outdoor workers were the most affected.",
+      "Climate shelters where the vulnerable can rest.",
+      "The rich will always find a way to stay cool."
+    ],
+    "tip_fr": "Pour parler d'une seule personne, on ajoute un nom : an elderly man, a homeless woman."
+  },
+  "vocabulary": [
+    {
+      "word": "record-breaking",
+      "part_of_speech": "adj.",
+      "form_in_text": "record-breaking",
+      "definition_en": "better or more extreme than ever before",
+      "translation_fr": "record",
+      "example_en": "It was a record-breaking year for tourism."
+    },
+    {
+      "word": "heatwave",
+      "part_of_speech": "n.",
+      "form_in_text": "heatwave",
+      "definition_en": "a period of unusually hot weather",
+      "translation_fr": "canicule",
+      "example_en": "Europe is suffering a heatwave."
+    },
+    {
+      "word": "the elderly",
+      "part_of_speech": "n.",
+      "form_in_text": "The elderly",
+      "definition_en": "old people as a group",
+      "translation_fr": "les personnes âgées",
+      "example_en": "The elderly need special care in summer."
+    },
+    {
+      "word": "the homeless",
+      "part_of_speech": "n.",
+      "form_in_text": "the homeless",
+      "definition_en": "people without a home as a group",
+      "translation_fr": "les sans-abri",
+      "example_en": "The charity helps the homeless."
+    },
+    {
+      "word": "admission",
+      "part_of_speech": "n.",
+      "form_in_text": "admissions",
+      "definition_en": "the act of being accepted into a hospital",
+      "translation_fr": "admission",
+      "example_en": "Hospital admissions increased."
+    },
+    {
+      "word": "heatstroke",
+      "part_of_speech": "n.",
+      "form_in_text": "heatstroke",
+      "definition_en": "illness caused by too much heat",
+      "translation_fr": "coup de chaleur",
+      "example_en": "Drink water to avoid heatstroke."
+    },
+    {
+      "word": "wake-up call",
+      "part_of_speech": "n.",
+      "form_in_text": "wake-up call",
+      "definition_en": "an event that makes people realise a danger",
+      "translation_fr": "signal d'alarme",
+      "example_en": "The accident was a wake-up call."
+    },
+    {
+      "word": "meteorologist",
+      "part_of_speech": "n.",
+      "form_in_text": "meteorologists",
+      "definition_en": "a scientist who studies the weather",
+      "translation_fr": "météorologue",
+      "example_en": "Meteorologists predict a cold winter."
+    },
+    {
+      "word": "raise awareness",
+      "part_of_speech": "expr.",
+      "form_in_text": "raise awareness",
+      "definition_en": "to make people know more about a problem",
+      "translation_fr": "sensibiliser",
+      "example_en": "The campaign raised awareness of the disease."
+    },
+    {
+      "word": "courtyard",
+      "part_of_speech": "n.",
+      "form_in_text": "courtyards",
+      "definition_en": "an open space surrounded by walls or buildings",
+      "translation_fr": "cour, patio",
+      "example_en": "The hotel has a lovely courtyard."
+    },
+    {
+      "word": "fountain",
+      "part_of_speech": "n.",
+      "form_in_text": "fountains",
+      "definition_en": "a structure that sends water into the air",
+      "translation_fr": "fontaine",
+      "example_en": "Children played in the fountain."
+    },
+    {
+      "word": "asphalt",
+      "part_of_speech": "n.",
+      "form_in_text": "asphalt",
+      "definition_en": "a black material used to cover roads",
+      "translation_fr": "bitume",
+      "example_en": "The asphalt was melting in the heat."
+    },
+    {
+      "word": "trap",
+      "part_of_speech": "v.",
+      "form_in_text": "trap",
+      "definition_en": "to keep something in a place so it can't escape",
+      "translation_fr": "piéger, retenir",
+      "example_en": "Glass buildings trap heat."
+    },
+    {
+      "word": "awning",
+      "part_of_speech": "n.",
+      "form_in_text": "awnings",
+      "definition_en": "a cloth cover that gives shade",
+      "translation_fr": "store, auvent",
+      "example_en": "The café has a red awning."
+    },
+    {
+      "word": "vulnerable",
+      "part_of_speech": "adj.",
+      "form_in_text": "vulnerable",
+      "definition_en": "easily harmed",
+      "translation_fr": "vulnérable",
+      "example_en": "Babies are vulnerable to heat."
+    }
+  ],
+  "speaking_prompts": [
+    "How do you cope with very hot weather?",
+    "Talk about three groups in society using the + adjective.",
+    "Describe a traditional building in your region and how it keeps cool or warm.",
+    "Should cities be redesigned for climate change? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "During the record-breaking heatwave of last July, temperatures in Seville reached forty-six degrees."
+    },
+    {
+      "index": 2,
+      "text": "The elderly, the homeless and outdoor workers were among the most affected."
+    },
+    {
+      "index": 3,
+      "text": "Hospitals reported a sharp rise in admissions for heatstroke, and several cities ordered schools to close early."
+    },
+    {
+      "index": 4,
+      "text": "For many residents, the heatwave was a wake-up call."
+    },
+    {
+      "index": 5,
+      "text": "Seville has since become one of the first cities in the world to name its heatwaves, just as meteorologists name hurricanes, in order to raise awareness of the danger."
+    },
+    {
+      "index": 6,
+      "text": "The city is also rediscovering traditional ways of keeping cool."
+    },
+    {
+      "index": 7,
+      "text": "For centuries, Andalusian towns were built with narrow streets that stay shaded, thick walls, and courtyards full of plants and fountains."
+    },
+    {
+      "index": 8,
+      "text": "Modern developments, by contrast, often feature wide avenues, dark asphalt and glass buildings that trap heat."
+    },
+    {
+      "index": 9,
+      "text": "Architects are now reviving ancient techniques, such as canvas awnings stretched across shopping streets, while planting thousands of trees."
+    },
+    {
+      "index": 10,
+      "text": "The council has also created a network of 'climate shelters', air-conditioned public buildings where the vulnerable can rest during the hottest hours."
+    },
+    {
+      "index": 11,
+      "text": "'We can't stop the heat,' says an urban ecologist, 'but we can design cities in which people can survive it."
+    },
+    {
+      "index": 12,
+      "text": "The rich will always find a way to stay cool; we have to protect those who can't.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

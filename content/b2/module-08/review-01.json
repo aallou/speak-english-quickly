@@ -1,0 +1,227 @@
+{
+  "level": "B2",
+  "module": 8,
+  "module_title_fr": "Vie numérique",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m08-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Reconnecting",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Reconnecting",
+    "text": "Last year, my brother decided he had had enough of his phone. 'I wish people would stop sending me messages at midnight,' he complained. He worked in the tech industry and was constantly available to clients. He couldn't help checking his emails, even on holiday, and his self-esteem depended on how many likes his photos got. One evening, he saw a deepfake of a famous actor and realised how easily images could be manipulated. 'There's no point trusting anything online,' he said. I don't think so, but I understood his frustration. So he tried an experiment. He deleted his social media accounts, kept his screen time under an hour and put his devices in a basket every evening. The first weeks were tense, and he admitted feeling isolated. Ironically, he stayed in touch with his friends better than before, because he called them instead of scrolling through their posts. 'It's no use pretending technology is evil,' he says. 'But I'm more careful about how I use it, and I'm happier.'",
+    "word_count": 170
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "wish",
+      "from_unit": 1
+    },
+    {
+      "word": "industry",
+      "from_unit": 1
+    },
+    {
+      "word": "constantly",
+      "from_unit": 1
+    },
+    {
+      "word": "available",
+      "from_unit": 1
+    },
+    {
+      "word": "can't help",
+      "from_unit": 1
+    },
+    {
+      "word": "self-esteem",
+      "from_unit": 3
+    },
+    {
+      "word": "deepfake",
+      "from_unit": 2
+    },
+    {
+      "word": "manipulate",
+      "from_unit": 2
+    },
+    {
+      "word": "there's no point",
+      "from_unit": 1
+    },
+    {
+      "word": "so",
+      "from_unit": 2
+    },
+    {
+      "word": "delete",
+      "from_unit": 3
+    },
+    {
+      "word": "social media",
+      "from_unit": 3
+    },
+    {
+      "word": "screen time",
+      "from_unit": 3
+    },
+    {
+      "word": "device",
+      "from_unit": 1
+    },
+    {
+      "word": "basket",
+      "from_unit": 1
+    },
+    {
+      "word": "tense",
+      "from_unit": 1
+    },
+    {
+      "word": "isolated",
+      "from_unit": 3
+    },
+    {
+      "word": "ironically",
+      "from_unit": 1
+    },
+    {
+      "word": "stay in touch",
+      "from_unit": 3
+    },
+    {
+      "word": "scroll",
+      "from_unit": 1
+    },
+    {
+      "word": "it's no use",
+      "from_unit": 1
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Wish + would",
+      "items": [
+        {
+          "sentence": "I wish people ___ stop messaging me.",
+          "answer": "would"
+        },
+        {
+          "sentence": "If ___ he would switch off his phone!",
+          "answer": "only"
+        }
+      ]
+    },
+    {
+      "point": "Ellipse",
+      "items": [
+        {
+          "sentence": "'Is AI dangerous?' 'I don't think ___ .'",
+          "answer": "so"
+        },
+        {
+          "sentence": "'Will it rain?' 'I hope ___ .'",
+          "answer": "not"
+        }
+      ]
+    },
+    {
+      "point": "Préfixes et noms composés",
+      "items": [
+        {
+          "sentence": "He had low ___-esteem.",
+          "answer": "self"
+        },
+        {
+          "sentence": "Laws for children under fifteen → laws for ___-fifteens",
+          "answer": "under"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about someone who changed their relationship with technology. Use at least four words from this module.",
+    "Tell me three things you wish technology companies would do.",
+    "Describe your ideal day without a phone.",
+    "Is technology bringing people closer or pushing them apart? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last year, my brother decided he had had enough of his phone."
+    },
+    {
+      "index": 2,
+      "text": "'I wish people would stop sending me messages at midnight,' he complained."
+    },
+    {
+      "index": 3,
+      "text": "He worked in the tech industry and was constantly available to clients."
+    },
+    {
+      "index": 4,
+      "text": "He couldn't help checking his emails, even on holiday, and his self-esteem depended on how many likes his photos got."
+    },
+    {
+      "index": 5,
+      "text": "One evening, he saw a deepfake of a famous actor and realised how easily images could be manipulated."
+    },
+    {
+      "index": 6,
+      "text": "'There's no point trusting anything online,' he said."
+    },
+    {
+      "index": 7,
+      "text": "I don't think so, but I understood his frustration."
+    },
+    {
+      "index": 8,
+      "text": "So he tried an experiment."
+    },
+    {
+      "index": 9,
+      "text": "He deleted his social media accounts, kept his screen time under an hour and put his devices in a basket every evening."
+    },
+    {
+      "index": 10,
+      "text": "The first weeks were tense, and he admitted feeling isolated."
+    },
+    {
+      "index": 11,
+      "text": "Ironically, he stayed in touch with his friends better than before, because he called them instead of scrolling through their posts."
+    },
+    {
+      "index": 12,
+      "text": "'It's no use pretending technology is evil,' he says."
+    },
+    {
+      "index": 13,
+      "text": "'But I'm more careful about how I use it, and I'm happier.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

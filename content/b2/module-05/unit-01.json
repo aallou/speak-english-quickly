@@ -1,0 +1,223 @@
+{
+  "level": "B2",
+  "module": 5,
+  "module_title_fr": "Argent et économie",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m05-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "Living on less",
+  "theme_fr": "Vivre avec un budget serré",
+  "passage": {
+    "title": "Living on less",
+    "text": "When Chiara lost her job in a design studio, she had plenty of skills but hardly any savings. Her rent alone took up more than half of her unemployment benefit, so she had to rethink her finances completely. She started by tracking every single expense for a month, which was far more revealing than she had expected. She was spending nowhere near as much on food as on small, unnoticed things: coffees on the go, streaming subscriptions and taxis late at night. She cancelled most of her subscriptions, learnt to cook in bulk and started cycling everywhere so as to save on transport. She also joined a local swap group, where neighbours exchange clothes, tools and books instead of buying new ones. To her surprise, the experience was considerably less depressing than she had feared. She discovered free concerts, community gardens and a library with plenty of events. Six months later, she found a new job with a better salary. Yet she has kept most of her new habits, putting a large part of her income aside every month so that she will never be caught out again. 'I'm not nearly as anxious about money as I used to be,' she says. 'Knowing exactly where it goes is incredibly freeing.'",
+    "word_count": 210
+  },
+  "grammar": {
+    "title_fr": "Les comparatifs nuancés et les quantifieurs",
+    "explanation_fr": "On nuance un comparatif avec far, much, considerably (beaucoup plus) ou slightly, a bit (un peu plus). Not nearly as… as et nowhere near as… as signifient « loin d'être aussi… que ». Plenty of (beaucoup, largement assez) et hardly any (presque pas de) nuancent les quantités.",
+    "examples_en": [
+      "It was far more revealing than she had expected.",
+      "She was spending nowhere near as much on food.",
+      "She had plenty of skills but hardly any savings."
+    ],
+    "tip_fr": "So as to et so that expriment le but : so as to + verbe, so that + sujet + verbe (souvent avec will, can ou could)."
+  },
+  "vocabulary": [
+    {
+      "word": "plenty of",
+      "part_of_speech": "det.",
+      "form_in_text": "plenty of",
+      "definition_en": "a large amount, more than enough",
+      "translation_fr": "beaucoup de, largement assez de",
+      "example_en": "We have plenty of time."
+    },
+    {
+      "word": "hardly any",
+      "part_of_speech": "det.",
+      "form_in_text": "hardly any",
+      "definition_en": "almost no",
+      "translation_fr": "presque pas de",
+      "example_en": "There's hardly any milk left."
+    },
+    {
+      "word": "unemployment benefit",
+      "part_of_speech": "n.",
+      "form_in_text": "unemployment benefit",
+      "definition_en": "money paid by the state to people without work",
+      "translation_fr": "allocation chômage",
+      "example_en": "He received unemployment benefit for six months."
+    },
+    {
+      "word": "rethink",
+      "part_of_speech": "v.",
+      "form_in_text": "rethink",
+      "definition_en": "to think about something again to change it",
+      "translation_fr": "repenser",
+      "example_en": "We need to rethink our strategy."
+    },
+    {
+      "word": "track",
+      "part_of_speech": "v.",
+      "form_in_text": "tracking",
+      "definition_en": "to follow and record something",
+      "translation_fr": "suivre",
+      "example_en": "I track my spending with an app."
+    },
+    {
+      "word": "expense",
+      "part_of_speech": "n.",
+      "form_in_text": "expense",
+      "definition_en": "money spent on something",
+      "translation_fr": "dépense",
+      "example_en": "Rent is my biggest expense."
+    },
+    {
+      "word": "revealing",
+      "part_of_speech": "adj.",
+      "form_in_text": "revealing",
+      "definition_en": "showing something that was hidden",
+      "translation_fr": "révélateur",
+      "example_en": "The survey was very revealing."
+    },
+    {
+      "word": "nowhere near",
+      "part_of_speech": "expr.",
+      "form_in_text": "nowhere near",
+      "definition_en": "not at all, far from",
+      "translation_fr": "loin de",
+      "example_en": "We're nowhere near finished."
+    },
+    {
+      "word": "on the go",
+      "part_of_speech": "expr.",
+      "form_in_text": "on the go",
+      "definition_en": "while moving or travelling",
+      "translation_fr": "en déplacement, sur le pouce",
+      "example_en": "I eat breakfast on the go."
+    },
+    {
+      "word": "in bulk",
+      "part_of_speech": "expr.",
+      "form_in_text": "in bulk",
+      "definition_en": "in large quantities",
+      "translation_fr": "en grande quantité",
+      "example_en": "Buying rice in bulk is cheaper."
+    },
+    {
+      "word": "so as to",
+      "part_of_speech": "expr.",
+      "form_in_text": "so as to",
+      "definition_en": "in order to",
+      "translation_fr": "afin de",
+      "example_en": "I left early so as to avoid the traffic."
+    },
+    {
+      "word": "considerably",
+      "part_of_speech": "adv.",
+      "form_in_text": "considerably",
+      "definition_en": "much, a lot",
+      "translation_fr": "considérablement",
+      "example_en": "Prices have risen considerably."
+    },
+    {
+      "word": "put aside",
+      "part_of_speech": "v.",
+      "form_in_text": "putting a large part of her income aside",
+      "definition_en": "to save money for later",
+      "translation_fr": "mettre de côté",
+      "example_en": "I put aside €100 a month."
+    },
+    {
+      "word": "be caught out",
+      "part_of_speech": "expr.",
+      "form_in_text": "be caught out",
+      "definition_en": "to be in a difficult situation you didn't expect",
+      "translation_fr": "être pris au dépourvu",
+      "example_en": "Don't get caught out by the rain."
+    },
+    {
+      "word": "freeing",
+      "part_of_speech": "adj.",
+      "form_in_text": "freeing",
+      "definition_en": "making you feel free",
+      "translation_fr": "libérateur",
+      "example_en": "Quitting that job was freeing."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever had to live on a tight budget?",
+    "Compare your spending today with five years ago, using far more, slightly less, nowhere near as… as.",
+    "Describe the expenses you could easily reduce.",
+    "Should schools teach students how to manage money? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Chiara lost her job in a design studio, she had plenty of skills but hardly any savings."
+    },
+    {
+      "index": 2,
+      "text": "Her rent alone took up more than half of her unemployment benefit, so she had to rethink her finances completely."
+    },
+    {
+      "index": 3,
+      "text": "She started by tracking every single expense for a month, which was far more revealing than she had expected."
+    },
+    {
+      "index": 4,
+      "text": "She was spending nowhere near as much on food as on small, unnoticed things: coffees on the go, streaming subscriptions and taxis late at night."
+    },
+    {
+      "index": 5,
+      "text": "She cancelled most of her subscriptions, learnt to cook in bulk and started cycling everywhere so as to save on transport."
+    },
+    {
+      "index": 6,
+      "text": "She also joined a local swap group, where neighbours exchange clothes, tools and books instead of buying new ones."
+    },
+    {
+      "index": 7,
+      "text": "To her surprise, the experience was considerably less depressing than she had feared."
+    },
+    {
+      "index": 8,
+      "text": "She discovered free concerts, community gardens and a library with plenty of events."
+    },
+    {
+      "index": 9,
+      "text": "Six months later, she found a new job with a better salary."
+    },
+    {
+      "index": 10,
+      "text": "Yet she has kept most of her new habits, putting a large part of her income aside every month so that she will never be caught out again."
+    },
+    {
+      "index": 11,
+      "text": "'I'm not nearly as anxious about money as I used to be,' she says."
+    },
+    {
+      "index": 12,
+      "text": "'Knowing exactly where it goes is incredibly freeing.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

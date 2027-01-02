@@ -1,0 +1,235 @@
+{
+  "level": "B2",
+  "module": 4,
+  "module_title_fr": "Aventures",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m04-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "If I had said yes",
+  "theme_fr": "Imaginer d'autres vies",
+  "passage": {
+    "title": "If I had said yes",
+    "text": "Fifteen years ago, Rafael was offered a place on a scientific expedition to Antarctica. He was twenty-eight, had just finished his PhD in marine biology, and it was the opportunity he had been dreaming of. But his father had just fallen seriously ill, and Rafael decided to stay in Lisbon to help his mother. He turned the offer down. His father recovered, slowly, and Rafael took a teaching job at a local university; today, he is head of department, married, with two children, and by most measures, happy. Yet he sometimes wonders: if he had gone to Antarctica, he might be a famous researcher now. If he hadn't stayed in Lisbon, he wouldn't have met his wife, who was a student in his first class. 'If I were a different person, I would have gone,' he says thoughtfully. 'But I'm not, and I don't regret it.' Psychologists call this kind of thinking counterfactual. In moderation, it can help us learn from our decisions, but dwelling on it can lead to endless regret. Rafael has found a compromise. Last year, he finally visited Antarctica as a tourist, on a cruise ship with his family. 'It was wonderful,' he admits. 'And I still got to come home.'",
+    "word_count": 205
+  },
+  "grammar": {
+    "title_fr": "Les conditionnels mixtes",
+    "explanation_fr": "Un conditionnel mixte combine deux moments. If + past perfect, puis would + base verbale : une condition passée a une conséquence présente. If + prétérit, puis would have + participe passé : une situation présente (souvent un trait de caractère) explique un résultat passé.",
+    "examples_en": [
+      "If he had gone to Antarctica, he might be a famous researcher now.",
+      "If he hadn't stayed in Lisbon, he wouldn't have met his wife. (troisième conditionnel classique)",
+      "If I were a different person, I would have gone."
+    ],
+    "tip_fr": "Cherchez les repères de temps : now, today signalent une conséquence présente."
+  },
+  "vocabulary": [
+    {
+      "word": "expedition",
+      "part_of_speech": "n.",
+      "form_in_text": "expedition",
+      "definition_en": "an organised journey for a special purpose",
+      "translation_fr": "expédition",
+      "example_en": "They went on an expedition to the North Pole."
+    },
+    {
+      "word": "PhD",
+      "part_of_speech": "n.",
+      "form_in_text": "PhD",
+      "definition_en": "the highest university degree",
+      "translation_fr": "doctorat",
+      "example_en": "She has a PhD in chemistry."
+    },
+    {
+      "word": "marine biology",
+      "part_of_speech": "n.",
+      "form_in_text": "marine biology",
+      "definition_en": "the study of life in the sea",
+      "translation_fr": "biologie marine",
+      "example_en": "He studied marine biology in Brest."
+    },
+    {
+      "word": "opportunity",
+      "part_of_speech": "n.",
+      "form_in_text": "opportunity",
+      "definition_en": "a chance to do something",
+      "translation_fr": "occasion, opportunité",
+      "example_en": "It's a great opportunity to travel."
+    },
+    {
+      "word": "seriously",
+      "part_of_speech": "adv.",
+      "form_in_text": "seriously",
+      "definition_en": "in a way that is bad or dangerous",
+      "translation_fr": "gravement",
+      "example_en": "He was seriously injured."
+    },
+    {
+      "word": "turn down",
+      "part_of_speech": "v.",
+      "form_in_text": "turned the offer down",
+      "definition_en": "to refuse an offer",
+      "translation_fr": "refuser, décliner",
+      "example_en": "She turned down the job."
+    },
+    {
+      "word": "head of department",
+      "part_of_speech": "n.",
+      "form_in_text": "head of department",
+      "definition_en": "the person in charge of a university department",
+      "translation_fr": "chef de département",
+      "example_en": "She became head of department at forty."
+    },
+    {
+      "word": "by most measures",
+      "part_of_speech": "expr.",
+      "form_in_text": "by most measures",
+      "definition_en": "according to most ways of judging",
+      "translation_fr": "selon la plupart des critères",
+      "example_en": "By most measures, the project was a success."
+    },
+    {
+      "word": "researcher",
+      "part_of_speech": "n.",
+      "form_in_text": "researcher",
+      "definition_en": "a person who studies something in detail",
+      "translation_fr": "chercheur",
+      "example_en": "The researchers published their results."
+    },
+    {
+      "word": "thoughtfully",
+      "part_of_speech": "adv.",
+      "form_in_text": "thoughtfully",
+      "definition_en": "in a way that shows careful thinking",
+      "translation_fr": "pensivement",
+      "example_en": "She looked at me thoughtfully."
+    },
+    {
+      "word": "counterfactual",
+      "part_of_speech": "adj.",
+      "form_in_text": "counterfactual",
+      "definition_en": "about what might have happened but didn't",
+      "translation_fr": "contrefactuel",
+      "example_en": "Counterfactual thinking can be useful."
+    },
+    {
+      "word": "in moderation",
+      "part_of_speech": "expr.",
+      "form_in_text": "In moderation",
+      "definition_en": "not too much",
+      "translation_fr": "avec modération",
+      "example_en": "Chocolate is fine in moderation."
+    },
+    {
+      "word": "endless",
+      "part_of_speech": "adj.",
+      "form_in_text": "endless",
+      "definition_en": "never finishing",
+      "translation_fr": "sans fin",
+      "example_en": "We had endless discussions."
+    },
+    {
+      "word": "compromise",
+      "part_of_speech": "n.",
+      "form_in_text": "compromise",
+      "definition_en": "an agreement where each side accepts less",
+      "translation_fr": "compromis",
+      "example_en": "We reached a compromise."
+    },
+    {
+      "word": "cruise ship",
+      "part_of_speech": "n.",
+      "form_in_text": "cruise ship",
+      "definition_en": "a large ship for holidays",
+      "translation_fr": "bateau de croisière",
+      "example_en": "We went to Norway on a cruise ship."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever turned down an important opportunity?",
+    "Tell me how your life would be different now if you had made one different choice.",
+    "Describe a person who made a big sacrifice for their family.",
+    "Is it healthy to think about what might have been? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Fifteen years ago, Rafael was offered a place on a scientific expedition to Antarctica."
+    },
+    {
+      "index": 2,
+      "text": "He was twenty-eight, had just finished his PhD in marine biology, and it was the opportunity he had been dreaming of."
+    },
+    {
+      "index": 3,
+      "text": "But his father had just fallen seriously ill, and Rafael decided to stay in Lisbon to help his mother."
+    },
+    {
+      "index": 4,
+      "text": "He turned the offer down."
+    },
+    {
+      "index": 5,
+      "text": "His father recovered, slowly, and Rafael took a teaching job at a local university; today, he is head of department, married, with two children, and by most measures, happy."
+    },
+    {
+      "index": 6,
+      "text": "Yet he sometimes wonders: if he had gone to Antarctica, he might be a famous researcher now."
+    },
+    {
+      "index": 7,
+      "text": "If he hadn't stayed in Lisbon, he wouldn't have met his wife, who was a student in his first class."
+    },
+    {
+      "index": 8,
+      "text": "'If I were a different person, I would have gone,' he says thoughtfully."
+    },
+    {
+      "index": 9,
+      "text": "'But I'm not, and I don't regret it.'"
+    },
+    {
+      "index": 10,
+      "text": "Psychologists call this kind of thinking counterfactual."
+    },
+    {
+      "index": 11,
+      "text": "In moderation, it can help us learn from our decisions, but dwelling on it can lead to endless regret."
+    },
+    {
+      "index": 12,
+      "text": "Rafael has found a compromise."
+    },
+    {
+      "index": 13,
+      "text": "Last year, he finally visited Antarctica as a tourist, on a cruise ship with his family."
+    },
+    {
+      "index": 14,
+      "text": "'It was wonderful,' he admits."
+    },
+    {
+      "index": 15,
+      "text": "'And I still got to come home.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

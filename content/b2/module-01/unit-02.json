@@ -1,0 +1,235 @@
+{
+  "level": "B2",
+  "module": 1,
+  "module_title_fr": "Caractères",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m01-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Introvert at work",
+  "theme_fr": "Comprendre les différences de personnalité",
+  "passage": {
+    "title": "Introvert at work",
+    "text": "For years, Daniel believed there was something wrong with him. At the marketing agency where he worked, brainstorming sessions were loud and chaotic, and the people who spoke first and fastest seemed to get promoted. Daniel, who thinks before he speaks, rarely got a word in. After meetings, he would feel drained, and he often came up with his best ideas on the train home, when it was too late. Everything changed when a new manager, Mrs Osei, joined the team. She noticed that Daniel's written reports were outstanding and asked him why he was so quiet in meetings. He admitted, somewhat reluctantly, that he found them overwhelming. Rather than telling him to be more assertive, she changed the way the team worked. Ideas were now shared in writing the day before each meeting, so everyone had time to reflect. Quiet colleagues started contributing, and the quality of the projects improved noticeably. Daniel was recently promoted to team leader. 'Being introverted isn't a weakness,' he says. 'It's just a different way of processing the world. The problem was never me, it was the system.' He now makes a point of asking the quietest person in the room for their opinion.",
+    "word_count": 200
+  },
+  "grammar": {
+    "title_fr": "Les adjectifs composés",
+    "explanation_fr": "En anglais, on forme facilement des adjectifs composés avec un trait d'union : adjectif + nom + -ed (open-minded), adverbe + participe (well-known), nombre + nom au singulier (a two-hour meeting). Ils sont très utiles pour décrire une personnalité de façon concise.",
+    "examples_en": [
+      "Daniel is a quiet, open-minded colleague.",
+      "His written reports were outstanding and well-organised.",
+      "They had a two-hour brainstorming session."
+    ],
+    "tip_fr": "Pas de s au nom dans les composés numériques : a ten-year-old boy, jamais a ten-years-old boy."
+  },
+  "vocabulary": [
+    {
+      "word": "brainstorming",
+      "part_of_speech": "n.",
+      "form_in_text": "brainstorming",
+      "definition_en": "a group discussion to produce ideas",
+      "translation_fr": "remue-méninges",
+      "example_en": "We had a brainstorming session about the new logo."
+    },
+    {
+      "word": "chaotic",
+      "part_of_speech": "adj.",
+      "form_in_text": "chaotic",
+      "definition_en": "completely disorganised",
+      "translation_fr": "chaotique",
+      "example_en": "The first day was chaotic."
+    },
+    {
+      "word": "get a word in",
+      "part_of_speech": "expr.",
+      "form_in_text": "got a word in",
+      "definition_en": "to manage to speak when others talk a lot",
+      "translation_fr": "placer un mot",
+      "example_en": "She talked so much that I couldn't get a word in."
+    },
+    {
+      "word": "drained",
+      "part_of_speech": "adj.",
+      "form_in_text": "drained",
+      "definition_en": "extremely tired, with no energy",
+      "translation_fr": "vidé, épuisé",
+      "example_en": "I felt drained after the party."
+    },
+    {
+      "word": "outstanding",
+      "part_of_speech": "adj.",
+      "form_in_text": "outstanding",
+      "definition_en": "extremely good",
+      "translation_fr": "remarquable, exceptionnel",
+      "example_en": "Her performance was outstanding."
+    },
+    {
+      "word": "somewhat",
+      "part_of_speech": "adv.",
+      "form_in_text": "somewhat",
+      "definition_en": "rather, a little",
+      "translation_fr": "quelque peu",
+      "example_en": "I was somewhat surprised."
+    },
+    {
+      "word": "overwhelming",
+      "part_of_speech": "adj.",
+      "form_in_text": "overwhelming",
+      "definition_en": "so strong it is hard to deal with",
+      "translation_fr": "accablant, écrasant",
+      "example_en": "The noise was overwhelming."
+    },
+    {
+      "word": "assertive",
+      "part_of_speech": "adj.",
+      "form_in_text": "assertive",
+      "definition_en": "confident and direct in expressing opinions",
+      "translation_fr": "affirmé, sûr de soi",
+      "example_en": "You need to be more assertive with your boss."
+    },
+    {
+      "word": "reflect",
+      "part_of_speech": "v.",
+      "form_in_text": "reflect",
+      "definition_en": "to think carefully",
+      "translation_fr": "réfléchir",
+      "example_en": "Take some time to reflect before you decide."
+    },
+    {
+      "word": "contribute",
+      "part_of_speech": "v.",
+      "form_in_text": "contributing",
+      "definition_en": "to give ideas, money or help",
+      "translation_fr": "contribuer",
+      "example_en": "Everyone contributed to the project."
+    },
+    {
+      "word": "noticeably",
+      "part_of_speech": "adv.",
+      "form_in_text": "noticeably",
+      "definition_en": "in a way that is easy to see",
+      "translation_fr": "sensiblement, nettement",
+      "example_en": "The weather is noticeably warmer."
+    },
+    {
+      "word": "introverted",
+      "part_of_speech": "adj.",
+      "form_in_text": "introverted",
+      "definition_en": "quiet and more comfortable alone",
+      "translation_fr": "introverti",
+      "example_en": "She's introverted but very friendly."
+    },
+    {
+      "word": "weakness",
+      "part_of_speech": "n.",
+      "form_in_text": "weakness",
+      "definition_en": "a fault or lack of strength",
+      "translation_fr": "faiblesse",
+      "example_en": "Chocolate is my weakness."
+    },
+    {
+      "word": "process",
+      "part_of_speech": "v.",
+      "form_in_text": "processing",
+      "definition_en": "to understand and deal with information",
+      "translation_fr": "traiter, assimiler",
+      "example_en": "I need time to process the news."
+    },
+    {
+      "word": "make a point of",
+      "part_of_speech": "expr.",
+      "form_in_text": "makes a point of",
+      "definition_en": "to make sure you always do something",
+      "translation_fr": "mettre un point d'honneur à",
+      "example_en": "She makes a point of thanking everyone."
+    }
+  ],
+  "speaking_prompts": [
+    "Are you an introvert or an extrovert? How do you know?",
+    "Describe three people you know, using compound adjectives.",
+    "Describe the way your team or class makes decisions.",
+    "Do schools and offices favour extroverts? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "For years, Daniel believed there was something wrong with him."
+    },
+    {
+      "index": 2,
+      "text": "At the marketing agency where he worked, brainstorming sessions were loud and chaotic, and the people who spoke first and fastest seemed to get promoted."
+    },
+    {
+      "index": 3,
+      "text": "Daniel, who thinks before he speaks, rarely got a word in."
+    },
+    {
+      "index": 4,
+      "text": "After meetings, he would feel drained, and he often came up with his best ideas on the train home, when it was too late."
+    },
+    {
+      "index": 5,
+      "text": "Everything changed when a new manager, Mrs Osei, joined the team."
+    },
+    {
+      "index": 6,
+      "text": "She noticed that Daniel's written reports were outstanding and asked him why he was so quiet in meetings."
+    },
+    {
+      "index": 7,
+      "text": "He admitted, somewhat reluctantly, that he found them overwhelming."
+    },
+    {
+      "index": 8,
+      "text": "Rather than telling him to be more assertive, she changed the way the team worked."
+    },
+    {
+      "index": 9,
+      "text": "Ideas were now shared in writing the day before each meeting, so everyone had time to reflect."
+    },
+    {
+      "index": 10,
+      "text": "Quiet colleagues started contributing, and the quality of the projects improved noticeably."
+    },
+    {
+      "index": 11,
+      "text": "Daniel was recently promoted to team leader."
+    },
+    {
+      "index": 12,
+      "text": "'Being introverted isn't a weakness,' he says."
+    },
+    {
+      "index": 13,
+      "text": "'It's just a different way of processing the world."
+    },
+    {
+      "index": 14,
+      "text": "The problem was never me, it was the system.'"
+    },
+    {
+      "index": 15,
+      "text": "He now makes a point of asking the quietest person in the room for their opinion."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

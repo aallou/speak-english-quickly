@@ -1,0 +1,231 @@
+{
+  "level": "B2",
+  "module": 10,
+  "module_title_fr": "Planète et climat",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m10-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Flight shame",
+  "theme_fr": "Voyager sans avion",
+  "passage": {
+    "title": "Flight shame",
+    "text": "Three years ago, Astrid, a Swedish engineer, made a promise: she would never fly again unless it was an emergency. Like many people in Scandinavia, she had been influenced by the concept of 'flygskam', or flight shame, the idea that flying is incompatible with taking climate change seriously. Since then, she has travelled exclusively by train, bus and ferry. Her trips take considerably longer. Last summer, reaching her sister's wedding in Lisbon took three days and six trains. But Astrid insists the journey has become part of the holiday. 'You watch the landscape change, you meet people, you arrive relaxed rather than exhausted,' she says. Figures suggest she is part of a broader trend: night trains, which were being cancelled across Europe a decade ago, are now being revived, and several new routes have opened. Still, the numbers need to be kept in perspective. Air traffic has largely recovered since the pandemic, and for most people, trains remain slower and often more expensive than low-cost flights. Critics also argue that individual choices matter far less than government policy and industrial emissions. Astrid agrees that systems need to change. 'But waiting for governments is no excuse for doing nothing,' she says. 'Every journey is a small vote for the world I want.'",
+    "word_count": 211
+  },
+  "grammar": {
+    "title_fr": "Le passif aux temps continus",
+    "explanation_fr": "Le passif continu se forme avec be + being + participe passé. Au présent (is being built), il décrit une action en cours ; au passé (were being cancelled), une action en cours à un moment passé. On l'utilise quand l'action compte plus que son auteur.",
+    "examples_en": [
+      "Night trains were being cancelled across Europe a decade ago.",
+      "They are now being revived.",
+      "The numbers need to be kept in perspective."
+    ],
+    "tip_fr": "Après need, on trouve aussi -ing avec un sens passif : the house needs painting = needs to be painted."
+  },
+  "vocabulary": [
+    {
+      "word": "emergency",
+      "part_of_speech": "n.",
+      "form_in_text": "emergency",
+      "definition_en": "a sudden dangerous situation",
+      "translation_fr": "urgence",
+      "example_en": "Call this number in an emergency."
+    },
+    {
+      "word": "influence",
+      "part_of_speech": "v.",
+      "form_in_text": "influenced",
+      "definition_en": "to have an effect on someone's ideas",
+      "translation_fr": "influencer",
+      "example_en": "Her parents influenced her choice."
+    },
+    {
+      "word": "flight shame",
+      "part_of_speech": "n.",
+      "form_in_text": "flight shame",
+      "definition_en": "guilt about the climate impact of flying",
+      "translation_fr": "honte de prendre l'avion",
+      "example_en": "Flight shame started in Sweden."
+    },
+    {
+      "word": "incompatible",
+      "part_of_speech": "adj.",
+      "form_in_text": "incompatible",
+      "definition_en": "unable to exist together",
+      "translation_fr": "incompatible",
+      "example_en": "His ideas are incompatible with mine."
+    },
+    {
+      "word": "exclusively",
+      "part_of_speech": "adv.",
+      "form_in_text": "exclusively",
+      "definition_en": "only",
+      "translation_fr": "exclusivement",
+      "example_en": "The offer is exclusively for members."
+    },
+    {
+      "word": "broader",
+      "part_of_speech": "adj.",
+      "form_in_text": "broader",
+      "definition_en": "more general, wider",
+      "translation_fr": "plus large",
+      "example_en": "We need a broader perspective."
+    },
+    {
+      "word": "trend",
+      "part_of_speech": "n.",
+      "form_in_text": "trend",
+      "definition_en": "a general direction of change",
+      "translation_fr": "tendance",
+      "example_en": "There's a trend towards working from home."
+    },
+    {
+      "word": "route",
+      "part_of_speech": "n.",
+      "form_in_text": "routes",
+      "definition_en": "the way from one place to another",
+      "translation_fr": "ligne, itinéraire",
+      "example_en": "The bus route goes past my house."
+    },
+    {
+      "word": "in perspective",
+      "part_of_speech": "expr.",
+      "form_in_text": "in perspective",
+      "definition_en": "in a way that shows real importance",
+      "translation_fr": "en perspective",
+      "example_en": "Let's keep this problem in perspective."
+    },
+    {
+      "word": "air traffic",
+      "part_of_speech": "n.",
+      "form_in_text": "Air traffic",
+      "definition_en": "the movement of planes",
+      "translation_fr": "trafic aérien",
+      "example_en": "Air traffic was stopped by the storm."
+    },
+    {
+      "word": "largely",
+      "part_of_speech": "adv.",
+      "form_in_text": "largely",
+      "definition_en": "mostly",
+      "translation_fr": "en grande partie",
+      "example_en": "The project was largely successful."
+    },
+    {
+      "word": "low-cost",
+      "part_of_speech": "adj.",
+      "form_in_text": "low-cost",
+      "definition_en": "cheap",
+      "translation_fr": "à bas prix",
+      "example_en": "We flew with a low-cost airline."
+    },
+    {
+      "word": "emission",
+      "part_of_speech": "n.",
+      "form_in_text": "emissions",
+      "definition_en": "gas sent into the air",
+      "translation_fr": "émission",
+      "example_en": "Cars produce carbon emissions."
+    },
+    {
+      "word": "policy",
+      "part_of_speech": "n.",
+      "form_in_text": "policy",
+      "definition_en": "a plan of action by a government or organisation",
+      "translation_fr": "politique",
+      "example_en": "The government changed its energy policy."
+    },
+    {
+      "word": "excuse",
+      "part_of_speech": "n.",
+      "form_in_text": "excuse",
+      "definition_en": "a reason given to justify something",
+      "translation_fr": "excuse",
+      "example_en": "That's no excuse for being late."
+    }
+  ],
+  "speaking_prompts": [
+    "Would you give up flying for the climate? Why or why not?",
+    "Describe something that is being built or changed in your town right now, using the passive continuous.",
+    "Describe a long train or bus journey you have taken.",
+    "Should governments make flying more expensive? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Three years ago, Astrid, a Swedish engineer, made a promise: she would never fly again unless it was an emergency."
+    },
+    {
+      "index": 2,
+      "text": "Like many people in Scandinavia, she had been influenced by the concept of 'flygskam', or flight shame, the idea that flying is incompatible with taking climate change seriously."
+    },
+    {
+      "index": 3,
+      "text": "Since then, she has travelled exclusively by train, bus and ferry."
+    },
+    {
+      "index": 4,
+      "text": "Her trips take considerably longer."
+    },
+    {
+      "index": 5,
+      "text": "Last summer, reaching her sister's wedding in Lisbon took three days and six trains."
+    },
+    {
+      "index": 6,
+      "text": "But Astrid insists the journey has become part of the holiday."
+    },
+    {
+      "index": 7,
+      "text": "'You watch the landscape change, you meet people, you arrive relaxed rather than exhausted,' she says."
+    },
+    {
+      "index": 8,
+      "text": "Figures suggest she is part of a broader trend: night trains, which were being cancelled across Europe a decade ago, are now being revived, and several new routes have opened."
+    },
+    {
+      "index": 9,
+      "text": "Still, the numbers need to be kept in perspective."
+    },
+    {
+      "index": 10,
+      "text": "Air traffic has largely recovered since the pandemic, and for most people, trains remain slower and often more expensive than low-cost flights."
+    },
+    {
+      "index": 11,
+      "text": "Critics also argue that individual choices matter far less than government policy and industrial emissions."
+    },
+    {
+      "index": 12,
+      "text": "Astrid agrees that systems need to change."
+    },
+    {
+      "index": 13,
+      "text": "'But waiting for governments is no excuse for doing nothing,' she says."
+    },
+    {
+      "index": 14,
+      "text": "'Every journey is a small vote for the world I want.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

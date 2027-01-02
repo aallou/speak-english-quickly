@@ -1,0 +1,223 @@
+{
+  "level": "B2",
+  "module": 3,
+  "module_title_fr": "Société et opinions",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m03-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Changing minds",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Changing minds",
+    "text": "When our town council proposed banning cars from the main square, the reaction was heated. Shopkeepers predicted bankruptcy, and a petition against the scheme gathered hundreds of signatures. What surprised me was that the strongest opposition came from my grandfather's generation, whereas most young people supported the idea. At a public consultation, my grandfather declared that the plan was 'irrelevant to real people'. A young mother pointed out that her children couldn't play safely in the clogged streets. It was her calm argument that finally silenced the room. Nevertheless, the council decided to run a trial. Meanwhile, the local newspaper published articles for and against it. By contrast with the gloomy predictions, the results were striking: pollution fell dramatically, pedestrians began to browse in shops, and sales rose. However sceptical he had been, my grandfather eventually admitted that the square had never looked better. 'What I feared was change,' he told me over coffee. 'What I got was a nicer place to sit.' He now meets his friends there every morning.",
+    "word_count": 171
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "council",
+      "from_unit": 3
+    },
+    {
+      "word": "reaction",
+      "from_unit": 1
+    },
+    {
+      "word": "heated",
+      "from_unit": 3
+    },
+    {
+      "word": "shopkeeper",
+      "from_unit": 1
+    },
+    {
+      "word": "bankruptcy",
+      "from_unit": 1
+    },
+    {
+      "word": "petition",
+      "from_unit": 1
+    },
+    {
+      "word": "scheme",
+      "from_unit": 1
+    },
+    {
+      "word": "whereas",
+      "from_unit": 2
+    },
+    {
+      "word": "generation",
+      "from_unit": 3
+    },
+    {
+      "word": "consultation",
+      "from_unit": 1
+    },
+    {
+      "word": "declare",
+      "from_unit": 3
+    },
+    {
+      "word": "irrelevant",
+      "from_unit": 3
+    },
+    {
+      "word": "point out",
+      "from_unit": 3
+    },
+    {
+      "word": "clogged",
+      "from_unit": 1
+    },
+    {
+      "word": "nevertheless",
+      "from_unit": 1
+    },
+    {
+      "word": "meanwhile",
+      "from_unit": 2
+    },
+    {
+      "word": "by contrast",
+      "from_unit": 2
+    },
+    {
+      "word": "dramatically",
+      "from_unit": 1
+    },
+    {
+      "word": "pedestrian",
+      "from_unit": 1
+    },
+    {
+      "word": "browse",
+      "from_unit": 1
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Les phrases clivées",
+      "items": [
+        {
+          "sentence": "My grandfather feared change. → ___ my grandfather feared was change.",
+          "answer": "What"
+        },
+        {
+          "sentence": "The young mother convinced them. → It ___ the young mother who convinced them.",
+          "answer": "was"
+        }
+      ]
+    },
+    {
+      "point": "Exprimer le contraste",
+      "items": [
+        {
+          "sentence": "Young people supported it, ___ older people didn't. (alors que)",
+          "answer": "whereas"
+        },
+        {
+          "sentence": "___, the newspaper published articles. (pendant ce temps)",
+          "answer": "Meanwhile"
+        }
+      ]
+    },
+    {
+      "point": "However + adjectif",
+      "items": [
+        {
+          "sentence": "___ sceptical he was, he admitted it.",
+          "answer": "However"
+        },
+        {
+          "sentence": "No ___ how hard I try, I can't convince him.",
+          "answer": "matter"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a local debate in your town. Use at least four words from this module.",
+    "Tell me what you love and what you hate about modern society, using cleft sentences.",
+    "Describe a person who changed their mind about something important.",
+    "Can public opinion be changed by facts alone? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When our town council proposed banning cars from the main square, the reaction was heated."
+    },
+    {
+      "index": 2,
+      "text": "Shopkeepers predicted bankruptcy, and a petition against the scheme gathered hundreds of signatures."
+    },
+    {
+      "index": 3,
+      "text": "What surprised me was that the strongest opposition came from my grandfather's generation, whereas most young people supported the idea."
+    },
+    {
+      "index": 4,
+      "text": "At a public consultation, my grandfather declared that the plan was 'irrelevant to real people'."
+    },
+    {
+      "index": 5,
+      "text": "A young mother pointed out that her children couldn't play safely in the clogged streets."
+    },
+    {
+      "index": 6,
+      "text": "It was her calm argument that finally silenced the room."
+    },
+    {
+      "index": 7,
+      "text": "Nevertheless, the council decided to run a trial."
+    },
+    {
+      "index": 8,
+      "text": "Meanwhile, the local newspaper published articles for and against it."
+    },
+    {
+      "index": 9,
+      "text": "By contrast with the gloomy predictions, the results were striking: pollution fell dramatically, pedestrians began to browse in shops, and sales rose."
+    },
+    {
+      "index": 10,
+      "text": "However sceptical he had been, my grandfather eventually admitted that the square had never looked better."
+    },
+    {
+      "index": 11,
+      "text": "'What I feared was change,' he told me over coffee."
+    },
+    {
+      "index": 12,
+      "text": "'What I got was a nicer place to sit.'"
+    },
+    {
+      "index": 13,
+      "text": "He now meets his friends there every morning."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

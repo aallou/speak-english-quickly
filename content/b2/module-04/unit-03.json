@@ -1,0 +1,233 @@
+{
+  "level": "B2",
+  "module": 4,
+  "module_title_fr": "Aventures",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m04-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "The wild swimmer",
+  "theme_fr": "Repousser ses limites",
+  "passage": {
+    "title": "The wild swimmer",
+    "text": "Every morning at dawn, whatever the weather, Siobhan walks down to the harbour in her small Irish village and swims in the sea. In winter, the water is often below eight degrees. She started five years ago, after a difficult divorce left her struggling with anxiety and insomnia. A friend persuaded her to try what she called 'wild swimming'. The first time, the cold was so intense that Siobhan could barely breathe, and she lasted less than a minute. Yet she felt something she hadn't felt in months: completely alive. Now she is part of a group of around twenty swimmers, aged between nineteen and eighty-one, who meet every day. Scientists are beginning to study the effects of cold water on mental health. Some research suggests that regular immersion can reduce inflammation and improve mood, although experts warn that it carries real risks, such as cold-water shock and hypothermia, and should never be done alone. Siobhan takes these warnings seriously. She always swims with others and never stays in too long. Last summer, she swam across the bay, a distance of four kilometres, to raise money for a mental health charity. 'The sea didn't fix my problems,' she says. 'But it reminded me that I'm stronger than I thought.'",
+    "word_count": 209
+  },
+  "grammar": {
+    "title_fr": "Les adjectifs et adverbes de degré",
+    "explanation_fr": "Pour nuancer un adjectif, on utilise des adverbes de degré : slightly, fairly, quite, rather, really, extremely. Avec des adjectifs « extrêmes » (freezing, exhausted, terrifying), on utilise absolutely, completely ou utterly, et non very.",
+    "examples_en": [
+      "She felt completely alive.",
+      "The cold was so intense that she could barely breathe.",
+      "The water is absolutely freezing in January."
+    ],
+    "tip_fr": "On dit absolutely freezing ou very cold, mais jamais very freezing."
+  },
+  "vocabulary": [
+    {
+      "word": "dawn",
+      "part_of_speech": "n.",
+      "form_in_text": "dawn",
+      "definition_en": "the time when the sun rises",
+      "translation_fr": "aube",
+      "example_en": "We left at dawn."
+    },
+    {
+      "word": "harbour",
+      "part_of_speech": "n.",
+      "form_in_text": "harbour",
+      "definition_en": "a sheltered area of water for boats",
+      "translation_fr": "port",
+      "example_en": "The boats are in the harbour.",
+      "variant_us": "harbor",
+      "variant_uk": "harbour"
+    },
+    {
+      "word": "degree",
+      "part_of_speech": "n.",
+      "form_in_text": "degrees",
+      "definition_en": "a unit for measuring temperature",
+      "translation_fr": "degré",
+      "example_en": "It's thirty degrees today."
+    },
+    {
+      "word": "divorce",
+      "part_of_speech": "n.",
+      "form_in_text": "divorce",
+      "definition_en": "the legal end of a marriage",
+      "translation_fr": "divorce",
+      "example_en": "Their divorce was difficult."
+    },
+    {
+      "word": "anxiety",
+      "part_of_speech": "n.",
+      "form_in_text": "anxiety",
+      "definition_en": "a feeling of worry and nervousness",
+      "translation_fr": "anxiété",
+      "example_en": "She suffers from anxiety."
+    },
+    {
+      "word": "insomnia",
+      "part_of_speech": "n.",
+      "form_in_text": "insomnia",
+      "definition_en": "inability to sleep",
+      "translation_fr": "insomnie",
+      "example_en": "Stress can cause insomnia."
+    },
+    {
+      "word": "wild swimming",
+      "part_of_speech": "n.",
+      "form_in_text": "wild swimming",
+      "definition_en": "swimming in rivers, lakes or the sea",
+      "translation_fr": "baignade en eau libre",
+      "example_en": "Wild swimming is becoming popular."
+    },
+    {
+      "word": "barely",
+      "part_of_speech": "adv.",
+      "form_in_text": "barely",
+      "definition_en": "almost not",
+      "translation_fr": "à peine",
+      "example_en": "I could barely hear him."
+    },
+    {
+      "word": "immersion",
+      "part_of_speech": "n.",
+      "form_in_text": "immersion",
+      "definition_en": "putting something completely into a liquid",
+      "translation_fr": "immersion",
+      "example_en": "Cold water immersion can be dangerous."
+    },
+    {
+      "word": "inflammation",
+      "part_of_speech": "n.",
+      "form_in_text": "inflammation",
+      "definition_en": "a painful swelling in the body",
+      "translation_fr": "inflammation",
+      "example_en": "Ice reduces inflammation."
+    },
+    {
+      "word": "mood",
+      "part_of_speech": "n.",
+      "form_in_text": "mood",
+      "definition_en": "the way you feel at a particular time",
+      "translation_fr": "humeur",
+      "example_en": "She's in a good mood today."
+    },
+    {
+      "word": "hypothermia",
+      "part_of_speech": "n.",
+      "form_in_text": "hypothermia",
+      "definition_en": "a dangerously low body temperature",
+      "translation_fr": "hypothermie",
+      "example_en": "The climber was treated for hypothermia."
+    },
+    {
+      "word": "bay",
+      "part_of_speech": "n.",
+      "form_in_text": "bay",
+      "definition_en": "a part of the coast where the land curves inwards",
+      "translation_fr": "baie",
+      "example_en": "We sailed across the bay."
+    },
+    {
+      "word": "raise money",
+      "part_of_speech": "v.",
+      "form_in_text": "raise money",
+      "definition_en": "to collect money for a cause",
+      "translation_fr": "collecter des fonds",
+      "example_en": "We're raising money for the hospital."
+    },
+    {
+      "word": "charity",
+      "part_of_speech": "n.",
+      "form_in_text": "charity",
+      "definition_en": "an organisation that helps people",
+      "translation_fr": "association caritative",
+      "example_en": "She works for a children's charity."
+    }
+  ],
+  "speaking_prompts": [
+    "Would you try wild swimming? Why or why not?",
+    "Describe an experience using degree adverbs: slightly, rather, absolutely, completely.",
+    "Describe an activity that helps you feel better when you are stressed.",
+    "Should people push their physical limits? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Every morning at dawn, whatever the weather, Siobhan walks down to the harbour in her small Irish village and swims in the sea."
+    },
+    {
+      "index": 2,
+      "text": "In winter, the water is often below eight degrees."
+    },
+    {
+      "index": 3,
+      "text": "She started five years ago, after a difficult divorce left her struggling with anxiety and insomnia."
+    },
+    {
+      "index": 4,
+      "text": "A friend persuaded her to try what she called 'wild swimming'."
+    },
+    {
+      "index": 5,
+      "text": "The first time, the cold was so intense that Siobhan could barely breathe, and she lasted less than a minute."
+    },
+    {
+      "index": 6,
+      "text": "Yet she felt something she hadn't felt in months: completely alive."
+    },
+    {
+      "index": 7,
+      "text": "Now she is part of a group of around twenty swimmers, aged between nineteen and eighty-one, who meet every day."
+    },
+    {
+      "index": 8,
+      "text": "Scientists are beginning to study the effects of cold water on mental health."
+    },
+    {
+      "index": 9,
+      "text": "Some research suggests that regular immersion can reduce inflammation and improve mood, although experts warn that it carries real risks, such as cold-water shock and hypothermia, and should never be done alone."
+    },
+    {
+      "index": 10,
+      "text": "Siobhan takes these warnings seriously."
+    },
+    {
+      "index": 11,
+      "text": "She always swims with others and never stays in too long."
+    },
+    {
+      "index": 12,
+      "text": "Last summer, she swam across the bay, a distance of four kilometres, to raise money for a mental health charity."
+    },
+    {
+      "index": 13,
+      "text": "'The sea didn't fix my problems,' she says."
+    },
+    {
+      "index": 14,
+      "text": "'But it reminded me that I'm stronger than I thought.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}
