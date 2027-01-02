@@ -4,7 +4,7 @@ import { AppFrame } from '../_app/AppFrame';
 export default function DashboardPage() {
   return (
     <AppFrame>
-      <main className="container narrow">
+      <main className="container wide">
         <DashboardView />
       </main>
     </AppFrame>

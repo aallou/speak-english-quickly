@@ -91,6 +91,36 @@ test.describe('parcours apprenant', () => {
     await page.waitForURL(/\/niveaux\/B1$/, { timeout: 8000 });
   });
 
+  test('écoute comptée même onglet en arrière-plan, étapes suivantes verrouillées', async ({
+    page,
+  }) => {
+    await signIn(page, uniqueEmail('ecoute'));
+    await chooseAccentIfAsked(page);
+    // Onglet en arrière-plan ou fenêtre masquée : le navigateur suspend les animations
+    // (requestAnimationFrame). L'écoute doit quand même être comptée.
+    await page.addInitScript(() => {
+      window.requestAnimationFrame = () => 0;
+    });
+    await page.goto('/unites/b1-m01-unit-01');
+    await expect(page.getByTestId('listen-count')).toContainText('0 sur 3');
+    // Tant que le texte n'est pas débloqué, on ne peut pas sauter les étapes.
+    for (const step of ['shadow', 'read', 'vocabulary', 'speak'])
+      await expect(page.getByTestId(`step-${step}`)).toBeDisabled();
+    await page.evaluate(() => {
+      document.querySelector('audio')!.playbackRate = 4;
+    });
+    await page.locator('button.play').click();
+    // Sondage par minuterie : celui par défaut passe par requestAnimationFrame, coupé ici.
+    await page.waitForFunction(() => document.querySelector('audio')!.ended, null, {
+      polling: 250,
+      timeout: 45_000,
+    });
+    await expect(page.getByTestId('listen-count')).toContainText('1 sur 3');
+    await expect(page.getByText('Écoute comptée.')).toBeVisible();
+    await expect(page.getByTestId('step-shadow')).toBeDisabled();
+    await expectAccessible(page);
+  });
+
   test('le test de positionnement démarre', async ({ page }) => {
     await signIn(
       page,

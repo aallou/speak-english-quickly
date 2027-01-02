@@ -116,6 +116,11 @@ export const fr = {
   'unit.listenCount': 'Écoute {count} sur {required}',
   'unit.listenHint':
     'Écoutez le texte en entier {required} fois, sans le lire : le texte se débloque ensuite.',
+  'unit.steps': 'Étapes de l’unité',
+  'unit.listenNotCounted':
+    "Écoute non comptée : il faut écouter au moins 95 % de l'audio d'une traite, sans sauter de passage.",
+  'unit.stepOf': 'Étape {n} sur {total}',
+  'unit.stepLockedHint': 'Étape verrouillée : écoutez d’abord le texte {required} fois.',
   'unit.listenCounted': 'Écoute comptée.',
   'unit.textUnlocked': 'Texte débloqué : passez au shadowing.',
   'unit.guestHint': 'Connectez-vous pour que vos écoutes comptent et débloquent le texte.',

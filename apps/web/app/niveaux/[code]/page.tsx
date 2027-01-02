@@ -19,7 +19,7 @@ export default async function LevelPage({ params }: { params: Promise<{ code: st
   const locale = await getLocale();
   return (
     <AppFrame footer={<SiteFooter locale={locale} />}>
-      <main className="container">
+      <main className="container wide">
         <LevelView code={decodeURIComponent(code)} />
       </main>
     </AppFrame>

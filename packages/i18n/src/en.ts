@@ -117,6 +117,11 @@ export const en: Record<keyof typeof fr, string> = {
   'unit.listenCount': 'Listen {count} of {required}',
   'unit.listenHint':
     'Listen to the whole text {required} times without reading it: the text then unlocks.',
+  'unit.steps': 'Unit steps',
+  'unit.listenNotCounted':
+    'Listen not counted: play at least 95% of the audio in one go, without skipping.',
+  'unit.stepOf': 'Step {n} of {total}',
+  'unit.stepLockedHint': 'Locked step: listen to the text {required} times first.',
   'unit.listenCounted': 'Listen counted.',
   'unit.textUnlocked': 'Text unlocked: move on to shadowing.',
   'unit.guestHint': 'Sign in so your listens count and unlock the text.',

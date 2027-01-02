@@ -56,10 +56,25 @@ export function useUnitAudio(
     setPlaying(false);
 
     let raf = 0;
-    const tick = () => {
+    /**
+     * Compte la part jouée depuis le dernier relevé. Appelé par l'animation (affichage fluide)
+     * ET par l'événement timeupdate : le navigateur suspend les animations quand l'onglet est
+     * en arrière-plan ou la fenêtre masquée, mais continue d'émettre timeupdate. Sans lui, une
+     * écoute faite en regardant ailleurs n'était jamais comptée (« Écoute 0 sur 3 »).
+     */
+    const track = (playing: boolean) => {
       const ms = el.currentTime * 1000;
-      if (!el.paused) trackerRef.current?.mark(lastPosRef.current, ms);
+      if (playing) trackerRef.current?.mark(lastPosRef.current, ms);
       lastPosRef.current = ms;
+      const t = trackerRef.current;
+      if (t && !reportedRef.current && t.playedMs >= durationMs * 0.95) {
+        reportedRef.current = true;
+        onCompleteRef.current(t.playedMs);
+      }
+      return ms;
+    };
+    const tick = () => {
+      const ms = track(!el.paused);
       setPositionMs(ms);
       if (stopAtRef.current !== null && ms >= stopAtRef.current) {
         el.pause();
@@ -68,12 +83,14 @@ export function useUnitAudio(
         onStopRef.current = null;
         cb?.();
       }
-      const t = trackerRef.current;
-      if (t && !reportedRef.current && t.playedMs >= durationMs * 0.95) {
-        reportedRef.current = true;
-        onCompleteRef.current(t.playedMs);
-      }
       if (!el.paused) raf = requestAnimationFrame(tick);
+    };
+    const onTimeUpdate = () => {
+      if (!el.paused) track(true);
+    };
+    // Un saut (barre de position, clic sur un mot) n'est pas une écoute continue.
+    const onSeeking = () => {
+      lastPosRef.current = el.currentTime * 1000;
     };
     const onPlay = () => {
       setPlaying(true);
@@ -83,10 +100,11 @@ export function useUnitAudio(
     const onPause = () => {
       setPlaying(false);
       cancelAnimationFrame(raf);
-      tick();
+      // Le dernier morceau joué avant la pause (ou la fin) compte aussi.
+      setPositionMs(track(true));
     };
     const onEnded = () => {
-      tick();
+      setPositionMs(track(true));
       // Écoute suivante : on repart de zéro.
       trackerRef.current?.reset();
       reportedRef.current = false;
@@ -106,6 +124,8 @@ export function useUnitAudio(
     el.addEventListener('pause', onPause);
     el.addEventListener('ended', onEnded);
     el.addEventListener('error', onError);
+    el.addEventListener('timeupdate', onTimeUpdate);
+    el.addEventListener('seeking', onSeeking);
     return () => {
       cancelAnimationFrame(raf);
       el.pause();
@@ -114,6 +134,8 @@ export function useUnitAudio(
       el.removeEventListener('pause', onPause);
       el.removeEventListener('ended', onEnded);
       el.removeEventListener('error', onError);
+      el.removeEventListener('timeupdate', onTimeUpdate);
+      el.removeEventListener('seeking', onSeeking);
     };
   }, [fileKey, info.status, accent, unit.slug]);
 

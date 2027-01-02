@@ -9,7 +9,7 @@ export default async function ActivatePage({
   const { niveau } = await searchParams;
   return (
     <AppFrame>
-      <main className="container narrow">
+      <main className="container">
         <ActivateForm level={niveau ?? null} />
       </main>
     </AppFrame>
