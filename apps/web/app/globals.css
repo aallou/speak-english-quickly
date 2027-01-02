@@ -290,9 +290,8 @@ a {
   text-decoration: none;
 }
 .disabled {
-  /* Pas d'opacité : elle fait tomber le contraste du texte sous 4,5:1. */
-  background: var(--color-beige);
-  border-style: dashed;
+  /* Niveau pas encore disponible : texte grisé, sans opacité (contraste ≥ 4,5:1) ni cadre. */
+  color: var(--color-muted);
 }
 .module-title {
   margin: 2px 0 0;
