@@ -1,0 +1,235 @@
+{
+  "level": "B2+",
+  "module": 12,
+  "module_title_fr": "Choisir sa vie",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m12-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Letter to my younger self",
+  "theme_fr": "Regarder le chemin parcouru",
+  "passage": {
+    "title": "Letter to my younger self",
+    "text": "Dear sixteen-year-old me, I know you're convinced that your life will be ruined if you don't get into the right university. It won't: you won't get in, as it happens, and it will turn out to be one of the best things that ever happened to you. Had you gone there, you would never have met the people who shaped the next twenty years. I wish I could tell you to worry less, but you wouldn't listen. So instead, here are a few things I've learnt. First, the people who matter are not those who impress you, but those who stay. Second, failure is far from final. Not once has a setback stopped me for good, even when it felt like the end of the world at the time. Third, it's never too late to change direction. You'll switch careers twice, learn a language at thirty-five and discover that you love running, of all things. Whatever you do, don't waste time trying to be who other people expect. Be kind to Mum, who is doing her best, and please wear sunscreen. If only somebody had told me all this at your age, I might have saved myself a lot of sleepless nights. Then again, perhaps I needed to find out for myself. With love and a little impatience, your older self.",
+    "word_count": 221
+  },
+  "grammar": {
+    "title_fr": "Révision générale du niveau B2+",
+    "explanation_fr": "Ce texte réunit plusieurs structures du niveau : le conditionnel inversé (Had you gone…), les regrets (I wish I could, If only somebody had told me), l'inversion après une expression négative (Not once has…), far from, whatever et turn out to be.",
+    "examples_en": [
+      "Had you gone there, you would never have met them.",
+      "Not once has a setback stopped me for good.",
+      "If only somebody had told me all this at your age."
+    ],
+    "tip_fr": "Then again signifie « d'un autre côté, cela dit » et nuance ce qui précède."
+  },
+  "vocabulary": [
+    {
+      "word": "ruin",
+      "part_of_speech": "v.",
+      "form_in_text": "ruined",
+      "definition_en": "to destroy or spoil completely",
+      "translation_fr": "gâcher, ruiner",
+      "example_en": "The rain ruined our picnic."
+    },
+    {
+      "word": "as it happens",
+      "part_of_speech": "expr.",
+      "form_in_text": "as it happens",
+      "definition_en": "actually, by chance",
+      "translation_fr": "en l'occurrence, justement",
+      "example_en": "As it happens, I know her brother."
+    },
+    {
+      "word": "shape",
+      "part_of_speech": "v.",
+      "form_in_text": "shaped",
+      "definition_en": "to influence the development of",
+      "translation_fr": "façonner",
+      "example_en": "Her childhood shaped her values."
+    },
+    {
+      "word": "impress",
+      "part_of_speech": "v.",
+      "form_in_text": "impress",
+      "definition_en": "to make someone admire you",
+      "translation_fr": "impressionner",
+      "example_en": "He tried to impress his boss."
+    },
+    {
+      "word": "final",
+      "part_of_speech": "adj.",
+      "form_in_text": "final",
+      "definition_en": "that cannot be changed",
+      "translation_fr": "définitif",
+      "example_en": "The decision is final."
+    },
+    {
+      "word": "not once",
+      "part_of_speech": "expr.",
+      "form_in_text": "Not once",
+      "definition_en": "never, not a single time",
+      "translation_fr": "pas une seule fois",
+      "example_en": "Not once did he complain."
+    },
+    {
+      "word": "for good",
+      "part_of_speech": "expr.",
+      "form_in_text": "for good",
+      "definition_en": "permanently",
+      "translation_fr": "pour de bon",
+      "example_en": "She left the country for good."
+    },
+    {
+      "word": "switch",
+      "part_of_speech": "v.",
+      "form_in_text": "switch",
+      "definition_en": "to change from one thing to another",
+      "translation_fr": "changer de",
+      "example_en": "He switched jobs last year."
+    },
+    {
+      "word": "of all things",
+      "part_of_speech": "expr.",
+      "form_in_text": "of all things",
+      "definition_en": "used to show surprise",
+      "translation_fr": "entre toutes choses, allez savoir",
+      "example_en": "She became a clown, of all things!"
+    },
+    {
+      "word": "waste",
+      "part_of_speech": "v.",
+      "form_in_text": "waste",
+      "definition_en": "to use badly or without purpose",
+      "translation_fr": "gaspiller, perdre",
+      "example_en": "Don't waste your time."
+    },
+    {
+      "word": "sunscreen",
+      "part_of_speech": "n.",
+      "form_in_text": "sunscreen",
+      "definition_en": "cream that protects skin from the sun",
+      "translation_fr": "crème solaire",
+      "example_en": "Put on some sunscreen."
+    },
+    {
+      "word": "if only",
+      "part_of_speech": "expr.",
+      "form_in_text": "If only",
+      "definition_en": "used to express a strong wish or regret",
+      "translation_fr": "si seulement",
+      "example_en": "If only I had listened to you."
+    },
+    {
+      "word": "sleepless",
+      "part_of_speech": "adj.",
+      "form_in_text": "sleepless",
+      "definition_en": "without sleep",
+      "translation_fr": "blanc, sans sommeil",
+      "example_en": "I had a sleepless night."
+    },
+    {
+      "word": "then again",
+      "part_of_speech": "expr.",
+      "form_in_text": "Then again",
+      "definition_en": "on the other hand",
+      "translation_fr": "cela dit, d'un autre côté",
+      "example_en": "It's expensive. Then again, it's good quality."
+    },
+    {
+      "word": "impatience",
+      "part_of_speech": "n.",
+      "form_in_text": "impatience",
+      "definition_en": "the feeling of wanting things to happen quickly",
+      "translation_fr": "impatience",
+      "example_en": "She couldn't hide her impatience."
+    }
+  ],
+  "speaking_prompts": [
+    "What would you tell your younger self?",
+    "Express three regrets or wishes using If only and I wish.",
+    "Describe a failure that turned out to be a good thing.",
+    "Is it better to learn from others or from your own mistakes? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Dear sixteen-year-old me, I know you're convinced that your life will be ruined if you don't get into the right university."
+    },
+    {
+      "index": 2,
+      "text": "It won't: you won't get in, as it happens, and it will turn out to be one of the best things that ever happened to you."
+    },
+    {
+      "index": 3,
+      "text": "Had you gone there, you would never have met the people who shaped the next twenty years."
+    },
+    {
+      "index": 4,
+      "text": "I wish I could tell you to worry less, but you wouldn't listen."
+    },
+    {
+      "index": 5,
+      "text": "So instead, here are a few things I've learnt."
+    },
+    {
+      "index": 6,
+      "text": "First, the people who matter are not those who impress you, but those who stay."
+    },
+    {
+      "index": 7,
+      "text": "Second, failure is far from final."
+    },
+    {
+      "index": 8,
+      "text": "Not once has a setback stopped me for good, even when it felt like the end of the world at the time."
+    },
+    {
+      "index": 9,
+      "text": "Third, it's never too late to change direction."
+    },
+    {
+      "index": 10,
+      "text": "You'll switch careers twice, learn a language at thirty-five and discover that you love running, of all things."
+    },
+    {
+      "index": 11,
+      "text": "Whatever you do, don't waste time trying to be who other people expect."
+    },
+    {
+      "index": 12,
+      "text": "Be kind to Mum, who is doing her best, and please wear sunscreen."
+    },
+    {
+      "index": 13,
+      "text": "If only somebody had told me all this at your age, I might have saved myself a lot of sleepless nights."
+    },
+    {
+      "index": 14,
+      "text": "Then again, perhaps I needed to find out for myself."
+    },
+    {
+      "index": 15,
+      "text": "With love and a little impatience, your older self."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

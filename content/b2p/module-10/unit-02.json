@@ -1,0 +1,223 @@
+{
+  "level": "B2+",
+  "module": 10,
+  "module_title_fr": "Nature et risques",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m10-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Wildfire season",
+  "theme_fr": "Quand la forêt brûle",
+  "passage": {
+    "title": "Wildfire season",
+    "text": "For most of her childhood, Elena spent every summer at her grandparents' house in the hills of Catalonia, surrounded by pine forests. Two summers ago, she watched on the news as a wildfire swept through the valley, forcing thousands of residents to evacuate. Her grandparents' house survived, but the forest around it was reduced to ash. Wildfires are a natural part of many ecosystems, but experts say they are becoming larger, more frequent and harder to control. Longer, hotter droughts dry out vegetation, turning forests into fuel. At the same time, the abandonment of rural areas means that fields which once acted as natural firebreaks have been overtaken by dense undergrowth. Most fires, however, are started by people, whether deliberately or through carelessness, such as a discarded cigarette or sparks from machinery. Authorities now impose strict bans on barbecues and certain agricultural work during high-risk periods. Some regions are rediscovering traditional practices, such as using goats and sheep to graze undergrowth, or controlled burning in winter to reduce fuel. Elena now volunteers with a local association that replants native trees more resistant to fire, such as cork oaks. 'It will take decades for the forest to recover,' she says. 'But I'd rather plant something than just feel sad about what we lost.'",
+    "word_count": 212
+  },
+  "grammar": {
+    "title_fr": "Les structures causales et les mots de liaison",
+    "explanation_fr": "Pour expliquer des causes et des effets, on utilise turn X into Y, mean that, lead to, result in, whether… or. Whether deliberately or through carelessness présente deux possibilités. It will take + durée + for + nom + to exprime le temps nécessaire.",
+    "examples_en": [
+      "Droughts turn forests into fuel.",
+      "The abandonment of rural areas means that fields have been overtaken.",
+      "It will take decades for the forest to recover."
+    ],
+    "tip_fr": "Result in + effet / result from + cause : The fire resulted from carelessness."
+  },
+  "vocabulary": [
+    {
+      "word": "pine",
+      "part_of_speech": "n.",
+      "form_in_text": "pine",
+      "definition_en": "a tree with needles that stays green all year",
+      "translation_fr": "pin",
+      "example_en": "The hills are covered in pine trees."
+    },
+    {
+      "word": "wildfire",
+      "part_of_speech": "n.",
+      "form_in_text": "wildfire",
+      "definition_en": "a large fire in a forest or countryside",
+      "translation_fr": "feu de forêt",
+      "example_en": "The wildfire destroyed hundreds of homes."
+    },
+    {
+      "word": "sweep through",
+      "part_of_speech": "v.",
+      "form_in_text": "swept through",
+      "definition_en": "to move quickly across an area",
+      "translation_fr": "ravager, balayer",
+      "example_en": "A storm swept through the region."
+    },
+    {
+      "word": "evacuate",
+      "part_of_speech": "v.",
+      "form_in_text": "evacuate",
+      "definition_en": "to leave a dangerous place",
+      "translation_fr": "évacuer",
+      "example_en": "Residents were told to evacuate."
+    },
+    {
+      "word": "ash",
+      "part_of_speech": "n.",
+      "form_in_text": "ash",
+      "definition_en": "the grey powder left after burning",
+      "translation_fr": "cendre",
+      "example_en": "The house was reduced to ash."
+    },
+    {
+      "word": "drought",
+      "part_of_speech": "n.",
+      "form_in_text": "droughts",
+      "definition_en": "a long period without rain",
+      "translation_fr": "sécheresse",
+      "example_en": "The drought lasted two years."
+    },
+    {
+      "word": "vegetation",
+      "part_of_speech": "n.",
+      "form_in_text": "vegetation",
+      "definition_en": "plants in general",
+      "translation_fr": "végétation",
+      "example_en": "The vegetation is very dry."
+    },
+    {
+      "word": "abandonment",
+      "part_of_speech": "n.",
+      "form_in_text": "abandonment",
+      "definition_en": "the act of leaving a place for good",
+      "translation_fr": "abandon",
+      "example_en": "The abandonment of farms is a problem."
+    },
+    {
+      "word": "firebreak",
+      "part_of_speech": "n.",
+      "form_in_text": "firebreaks",
+      "definition_en": "a strip of land cleared to stop fire spreading",
+      "translation_fr": "coupe-feu",
+      "example_en": "Firebreaks protect the village."
+    },
+    {
+      "word": "undergrowth",
+      "part_of_speech": "n.",
+      "form_in_text": "undergrowth",
+      "definition_en": "bushes and plants under trees",
+      "translation_fr": "broussailles, sous-bois",
+      "example_en": "The path was hidden by undergrowth."
+    },
+    {
+      "word": "carelessness",
+      "part_of_speech": "n.",
+      "form_in_text": "carelessness",
+      "definition_en": "lack of attention",
+      "translation_fr": "négligence",
+      "example_en": "The accident was caused by carelessness."
+    },
+    {
+      "word": "discard",
+      "part_of_speech": "v.",
+      "form_in_text": "discarded",
+      "definition_en": "to throw away",
+      "translation_fr": "jeter",
+      "example_en": "Don't discard your rubbish here."
+    },
+    {
+      "word": "spark",
+      "part_of_speech": "n.",
+      "form_in_text": "sparks",
+      "definition_en": "a tiny burning piece",
+      "translation_fr": "étincelle",
+      "example_en": "Sparks flew from the fire."
+    },
+    {
+      "word": "graze",
+      "part_of_speech": "v.",
+      "form_in_text": "graze",
+      "definition_en": "(of animals) to eat grass",
+      "translation_fr": "brouter",
+      "example_en": "Sheep graze in the field."
+    },
+    {
+      "word": "native",
+      "part_of_speech": "adj.",
+      "form_in_text": "native",
+      "definition_en": "naturally existing in a place",
+      "translation_fr": "indigène, local",
+      "example_en": "Plant native species in your garden."
+    }
+  ],
+  "speaking_prompts": [
+    "Has your region been affected by fires, floods or storms?",
+    "Explain the causes of a problem using turn… into, mean that and lead to.",
+    "Describe a natural place you love and how it is changing.",
+    "Who should pay for the damage caused by natural disasters? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "For most of her childhood, Elena spent every summer at her grandparents' house in the hills of Catalonia, surrounded by pine forests."
+    },
+    {
+      "index": 2,
+      "text": "Two summers ago, she watched on the news as a wildfire swept through the valley, forcing thousands of residents to evacuate."
+    },
+    {
+      "index": 3,
+      "text": "Her grandparents' house survived, but the forest around it was reduced to ash."
+    },
+    {
+      "index": 4,
+      "text": "Wildfires are a natural part of many ecosystems, but experts say they are becoming larger, more frequent and harder to control."
+    },
+    {
+      "index": 5,
+      "text": "Longer, hotter droughts dry out vegetation, turning forests into fuel."
+    },
+    {
+      "index": 6,
+      "text": "At the same time, the abandonment of rural areas means that fields which once acted as natural firebreaks have been overtaken by dense undergrowth."
+    },
+    {
+      "index": 7,
+      "text": "Most fires, however, are started by people, whether deliberately or through carelessness, such as a discarded cigarette or sparks from machinery."
+    },
+    {
+      "index": 8,
+      "text": "Authorities now impose strict bans on barbecues and certain agricultural work during high-risk periods."
+    },
+    {
+      "index": 9,
+      "text": "Some regions are rediscovering traditional practices, such as using goats and sheep to graze undergrowth, or controlled burning in winter to reduce fuel."
+    },
+    {
+      "index": 10,
+      "text": "Elena now volunteers with a local association that replants native trees more resistant to fire, such as cork oaks."
+    },
+    {
+      "index": 11,
+      "text": "'It will take decades for the forest to recover,' she says."
+    },
+    {
+      "index": 12,
+      "text": "'But I'd rather plant something than just feel sad about what we lost.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

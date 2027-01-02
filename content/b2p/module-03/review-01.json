@@ -1,0 +1,235 @@
+{
+  "level": "B2+",
+  "module": 3,
+  "module_title_fr": "Justice et société",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m03-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Justice in question",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Justice in question",
+    "text": "Last year, my uncle was summoned for jury duty in a fraud case. His first reaction was irritation, as he had to close his shop for two weeks. But the trial proved absorbing. The defendant was alleged to have run a fraudulent scheme that had robbed pensioners of their savings. After days of testimony from barristers and witnesses, the jury began its deliberation. Some jurors were convinced of his guilt, while others had doubts. Eventually, they reached a unanimous verdict. Around the same time, a local teenager got caught shoplifting and was offered restorative justice instead of prosecution. He met the shop owner face to face and did community service at a food bank. My uncle found both stories made him think. He had always been cynical about justice, assuming the system was to blame for most problems. Now he believes it works best when ordinary people confront offenders with the human consequences of their actions. 'Justice isn't just about punishment,' he says. 'It's about responsibility.'",
+    "word_count": 166
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "summon",
+      "from_unit": 3
+    },
+    {
+      "word": "jury duty",
+      "from_unit": 3
+    },
+    {
+      "word": "irritation",
+      "from_unit": 3
+    },
+    {
+      "word": "absorbing",
+      "from_unit": 3
+    },
+    {
+      "word": "defendant",
+      "from_unit": 3
+    },
+    {
+      "word": "allege",
+      "from_unit": 1
+    },
+    {
+      "word": "fraudulent",
+      "from_unit": 3
+    },
+    {
+      "word": "testimony",
+      "from_unit": 1
+    },
+    {
+      "word": "barrister",
+      "from_unit": 3
+    },
+    {
+      "word": "deliberation",
+      "from_unit": 3
+    },
+    {
+      "word": "guilt",
+      "from_unit": 3
+    },
+    {
+      "word": "unanimous",
+      "from_unit": 3
+    },
+    {
+      "word": "verdict",
+      "from_unit": 3
+    },
+    {
+      "word": "get caught",
+      "from_unit": 2
+    },
+    {
+      "word": "shoplift",
+      "from_unit": 2
+    },
+    {
+      "word": "restorative justice",
+      "from_unit": 2
+    },
+    {
+      "word": "prosecution",
+      "from_unit": 2
+    },
+    {
+      "word": "face to face",
+      "from_unit": 2
+    },
+    {
+      "word": "community service",
+      "from_unit": 2
+    },
+    {
+      "word": "cynical",
+      "from_unit": 3
+    },
+    {
+      "word": "confront",
+      "from_unit": 2
+    },
+    {
+      "word": "offender",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Be to et passif impersonnel",
+      "items": [
+        {
+          "sentence": "People say he ran a fraudulent scheme. → He is alleged ___ run a fraudulent scheme.",
+          "answer": "to have"
+        },
+        {
+          "sentence": "The verdict ___ to be announced tomorrow. (c'est prévu)",
+          "answer": "is"
+        }
+      ]
+    },
+    {
+      "point": "Le passif avec get",
+      "items": [
+        {
+          "sentence": "The teenager ___ caught shoplifting.",
+          "answer": "got"
+        },
+        {
+          "sentence": "He thought he could get ___ with it.",
+          "answer": "away"
+        }
+      ]
+    },
+    {
+      "point": "Noms abstraits et prépositions",
+      "items": [
+        {
+          "sentence": "Some jurors had doubts ___ his guilt.",
+          "answer": "about"
+        },
+        {
+          "sentence": "He has no faith ___ the system.",
+          "answer": "in"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a case of justice or injustice you have heard about. Use at least four words from this module.",
+    "Report a crime story using be alleged to and got caught.",
+    "Describe the role of a jury or a judge.",
+    "What is the purpose of punishment? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last year, my uncle was summoned for jury duty in a fraud case."
+    },
+    {
+      "index": 2,
+      "text": "His first reaction was irritation, as he had to close his shop for two weeks."
+    },
+    {
+      "index": 3,
+      "text": "But the trial proved absorbing."
+    },
+    {
+      "index": 4,
+      "text": "The defendant was alleged to have run a fraudulent scheme that had robbed pensioners of their savings."
+    },
+    {
+      "index": 5,
+      "text": "After days of testimony from barristers and witnesses, the jury began its deliberation."
+    },
+    {
+      "index": 6,
+      "text": "Some jurors were convinced of his guilt, while others had doubts."
+    },
+    {
+      "index": 7,
+      "text": "Eventually, they reached a unanimous verdict."
+    },
+    {
+      "index": 8,
+      "text": "Around the same time, a local teenager got caught shoplifting and was offered restorative justice instead of prosecution."
+    },
+    {
+      "index": 9,
+      "text": "He met the shop owner face to face and did community service at a food bank."
+    },
+    {
+      "index": 10,
+      "text": "My uncle found both stories made him think."
+    },
+    {
+      "index": 11,
+      "text": "He had always been cynical about justice, assuming the system was to blame for most problems."
+    },
+    {
+      "index": 12,
+      "text": "Now he believes it works best when ordinary people confront offenders with the human consequences of their actions."
+    },
+    {
+      "index": 13,
+      "text": "'Justice isn't just about punishment,' he says."
+    },
+    {
+      "index": 14,
+      "text": "'It's about responsibility.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

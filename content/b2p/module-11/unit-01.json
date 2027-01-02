@@ -1,0 +1,229 @@
+{
+  "level": "B2+",
+  "module": 11,
+  "module_title_fr": "Relations humaines",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m11-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The reunion",
+  "theme_fr": "Retrouver un ami perdu de vue",
+  "passage": {
+    "title": "The reunion",
+    "text": "No sooner had Tom posted an old school photo online than a message appeared from someone he hadn't spoken to in twenty-five years. It was Ravi, his best friend from primary school, who had moved to Canada with his family when they were both eleven. For a few years they had written letters, but gradually the letters stopped, as such friendships often do. Tom had occasionally wondered what had become of him. What surprised him most, when they finally spoke on a video call, was how quickly the old familiarity returned. Within minutes, they were laughing at the same jokes and finishing each other's sentences. It was Ravi who suggested meeting in person. Last summer, Tom flew to Toronto and spent a week with Ravi and his family. Psychologists say that childhood friendships can be surprisingly easy to revive, because they are rooted in a shared identity formed before adult roles and responsibilities took over. Rekindling old friendships can also be good for our wellbeing, as many adults find it harder to make new close friends later in life. Not every reunion goes well, of course; sometimes people have simply grown apart. But for Tom, the experience was a revelation. 'What I'd forgotten,' he says, 'is how much of who I am started with him.'",
+    "word_count": 215
+  },
+  "grammar": {
+    "title_fr": "Les structures emphatiques : it was… who, what… is",
+    "explanation_fr": "Pour mettre un élément en relief, on utilise une phrase clivée : It is / was + élément + who / that… ou What + proposition + is / was… Cela permet d'insister sur une personne, une chose ou une idée. No sooner… than est suivi d'une inversion au past perfect.",
+    "examples_en": [
+      "It was Ravi who suggested meeting in person.",
+      "What surprised him most was how quickly the old familiarity returned.",
+      "No sooner had Tom posted the photo than a message appeared."
+    ],
+    "tip_fr": "On peut aussi dire All I want is… (« tout ce que je veux, c'est… ») : All I needed was a phone call."
+  },
+  "vocabulary": [
+    {
+      "word": "no sooner… than",
+      "part_of_speech": "expr.",
+      "form_in_text": "No sooner",
+      "definition_en": "immediately after",
+      "translation_fr": "à peine… que",
+      "example_en": "No sooner had I arrived than it started raining."
+    },
+    {
+      "word": "primary school",
+      "part_of_speech": "n.",
+      "form_in_text": "primary school",
+      "definition_en": "a school for children aged 5 to 11",
+      "translation_fr": "école primaire",
+      "example_en": "We met at primary school.",
+      "variant_us": "elementary school",
+      "variant_uk": "primary school"
+    },
+    {
+      "word": "gradually",
+      "part_of_speech": "adv.",
+      "form_in_text": "gradually",
+      "definition_en": "slowly, over time",
+      "translation_fr": "progressivement",
+      "example_en": "The weather gradually improved."
+    },
+    {
+      "word": "become of",
+      "part_of_speech": "v.",
+      "form_in_text": "become of",
+      "definition_en": "to happen to someone",
+      "translation_fr": "devenir",
+      "example_en": "What became of your old friends?"
+    },
+    {
+      "word": "familiarity",
+      "part_of_speech": "n.",
+      "form_in_text": "familiarity",
+      "definition_en": "a feeling of knowing someone well",
+      "translation_fr": "familiarité, complicité",
+      "example_en": "There was an easy familiarity between them."
+    },
+    {
+      "word": "in person",
+      "part_of_speech": "expr.",
+      "form_in_text": "in person",
+      "definition_en": "physically present",
+      "translation_fr": "en personne",
+      "example_en": "I'd like to meet you in person."
+    },
+    {
+      "word": "revive",
+      "part_of_speech": "v.",
+      "form_in_text": "revive",
+      "definition_en": "to bring back to life",
+      "translation_fr": "raviver",
+      "example_en": "They tried to revive the old tradition."
+    },
+    {
+      "word": "rooted in",
+      "part_of_speech": "adj.",
+      "form_in_text": "rooted in",
+      "definition_en": "based on",
+      "translation_fr": "ancré dans",
+      "example_en": "The festival is rooted in history."
+    },
+    {
+      "word": "take over",
+      "part_of_speech": "v.",
+      "form_in_text": "took over",
+      "definition_en": "to become more important than something else",
+      "translation_fr": "prendre le dessus",
+      "example_en": "Work took over his life."
+    },
+    {
+      "word": "rekindle",
+      "part_of_speech": "v.",
+      "form_in_text": "Rekindling",
+      "definition_en": "to make a feeling active again",
+      "translation_fr": "raviver, rallumer",
+      "example_en": "They rekindled their romance."
+    },
+    {
+      "word": "wellbeing",
+      "part_of_speech": "n.",
+      "form_in_text": "wellbeing",
+      "definition_en": "the state of being healthy and happy",
+      "translation_fr": "bien-être",
+      "example_en": "Exercise improves wellbeing."
+    },
+    {
+      "word": "reunion",
+      "part_of_speech": "n.",
+      "form_in_text": "reunion",
+      "definition_en": "a meeting of people after a long time",
+      "translation_fr": "retrouvailles",
+      "example_en": "We had a family reunion."
+    },
+    {
+      "word": "grow apart",
+      "part_of_speech": "v.",
+      "form_in_text": "grown apart",
+      "definition_en": "to become less close over time",
+      "translation_fr": "s'éloigner",
+      "example_en": "The friends grew apart after university."
+    },
+    {
+      "word": "revelation",
+      "part_of_speech": "n.",
+      "form_in_text": "revelation",
+      "definition_en": "a surprising and important discovery",
+      "translation_fr": "révélation",
+      "example_en": "The book was a revelation to me."
+    },
+    {
+      "word": "it was… who",
+      "part_of_speech": "expr.",
+      "form_in_text": "It was Ravi who",
+      "definition_en": "used to emphasise a person",
+      "translation_fr": "c'est… qui",
+      "example_en": "It was my mother who taught me to cook."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever got back in touch with an old friend?",
+    "Emphasise three facts about your life using It was… who and What I… was.",
+    "Describe a childhood friend and what became of them.",
+    "Can friendships survive distance? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "No sooner had Tom posted an old school photo online than a message appeared from someone he hadn't spoken to in twenty-five years."
+    },
+    {
+      "index": 2,
+      "text": "It was Ravi, his best friend from primary school, who had moved to Canada with his family when they were both eleven."
+    },
+    {
+      "index": 3,
+      "text": "For a few years they had written letters, but gradually the letters stopped, as such friendships often do."
+    },
+    {
+      "index": 4,
+      "text": "Tom had occasionally wondered what had become of him."
+    },
+    {
+      "index": 5,
+      "text": "What surprised him most, when they finally spoke on a video call, was how quickly the old familiarity returned."
+    },
+    {
+      "index": 6,
+      "text": "Within minutes, they were laughing at the same jokes and finishing each other's sentences."
+    },
+    {
+      "index": 7,
+      "text": "It was Ravi who suggested meeting in person."
+    },
+    {
+      "index": 8,
+      "text": "Last summer, Tom flew to Toronto and spent a week with Ravi and his family."
+    },
+    {
+      "index": 9,
+      "text": "Psychologists say that childhood friendships can be surprisingly easy to revive, because they are rooted in a shared identity formed before adult roles and responsibilities took over."
+    },
+    {
+      "index": 10,
+      "text": "Rekindling old friendships can also be good for our wellbeing, as many adults find it harder to make new close friends later in life."
+    },
+    {
+      "index": 11,
+      "text": "Not every reunion goes well, of course; sometimes people have simply grown apart."
+    },
+    {
+      "index": 12,
+      "text": "But for Tom, the experience was a revelation."
+    },
+    {
+      "index": 13,
+      "text": "'What I'd forgotten,' he says, 'is how much of who I am started with him.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

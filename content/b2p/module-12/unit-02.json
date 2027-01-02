@@ -1,0 +1,233 @@
+{
+  "level": "B2+",
+  "module": 12,
+  "module_title_fr": "Choisir sa vie",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m12-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Less is more",
+  "theme_fr": "Vivre avec moins",
+  "passage": {
+    "title": "Less is more",
+    "text": "Three years ago, Jonas and his partner Lea sold most of their possessions, left their three-bedroom house in Hamburg and moved into a converted van. It wasn't a sudden decision. They had been feeling for some time that their lives revolved around paying for things they barely used. 'We were working harder and harder to afford a house full of stuff,' Jonas explains, 'and we never had time to enjoy any of it.' They are part of a growing minimalist movement, whose followers argue that owning less can lead to greater freedom and happiness. Research offers some support: studies suggest that spending money on experiences tends to bring more lasting satisfaction than spending it on material goods. Yet minimalism has its critics. Some point out that choosing to own less is a privilege available mainly to those who could afford more, and that for people on low incomes, having little is not a lifestyle choice. Others note that minimalism itself has become a marketing trend, with expensive 'minimalist' products sold to consumers. Jonas and Lea are candid about the downsides: the van gets cold in winter, and privacy is limited. Nevertheless, they have no plans to go back. 'What we've gained,' says Lea, 'is time. And whoever said time is money got it the wrong way round. Time is worth far more.'",
+    "word_count": 222
+  },
+  "grammar": {
+    "title_fr": "Révision : les relatives avancées et les concessions",
+    "explanation_fr": "Whose introduit un possessif dans une relative. Yet, nevertheless et however introduisent une concession. Whoever signifie « quiconque, celui qui ». What + proposition en tête de phrase met une idée en relief.",
+    "examples_en": [
+      "They are part of a movement whose followers argue that owning less brings freedom.",
+      "Nevertheless, they have no plans to go back.",
+      "Whoever said time is money got it the wrong way round."
+    ],
+    "tip_fr": "Revolve around = tourner autour de : Her life revolves around her children."
+  },
+  "vocabulary": [
+    {
+      "word": "possession",
+      "part_of_speech": "n.",
+      "form_in_text": "possessions",
+      "definition_en": "something that you own",
+      "translation_fr": "bien, possession",
+      "example_en": "He lost all his possessions in the fire."
+    },
+    {
+      "word": "converted",
+      "part_of_speech": "adj.",
+      "form_in_text": "converted",
+      "definition_en": "changed for a new use",
+      "translation_fr": "aménagé",
+      "example_en": "They live in a converted barn."
+    },
+    {
+      "word": "van",
+      "part_of_speech": "n.",
+      "form_in_text": "van",
+      "definition_en": "a vehicle for carrying goods",
+      "translation_fr": "fourgon, camionnette",
+      "example_en": "They travel around Europe in a van."
+    },
+    {
+      "word": "revolve around",
+      "part_of_speech": "v.",
+      "form_in_text": "revolved around",
+      "definition_en": "to have as the main interest",
+      "translation_fr": "tourner autour de",
+      "example_en": "His life revolves around football."
+    },
+    {
+      "word": "stuff",
+      "part_of_speech": "n.",
+      "form_in_text": "stuff",
+      "definition_en": "things in general (informal)",
+      "translation_fr": "trucs, affaires",
+      "example_en": "There's too much stuff in this room."
+    },
+    {
+      "word": "minimalist",
+      "part_of_speech": "adj.",
+      "form_in_text": "minimalist",
+      "definition_en": "owning or using very little",
+      "translation_fr": "minimaliste",
+      "example_en": "They have a minimalist lifestyle."
+    },
+    {
+      "word": "lasting",
+      "part_of_speech": "adj.",
+      "form_in_text": "lasting",
+      "definition_en": "continuing for a long time",
+      "translation_fr": "durable",
+      "example_en": "The trip left a lasting impression."
+    },
+    {
+      "word": "satisfaction",
+      "part_of_speech": "n.",
+      "form_in_text": "satisfaction",
+      "definition_en": "a feeling of pleasure after achieving something",
+      "translation_fr": "satisfaction",
+      "example_en": "Helping others gives me satisfaction."
+    },
+    {
+      "word": "material",
+      "part_of_speech": "adj.",
+      "form_in_text": "material",
+      "definition_en": "physical, related to things rather than ideas",
+      "translation_fr": "matériel",
+      "example_en": "He doesn't care about material things."
+    },
+    {
+      "word": "privilege",
+      "part_of_speech": "n.",
+      "form_in_text": "privilege",
+      "definition_en": "an advantage only some people have",
+      "translation_fr": "privilège",
+      "example_en": "Education is a privilege for many."
+    },
+    {
+      "word": "lifestyle",
+      "part_of_speech": "n.",
+      "form_in_text": "lifestyle",
+      "definition_en": "the way a person lives",
+      "translation_fr": "mode de vie",
+      "example_en": "She has a healthy lifestyle."
+    },
+    {
+      "word": "candid",
+      "part_of_speech": "adj.",
+      "form_in_text": "candid",
+      "definition_en": "honest and direct",
+      "translation_fr": "franc",
+      "example_en": "He was candid about his mistakes."
+    },
+    {
+      "word": "nevertheless",
+      "part_of_speech": "adv.",
+      "form_in_text": "Nevertheless",
+      "definition_en": "despite that",
+      "translation_fr": "néanmoins",
+      "example_en": "It was hard. Nevertheless, we finished."
+    },
+    {
+      "word": "whoever",
+      "part_of_speech": "pron.",
+      "form_in_text": "whoever",
+      "definition_en": "any person who",
+      "translation_fr": "quiconque",
+      "example_en": "Whoever wins will get a prize."
+    },
+    {
+      "word": "the wrong way round",
+      "part_of_speech": "expr.",
+      "form_in_text": "the wrong way round",
+      "definition_en": "in the opposite order",
+      "translation_fr": "à l'envers",
+      "example_en": "You've got it the wrong way round.",
+      "variant_us": "backwards",
+      "variant_uk": "the wrong way round"
+    }
+  ],
+  "speaking_prompts": [
+    "Could you live with fewer possessions? What would you keep?",
+    "Describe a group using whose, and add a concession with nevertheless.",
+    "Describe an experience that gave you more satisfaction than an object.",
+    "Is minimalism a real choice or a privilege? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Three years ago, Jonas and his partner Lea sold most of their possessions, left their three-bedroom house in Hamburg and moved into a converted van."
+    },
+    {
+      "index": 2,
+      "text": "It wasn't a sudden decision."
+    },
+    {
+      "index": 3,
+      "text": "They had been feeling for some time that their lives revolved around paying for things they barely used."
+    },
+    {
+      "index": 4,
+      "text": "'We were working harder and harder to afford a house full of stuff,' Jonas explains, 'and we never had time to enjoy any of it.'"
+    },
+    {
+      "index": 5,
+      "text": "They are part of a growing minimalist movement, whose followers argue that owning less can lead to greater freedom and happiness."
+    },
+    {
+      "index": 6,
+      "text": "Research offers some support: studies suggest that spending money on experiences tends to bring more lasting satisfaction than spending it on material goods."
+    },
+    {
+      "index": 7,
+      "text": "Yet minimalism has its critics."
+    },
+    {
+      "index": 8,
+      "text": "Some point out that choosing to own less is a privilege available mainly to those who could afford more, and that for people on low incomes, having little is not a lifestyle choice."
+    },
+    {
+      "index": 9,
+      "text": "Others note that minimalism itself has become a marketing trend, with expensive 'minimalist' products sold to consumers."
+    },
+    {
+      "index": 10,
+      "text": "Jonas and Lea are candid about the downsides: the van gets cold in winter, and privacy is limited."
+    },
+    {
+      "index": 11,
+      "text": "Nevertheless, they have no plans to go back."
+    },
+    {
+      "index": 12,
+      "text": "'What we've gained,' says Lea, 'is time."
+    },
+    {
+      "index": 13,
+      "text": "And whoever said time is money got it the wrong way round."
+    },
+    {
+      "index": 14,
+      "text": "Time is worth far more.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

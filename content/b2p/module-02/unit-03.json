@@ -1,0 +1,223 @@
+{
+  "level": "B2+",
+  "module": 2,
+  "module_title_fr": "Entreprendre",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m02-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Pitching to investors",
+  "theme_fr": "Convaincre en public",
+  "passage": {
+    "title": "Pitching to investors",
+    "text": "Priya had exactly three minutes to convince a panel of five investors to put money into her app, which helps farmers in India predict crop diseases using photos taken on their phones. She had rehearsed her pitch dozens of times, yet when she walked onto the stage, her mind went blank. For a terrifying few seconds, she could not remember her opening line. Then she did something unplanned. Instead of reciting her carefully memorised script, she told the story of her grandfather, a cotton farmer who had lost an entire harvest to a disease that could easily have been treated had it been detected earlier. The room went quiet. She then explained, in plain language, how the app works, how many farmers were already using it and how it makes money. When the investors questioned her about competitors, she admitted frankly that there were several, but argued that none had her team's local knowledge. By the time the three minutes were up, two investors were competing to fund her. Communication experts say that stories are far more persuasive than statistics alone, because they make listeners care. 'I'd prepared to sound professional,' Priya says. 'It turned out that what they wanted was to hear why it mattered to me.'",
+    "word_count": 208
+  },
+  "grammar": {
+    "title_fr": "Les verbes de perception",
+    "explanation_fr": "Après see, hear, watch, notice ou feel + complément, on utilise la base verbale pour une action complète, et la forme en -ing pour une action en cours ou partielle. Au passif, on utilise to + base verbale : she was seen to leave.",
+    "examples_en": [
+      "The investors heard her tell the story of her grandfather.",
+      "She could feel her heart racing.",
+      "She noticed two investors whispering to each other."
+    ],
+    "tip_fr": "Comparez : I saw him cross the road (du début à la fin) et I saw him crossing the road (en train de traverser)."
+  },
+  "vocabulary": [
+    {
+      "word": "panel",
+      "part_of_speech": "n.",
+      "form_in_text": "panel",
+      "definition_en": "a group of people who judge or discuss",
+      "translation_fr": "jury, panel",
+      "example_en": "A panel of experts chose the winner."
+    },
+    {
+      "word": "predict",
+      "part_of_speech": "v.",
+      "form_in_text": "predict",
+      "definition_en": "to say what will happen",
+      "translation_fr": "prédire",
+      "example_en": "It's hard to predict the weather."
+    },
+    {
+      "word": "crop",
+      "part_of_speech": "n.",
+      "form_in_text": "crop",
+      "definition_en": "plants grown for food",
+      "translation_fr": "culture",
+      "example_en": "Rice is the main crop."
+    },
+    {
+      "word": "rehearse",
+      "part_of_speech": "v.",
+      "form_in_text": "rehearsed",
+      "definition_en": "to practise a performance",
+      "translation_fr": "répéter",
+      "example_en": "The actors rehearsed all day."
+    },
+    {
+      "word": "pitch",
+      "part_of_speech": "n.",
+      "form_in_text": "pitch",
+      "definition_en": "a short speech to sell an idea",
+      "translation_fr": "présentation (commerciale), pitch",
+      "example_en": "Her pitch convinced the investors."
+    },
+    {
+      "word": "go blank",
+      "part_of_speech": "v.",
+      "form_in_text": "went blank",
+      "definition_en": "to suddenly forget everything",
+      "translation_fr": "avoir un trou de mémoire",
+      "example_en": "My mind went blank in the exam."
+    },
+    {
+      "word": "opening line",
+      "part_of_speech": "n.",
+      "form_in_text": "opening line",
+      "definition_en": "the first sentence of a speech",
+      "translation_fr": "phrase d'accroche",
+      "example_en": "The opening line is the most important."
+    },
+    {
+      "word": "recite",
+      "part_of_speech": "v.",
+      "form_in_text": "reciting",
+      "definition_en": "to say something you have learnt by heart",
+      "translation_fr": "réciter",
+      "example_en": "The children recited a poem."
+    },
+    {
+      "word": "harvest",
+      "part_of_speech": "n.",
+      "form_in_text": "harvest",
+      "definition_en": "the crops collected in one season",
+      "translation_fr": "récolte",
+      "example_en": "It was a good harvest this year."
+    },
+    {
+      "word": "detect",
+      "part_of_speech": "v.",
+      "form_in_text": "detected",
+      "definition_en": "to discover or notice something",
+      "translation_fr": "détecter",
+      "example_en": "The disease was detected early."
+    },
+    {
+      "word": "in plain language",
+      "part_of_speech": "expr.",
+      "form_in_text": "in plain language",
+      "definition_en": "using simple words",
+      "translation_fr": "en termes simples",
+      "example_en": "Explain it in plain language."
+    },
+    {
+      "word": "competitor",
+      "part_of_speech": "n.",
+      "form_in_text": "competitors",
+      "definition_en": "a company or person you compete with",
+      "translation_fr": "concurrent",
+      "example_en": "Our competitors are cheaper."
+    },
+    {
+      "word": "frankly",
+      "part_of_speech": "adv.",
+      "form_in_text": "frankly",
+      "definition_en": "honestly and directly",
+      "translation_fr": "franchement",
+      "example_en": "Frankly, I don't care."
+    },
+    {
+      "word": "fund",
+      "part_of_speech": "v.",
+      "form_in_text": "fund",
+      "definition_en": "to provide money for something",
+      "translation_fr": "financer",
+      "example_en": "The project is funded by the EU."
+    },
+    {
+      "word": "persuasive",
+      "part_of_speech": "adj.",
+      "form_in_text": "persuasive",
+      "definition_en": "able to make people believe or do something",
+      "translation_fr": "convaincant",
+      "example_en": "She's a very persuasive speaker."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever had to speak in public? How did it go?",
+    "Describe a memorable moment using verbs of perception: I saw someone…, I heard…",
+    "Describe a talk or speech that moved you.",
+    "Are stories more convincing than facts? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Priya had exactly three minutes to convince a panel of five investors to put money into her app, which helps farmers in India predict crop diseases using photos taken on their phones."
+    },
+    {
+      "index": 2,
+      "text": "She had rehearsed her pitch dozens of times, yet when she walked onto the stage, her mind went blank."
+    },
+    {
+      "index": 3,
+      "text": "For a terrifying few seconds, she could not remember her opening line."
+    },
+    {
+      "index": 4,
+      "text": "Then she did something unplanned."
+    },
+    {
+      "index": 5,
+      "text": "Instead of reciting her carefully memorised script, she told the story of her grandfather, a cotton farmer who had lost an entire harvest to a disease that could easily have been treated had it been detected earlier."
+    },
+    {
+      "index": 6,
+      "text": "The room went quiet."
+    },
+    {
+      "index": 7,
+      "text": "She then explained, in plain language, how the app works, how many farmers were already using it and how it makes money."
+    },
+    {
+      "index": 8,
+      "text": "When the investors questioned her about competitors, she admitted frankly that there were several, but argued that none had her team's local knowledge."
+    },
+    {
+      "index": 9,
+      "text": "By the time the three minutes were up, two investors were competing to fund her."
+    },
+    {
+      "index": 10,
+      "text": "Communication experts say that stories are far more persuasive than statistics alone, because they make listeners care."
+    },
+    {
+      "index": 11,
+      "text": "'I'd prepared to sound professional,' Priya says."
+    },
+    {
+      "index": 12,
+      "text": "'It turned out that what they wanted was to hear why it mattered to me.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

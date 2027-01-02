@@ -1,0 +1,235 @@
+{
+  "level": "B2+",
+  "module": 4,
+  "module_title_fr": "Mémoire et histoire",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m04-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The museum of broken relationships",
+  "theme_fr": "Garder la trace des émotions",
+  "passage": {
+    "title": "The museum of broken relationships",
+    "text": "In a baroque palace in Zagreb stands one of the world's strangest museums. Every object on display was donated by an anonymous stranger and is linked to a relationship that ended. There is an axe that a woman used to destroy her unfaithful girlfriend's furniture, a wedding dress folded in a jar, and a garden gnome thrown at a car windscreen during an argument. Each item is accompanied by a short text written by the donor, some of which are funny, others devastating. The museum was founded by two artists, Olinka Vištica and Dražen Grubišić, after their own four-year relationship ended. Rather than dividing up their shared belongings, they decided to exhibit them. What started as a travelling art project has become a permanent museum visited by hundreds of thousands of people a year. Visitors often describe the experience as unexpectedly comforting. Seeing so many stories of heartbreak, they say, makes their own pain feel less isolating. Psychologists suggest that giving away objects associated with a lost relationship can be a powerful ritual of closure, a way of acknowledging the past without being trapped by it. Many visitors leave notes in the guestbook. One reads simply: 'I came here to cry. I left laughing. Thank you.'",
+    "word_count": 206
+  },
+  "grammar": {
+    "title_fr": "L'inversion après un complément de lieu",
+    "explanation_fr": "Dans un style littéraire ou descriptif, on peut placer un complément de lieu en tête de phrase et inverser le sujet et le verbe (sans auxiliaire) : In a palace stands a museum (= a museum stands in a palace). C'est fréquent avec des verbes comme stand, lie, sit, hang, come.",
+    "examples_en": [
+      "In a baroque palace in Zagreb stands one of the world's strangest museums.",
+      "On the wall hangs a faded photograph.",
+      "Here comes the bus!"
+    ],
+    "tip_fr": "Cette inversion ne fonctionne pas avec un pronom sujet : Here it comes, jamais Here comes it."
+  },
+  "vocabulary": [
+    {
+      "word": "baroque",
+      "part_of_speech": "adj.",
+      "form_in_text": "baroque",
+      "definition_en": "in the decorated European style of the 17th century",
+      "translation_fr": "baroque",
+      "example_en": "The church has a baroque interior."
+    },
+    {
+      "word": "donate",
+      "part_of_speech": "v.",
+      "form_in_text": "donated",
+      "definition_en": "to give something to help others",
+      "translation_fr": "donner, faire don de",
+      "example_en": "She donated her old clothes."
+    },
+    {
+      "word": "anonymous",
+      "part_of_speech": "adj.",
+      "form_in_text": "anonymous",
+      "definition_en": "whose name is not known",
+      "translation_fr": "anonyme",
+      "example_en": "An anonymous donor gave a million euros."
+    },
+    {
+      "word": "axe",
+      "part_of_speech": "n.",
+      "form_in_text": "axe",
+      "definition_en": "a tool for cutting wood",
+      "translation_fr": "hache",
+      "example_en": "He chopped the wood with an axe.",
+      "variant_us": "ax",
+      "variant_uk": "axe"
+    },
+    {
+      "word": "unfaithful",
+      "part_of_speech": "adj.",
+      "form_in_text": "unfaithful",
+      "definition_en": "having a relationship with someone other than your partner",
+      "translation_fr": "infidèle",
+      "example_en": "He discovered his wife was unfaithful."
+    },
+    {
+      "word": "gnome",
+      "part_of_speech": "n.",
+      "form_in_text": "gnome",
+      "definition_en": "a small statue of a little old man in a garden",
+      "translation_fr": "nain de jardin",
+      "example_en": "There are gnomes in his garden."
+    },
+    {
+      "word": "windscreen",
+      "part_of_speech": "n.",
+      "form_in_text": "windscreen",
+      "definition_en": "the front window of a car",
+      "translation_fr": "pare-brise",
+      "example_en": "A stone cracked the windscreen.",
+      "variant_us": "windshield",
+      "variant_uk": "windscreen"
+    },
+    {
+      "word": "donor",
+      "part_of_speech": "n.",
+      "form_in_text": "donor",
+      "definition_en": "a person who gives something",
+      "translation_fr": "donateur",
+      "example_en": "The museum thanked its donors."
+    },
+    {
+      "word": "devastating",
+      "part_of_speech": "adj.",
+      "form_in_text": "devastating",
+      "definition_en": "causing great shock or sadness",
+      "translation_fr": "dévastateur",
+      "example_en": "The news was devastating."
+    },
+    {
+      "word": "belongings",
+      "part_of_speech": "n.",
+      "form_in_text": "belongings",
+      "definition_en": "things that you own",
+      "translation_fr": "affaires, biens",
+      "example_en": "Take all your belongings with you."
+    },
+    {
+      "word": "exhibit",
+      "part_of_speech": "v.",
+      "form_in_text": "exhibit",
+      "definition_en": "to show in a museum or gallery",
+      "translation_fr": "exposer",
+      "example_en": "The gallery exhibits modern art."
+    },
+    {
+      "word": "comforting",
+      "part_of_speech": "adj.",
+      "form_in_text": "comforting",
+      "definition_en": "making you feel less sad",
+      "translation_fr": "réconfortant",
+      "example_en": "Her words were comforting."
+    },
+    {
+      "word": "heartbreak",
+      "part_of_speech": "n.",
+      "form_in_text": "heartbreak",
+      "definition_en": "great sadness, especially after love ends",
+      "translation_fr": "chagrin d'amour",
+      "example_en": "She wrote songs about heartbreak."
+    },
+    {
+      "word": "closure",
+      "part_of_speech": "n.",
+      "form_in_text": "closure",
+      "definition_en": "a feeling that something has finished",
+      "translation_fr": "clôture, tourner la page",
+      "example_en": "The funeral gave the family some closure."
+    },
+    {
+      "word": "guestbook",
+      "part_of_speech": "n.",
+      "form_in_text": "guestbook",
+      "definition_en": "a book where visitors write comments",
+      "translation_fr": "livre d'or",
+      "example_en": "Please sign the guestbook."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you keep objects that remind you of people from your past?",
+    "Describe a room or place, starting with a place and using inversion: On the wall hangs…",
+    "Describe the strangest museum you have visited or heard of.",
+    "Is it better to keep or throw away objects from a past relationship? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "In a baroque palace in Zagreb stands one of the world's strangest museums."
+    },
+    {
+      "index": 2,
+      "text": "Every object on display was donated by an anonymous stranger and is linked to a relationship that ended."
+    },
+    {
+      "index": 3,
+      "text": "There is an axe that a woman used to destroy her unfaithful girlfriend's furniture, a wedding dress folded in a jar, and a garden gnome thrown at a car windscreen during an argument."
+    },
+    {
+      "index": 4,
+      "text": "Each item is accompanied by a short text written by the donor, some of which are funny, others devastating."
+    },
+    {
+      "index": 5,
+      "text": "The museum was founded by two artists, Olinka Vištica and Dražen Grubišić, after their own four-year relationship ended."
+    },
+    {
+      "index": 6,
+      "text": "Rather than dividing up their shared belongings, they decided to exhibit them."
+    },
+    {
+      "index": 7,
+      "text": "What started as a travelling art project has become a permanent museum visited by hundreds of thousands of people a year."
+    },
+    {
+      "index": 8,
+      "text": "Visitors often describe the experience as unexpectedly comforting."
+    },
+    {
+      "index": 9,
+      "text": "Seeing so many stories of heartbreak, they say, makes their own pain feel less isolating."
+    },
+    {
+      "index": 10,
+      "text": "Psychologists suggest that giving away objects associated with a lost relationship can be a powerful ritual of closure, a way of acknowledging the past without being trapped by it."
+    },
+    {
+      "index": 11,
+      "text": "Many visitors leave notes in the guestbook."
+    },
+    {
+      "index": 12,
+      "text": "One reads simply: 'I came here to cry."
+    },
+    {
+      "index": 13,
+      "text": "I left laughing."
+    },
+    {
+      "index": 14,
+      "text": "Thank you.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

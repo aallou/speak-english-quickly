@@ -1,0 +1,223 @@
+{
+  "level": "B2+",
+  "module": 4,
+  "module_title_fr": "Mémoire et histoire",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m04-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The letters in the attic",
+  "theme_fr": "Redécouvrir le passé familial",
+  "passage": {
+    "title": "The letters in the attic",
+    "text": "When Claire's grandmother died, the family gathered to clear out her house in Normandy. In a dusty box in the attic, Claire found a bundle of letters tied with a faded blue ribbon. They were written in English, by an American soldier named James, and dated 1944 and 1945. Hardly had she begun reading the first one when she realised they were love letters, addressed to her grandmother, who had been seventeen at the time. Nobody in the family had ever heard of James. The letters described a romance that had begun in a liberated village and continued by post after James's unit moved east. In his last letter, he promised that he would come back for her as soon as the war was over. He never did. Claire spent months researching military archives before she discovered why: James was to have returned in the summer of 1945, but he had been killed in Germany just three weeks before the armistice. Her grandmother had married another man two years later and, as far as anyone knew, never spoke of James again. Claire has since traced James's surviving relatives in Ohio, and they have exchanged photographs. 'It's heartbreaking,' she says, 'but I'm glad her secret didn't disappear with her.'",
+    "word_count": 208
+  },
+  "grammar": {
+    "title_fr": "Le futur dans le passé et l'inversion après hardly",
+    "explanation_fr": "Pour parler d'un futur vu depuis le passé, on utilise would (he promised he would come back) ou was to have + participe passé pour un projet qui ne s'est pas réalisé. Hardly… when et no sooner… than expriment que deux actions se sont succédé immédiatement, avec une inversion et le past perfect.",
+    "examples_en": [
+      "He promised that he would come back for her.",
+      "James was to have returned in the summer of 1945.",
+      "Hardly had she begun reading when she realised they were love letters."
+    ],
+    "tip_fr": "No sooner had they arrived than it started raining : on utilise than après no sooner, et when après hardly."
+  },
+  "vocabulary": [
+    {
+      "word": "clear out",
+      "part_of_speech": "v.",
+      "form_in_text": "clear out",
+      "definition_en": "to empty a place by removing things",
+      "translation_fr": "vider, débarrasser",
+      "example_en": "We cleared out the garage."
+    },
+    {
+      "word": "attic",
+      "part_of_speech": "n.",
+      "form_in_text": "attic",
+      "definition_en": "a room at the top of a house, under the roof",
+      "translation_fr": "grenier",
+      "example_en": "Old toys are stored in the attic."
+    },
+    {
+      "word": "bundle",
+      "part_of_speech": "n.",
+      "form_in_text": "bundle",
+      "definition_en": "a number of things tied together",
+      "translation_fr": "liasse, paquet",
+      "example_en": "She found a bundle of old letters."
+    },
+    {
+      "word": "faded",
+      "part_of_speech": "adj.",
+      "form_in_text": "faded",
+      "definition_en": "having lost colour or brightness",
+      "translation_fr": "délavé, passé",
+      "example_en": "He wore faded jeans."
+    },
+    {
+      "word": "soldier",
+      "part_of_speech": "n.",
+      "form_in_text": "soldier",
+      "definition_en": "a member of an army",
+      "translation_fr": "soldat",
+      "example_en": "Her grandfather was a soldier in the war."
+    },
+    {
+      "word": "hardly… when",
+      "part_of_speech": "expr.",
+      "form_in_text": "Hardly",
+      "definition_en": "used to say that one thing happened immediately after another",
+      "translation_fr": "à peine… que",
+      "example_en": "Hardly had I sat down when the phone rang."
+    },
+    {
+      "word": "romance",
+      "part_of_speech": "n.",
+      "form_in_text": "romance",
+      "definition_en": "a love affair",
+      "translation_fr": "idylle, histoire d'amour",
+      "example_en": "Their romance began in Paris."
+    },
+    {
+      "word": "liberate",
+      "part_of_speech": "v.",
+      "form_in_text": "liberated",
+      "definition_en": "to free a place from enemy control",
+      "translation_fr": "libérer",
+      "example_en": "The city was liberated in 1944."
+    },
+    {
+      "word": "unit",
+      "part_of_speech": "n.",
+      "form_in_text": "unit",
+      "definition_en": "a group of soldiers",
+      "translation_fr": "unité",
+      "example_en": "His unit was sent to the front."
+    },
+    {
+      "word": "archive",
+      "part_of_speech": "n.",
+      "form_in_text": "archives",
+      "definition_en": "a collection of historical records",
+      "translation_fr": "archives",
+      "example_en": "She searched the national archives."
+    },
+    {
+      "word": "armistice",
+      "part_of_speech": "n.",
+      "form_in_text": "armistice",
+      "definition_en": "an agreement to stop fighting",
+      "translation_fr": "armistice",
+      "example_en": "The armistice was signed in November."
+    },
+    {
+      "word": "as far as anyone knew",
+      "part_of_speech": "expr.",
+      "form_in_text": "as far as anyone knew",
+      "definition_en": "according to what people knew",
+      "translation_fr": "à la connaissance de tous",
+      "example_en": "As far as anyone knew, he had no family."
+    },
+    {
+      "word": "trace",
+      "part_of_speech": "v.",
+      "form_in_text": "traced",
+      "definition_en": "to find someone or something after searching",
+      "translation_fr": "retrouver",
+      "example_en": "She traced her birth mother."
+    },
+    {
+      "word": "surviving",
+      "part_of_speech": "adj.",
+      "form_in_text": "surviving",
+      "definition_en": "still alive",
+      "translation_fr": "survivant",
+      "example_en": "His only surviving relative is a cousin."
+    },
+    {
+      "word": "heartbreaking",
+      "part_of_speech": "adj.",
+      "form_in_text": "heartbreaking",
+      "definition_en": "causing great sadness",
+      "translation_fr": "déchirant",
+      "example_en": "It's a heartbreaking story."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever discovered something surprising about your family's past?",
+    "Tell a story using Hardly had… when and No sooner had… than.",
+    "Describe an old object in your family and its story.",
+    "Is it important to know your family history? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Claire's grandmother died, the family gathered to clear out her house in Normandy."
+    },
+    {
+      "index": 2,
+      "text": "In a dusty box in the attic, Claire found a bundle of letters tied with a faded blue ribbon."
+    },
+    {
+      "index": 3,
+      "text": "They were written in English, by an American soldier named James, and dated 1944 and 1945."
+    },
+    {
+      "index": 4,
+      "text": "Hardly had she begun reading the first one when she realised they were love letters, addressed to her grandmother, who had been seventeen at the time."
+    },
+    {
+      "index": 5,
+      "text": "Nobody in the family had ever heard of James."
+    },
+    {
+      "index": 6,
+      "text": "The letters described a romance that had begun in a liberated village and continued by post after James's unit moved east."
+    },
+    {
+      "index": 7,
+      "text": "In his last letter, he promised that he would come back for her as soon as the war was over."
+    },
+    {
+      "index": 8,
+      "text": "He never did."
+    },
+    {
+      "index": 9,
+      "text": "Claire spent months researching military archives before she discovered why: James was to have returned in the summer of 1945, but he had been killed in Germany just three weeks before the armistice."
+    },
+    {
+      "index": 10,
+      "text": "Her grandmother had married another man two years later and, as far as anyone knew, never spoke of James again."
+    },
+    {
+      "index": 11,
+      "text": "Claire has since traced James's surviving relatives in Ohio, and they have exchanged photographs."
+    },
+    {
+      "index": 12,
+      "text": "'It's heartbreaking,' she says, 'but I'm glad her secret didn't disappear with her.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

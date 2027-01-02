@@ -1,0 +1,255 @@
+{
+  "level": "B2+",
+  "module": 12,
+  "module_title_fr": "Choisir sa vie",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m12-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "The life I choose",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "The life I choose",
+    "text": "At forty, my aunt decided it was high time she changed her life. She negotiated a year of unpaid leave from her well-paid job, sold most of her possessions and travelled with just a backpack. Many people warned her she would fall behind professionally, but those fears turned out to be exaggerated. Supposing she hadn't gone, she says, she would still be living a life that revolved around material things. Instead, she discovered a minimalist lifestyle whose simplicity gave her lasting satisfaction. She is candid about the downsides; nevertheless, she has no regrets. Last year, she wrote a letter to her younger self. 'If only I had known that failure is never final,' she wrote. 'Not once has a setback stopped me for good.' She admits she wasted years trying to impress people who didn't matter. Then again, she believes those experiences shaped her. 'Whatever you choose,' she tells me, 'make sure it's your choice. And whoever tells you it's too late has got it the wrong way round.'",
+    "word_count": 169
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "it's high time",
+      "from_unit": 1
+    },
+    {
+      "word": "negotiate",
+      "from_unit": 1
+    },
+    {
+      "word": "unpaid leave",
+      "from_unit": 1
+    },
+    {
+      "word": "well-paid",
+      "from_unit": 1
+    },
+    {
+      "word": "possession",
+      "from_unit": 2
+    },
+    {
+      "word": "backpack",
+      "from_unit": 1
+    },
+    {
+      "word": "fall behind",
+      "from_unit": 1
+    },
+    {
+      "word": "exaggerated",
+      "from_unit": 1
+    },
+    {
+      "word": "supposing",
+      "from_unit": 1
+    },
+    {
+      "word": "revolve around",
+      "from_unit": 2
+    },
+    {
+      "word": "material",
+      "from_unit": 2
+    },
+    {
+      "word": "minimalist",
+      "from_unit": 2
+    },
+    {
+      "word": "lifestyle",
+      "from_unit": 2
+    },
+    {
+      "word": "lasting",
+      "from_unit": 2
+    },
+    {
+      "word": "satisfaction",
+      "from_unit": 2
+    },
+    {
+      "word": "candid",
+      "from_unit": 2
+    },
+    {
+      "word": "nevertheless",
+      "from_unit": 2
+    },
+    {
+      "word": "if only",
+      "from_unit": 3
+    },
+    {
+      "word": "final",
+      "from_unit": 3
+    },
+    {
+      "word": "not once",
+      "from_unit": 3
+    },
+    {
+      "word": "for good",
+      "from_unit": 3
+    },
+    {
+      "word": "waste",
+      "from_unit": 3
+    },
+    {
+      "word": "impress",
+      "from_unit": 3
+    },
+    {
+      "word": "then again",
+      "from_unit": 3
+    },
+    {
+      "word": "shape",
+      "from_unit": 3
+    },
+    {
+      "word": "whatever",
+      "from_unit": 1
+    },
+    {
+      "word": "whoever",
+      "from_unit": 2
+    },
+    {
+      "word": "the wrong way round",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Hypothèses et souhaits",
+      "items": [
+        {
+          "sentence": "It's high time she ___ her life. (change)",
+          "answer": "changed"
+        },
+        {
+          "sentence": "If ___ I had known!",
+          "answer": "only"
+        }
+      ]
+    },
+    {
+      "point": "Relatives et concessions",
+      "items": [
+        {
+          "sentence": "a lifestyle ___ simplicity gave her satisfaction",
+          "answer": "whose"
+        },
+        {
+          "sentence": "It was hard; ___, she has no regrets. (néanmoins)",
+          "answer": "nevertheless"
+        }
+      ]
+    },
+    {
+      "point": "Inversion et structures avancées",
+      "items": [
+        {
+          "sentence": "A setback has never stopped me. → Not once ___ a setback stopped me.",
+          "answer": "has"
+        },
+        {
+          "sentence": "___ you choose, make sure it's your choice. (quoi que)",
+          "answer": "Whatever"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a choice that changed your life. Use at least four words from this module.",
+    "Describe what you would do differently, using If only, I wish and Had I…",
+    "Describe the life you would like to have in ten years.",
+    "Is it ever too late to change your life? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "At forty, my aunt decided it was high time she changed her life."
+    },
+    {
+      "index": 2,
+      "text": "She negotiated a year of unpaid leave from her well-paid job, sold most of her possessions and travelled with just a backpack."
+    },
+    {
+      "index": 3,
+      "text": "Many people warned her she would fall behind professionally, but those fears turned out to be exaggerated."
+    },
+    {
+      "index": 4,
+      "text": "Supposing she hadn't gone, she says, she would still be living a life that revolved around material things."
+    },
+    {
+      "index": 5,
+      "text": "Instead, she discovered a minimalist lifestyle whose simplicity gave her lasting satisfaction."
+    },
+    {
+      "index": 6,
+      "text": "She is candid about the downsides; nevertheless, she has no regrets."
+    },
+    {
+      "index": 7,
+      "text": "Last year, she wrote a letter to her younger self."
+    },
+    {
+      "index": 8,
+      "text": "'If only I had known that failure is never final,' she wrote."
+    },
+    {
+      "index": 9,
+      "text": "'Not once has a setback stopped me for good.'"
+    },
+    {
+      "index": 10,
+      "text": "She admits she wasted years trying to impress people who didn't matter."
+    },
+    {
+      "index": 11,
+      "text": "Then again, she believes those experiences shaped her."
+    },
+    {
+      "index": 12,
+      "text": "'Whatever you choose,' she tells me, 'make sure it's your choice."
+    },
+    {
+      "index": 13,
+      "text": "And whoever tells you it's too late has got it the wrong way round.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "level": "B2+",
+  "module": 8,
+  "module_title_fr": "Sport et société",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m08-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "More than a game",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "More than a game",
+    "text": "My aunt Margaret is far from a typical athlete. She retired at sixty and started running almost by accident, joining a free timed run in her local park. At first she walked most of the course alongside her dog, but with consistent training she began to progress. Now she has completed several marathons. 'I'd sooner run in the rain than sit on the sofa,' she says. The older she gets, the more she values the social side; the volunteers and other runners keep her going. Her brother, my uncle Tom, is a football supporter who feels differently about sport. He believes the game has become less a competition than a business, with wealthy owners, huge transfer fees and television rights pricing out working-class fans. 'I'd rather watch my local team on a muddy pitch,' he says, 'than pay a fortune to watch millionaires.' Even so, they agree on one thing: sport should be accessible to everyone, not just elite athletes. As my aunt puts it, 'Nobody finishes last. Somebody just finishes after everyone else.'",
+    "word_count": 174
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "far from",
+      "from_unit": 1
+    },
+    {
+      "word": "athlete",
+      "from_unit": 1
+    },
+    {
+      "word": "retire",
+      "from_unit": 1
+    },
+    {
+      "word": "timed",
+      "from_unit": 3
+    },
+    {
+      "word": "alongside",
+      "from_unit": 3
+    },
+    {
+      "word": "consistent",
+      "from_unit": 1
+    },
+    {
+      "word": "progress",
+      "from_unit": 1
+    },
+    {
+      "word": "marathon",
+      "from_unit": 1
+    },
+    {
+      "word": "would sooner",
+      "from_unit": 1
+    },
+    {
+      "word": "keep someone going",
+      "from_unit": 1
+    },
+    {
+      "word": "supporter",
+      "from_unit": 2
+    },
+    {
+      "word": "wealthy",
+      "from_unit": 2
+    },
+    {
+      "word": "transfer fee",
+      "from_unit": 2
+    },
+    {
+      "word": "television rights",
+      "from_unit": 2
+    },
+    {
+      "word": "price out",
+      "from_unit": 2
+    },
+    {
+      "word": "working-class",
+      "from_unit": 2
+    },
+    {
+      "word": "muddy",
+      "from_unit": 2
+    },
+    {
+      "word": "millionaire",
+      "from_unit": 2
+    },
+    {
+      "word": "even so",
+      "from_unit": 3
+    },
+    {
+      "word": "accessible",
+      "from_unit": 3
+    },
+    {
+      "word": "elite",
+      "from_unit": 3
+    },
+    {
+      "word": "finish line",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Comparaisons avancées",
+      "items": [
+        {
+          "sentence": "___ older she gets, the more she values it.",
+          "answer": "The"
+        },
+        {
+          "sentence": "Her story is ___ from typical.",
+          "answer": "far"
+        }
+      ]
+    },
+    {
+      "point": "Préférences et comparaisons d'idées",
+      "items": [
+        {
+          "sentence": "I'd ___ run than sit at home. (would sooner)",
+          "answer": "sooner"
+        },
+        {
+          "sentence": "The sport is less a competition ___ a business.",
+          "answer": "than"
+        }
+      ]
+    },
+    {
+      "point": "Contraste",
+      "items": [
+        {
+          "sentence": "It was expensive. ___ so, we went.",
+          "answer": "Even"
+        },
+        {
+          "sentence": "She ran ___ her dog. (aux côtés de)",
+          "answer": "alongside"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about the role of sport in your life. Use at least four words from this module.",
+    "Compare sport for professionals and for amateurs using The more…, the more…",
+    "Describe a sporting moment that moved you.",
+    "Has money ruined professional sport? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "My aunt Margaret is far from a typical athlete."
+    },
+    {
+      "index": 2,
+      "text": "She retired at sixty and started running almost by accident, joining a free timed run in her local park."
+    },
+    {
+      "index": 3,
+      "text": "At first she walked most of the course alongside her dog, but with consistent training she began to progress."
+    },
+    {
+      "index": 4,
+      "text": "Now she has completed several marathons."
+    },
+    {
+      "index": 5,
+      "text": "'I'd sooner run in the rain than sit on the sofa,' she says."
+    },
+    {
+      "index": 6,
+      "text": "The older she gets, the more she values the social side; the volunteers and other runners keep her going."
+    },
+    {
+      "index": 7,
+      "text": "Her brother, my uncle Tom, is a football supporter who feels differently about sport."
+    },
+    {
+      "index": 8,
+      "text": "He believes the game has become less a competition than a business, with wealthy owners, huge transfer fees and television rights pricing out working-class fans."
+    },
+    {
+      "index": 9,
+      "text": "'I'd rather watch my local team on a muddy pitch,' he says, 'than pay a fortune to watch millionaires.'"
+    },
+    {
+      "index": 10,
+      "text": "Even so, they agree on one thing: sport should be accessible to everyone, not just elite athletes."
+    },
+    {
+      "index": 11,
+      "text": "As my aunt puts it, 'Nobody finishes last."
+    },
+    {
+      "index": 12,
+      "text": "Somebody just finishes after everyone else.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

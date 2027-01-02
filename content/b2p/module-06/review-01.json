@@ -1,0 +1,215 @@
+{
+  "level": "B2+",
+  "module": 6,
+  "module_title_fr": "L'esprit et le cerveau",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m06-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Rewiring the mind",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Rewiring the mind",
+    "text": "Last year, my brother decided to rethink his daily routine. He had always dismissed the idea of boredom as a waste of time, instinctively reaching for his phone whenever he was restless. Faced with burnout, he finally tried something different. He turned off most notifications, left his phone in the kitchen and bought an old-fashioned alarm clock. At first, resisting the urge to check his messages was harder than he had expected, and he did slip up occasionally. But on average, he says, the new habits became automatic within two months. He also started learning Spanish during his commute instead of scrolling. Left without constant stimulation, his mind began to wander, and he found himself daydreaming about ideas for his work. Only then did he realise how rarely he had allowed himself unstructured time. So noticeable was the change that his colleagues asked what he was doing differently. 'I do still love my phone,' he admits. 'But I've learnt that doing nothing can be beneficial, and that changing your mind is sometimes as simple as changing your environment.'",
+    "word_count": 178
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "routine",
+      "from_unit": 2
+    },
+    {
+      "word": "dismiss",
+      "from_unit": 1
+    },
+    {
+      "word": "instinctively",
+      "from_unit": 1
+    },
+    {
+      "word": "restless",
+      "from_unit": 1
+    },
+    {
+      "word": "faced with",
+      "from_unit": 1
+    },
+    {
+      "word": "notification",
+      "from_unit": 2
+    },
+    {
+      "word": "old-fashioned",
+      "from_unit": 2
+    },
+    {
+      "word": "resist",
+      "from_unit": 2
+    },
+    {
+      "word": "urge",
+      "from_unit": 2
+    },
+    {
+      "word": "slip up",
+      "from_unit": 2
+    },
+    {
+      "word": "on average",
+      "from_unit": 2
+    },
+    {
+      "word": "left without",
+      "from_unit": 1
+    },
+    {
+      "word": "stimulation",
+      "from_unit": 1
+    },
+    {
+      "word": "wander",
+      "from_unit": 1
+    },
+    {
+      "word": "daydreaming",
+      "from_unit": 1
+    },
+    {
+      "word": "only then",
+      "from_unit": 3
+    },
+    {
+      "word": "unstructured",
+      "from_unit": 1
+    },
+    {
+      "word": "beneficial",
+      "from_unit": 1
+    },
+    {
+      "word": "do",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Participiales passives et so",
+      "items": [
+        {
+          "sentence": "When he was faced with burnout, he changed. → ___ with burnout, he changed.",
+          "answer": "Faced"
+        },
+        {
+          "sentence": "The change was so noticeable that… → So noticeable ___ the change that…",
+          "answer": "was"
+        }
+      ]
+    },
+    {
+      "point": "Emphase avec do",
+      "items": [
+        {
+          "sentence": "'You never exercise!' 'I ___ exercise!'",
+          "answer": "do"
+        },
+        {
+          "sentence": "He ___ try hard, but he failed. (passé)",
+          "answer": "did"
+        }
+      ]
+    },
+    {
+      "point": "Inversion après only et nor",
+      "items": [
+        {
+          "sentence": "He realised it only then. → Only then ___ he realise it.",
+          "answer": "did"
+        },
+        {
+          "sentence": "He didn't call, ___ did he write.",
+          "answer": "nor"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a change in your habits or your way of thinking. Use at least four words from this module.",
+    "Describe a moment when your mind wandered and you had a good idea.",
+    "Describe how technology affects your concentration.",
+    "Can adults really change their habits? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last year, my brother decided to rethink his daily routine."
+    },
+    {
+      "index": 2,
+      "text": "He had always dismissed the idea of boredom as a waste of time, instinctively reaching for his phone whenever he was restless."
+    },
+    {
+      "index": 3,
+      "text": "Faced with burnout, he finally tried something different."
+    },
+    {
+      "index": 4,
+      "text": "He turned off most notifications, left his phone in the kitchen and bought an old-fashioned alarm clock."
+    },
+    {
+      "index": 5,
+      "text": "At first, resisting the urge to check his messages was harder than he had expected, and he did slip up occasionally."
+    },
+    {
+      "index": 6,
+      "text": "But on average, he says, the new habits became automatic within two months."
+    },
+    {
+      "index": 7,
+      "text": "He also started learning Spanish during his commute instead of scrolling."
+    },
+    {
+      "index": 8,
+      "text": "Left without constant stimulation, his mind began to wander, and he found himself daydreaming about ideas for his work."
+    },
+    {
+      "index": 9,
+      "text": "Only then did he realise how rarely he had allowed himself unstructured time."
+    },
+    {
+      "index": 10,
+      "text": "So noticeable was the change that his colleagues asked what he was doing differently."
+    },
+    {
+      "index": 11,
+      "text": "'I do still love my phone,' he admits."
+    },
+    {
+      "index": 12,
+      "text": "'But I've learnt that doing nothing can be beneficial, and that changing your mind is sometimes as simple as changing your environment.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "level": "B2+",
+  "module": 6,
+  "module_title_fr": "L'esprit et le cerveau",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m06-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "Learning to be bored",
+  "theme_fr": "Redécouvrir l'ennui",
+  "passage": {
+    "title": "Learning to be bored",
+    "text": "When was the last time you were truly bored? For many of us, the answer is surprisingly hard to find. Faced with a queue, a delayed train or a quiet evening, we instinctively reach for our phones. Psychologists are beginning to argue that this may come at a cost. Boredom, long dismissed as an unpleasant waste of time, appears to play an important role in creativity. In one well-known study, participants who had been given a deliberately dull task, copying numbers from a phone book, subsequently came up with more creative ideas than those who had not. Left without stimulation, the mind tends to wander, and it is in this state of daydreaming that unexpected connections are often made. So convinced is the neuroscientist Sandi Mann of this effect that she recommends scheduling regular periods of boredom, especially for children, whose days are increasingly filled with organised activities and screens. Critics point out that chronic boredom is linked to depression and risk-taking, so not all boredom is beneficial. The key, it seems, is short, voluntary periods of unstructured time. Having tried a week without podcasts on her commute, one journalist reported feeling restless at first, then unusually calm. 'I had my best ideas staring out of the window,' she wrote.",
+    "word_count": 210
+  },
+  "grammar": {
+    "title_fr": "Participiales passives et inversion avec so",
+    "explanation_fr": "Une proposition participiale peut avoir un sens passif : Faced with (confronté à), Left without (laissé sans), Given (étant donné, ayant reçu), Having been told (après qu'on lui a dit). So + adjectif en tête de phrase, suivi d'une inversion, met en relief une intensité.",
+    "examples_en": [
+      "Faced with a queue, we instinctively reach for our phones.",
+      "Left without stimulation, the mind tends to wander.",
+      "So convinced is the neuroscientist of this effect that she recommends scheduling boredom."
+    ],
+    "tip_fr": "Forme neutre : The neuroscientist is so convinced of this effect that…"
+  },
+  "vocabulary": [
+    {
+      "word": "truly",
+      "part_of_speech": "adv.",
+      "form_in_text": "truly",
+      "definition_en": "really, completely",
+      "translation_fr": "vraiment",
+      "example_en": "I'm truly sorry."
+    },
+    {
+      "word": "instinctively",
+      "part_of_speech": "adv.",
+      "form_in_text": "instinctively",
+      "definition_en": "without thinking",
+      "translation_fr": "instinctivement",
+      "example_en": "She instinctively stepped back."
+    },
+    {
+      "word": "at a cost",
+      "part_of_speech": "expr.",
+      "form_in_text": "at a cost",
+      "definition_en": "with a negative consequence",
+      "translation_fr": "à un prix, avec des conséquences",
+      "example_en": "Success often comes at a cost."
+    },
+    {
+      "word": "dismiss",
+      "part_of_speech": "v.",
+      "form_in_text": "dismissed",
+      "definition_en": "to treat as unimportant",
+      "translation_fr": "écarter, rejeter",
+      "example_en": "He dismissed the idea as stupid."
+    },
+    {
+      "word": "dull",
+      "part_of_speech": "adj.",
+      "form_in_text": "dull",
+      "definition_en": "boring",
+      "translation_fr": "ennuyeux, terne",
+      "example_en": "The lecture was rather dull."
+    },
+    {
+      "word": "subsequently",
+      "part_of_speech": "adv.",
+      "form_in_text": "subsequently",
+      "definition_en": "afterwards",
+      "translation_fr": "par la suite",
+      "example_en": "He was subsequently promoted."
+    },
+    {
+      "word": "stimulation",
+      "part_of_speech": "n.",
+      "form_in_text": "stimulation",
+      "definition_en": "something that makes the mind active",
+      "translation_fr": "stimulation",
+      "example_en": "Children need mental stimulation."
+    },
+    {
+      "word": "wander",
+      "part_of_speech": "v.",
+      "form_in_text": "wander",
+      "definition_en": "(of the mind) to stop concentrating",
+      "translation_fr": "vagabonder, s'égarer",
+      "example_en": "My mind started to wander."
+    },
+    {
+      "word": "daydreaming",
+      "part_of_speech": "n.",
+      "form_in_text": "daydreaming",
+      "definition_en": "thinking about pleasant things instead of what you are doing",
+      "translation_fr": "rêverie",
+      "example_en": "Daydreaming can be creative."
+    },
+    {
+      "word": "schedule",
+      "part_of_speech": "v.",
+      "form_in_text": "scheduling",
+      "definition_en": "to plan something for a particular time",
+      "translation_fr": "programmer, planifier",
+      "example_en": "The meeting is scheduled for Monday."
+    },
+    {
+      "word": "beneficial",
+      "part_of_speech": "adj.",
+      "form_in_text": "beneficial",
+      "definition_en": "having a good effect",
+      "translation_fr": "bénéfique",
+      "example_en": "Exercise is beneficial for your health."
+    },
+    {
+      "word": "voluntary",
+      "part_of_speech": "adj.",
+      "form_in_text": "voluntary",
+      "definition_en": "done by choice",
+      "translation_fr": "volontaire",
+      "example_en": "Attendance is voluntary."
+    },
+    {
+      "word": "unstructured",
+      "part_of_speech": "adj.",
+      "form_in_text": "unstructured",
+      "definition_en": "without a fixed plan or organisation",
+      "translation_fr": "non structuré, libre",
+      "example_en": "Children need unstructured play."
+    },
+    {
+      "word": "restless",
+      "part_of_speech": "adj.",
+      "form_in_text": "restless",
+      "definition_en": "unable to relax",
+      "translation_fr": "agité",
+      "example_en": "I felt restless all day."
+    },
+    {
+      "word": "stare",
+      "part_of_speech": "v.",
+      "form_in_text": "staring",
+      "definition_en": "to look at something for a long time",
+      "translation_fr": "fixer, regarder fixement",
+      "example_en": "She was staring out of the window."
+    }
+  ],
+  "speaking_prompts": [
+    "When did you last feel really bored? What did you do?",
+    "Rewrite three sentences using Faced with…, Left alone… and So + adjective + inversion.",
+    "Describe how you spend a quiet evening.",
+    "Should children be allowed to be bored? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When was the last time you were truly bored?"
+    },
+    {
+      "index": 2,
+      "text": "For many of us, the answer is surprisingly hard to find."
+    },
+    {
+      "index": 3,
+      "text": "Faced with a queue, a delayed train or a quiet evening, we instinctively reach for our phones."
+    },
+    {
+      "index": 4,
+      "text": "Psychologists are beginning to argue that this may come at a cost."
+    },
+    {
+      "index": 5,
+      "text": "Boredom, long dismissed as an unpleasant waste of time, appears to play an important role in creativity."
+    },
+    {
+      "index": 6,
+      "text": "In one well-known study, participants who had been given a deliberately dull task, copying numbers from a phone book, subsequently came up with more creative ideas than those who had not."
+    },
+    {
+      "index": 7,
+      "text": "Left without stimulation, the mind tends to wander, and it is in this state of daydreaming that unexpected connections are often made."
+    },
+    {
+      "index": 8,
+      "text": "So convinced is the neuroscientist Sandi Mann of this effect that she recommends scheduling regular periods of boredom, especially for children, whose days are increasingly filled with organised activities and screens."
+    },
+    {
+      "index": 9,
+      "text": "Critics point out that chronic boredom is linked to depression and risk-taking, so not all boredom is beneficial."
+    },
+    {
+      "index": 10,
+      "text": "The key, it seems, is short, voluntary periods of unstructured time."
+    },
+    {
+      "index": 11,
+      "text": "Having tried a week without podcasts on her commute, one journalist reported feeling restless at first, then unusually calm."
+    },
+    {
+      "index": 12,
+      "text": "'I had my best ideas staring out of the window,' she wrote."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

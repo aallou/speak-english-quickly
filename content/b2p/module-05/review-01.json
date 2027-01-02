@@ -1,0 +1,235 @@
+{
+  "level": "B2+",
+  "module": 5,
+  "module_title_fr": "Publicité et influence",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m05-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Seeing through the message",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Seeing through the message",
+    "text": "My sister used to be an easy target for advertising. She followed dozens of influencers and often found herself buying skincare products she had seen in sponsored videos. Last year, she caught herself spending a fortune on an 'eco-friendly' cream that turned out to be pure greenwashing: the small print revealed harmful ingredients and packaging that wasn't recyclable. She felt utterly fooled. Since then, she has become something of an expert in spotting misleading claims. She has noticed how apps use countdowns and autoplay to steer her towards spending more time and money, and how vague terms like 'natural' are used by default. 'Nobody forbids you from buying,' she says, 'but companies know exactly how to nudge you.' She now reads labels carefully and has opted out of most marketing emails. Indeed, she admits that regulators may well be too slow to keep up, and that enforcement could easily remain weak. 'Some companies are bound to keep trying,' she says. 'The best protection is a sceptical consumer.'",
+    "word_count": 167
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "influencer",
+      "from_unit": 1
+    },
+    {
+      "word": "find yourself",
+      "from_unit": 1
+    },
+    {
+      "word": "skincare",
+      "from_unit": 1
+    },
+    {
+      "word": "sponsored",
+      "from_unit": 1
+    },
+    {
+      "word": "catch yourself",
+      "from_unit": 1
+    },
+    {
+      "word": "eco-friendly",
+      "from_unit": 3
+    },
+    {
+      "word": "greenwashing",
+      "from_unit": 3
+    },
+    {
+      "word": "small print",
+      "from_unit": 3
+    },
+    {
+      "word": "harmful",
+      "from_unit": 3
+    },
+    {
+      "word": "recyclable",
+      "from_unit": 3
+    },
+    {
+      "word": "utterly",
+      "from_unit": 1
+    },
+    {
+      "word": "fool",
+      "from_unit": 3
+    },
+    {
+      "word": "misleading",
+      "from_unit": 3
+    },
+    {
+      "word": "countdown",
+      "from_unit": 2
+    },
+    {
+      "word": "autoplay",
+      "from_unit": 2
+    },
+    {
+      "word": "steer",
+      "from_unit": 2
+    },
+    {
+      "word": "vague",
+      "from_unit": 3
+    },
+    {
+      "word": "by default",
+      "from_unit": 2
+    },
+    {
+      "word": "forbid",
+      "from_unit": 2
+    },
+    {
+      "word": "nudge",
+      "from_unit": 2
+    },
+    {
+      "word": "opt out",
+      "from_unit": 2
+    },
+    {
+      "word": "indeed",
+      "from_unit": 2
+    },
+    {
+      "word": "regulator",
+      "from_unit": 1
+    },
+    {
+      "word": "may well",
+      "from_unit": 1
+    },
+    {
+      "word": "enforcement",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Spéculer",
+      "items": [
+        {
+          "sentence": "Regulators ___ well be too slow. (il se pourrait bien)",
+          "answer": "may"
+        },
+        {
+          "sentence": "Some companies are ___ to keep trying. (c'est quasi certain)",
+          "answer": "bound"
+        }
+      ]
+    },
+    {
+      "point": "Verbes de contrôle",
+      "items": [
+        {
+          "sentence": "Nobody forbids you ___ buying.",
+          "answer": "from"
+        },
+        {
+          "sentence": "Apps steer us ___ spending more.",
+          "answer": "towards"
+        }
+      ]
+    },
+    {
+      "point": "Noms en -ing et composés",
+      "items": [
+        {
+          "sentence": "making false green claims → ___",
+          "answer": "greenwashing"
+        },
+        {
+          "sentence": "producing no net carbon → ___-neutral",
+          "answer": "carbon"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a time you were influenced by advertising. Use at least four words from this module.",
+    "Describe how a website or shop tries to influence you, using steer, encourage and prevent.",
+    "Describe an advertising campaign you find clever.",
+    "Should advertising aimed at children be banned? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "My sister used to be an easy target for advertising."
+    },
+    {
+      "index": 2,
+      "text": "She followed dozens of influencers and often found herself buying skincare products she had seen in sponsored videos."
+    },
+    {
+      "index": 3,
+      "text": "Last year, she caught herself spending a fortune on an 'eco-friendly' cream that turned out to be pure greenwashing: the small print revealed harmful ingredients and packaging that wasn't recyclable."
+    },
+    {
+      "index": 4,
+      "text": "She felt utterly fooled."
+    },
+    {
+      "index": 5,
+      "text": "Since then, she has become something of an expert in spotting misleading claims."
+    },
+    {
+      "index": 6,
+      "text": "She has noticed how apps use countdowns and autoplay to steer her towards spending more time and money, and how vague terms like 'natural' are used by default."
+    },
+    {
+      "index": 7,
+      "text": "'Nobody forbids you from buying,' she says, 'but companies know exactly how to nudge you.'"
+    },
+    {
+      "index": 8,
+      "text": "She now reads labels carefully and has opted out of most marketing emails."
+    },
+    {
+      "index": 9,
+      "text": "Indeed, she admits that regulators may well be too slow to keep up, and that enforcement could easily remain weak."
+    },
+    {
+      "index": 10,
+      "text": "'Some companies are bound to keep trying,' she says."
+    },
+    {
+      "index": 11,
+      "text": "'The best protection is a sceptical consumer.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

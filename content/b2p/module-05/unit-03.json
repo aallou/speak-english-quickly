@@ -1,0 +1,227 @@
+{
+  "level": "B2+",
+  "module": 5,
+  "module_title_fr": "Publicité et influence",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m05-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Greenwashing",
+  "theme_fr": "Démasquer les fausses promesses",
+  "passage": {
+    "title": "Greenwashing",
+    "text": "The bottle of shampoo was green, decorated with leaves and labelled 'eco-friendly' and 'natural'. It was only when Ruth turned it over and read the small print that she discovered it contained several ingredients harmful to aquatic life, and that its plastic bottle was not recyclable in her area. She had been greenwashed. Greenwashing refers to the practice of making misleading claims about a product's environmental benefits. It has become so widespread that the European Commission found in a 2020 study that more than half of green claims examined were vague, misleading or unfounded. Common tactics include meaningless terms like 'eco' or 'planet-friendly', highlighting one minor green feature while ignoring a much larger impact, and using images of nature to create a vague impression of sustainability. Airlines have been criticised for advertising 'carbon-neutral' flights based on questionable offsetting schemes, and fashion brands for launching small 'conscious' collections while producing vast quantities of fast fashion. In response, the EU has adopted rules banning generic environmental claims that cannot be proven. Consumer groups welcome the change but warn that enforcement will be crucial. Ruth now checks certifications and ingredient lists. 'I don't blame myself,' she says. 'Companies spend millions making it deliberately confusing. But I'm not so easily fooled anymore.'",
+    "word_count": 208
+  },
+  "grammar": {
+    "title_fr": "Les noms formés avec -ing et les composés",
+    "explanation_fr": "Les noms en -ing désignent souvent une pratique ou un phénomène : greenwashing, offsetting, labelling. Les adjectifs composés avec -friendly ou -neutral (eco-friendly, carbon-neutral, user-friendly) sont très fréquents dans la publicité.",
+    "examples_en": [
+      "She had been greenwashed.",
+      "Greenwashing refers to the practice of making misleading claims.",
+      "They advertised carbon-neutral flights."
+    ],
+    "tip_fr": "Refer to + nom ou -ing signifie « désigner, renvoyer à » : The term refers to…"
+  },
+  "vocabulary": [
+    {
+      "word": "eco-friendly",
+      "part_of_speech": "adj.",
+      "form_in_text": "eco-friendly",
+      "definition_en": "not harmful to the environment",
+      "translation_fr": "écologique",
+      "example_en": "We use eco-friendly cleaning products."
+    },
+    {
+      "word": "small print",
+      "part_of_speech": "n.",
+      "form_in_text": "small print",
+      "definition_en": "the details of a contract, written in small letters",
+      "translation_fr": "petits caractères",
+      "example_en": "Always read the small print."
+    },
+    {
+      "word": "harmful",
+      "part_of_speech": "adj.",
+      "form_in_text": "harmful",
+      "definition_en": "causing damage",
+      "translation_fr": "nocif",
+      "example_en": "Smoking is harmful to your health."
+    },
+    {
+      "word": "aquatic",
+      "part_of_speech": "adj.",
+      "form_in_text": "aquatic",
+      "definition_en": "living in water",
+      "translation_fr": "aquatique",
+      "example_en": "The lake is full of aquatic plants."
+    },
+    {
+      "word": "recyclable",
+      "part_of_speech": "adj.",
+      "form_in_text": "recyclable",
+      "definition_en": "able to be recycled",
+      "translation_fr": "recyclable",
+      "example_en": "Is this packaging recyclable?"
+    },
+    {
+      "word": "greenwashing",
+      "part_of_speech": "n.",
+      "form_in_text": "Greenwashing",
+      "definition_en": "making false claims that a product is good for the environment",
+      "translation_fr": "écoblanchiment",
+      "example_en": "The company was accused of greenwashing."
+    },
+    {
+      "word": "misleading",
+      "part_of_speech": "adj.",
+      "form_in_text": "misleading",
+      "definition_en": "giving a wrong idea",
+      "translation_fr": "trompeur",
+      "example_en": "The advert was misleading."
+    },
+    {
+      "word": "vague",
+      "part_of_speech": "adj.",
+      "form_in_text": "vague",
+      "definition_en": "not clear or precise",
+      "translation_fr": "vague",
+      "example_en": "He gave a vague answer."
+    },
+    {
+      "word": "unfounded",
+      "part_of_speech": "adj.",
+      "form_in_text": "unfounded",
+      "definition_en": "not based on facts",
+      "translation_fr": "sans fondement",
+      "example_en": "The rumours were unfounded."
+    },
+    {
+      "word": "sustainability",
+      "part_of_speech": "n.",
+      "form_in_text": "sustainability",
+      "definition_en": "the ability to continue without harming the environment",
+      "translation_fr": "durabilité",
+      "example_en": "The company focuses on sustainability."
+    },
+    {
+      "word": "carbon-neutral",
+      "part_of_speech": "adj.",
+      "form_in_text": "carbon-neutral",
+      "definition_en": "producing no net carbon emissions",
+      "translation_fr": "neutre en carbone",
+      "example_en": "The city aims to be carbon-neutral by 2040."
+    },
+    {
+      "word": "offsetting",
+      "part_of_speech": "n.",
+      "form_in_text": "offsetting",
+      "definition_en": "balancing emissions by paying for projects elsewhere",
+      "translation_fr": "compensation (carbone)",
+      "example_en": "Carbon offsetting is controversial."
+    },
+    {
+      "word": "generic",
+      "part_of_speech": "adj.",
+      "form_in_text": "generic",
+      "definition_en": "general, not specific",
+      "translation_fr": "générique",
+      "example_en": "The label uses generic terms."
+    },
+    {
+      "word": "enforcement",
+      "part_of_speech": "n.",
+      "form_in_text": "enforcement",
+      "definition_en": "making sure rules are obeyed",
+      "translation_fr": "application (des lois)",
+      "example_en": "Enforcement of the law is weak."
+    },
+    {
+      "word": "fool",
+      "part_of_speech": "v.",
+      "form_in_text": "fooled",
+      "definition_en": "to trick someone",
+      "translation_fr": "tromper, duper",
+      "example_en": "Don't be fooled by the packaging."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever bought a product because it claimed to be green?",
+    "Explain three terms used in advertising using refers to.",
+    "Describe a brand that you think is genuinely responsible.",
+    "Should misleading green claims be punished more severely? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "The bottle of shampoo was green, decorated with leaves and labelled 'eco-friendly' and 'natural'."
+    },
+    {
+      "index": 2,
+      "text": "It was only when Ruth turned it over and read the small print that she discovered it contained several ingredients harmful to aquatic life, and that its plastic bottle was not recyclable in her area."
+    },
+    {
+      "index": 3,
+      "text": "She had been greenwashed."
+    },
+    {
+      "index": 4,
+      "text": "Greenwashing refers to the practice of making misleading claims about a product's environmental benefits."
+    },
+    {
+      "index": 5,
+      "text": "It has become so widespread that the European Commission found in a 2020 study that more than half of green claims examined were vague, misleading or unfounded."
+    },
+    {
+      "index": 6,
+      "text": "Common tactics include meaningless terms like 'eco' or 'planet-friendly', highlighting one minor green feature while ignoring a much larger impact, and using images of nature to create a vague impression of sustainability."
+    },
+    {
+      "index": 7,
+      "text": "Airlines have been criticised for advertising 'carbon-neutral' flights based on questionable offsetting schemes, and fashion brands for launching small 'conscious' collections while producing vast quantities of fast fashion."
+    },
+    {
+      "index": 8,
+      "text": "In response, the EU has adopted rules banning generic environmental claims that cannot be proven."
+    },
+    {
+      "index": 9,
+      "text": "Consumer groups welcome the change but warn that enforcement will be crucial."
+    },
+    {
+      "index": 10,
+      "text": "Ruth now checks certifications and ingredient lists."
+    },
+    {
+      "index": 11,
+      "text": "'I don't blame myself,' she says."
+    },
+    {
+      "index": 12,
+      "text": "'Companies spend millions making it deliberately confusing."
+    },
+    {
+      "index": 13,
+      "text": "But I'm not so easily fooled anymore.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

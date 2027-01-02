@@ -1,0 +1,235 @@
+{
+  "level": "B2+",
+  "module": 9,
+  "module_title_fr": "Innovation",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m09-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "The future, sooner than expected",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "The future, sooner than expected",
+    "text": "My uncle runs a small warehouse, and he is on the verge of a big decision. Automation is set to transform his industry, and he is considering installing robots to help his pickers. He fears for his staff, but when a competitor did the same, the robots were expected to eliminate jobs and eventually created new ones: technicians to maintain them and supervisors to coordinate the work. Several employees retrained and now earn more. Still, he knows the transition won't be painless. At home, his family is living through another shift. They have sold their car and joined a sharing scheme whereby members pay by the hour, and they rent tools in place of buying them. Their subscriptions add up to less than owning a car would cost, although he now reads the terms and conditions carefully. His daughter, a biology student, is even working in a laboratory on cultivated meat. 'By the time I'm your age,' she told him, 'farming will have been transformed.' He is hesitant, but curious. Ultimately, he says, innovation is not the obstacle; the challenge is making sure nobody is left behind.",
+    "word_count": 187
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "warehouse",
+      "from_unit": 3
+    },
+    {
+      "word": "on the verge of",
+      "from_unit": 1
+    },
+    {
+      "word": "automation",
+      "from_unit": 3
+    },
+    {
+      "word": "be set to",
+      "from_unit": 1
+    },
+    {
+      "word": "picker",
+      "from_unit": 3
+    },
+    {
+      "word": "fear for",
+      "from_unit": 3
+    },
+    {
+      "word": "eliminate",
+      "from_unit": 3
+    },
+    {
+      "word": "eventually",
+      "from_unit": 3
+    },
+    {
+      "word": "technician",
+      "from_unit": 3
+    },
+    {
+      "word": "maintain",
+      "from_unit": 3
+    },
+    {
+      "word": "coordinate",
+      "from_unit": 3
+    },
+    {
+      "word": "retrain",
+      "from_unit": 3
+    },
+    {
+      "word": "painless",
+      "from_unit": 3
+    },
+    {
+      "word": "shift",
+      "from_unit": 2
+    },
+    {
+      "word": "whereby",
+      "from_unit": 2
+    },
+    {
+      "word": "in place of",
+      "from_unit": 2
+    },
+    {
+      "word": "subscription",
+      "from_unit": 2
+    },
+    {
+      "word": "add up to",
+      "from_unit": 2
+    },
+    {
+      "word": "terms and conditions",
+      "from_unit": 2
+    },
+    {
+      "word": "laboratory",
+      "from_unit": 1
+    },
+    {
+      "word": "cultivated",
+      "from_unit": 1
+    },
+    {
+      "word": "hesitant",
+      "from_unit": 1
+    },
+    {
+      "word": "ultimately",
+      "from_unit": 2
+    },
+    {
+      "word": "obstacle",
+      "from_unit": 1
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Futur proche et futur antérieur passif",
+      "items": [
+        {
+          "sentence": "Automation is ___ to transform his industry. (c'est prévu)",
+          "answer": "set"
+        },
+        {
+          "sentence": "By then, farming will have ___ transformed.",
+          "answer": "been"
+        }
+      ]
+    },
+    {
+      "point": "Relatifs formels",
+      "items": [
+        {
+          "sentence": "a scheme ___ members pay by the hour",
+          "answer": "whereby"
+        },
+        {
+          "sentence": "a shift ___ which people pay to use things",
+          "answer": "in"
+        }
+      ]
+    },
+    {
+      "point": "Prévisions passées",
+      "items": [
+        {
+          "sentence": "The robots were ___ to eliminate jobs.",
+          "answer": "expected"
+        },
+        {
+          "sentence": "___, they created new ones. (finalement)",
+          "answer": "Eventually"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about an innovation that has changed your life. Use at least four words from this module.",
+    "Describe what people expected of a technology and what eventually happened.",
+    "Describe a service that works through a system whereby…",
+    "Is innovation always progress? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "My uncle runs a small warehouse, and he is on the verge of a big decision."
+    },
+    {
+      "index": 2,
+      "text": "Automation is set to transform his industry, and he is considering installing robots to help his pickers."
+    },
+    {
+      "index": 3,
+      "text": "He fears for his staff, but when a competitor did the same, the robots were expected to eliminate jobs and eventually created new ones: technicians to maintain them and supervisors to coordinate the work."
+    },
+    {
+      "index": 4,
+      "text": "Several employees retrained and now earn more."
+    },
+    {
+      "index": 5,
+      "text": "Still, he knows the transition won't be painless."
+    },
+    {
+      "index": 6,
+      "text": "At home, his family is living through another shift."
+    },
+    {
+      "index": 7,
+      "text": "They have sold their car and joined a sharing scheme whereby members pay by the hour, and they rent tools in place of buying them."
+    },
+    {
+      "index": 8,
+      "text": "Their subscriptions add up to less than owning a car would cost, although he now reads the terms and conditions carefully."
+    },
+    {
+      "index": 9,
+      "text": "His daughter, a biology student, is even working in a laboratory on cultivated meat."
+    },
+    {
+      "index": 10,
+      "text": "'By the time I'm your age,' she told him, 'farming will have been transformed.'"
+    },
+    {
+      "index": 11,
+      "text": "He is hesitant, but curious."
+    },
+    {
+      "index": 12,
+      "text": "Ultimately, he says, innovation is not the obstacle; the challenge is making sure nobody is left behind."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

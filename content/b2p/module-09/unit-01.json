@@ -1,0 +1,231 @@
+{
+  "level": "B2+",
+  "module": 9,
+  "module_title_fr": "Innovation",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m09-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The lab-grown burger",
+  "theme_fr": "La viande de demain",
+  "passage": {
+    "title": "The lab-grown burger",
+    "text": "In a laboratory outside Rotterdam, a team of scientists is on the verge of something that could transform the way we eat. Taking a small sample of cells from a living cow, they grow them in large steel tanks until they form muscle tissue, which is then processed into burgers. No animal is slaughtered. Supporters believe that cultivated meat, as it is known, could dramatically reduce the environmental impact of farming, which uses vast amounts of land and water and accounts for a significant share of greenhouse gas emissions. The first lab-grown burger, presented in 2013, cost around 250,000 euros to produce. Prices have since fallen sharply, and the product has already been approved for sale in a handful of countries, including Singapore and Israel. Several companies are set to open large production facilities within the next few years. Major obstacles remain, however. Scaling up production without enormous energy costs is proving difficult, and critics question whether the process will ever be truly sustainable. Some governments have even banned the sale of cultivated meat to protect traditional farmers. Consumers, too, are hesitant. Surveys suggest that many people find the idea unappealing. 'Taste and price will decide everything,' says one researcher. 'By 2035, either it will have been adopted widely or it will have been forgotten.'",
+    "word_count": 215
+  },
+  "grammar": {
+    "title_fr": "Le futur proche et le futur antérieur passif",
+    "explanation_fr": "Be on the verge of + -ing ou nom et be about to expriment un événement imminent. Be set to + base verbale annonce un événement prévu (journalisme). Le futur antérieur passif (will have been + participe passé) décrit une action terminée avant un moment futur.",
+    "examples_en": [
+      "The team is on the verge of something that could transform the way we eat.",
+      "Several companies are set to open large facilities.",
+      "By 2035, it will have been adopted widely."
+    ],
+    "tip_fr": "Be due to + base verbale indique une date prévue : The report is due to be published in May."
+  },
+  "vocabulary": [
+    {
+      "word": "laboratory",
+      "part_of_speech": "n.",
+      "form_in_text": "laboratory",
+      "definition_en": "a room for scientific experiments",
+      "translation_fr": "laboratoire",
+      "example_en": "She works in a laboratory."
+    },
+    {
+      "word": "on the verge of",
+      "part_of_speech": "expr.",
+      "form_in_text": "on the verge of",
+      "definition_en": "very close to",
+      "translation_fr": "sur le point de",
+      "example_en": "They're on the verge of a discovery."
+    },
+    {
+      "word": "sample",
+      "part_of_speech": "n.",
+      "form_in_text": "sample",
+      "definition_en": "a small amount taken for testing",
+      "translation_fr": "échantillon",
+      "example_en": "The doctor took a blood sample."
+    },
+    {
+      "word": "tank",
+      "part_of_speech": "n.",
+      "form_in_text": "tanks",
+      "definition_en": "a large container for liquid",
+      "translation_fr": "cuve, réservoir",
+      "example_en": "The water is stored in tanks."
+    },
+    {
+      "word": "tissue",
+      "part_of_speech": "n.",
+      "form_in_text": "tissue",
+      "definition_en": "cells that form part of a body",
+      "translation_fr": "tissu (biologique)",
+      "example_en": "Muscle tissue needs protein."
+    },
+    {
+      "word": "slaughter",
+      "part_of_speech": "v.",
+      "form_in_text": "slaughtered",
+      "definition_en": "to kill animals for food",
+      "translation_fr": "abattre",
+      "example_en": "Millions of animals are slaughtered every year."
+    },
+    {
+      "word": "cultivated",
+      "part_of_speech": "adj.",
+      "form_in_text": "cultivated",
+      "definition_en": "grown in controlled conditions",
+      "translation_fr": "cultivé",
+      "example_en": "Cultivated meat is grown from cells."
+    },
+    {
+      "word": "account for",
+      "part_of_speech": "v.",
+      "form_in_text": "accounts for",
+      "definition_en": "to form a part of a total",
+      "translation_fr": "représenter",
+      "example_en": "Tourism accounts for 10% of the economy."
+    },
+    {
+      "word": "greenhouse gas",
+      "part_of_speech": "n.",
+      "form_in_text": "greenhouse gas",
+      "definition_en": "a gas that traps heat in the atmosphere",
+      "translation_fr": "gaz à effet de serre",
+      "example_en": "Cars produce greenhouse gas emissions."
+    },
+    {
+      "word": "handful",
+      "part_of_speech": "n.",
+      "form_in_text": "handful",
+      "definition_en": "a small number",
+      "translation_fr": "poignée",
+      "example_en": "Only a handful of people came."
+    },
+    {
+      "word": "be set to",
+      "part_of_speech": "expr.",
+      "form_in_text": "are set to",
+      "definition_en": "to be expected to",
+      "translation_fr": "être appelé à, devoir",
+      "example_en": "Prices are set to rise."
+    },
+    {
+      "word": "obstacle",
+      "part_of_speech": "n.",
+      "form_in_text": "obstacles",
+      "definition_en": "something that blocks progress",
+      "translation_fr": "obstacle",
+      "example_en": "There are many obstacles to peace."
+    },
+    {
+      "word": "scale up",
+      "part_of_speech": "v.",
+      "form_in_text": "Scaling up",
+      "definition_en": "to increase the size of an activity",
+      "translation_fr": "augmenter l'échelle",
+      "example_en": "The company wants to scale up production."
+    },
+    {
+      "word": "hesitant",
+      "part_of_speech": "adj.",
+      "form_in_text": "hesitant",
+      "definition_en": "not sure, slow to act",
+      "translation_fr": "hésitant",
+      "example_en": "She was hesitant to agree."
+    },
+    {
+      "word": "unappealing",
+      "part_of_speech": "adj.",
+      "form_in_text": "unappealing",
+      "definition_en": "not attractive",
+      "translation_fr": "peu attrayant",
+      "example_en": "The food looked unappealing."
+    }
+  ],
+  "speaking_prompts": [
+    "Would you eat lab-grown meat? Why or why not?",
+    "Make three predictions about food using be set to, be on the verge of and will have been.",
+    "Describe a new technology that has changed your daily life.",
+    "Should governments support or ban cultivated meat? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "In a laboratory outside Rotterdam, a team of scientists is on the verge of something that could transform the way we eat."
+    },
+    {
+      "index": 2,
+      "text": "Taking a small sample of cells from a living cow, they grow them in large steel tanks until they form muscle tissue, which is then processed into burgers."
+    },
+    {
+      "index": 3,
+      "text": "No animal is slaughtered."
+    },
+    {
+      "index": 4,
+      "text": "Supporters believe that cultivated meat, as it is known, could dramatically reduce the environmental impact of farming, which uses vast amounts of land and water and accounts for a significant share of greenhouse gas emissions."
+    },
+    {
+      "index": 5,
+      "text": "The first lab-grown burger, presented in 2013, cost around 250,000 euros to produce."
+    },
+    {
+      "index": 6,
+      "text": "Prices have since fallen sharply, and the product has already been approved for sale in a handful of countries, including Singapore and Israel."
+    },
+    {
+      "index": 7,
+      "text": "Several companies are set to open large production facilities within the next few years."
+    },
+    {
+      "index": 8,
+      "text": "Major obstacles remain, however."
+    },
+    {
+      "index": 9,
+      "text": "Scaling up production without enormous energy costs is proving difficult, and critics question whether the process will ever be truly sustainable."
+    },
+    {
+      "index": 10,
+      "text": "Some governments have even banned the sale of cultivated meat to protect traditional farmers."
+    },
+    {
+      "index": 11,
+      "text": "Consumers, too, are hesitant."
+    },
+    {
+      "index": 12,
+      "text": "Surveys suggest that many people find the idea unappealing."
+    },
+    {
+      "index": 13,
+      "text": "'Taste and price will decide everything,' says one researcher."
+    },
+    {
+      "index": 14,
+      "text": "'By 2035, either it will have been adopted widely or it will have been forgotten.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "level": "B2+",
+  "module": 6,
+  "module_title_fr": "L'esprit et le cerveau",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m06-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Two languages, one brain",
+  "theme_fr": "Le cerveau bilingue",
+  "passage": {
+    "title": "Two languages, one brain",
+    "text": "Growing up in Montreal with a French-speaking mother and an English-speaking father, Élise never thought of bilingualism as anything special. It was simply how her family worked. Only as an adult did she begin to notice its subtler effects. She found that she expressed emotions differently depending on the language: arguments felt more intense in French, while she found it easier to talk about personal problems in English, as though the second language gave her a little distance. Research supports her experience. Studies suggest that people often make more rational decisions when thinking in a foreign language, possibly because it reduces emotional reactions. Other research has linked lifelong bilingualism to certain cognitive advantages, such as better attention control, and some studies have found that bilingual people develop symptoms of dementia several years later on average than monolingual people. However, scientists caution that these findings are debated and that the effects, where they exist, are often modest. Nor does bilingualism come without challenges: bilingual children may initially have a smaller vocabulary in each language, though this usually evens out. Élise is now raising her own children in three languages. 'I don't care about cognitive advantages,' she laughs. 'I just want them to be able to talk to their grandparents.'",
+    "word_count": 208
+  },
+  "grammar": {
+    "title_fr": "Inversion après only et nor",
+    "explanation_fr": "Only + complément de temps (only as an adult, only then, only later) en tête de phrase entraîne une inversion du sujet et de l'auxiliaire. Nor et neither en tête de proposition entraînent aussi une inversion, pour ajouter une idée négative (« et… non plus »).",
+    "examples_en": [
+      "Only as an adult did she begin to notice its subtler effects.",
+      "Nor does bilingualism come without challenges.",
+      "Only later did she realise how lucky she was."
+    ],
+    "tip_fr": "Forme neutre : She began to notice its effects only as an adult."
+  },
+  "vocabulary": [
+    {
+      "word": "bilingualism",
+      "part_of_speech": "n.",
+      "form_in_text": "bilingualism",
+      "definition_en": "the ability to speak two languages",
+      "translation_fr": "bilinguisme",
+      "example_en": "Bilingualism is common in Canada."
+    },
+    {
+      "word": "subtle",
+      "part_of_speech": "adj.",
+      "form_in_text": "subtler",
+      "definition_en": "not obvious, delicate",
+      "translation_fr": "subtil",
+      "example_en": "There's a subtle difference between the two."
+    },
+    {
+      "word": "depending on",
+      "part_of_speech": "prep.",
+      "form_in_text": "depending on",
+      "definition_en": "according to",
+      "translation_fr": "selon, en fonction de",
+      "example_en": "Prices vary depending on the season."
+    },
+    {
+      "word": "distance",
+      "part_of_speech": "n.",
+      "form_in_text": "distance",
+      "definition_en": "emotional separation",
+      "translation_fr": "recul, distance",
+      "example_en": "Time gave her some distance from the problem."
+    },
+    {
+      "word": "rational",
+      "part_of_speech": "adj.",
+      "form_in_text": "rational",
+      "definition_en": "based on reason, not emotion",
+      "translation_fr": "rationnel",
+      "example_en": "Let's make a rational decision."
+    },
+    {
+      "word": "lifelong",
+      "part_of_speech": "adj.",
+      "form_in_text": "lifelong",
+      "definition_en": "lasting your whole life",
+      "translation_fr": "de toute une vie",
+      "example_en": "They're lifelong friends."
+    },
+    {
+      "word": "cognitive",
+      "part_of_speech": "adj.",
+      "form_in_text": "cognitive",
+      "definition_en": "related to thinking and understanding",
+      "translation_fr": "cognitif",
+      "example_en": "Reading improves cognitive skills."
+    },
+    {
+      "word": "dementia",
+      "part_of_speech": "n.",
+      "form_in_text": "dementia",
+      "definition_en": "a serious illness affecting memory and thinking",
+      "translation_fr": "démence",
+      "example_en": "Her grandmother suffers from dementia."
+    },
+    {
+      "word": "monolingual",
+      "part_of_speech": "adj.",
+      "form_in_text": "monolingual",
+      "definition_en": "speaking only one language",
+      "translation_fr": "monolingue",
+      "example_en": "Most people in the region are monolingual."
+    },
+    {
+      "word": "caution",
+      "part_of_speech": "v.",
+      "form_in_text": "caution",
+      "definition_en": "to warn",
+      "translation_fr": "mettre en garde",
+      "example_en": "Doctors caution against too much sugar."
+    },
+    {
+      "word": "finding",
+      "part_of_speech": "n.",
+      "form_in_text": "findings",
+      "definition_en": "a result of research",
+      "translation_fr": "résultat, conclusion",
+      "example_en": "The findings were published last week."
+    },
+    {
+      "word": "modest",
+      "part_of_speech": "adj.",
+      "form_in_text": "modest",
+      "definition_en": "not large",
+      "translation_fr": "modeste",
+      "example_en": "There was a modest improvement."
+    },
+    {
+      "word": "nor",
+      "part_of_speech": "conj.",
+      "form_in_text": "Nor",
+      "definition_en": "and also not",
+      "translation_fr": "ni, non plus",
+      "example_en": "He didn't call, nor did he write."
+    },
+    {
+      "word": "even out",
+      "part_of_speech": "v.",
+      "form_in_text": "evens out",
+      "definition_en": "to become equal or balanced",
+      "translation_fr": "s'équilibrer",
+      "example_en": "Prices will even out over time."
+    },
+    {
+      "word": "raise",
+      "part_of_speech": "v.",
+      "form_in_text": "raising",
+      "definition_en": "to bring up children",
+      "translation_fr": "élever",
+      "example_en": "They raised three children."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you feel different when you speak English? How?",
+    "Tell me about something you understood only later in life, using Only… did I…",
+    "Describe a bilingual person you know.",
+    "Should all children learn two languages from birth? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Growing up in Montreal with a French-speaking mother and an English-speaking father, Élise never thought of bilingualism as anything special."
+    },
+    {
+      "index": 2,
+      "text": "It was simply how her family worked."
+    },
+    {
+      "index": 3,
+      "text": "Only as an adult did she begin to notice its subtler effects."
+    },
+    {
+      "index": 4,
+      "text": "She found that she expressed emotions differently depending on the language: arguments felt more intense in French, while she found it easier to talk about personal problems in English, as though the second language gave her a little distance."
+    },
+    {
+      "index": 5,
+      "text": "Research supports her experience."
+    },
+    {
+      "index": 6,
+      "text": "Studies suggest that people often make more rational decisions when thinking in a foreign language, possibly because it reduces emotional reactions."
+    },
+    {
+      "index": 7,
+      "text": "Other research has linked lifelong bilingualism to certain cognitive advantages, such as better attention control, and some studies have found that bilingual people develop symptoms of dementia several years later on average than monolingual people."
+    },
+    {
+      "index": 8,
+      "text": "However, scientists caution that these findings are debated and that the effects, where they exist, are often modest."
+    },
+    {
+      "index": 9,
+      "text": "Nor does bilingualism come without challenges: bilingual children may initially have a smaller vocabulary in each language, though this usually evens out."
+    },
+    {
+      "index": 10,
+      "text": "Élise is now raising her own children in three languages."
+    },
+    {
+      "index": 11,
+      "text": "'I don't care about cognitive advantages,' she laughs."
+    },
+    {
+      "index": 12,
+      "text": "'I just want them to be able to talk to their grandparents.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

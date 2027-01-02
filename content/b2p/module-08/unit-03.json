@@ -1,0 +1,233 @@
+{
+  "level": "B2+",
+  "module": 8,
+  "module_title_fr": "Sport et société",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m08-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Sport for all",
+  "theme_fr": "Le sport comme outil d'inclusion",
+  "passage": {
+    "title": "Sport for all",
+    "text": "Every Saturday morning, in a park in south London, a few hundred people gather for a free, timed five-kilometre run. Some are competitive club runners; others walk the whole course, pushing a buggy or accompanied by a dog. Nobody cares how fast you are. The event is part of a global movement that started with just thirteen runners in 2004 and now attracts several million participants across more than twenty countries. Its founders wanted to make exercise accessible to people who would never join a gym or a sports club, and research suggests it has succeeded. A significant proportion of participants describe themselves as previously inactive, and many say the social side matters more to them than the running. Similar initiatives exist in other sports. Walking football, designed for older players, bans running and limits physical contact. Adapted sports programmes allow people with disabilities to take part alongside non-disabled athletes. Supporters argue that such projects do more for public health than expensive elite facilities. Not everyone is convinced: some researchers caution that free events mainly attract people who are already relatively healthy and well-off. Even so, the volunteers who run each event every week, scanning barcodes and cheering at the finish line, are in no doubt. 'Nobody finishes last here,' one says. 'Somebody just finishes after everyone else.'",
+    "word_count": 218
+  },
+  "grammar": {
+    "title_fr": "Les expressions de contraste et de concession",
+    "explanation_fr": "Even so (malgré tout), nonetheless, all the same et yet introduisent une idée qui contraste avec ce qui précède. Alongside signifie « aux côtés de ». Not everyone is convinced introduit poliment un avis contraire.",
+    "examples_en": [
+      "Even so, the volunteers are in no doubt.",
+      "People with disabilities take part alongside non-disabled athletes.",
+      "Not everyone is convinced."
+    ],
+    "tip_fr": "Be in no doubt = être certain : I'm in no doubt that it works."
+  },
+  "vocabulary": [
+    {
+      "word": "gather",
+      "part_of_speech": "v.",
+      "form_in_text": "gather",
+      "definition_en": "to come together in a group",
+      "translation_fr": "se rassembler",
+      "example_en": "People gathered in the square."
+    },
+    {
+      "word": "timed",
+      "part_of_speech": "adj.",
+      "form_in_text": "timed",
+      "definition_en": "measured for time",
+      "translation_fr": "chronométré",
+      "example_en": "It's a timed race."
+    },
+    {
+      "word": "competitive",
+      "part_of_speech": "adj.",
+      "form_in_text": "competitive",
+      "definition_en": "wanting to win",
+      "translation_fr": "compétitif",
+      "example_en": "He's very competitive."
+    },
+    {
+      "word": "buggy",
+      "part_of_speech": "n.",
+      "form_in_text": "buggy",
+      "definition_en": "a light chair on wheels for a baby",
+      "translation_fr": "poussette",
+      "example_en": "She pushed the buggy through the park.",
+      "variant_us": "stroller",
+      "variant_uk": "buggy"
+    },
+    {
+      "word": "movement",
+      "part_of_speech": "n.",
+      "form_in_text": "movement",
+      "definition_en": "a group of people with shared aims",
+      "translation_fr": "mouvement",
+      "example_en": "It started as a small movement."
+    },
+    {
+      "word": "accessible",
+      "part_of_speech": "adj.",
+      "form_in_text": "accessible",
+      "definition_en": "easy to use or reach",
+      "translation_fr": "accessible",
+      "example_en": "The building is accessible to wheelchairs."
+    },
+    {
+      "word": "inactive",
+      "part_of_speech": "adj.",
+      "form_in_text": "inactive",
+      "definition_en": "not doing physical activity",
+      "translation_fr": "inactif, sédentaire",
+      "example_en": "Many adults are inactive."
+    },
+    {
+      "word": "initiative",
+      "part_of_speech": "n.",
+      "form_in_text": "initiatives",
+      "definition_en": "a new plan to solve a problem",
+      "translation_fr": "initiative",
+      "example_en": "The city launched a cycling initiative."
+    },
+    {
+      "word": "adapted",
+      "part_of_speech": "adj.",
+      "form_in_text": "Adapted",
+      "definition_en": "changed for a particular need",
+      "translation_fr": "adapté",
+      "example_en": "There are adapted sports for wheelchair users."
+    },
+    {
+      "word": "alongside",
+      "part_of_speech": "prep.",
+      "form_in_text": "alongside",
+      "definition_en": "together with, next to",
+      "translation_fr": "aux côtés de",
+      "example_en": "She worked alongside her father."
+    },
+    {
+      "word": "elite",
+      "part_of_speech": "adj.",
+      "form_in_text": "elite",
+      "definition_en": "of the highest level",
+      "translation_fr": "de haut niveau",
+      "example_en": "Elite athletes train twice a day."
+    },
+    {
+      "word": "well-off",
+      "part_of_speech": "adj.",
+      "form_in_text": "well-off",
+      "definition_en": "rich",
+      "translation_fr": "aisé",
+      "example_en": "They live in a well-off area."
+    },
+    {
+      "word": "even so",
+      "part_of_speech": "expr.",
+      "form_in_text": "Even so",
+      "definition_en": "despite that",
+      "translation_fr": "malgré tout",
+      "example_en": "It was raining. Even so, we went out."
+    },
+    {
+      "word": "barcode",
+      "part_of_speech": "n.",
+      "form_in_text": "barcodes",
+      "definition_en": "a pattern of lines read by a machine",
+      "translation_fr": "code-barres",
+      "example_en": "The cashier scanned the barcode."
+    },
+    {
+      "word": "finish line",
+      "part_of_speech": "n.",
+      "form_in_text": "finish line",
+      "definition_en": "the line at the end of a race",
+      "translation_fr": "ligne d'arrivée",
+      "example_en": "He crossed the finish line first."
+    }
+  ],
+  "speaking_prompts": [
+    "Is sport in your country accessible to everyone?",
+    "Make three contrasting statements using Even so, Yet and Not everyone…",
+    "Describe a local event that brings people together.",
+    "Should governments invest more in elite sport or in sport for all? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Every Saturday morning, in a park in south London, a few hundred people gather for a free, timed five-kilometre run."
+    },
+    {
+      "index": 2,
+      "text": "Some are competitive club runners; others walk the whole course, pushing a buggy or accompanied by a dog."
+    },
+    {
+      "index": 3,
+      "text": "Nobody cares how fast you are."
+    },
+    {
+      "index": 4,
+      "text": "The event is part of a global movement that started with just thirteen runners in 2004 and now attracts several million participants across more than twenty countries."
+    },
+    {
+      "index": 5,
+      "text": "Its founders wanted to make exercise accessible to people who would never join a gym or a sports club, and research suggests it has succeeded."
+    },
+    {
+      "index": 6,
+      "text": "A significant proportion of participants describe themselves as previously inactive, and many say the social side matters more to them than the running."
+    },
+    {
+      "index": 7,
+      "text": "Similar initiatives exist in other sports."
+    },
+    {
+      "index": 8,
+      "text": "Walking football, designed for older players, bans running and limits physical contact."
+    },
+    {
+      "index": 9,
+      "text": "Adapted sports programmes allow people with disabilities to take part alongside non-disabled athletes."
+    },
+    {
+      "index": 10,
+      "text": "Supporters argue that such projects do more for public health than expensive elite facilities."
+    },
+    {
+      "index": 11,
+      "text": "Not everyone is convinced: some researchers caution that free events mainly attract people who are already relatively healthy and well-off."
+    },
+    {
+      "index": 12,
+      "text": "Even so, the volunteers who run each event every week, scanning barcodes and cheering at the finish line, are in no doubt."
+    },
+    {
+      "index": 13,
+      "text": "'Nobody finishes last here,' one says."
+    },
+    {
+      "index": 14,
+      "text": "'Somebody just finishes after everyone else.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

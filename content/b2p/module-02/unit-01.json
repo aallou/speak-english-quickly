@@ -1,0 +1,235 @@
+{
+  "level": "B2+",
+  "module": 2,
+  "module_title_fr": "Entreprendre",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m02-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "Had I known",
+  "theme_fr": "Les leçons d'une première entreprise",
+  "passage": {
+    "title": "Had I known",
+    "text": "At twenty-six, Leo quit his job at a bank to open a vegan bakery in Manchester. He had savings, a business plan and enormous enthusiasm. Eighteen months later, the bakery closed, leaving him with debts of almost forty thousand pounds. Looking back, Leo is remarkably candid about his mistakes. 'Had I known how much the equipment would cost, I would have started much smaller,' he admits. He had also underestimated the importance of location. The shop was on a quiet side street, and most passers-by didn't even notice it. Were he to start again, he would test his products at markets for a year before signing a lease. He also wishes he had listened to an experienced baker who warned him about rising ingredient prices. 'Should anyone ask my advice,' he says, 'I'd tell them to fall in love with the problem, not with their idea.' Rather than being discouraged, Leo used the experience to relaunch. He now supplies vegan cakes to cafés across the city from a shared kitchen, with far lower costs. The business broke even within six months. 'Failure was expensive,' he says, 'but it taught me more than my degree ever did. If it hadn't been for that first bakery, I wouldn't have this one.'",
+    "word_count": 209
+  },
+  "grammar": {
+    "title_fr": "Les conditionnels avec inversion",
+    "explanation_fr": "Dans un style soutenu, on peut supprimer if et inverser le sujet et l'auxiliaire : had + sujet + participe passé (= if I had), were + sujet + to + base verbale (= if I were to), should + sujet + base verbale (= if by chance).",
+    "examples_en": [
+      "Had I known how much the equipment would cost, I would have started smaller.",
+      "Were he to start again, he would test his products at markets.",
+      "Should anyone ask my advice, I'd tell them to fall in love with the problem."
+    ],
+    "tip_fr": "If it hadn't been for (= sans) introduit ce qui a rendu une situation possible : If it hadn't been for that first bakery, I wouldn't have this one."
+  },
+  "vocabulary": [
+    {
+      "word": "quit",
+      "part_of_speech": "v.",
+      "form_in_text": "quit",
+      "definition_en": "to leave a job or stop doing something",
+      "translation_fr": "quitter, démissionner",
+      "example_en": "She quit her job to travel."
+    },
+    {
+      "word": "business plan",
+      "part_of_speech": "n.",
+      "form_in_text": "business plan",
+      "definition_en": "a document explaining how a business will work",
+      "translation_fr": "business plan, plan d'affaires",
+      "example_en": "The bank wanted to see our business plan."
+    },
+    {
+      "word": "enthusiasm",
+      "part_of_speech": "n.",
+      "form_in_text": "enthusiasm",
+      "definition_en": "a feeling of strong interest and excitement",
+      "translation_fr": "enthousiasme",
+      "example_en": "She started with great enthusiasm."
+    },
+    {
+      "word": "debt",
+      "part_of_speech": "n.",
+      "form_in_text": "debts",
+      "definition_en": "money that you owe",
+      "translation_fr": "dette",
+      "example_en": "He paid off all his debts."
+    },
+    {
+      "word": "candid",
+      "part_of_speech": "adj.",
+      "form_in_text": "candid",
+      "definition_en": "honest and direct",
+      "translation_fr": "franc",
+      "example_en": "She gave a candid interview."
+    },
+    {
+      "word": "underestimate",
+      "part_of_speech": "v.",
+      "form_in_text": "underestimated",
+      "definition_en": "to think something is smaller or less important than it is",
+      "translation_fr": "sous-estimer",
+      "example_en": "Never underestimate your opponent."
+    },
+    {
+      "word": "location",
+      "part_of_speech": "n.",
+      "form_in_text": "location",
+      "definition_en": "a place or position",
+      "translation_fr": "emplacement",
+      "example_en": "The hotel is in a perfect location."
+    },
+    {
+      "word": "passer-by",
+      "part_of_speech": "n.",
+      "form_in_text": "passers-by",
+      "definition_en": "a person who walks past",
+      "translation_fr": "passant",
+      "example_en": "A passer-by called the police."
+    },
+    {
+      "word": "lease",
+      "part_of_speech": "n.",
+      "form_in_text": "lease",
+      "definition_en": "a contract for renting property",
+      "translation_fr": "bail",
+      "example_en": "We signed a three-year lease."
+    },
+    {
+      "word": "relaunch",
+      "part_of_speech": "v.",
+      "form_in_text": "relaunch",
+      "definition_en": "to start something again",
+      "translation_fr": "relancer",
+      "example_en": "They relaunched the brand last year."
+    },
+    {
+      "word": "supply",
+      "part_of_speech": "v.",
+      "form_in_text": "supplies",
+      "definition_en": "to provide goods to someone",
+      "translation_fr": "fournir, approvisionner",
+      "example_en": "The farm supplies restaurants."
+    },
+    {
+      "word": "break even",
+      "part_of_speech": "v.",
+      "form_in_text": "broke even",
+      "definition_en": "to earn as much as you spend",
+      "translation_fr": "atteindre le seuil de rentabilité",
+      "example_en": "The company broke even in its second year."
+    },
+    {
+      "word": "degree",
+      "part_of_speech": "n.",
+      "form_in_text": "degree",
+      "definition_en": "a university qualification",
+      "translation_fr": "diplôme",
+      "example_en": "She has a degree in economics."
+    },
+    {
+      "word": "if it hadn't been for",
+      "part_of_speech": "expr.",
+      "form_in_text": "If it hadn't been for",
+      "definition_en": "without",
+      "translation_fr": "sans, si ce n'avait été",
+      "example_en": "If it hadn't been for you, I would have failed."
+    },
+    {
+      "word": "fall in love with",
+      "part_of_speech": "v.",
+      "form_in_text": "fall in love with",
+      "definition_en": "to start loving someone or something",
+      "translation_fr": "tomber amoureux de",
+      "example_en": "I fell in love with the city."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever started a project that failed? What did you learn?",
+    "Rewrite three regrets using inversion: Had I known… / Were I to… / Should…",
+    "Describe a small business you admire.",
+    "Is failure a necessary part of entrepreneurship? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "At twenty-six, Leo quit his job at a bank to open a vegan bakery in Manchester."
+    },
+    {
+      "index": 2,
+      "text": "He had savings, a business plan and enormous enthusiasm."
+    },
+    {
+      "index": 3,
+      "text": "Eighteen months later, the bakery closed, leaving him with debts of almost forty thousand pounds."
+    },
+    {
+      "index": 4,
+      "text": "Looking back, Leo is remarkably candid about his mistakes."
+    },
+    {
+      "index": 5,
+      "text": "'Had I known how much the equipment would cost, I would have started much smaller,' he admits."
+    },
+    {
+      "index": 6,
+      "text": "He had also underestimated the importance of location."
+    },
+    {
+      "index": 7,
+      "text": "The shop was on a quiet side street, and most passers-by didn't even notice it."
+    },
+    {
+      "index": 8,
+      "text": "Were he to start again, he would test his products at markets for a year before signing a lease."
+    },
+    {
+      "index": 9,
+      "text": "He also wishes he had listened to an experienced baker who warned him about rising ingredient prices."
+    },
+    {
+      "index": 10,
+      "text": "'Should anyone ask my advice,' he says, 'I'd tell them to fall in love with the problem, not with their idea.'"
+    },
+    {
+      "index": 11,
+      "text": "Rather than being discouraged, Leo used the experience to relaunch."
+    },
+    {
+      "index": 12,
+      "text": "He now supplies vegan cakes to cafés across the city from a shared kitchen, with far lower costs."
+    },
+    {
+      "index": 13,
+      "text": "The business broke even within six months."
+    },
+    {
+      "index": 14,
+      "text": "'Failure was expensive,' he says, 'but it taught me more than my degree ever did."
+    },
+    {
+      "index": 15,
+      "text": "If it hadn't been for that first bakery, I wouldn't have this one.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

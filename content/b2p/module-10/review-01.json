@@ -1,0 +1,259 @@
+{
+  "level": "B2+",
+  "module": 10,
+  "module_title_fr": "Nature et risques",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m10-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Facing nature",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Facing nature",
+    "text": "My cousin Jean is a shepherd in the Pyrenees, and his life is shaped by nature as well as by tradition. Since brown bears were reintroduced, tensions in his valley have grown. Some farmers have been known to fire warning shots, and conservationists have received threats. Jean reluctantly installed electric fences and bought two guard dogs to protect his flock. 'Compensation can't make up for the stress,' he says, 'but far more sheep die from disease than from predators.' Last summer brought a different danger. After months of drought, a wildfire swept through the next valley, fed by dry vegetation and undergrowth. Residents had to evacuate, and it is thought a discarded cigarette started it. But for the firefighters, the flames would have reached his farm. If it weren't for the rain that followed, it might have spread further. Then, in autumn, extreme rainfall caused a flood, and warnings were issued across the region. Jean now keeps an emergency bag ready in case he has to leave quickly. 'Otherwise,' he says, 'nature will always find a way to surprise you.'",
+    "word_count": 180
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "shepherd",
+      "from_unit": 3
+    },
+    {
+      "word": "as well as",
+      "from_unit": 3
+    },
+    {
+      "word": "reintroduce",
+      "from_unit": 3
+    },
+    {
+      "word": "tension",
+      "from_unit": 3
+    },
+    {
+      "word": "have been known to",
+      "from_unit": 3
+    },
+    {
+      "word": "warning shot",
+      "from_unit": 3
+    },
+    {
+      "word": "conservationist",
+      "from_unit": 3
+    },
+    {
+      "word": "threat",
+      "from_unit": 3
+    },
+    {
+      "word": "reluctantly",
+      "from_unit": 3
+    },
+    {
+      "word": "electric fence",
+      "from_unit": 3
+    },
+    {
+      "word": "guard dog",
+      "from_unit": 3
+    },
+    {
+      "word": "flock",
+      "from_unit": 3
+    },
+    {
+      "word": "make up for",
+      "from_unit": 3
+    },
+    {
+      "word": "predator",
+      "from_unit": 3
+    },
+    {
+      "word": "drought",
+      "from_unit": 2
+    },
+    {
+      "word": "wildfire",
+      "from_unit": 2
+    },
+    {
+      "word": "sweep through",
+      "from_unit": 2
+    },
+    {
+      "word": "vegetation",
+      "from_unit": 2
+    },
+    {
+      "word": "undergrowth",
+      "from_unit": 2
+    },
+    {
+      "word": "evacuate",
+      "from_unit": 2
+    },
+    {
+      "word": "discard",
+      "from_unit": 2
+    },
+    {
+      "word": "but for",
+      "from_unit": 1
+    },
+    {
+      "word": "if it weren't for",
+      "from_unit": 1
+    },
+    {
+      "word": "extreme",
+      "from_unit": 1
+    },
+    {
+      "word": "rainfall",
+      "from_unit": 1
+    },
+    {
+      "word": "warning",
+      "from_unit": 1
+    },
+    {
+      "word": "issue",
+      "from_unit": 1
+    },
+    {
+      "word": "in case",
+      "from_unit": 1
+    },
+    {
+      "word": "otherwise",
+      "from_unit": 1
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "But for, otherwise, in case",
+      "items": [
+        {
+          "sentence": "___ the firefighters, the flames would have reached the farm. (sans)",
+          "answer": "But for"
+        },
+        {
+          "sentence": "He keeps a bag ready in ___ he has to leave.",
+          "answer": "case"
+        }
+      ]
+    },
+    {
+      "point": "Causes et effets",
+      "items": [
+        {
+          "sentence": "Droughts turn forests ___ fuel.",
+          "answer": "into"
+        },
+        {
+          "sentence": "It will take decades ___ the forest to recover.",
+          "answer": "for"
+        }
+      ]
+    },
+    {
+      "point": "Habitude et comparaison",
+      "items": [
+        {
+          "sentence": "Some farmers have been ___ to fire warning shots.",
+          "answer": "known"
+        },
+        {
+          "sentence": "Far ___ sheep die from disease than from bears.",
+          "answer": "more"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a natural risk in your region. Use at least four words from this module.",
+    "Describe the precautions you would take in case of a flood or a fire.",
+    "Describe a conflict between humans and wildlife.",
+    "Should humans adapt to nature or control it? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "My cousin Jean is a shepherd in the Pyrenees, and his life is shaped by nature as well as by tradition."
+    },
+    {
+      "index": 2,
+      "text": "Since brown bears were reintroduced, tensions in his valley have grown."
+    },
+    {
+      "index": 3,
+      "text": "Some farmers have been known to fire warning shots, and conservationists have received threats."
+    },
+    {
+      "index": 4,
+      "text": "Jean reluctantly installed electric fences and bought two guard dogs to protect his flock."
+    },
+    {
+      "index": 5,
+      "text": "'Compensation can't make up for the stress,' he says, 'but far more sheep die from disease than from predators.'"
+    },
+    {
+      "index": 6,
+      "text": "Last summer brought a different danger."
+    },
+    {
+      "index": 7,
+      "text": "After months of drought, a wildfire swept through the next valley, fed by dry vegetation and undergrowth."
+    },
+    {
+      "index": 8,
+      "text": "Residents had to evacuate, and it is thought a discarded cigarette started it."
+    },
+    {
+      "index": 9,
+      "text": "But for the firefighters, the flames would have reached his farm."
+    },
+    {
+      "index": 10,
+      "text": "If it weren't for the rain that followed, it might have spread further."
+    },
+    {
+      "index": 11,
+      "text": "Then, in autumn, extreme rainfall caused a flood, and warnings were issued across the region."
+    },
+    {
+      "index": 12,
+      "text": "Jean now keeps an emergency bag ready in case he has to leave quickly."
+    },
+    {
+      "index": 13,
+      "text": "'Otherwise,' he says, 'nature will always find a way to surprise you.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

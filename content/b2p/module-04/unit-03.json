@@ -1,0 +1,227 @@
+{
+  "level": "B2+",
+  "module": 4,
+  "module_title_fr": "Mémoire et histoire",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m04-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "False memories",
+  "theme_fr": "Se méfier de ses souvenirs",
+  "passage": {
+    "title": "False memories",
+    "text": "Most of us believe that our memories work like video recordings, storing events accurately so that we can replay them later. Decades of research suggest otherwise. In a famous series of experiments, the psychologist Elizabeth Loftus showed that it is surprisingly easy to implant false memories. Participants were told about childhood events, such as getting lost in a shopping centre, which had never actually happened. A significant proportion later claimed to remember the event, sometimes adding vivid details of their own. Memory, it seems, is not so much a record as a reconstruction, rebuilt every time we recall it and influenced by what we have heard, read or imagined since. This has serious implications. Courts have convicted people based on confident but mistaken eyewitness accounts, and therapists using suggestive techniques have occasionally led patients to 'recover' memories of events that never took place. Even shared family memories can be distorted: siblings frequently disagree about who did what at a birthday party decades ago, each convinced they are right. None of this means we should distrust all our memories, researchers stress. Most are broadly accurate. But we would do well to hold them a little more lightly. As Loftus puts it, 'Just because someone tells you something with confidence doesn't mean it's true.'",
+    "word_count": 212
+  },
+  "grammar": {
+    "title_fr": "Les structures de comparaison avancées",
+    "explanation_fr": "Not so much… as signifie « moins… que, plutôt… que ». Just because… doesn't mean veut dire « ce n'est pas parce que… que ». Would do well to + base verbale donne un conseil poli (« on ferait bien de »).",
+    "examples_en": [
+      "Memory is not so much a record as a reconstruction.",
+      "Just because someone tells you something with confidence doesn't mean it's true.",
+      "We would do well to hold them a little more lightly."
+    ],
+    "tip_fr": "Ces structures sont typiques de l'argumentation soutenue, à l'écrit comme à l'oral."
+  },
+  "vocabulary": [
+    {
+      "word": "accurately",
+      "part_of_speech": "adv.",
+      "form_in_text": "accurately",
+      "definition_en": "correctly, without mistakes",
+      "translation_fr": "avec exactitude",
+      "example_en": "Describe the event accurately."
+    },
+    {
+      "word": "replay",
+      "part_of_speech": "v.",
+      "form_in_text": "replay",
+      "definition_en": "to play a recording again",
+      "translation_fr": "repasser, revoir",
+      "example_en": "They replayed the goal on TV."
+    },
+    {
+      "word": "suggest otherwise",
+      "part_of_speech": "expr.",
+      "form_in_text": "suggest otherwise",
+      "definition_en": "to indicate the opposite",
+      "translation_fr": "suggérer le contraire",
+      "example_en": "The data suggest otherwise."
+    },
+    {
+      "word": "implant",
+      "part_of_speech": "v.",
+      "form_in_text": "implant",
+      "definition_en": "to put an idea firmly in someone's mind",
+      "translation_fr": "implanter",
+      "example_en": "The advert implanted a desire in my mind."
+    },
+    {
+      "word": "participant",
+      "part_of_speech": "n.",
+      "form_in_text": "Participants",
+      "definition_en": "a person who takes part in something",
+      "translation_fr": "participant",
+      "example_en": "There were fifty participants in the study."
+    },
+    {
+      "word": "proportion",
+      "part_of_speech": "n.",
+      "form_in_text": "proportion",
+      "definition_en": "a part of a total",
+      "translation_fr": "proportion",
+      "example_en": "A large proportion of students work."
+    },
+    {
+      "word": "vivid",
+      "part_of_speech": "adj.",
+      "form_in_text": "vivid",
+      "definition_en": "very clear and detailed",
+      "translation_fr": "vif, net",
+      "example_en": "I have vivid memories of that day."
+    },
+    {
+      "word": "reconstruction",
+      "part_of_speech": "n.",
+      "form_in_text": "reconstruction",
+      "definition_en": "the act of building something again",
+      "translation_fr": "reconstruction",
+      "example_en": "The film is a reconstruction of events."
+    },
+    {
+      "word": "recall",
+      "part_of_speech": "v.",
+      "form_in_text": "recall",
+      "definition_en": "to remember",
+      "translation_fr": "se rappeler",
+      "example_en": "I can't recall his name."
+    },
+    {
+      "word": "implication",
+      "part_of_speech": "n.",
+      "form_in_text": "implications",
+      "definition_en": "a possible effect or result",
+      "translation_fr": "implication, conséquence",
+      "example_en": "The decision has serious implications."
+    },
+    {
+      "word": "suggestive",
+      "part_of_speech": "adj.",
+      "form_in_text": "suggestive",
+      "definition_en": "making someone think of something",
+      "translation_fr": "suggestif, orienté",
+      "example_en": "The lawyer asked suggestive questions."
+    },
+    {
+      "word": "distort",
+      "part_of_speech": "v.",
+      "form_in_text": "distorted",
+      "definition_en": "to change something so it is no longer true",
+      "translation_fr": "déformer",
+      "example_en": "The media distorted his words."
+    },
+    {
+      "word": "sibling",
+      "part_of_speech": "n.",
+      "form_in_text": "siblings",
+      "definition_en": "a brother or sister",
+      "translation_fr": "frère ou sœur",
+      "example_en": "I have three siblings."
+    },
+    {
+      "word": "broadly",
+      "part_of_speech": "adv.",
+      "form_in_text": "broadly",
+      "definition_en": "generally, mostly",
+      "translation_fr": "globalement",
+      "example_en": "I broadly agree with you."
+    },
+    {
+      "word": "would do well to",
+      "part_of_speech": "expr.",
+      "form_in_text": "would do well to",
+      "definition_en": "should (polite advice)",
+      "translation_fr": "ferait bien de",
+      "example_en": "You would do well to listen to her."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever disagreed with someone about a shared memory?",
+    "Explain a misconception using not so much… as and Just because… doesn't mean.",
+    "Describe your earliest childhood memory.",
+    "Can we trust our memories? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Most of us believe that our memories work like video recordings, storing events accurately so that we can replay them later."
+    },
+    {
+      "index": 2,
+      "text": "Decades of research suggest otherwise."
+    },
+    {
+      "index": 3,
+      "text": "In a famous series of experiments, the psychologist Elizabeth Loftus showed that it is surprisingly easy to implant false memories."
+    },
+    {
+      "index": 4,
+      "text": "Participants were told about childhood events, such as getting lost in a shopping centre, which had never actually happened."
+    },
+    {
+      "index": 5,
+      "text": "A significant proportion later claimed to remember the event, sometimes adding vivid details of their own."
+    },
+    {
+      "index": 6,
+      "text": "Memory, it seems, is not so much a record as a reconstruction, rebuilt every time we recall it and influenced by what we have heard, read or imagined since."
+    },
+    {
+      "index": 7,
+      "text": "This has serious implications."
+    },
+    {
+      "index": 8,
+      "text": "Courts have convicted people based on confident but mistaken eyewitness accounts, and therapists using suggestive techniques have occasionally led patients to 'recover' memories of events that never took place."
+    },
+    {
+      "index": 9,
+      "text": "Even shared family memories can be distorted: siblings frequently disagree about who did what at a birthday party decades ago, each convinced they are right."
+    },
+    {
+      "index": 10,
+      "text": "None of this means we should distrust all our memories, researchers stress."
+    },
+    {
+      "index": 11,
+      "text": "Most are broadly accurate."
+    },
+    {
+      "index": 12,
+      "text": "But we would do well to hold them a little more lightly."
+    },
+    {
+      "index": 13,
+      "text": "As Loftus puts it, 'Just because someone tells you something with confidence doesn't mean it's true.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

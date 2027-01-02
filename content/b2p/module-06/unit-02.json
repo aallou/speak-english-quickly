@@ -1,0 +1,227 @@
+{
+  "level": "B2+",
+  "module": 6,
+  "module_title_fr": "L'esprit et le cerveau",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m06-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The power of habit",
+  "theme_fr": "Changer ses habitudes",
+  "passage": {
+    "title": "The power of habit",
+    "text": "Every morning, Karim used to wake up, check his phone for forty minutes and then rush out of the house without breakfast. He had tried to change this routine many times, always failing within a week. What finally worked was not willpower but understanding how habits are formed. According to researchers, a habit consists of three parts: a cue that triggers the behaviour, the routine itself, and a reward. In Karim's case, the cue was his alarm, which was also on his phone; the reward was the small burst of pleasure from notifications. Rather than trying to resist the urge, he redesigned his environment. He bought an old-fashioned alarm clock and left his phone charging in the kitchen. He also attached a new habit to an existing one, a technique known as habit stacking: every time he put the kettle on, he did five minutes of stretching. Research suggests that new habits take, on average, about two months to become automatic, though this varies widely depending on the person and the behaviour. Karim stresses that setbacks are normal. 'I do still slip up,' he admits. 'But missing one day doesn't matter. What matters is not letting one bad day become a bad week.'",
+    "word_count": 203
+  },
+  "grammar": {
+    "title_fr": "L'emphase avec do / does / did",
+    "explanation_fr": "Dans une phrase affirmative, on peut ajouter do, does ou did devant le verbe pour insister, contredire ou rassurer. Le verbe principal reste à la base verbale. On l'utilise souvent pour répondre à un doute ou une critique.",
+    "examples_en": [
+      "I do still slip up.",
+      "He did try many times.",
+      "Habits do change, but slowly."
+    ],
+    "tip_fr": "À l'oral, on accentue l'auxiliaire : I DO understand."
+  },
+  "vocabulary": [
+    {
+      "word": "rush",
+      "part_of_speech": "v.",
+      "form_in_text": "rush",
+      "definition_en": "to move or act very quickly",
+      "translation_fr": "se précipiter",
+      "example_en": "Don't rush, we have time."
+    },
+    {
+      "word": "routine",
+      "part_of_speech": "n.",
+      "form_in_text": "routine",
+      "definition_en": "the usual order of doing things",
+      "translation_fr": "routine",
+      "example_en": "My morning routine is very simple."
+    },
+    {
+      "word": "willpower",
+      "part_of_speech": "n.",
+      "form_in_text": "willpower",
+      "definition_en": "the ability to control your actions",
+      "translation_fr": "volonté",
+      "example_en": "It takes willpower to stop smoking."
+    },
+    {
+      "word": "cue",
+      "part_of_speech": "n.",
+      "form_in_text": "cue",
+      "definition_en": "a signal to do something",
+      "translation_fr": "signal, déclencheur",
+      "example_en": "The music was my cue to start."
+    },
+    {
+      "word": "trigger",
+      "part_of_speech": "v.",
+      "form_in_text": "triggers",
+      "definition_en": "to cause something to start",
+      "translation_fr": "déclencher",
+      "example_en": "Stress triggers bad habits."
+    },
+    {
+      "word": "burst",
+      "part_of_speech": "n.",
+      "form_in_text": "burst",
+      "definition_en": "a short sudden amount of something",
+      "translation_fr": "accès, bouffée",
+      "example_en": "She felt a burst of energy."
+    },
+    {
+      "word": "notification",
+      "part_of_speech": "n.",
+      "form_in_text": "notifications",
+      "definition_en": "a message that appears on a device",
+      "translation_fr": "notification",
+      "example_en": "I turned off my notifications."
+    },
+    {
+      "word": "resist",
+      "part_of_speech": "v.",
+      "form_in_text": "resist",
+      "definition_en": "to stop yourself from doing something",
+      "translation_fr": "résister",
+      "example_en": "I couldn't resist the chocolate."
+    },
+    {
+      "word": "urge",
+      "part_of_speech": "n.",
+      "form_in_text": "urge",
+      "definition_en": "a strong desire",
+      "translation_fr": "envie pressante",
+      "example_en": "I felt an urge to call her."
+    },
+    {
+      "word": "old-fashioned",
+      "part_of_speech": "adj.",
+      "form_in_text": "old-fashioned",
+      "definition_en": "not modern",
+      "translation_fr": "démodé, à l'ancienne",
+      "example_en": "My grandmother has old-fashioned ideas."
+    },
+    {
+      "word": "kettle",
+      "part_of_speech": "n.",
+      "form_in_text": "kettle",
+      "definition_en": "a container for boiling water",
+      "translation_fr": "bouilloire",
+      "example_en": "Put the kettle on, please."
+    },
+    {
+      "word": "stretch",
+      "part_of_speech": "v.",
+      "form_in_text": "stretching",
+      "definition_en": "to extend your body to relax your muscles",
+      "translation_fr": "s'étirer",
+      "example_en": "Stretch before you run."
+    },
+    {
+      "word": "on average",
+      "part_of_speech": "expr.",
+      "form_in_text": "on average",
+      "definition_en": "usually, in general",
+      "translation_fr": "en moyenne",
+      "example_en": "On average, people sleep seven hours."
+    },
+    {
+      "word": "widely",
+      "part_of_speech": "adv.",
+      "form_in_text": "widely",
+      "definition_en": "a lot, in many ways",
+      "translation_fr": "considérablement, largement",
+      "example_en": "Prices vary widely."
+    },
+    {
+      "word": "slip up",
+      "part_of_speech": "v.",
+      "form_in_text": "slip up",
+      "definition_en": "to make a small mistake",
+      "translation_fr": "faire une erreur, flancher",
+      "example_en": "Everyone slips up sometimes."
+    }
+  ],
+  "speaking_prompts": [
+    "Is there a habit you have tried to change? What happened?",
+    "Defend yourself against three criticisms using emphatic do: I do exercise!",
+    "Describe your morning routine and one thing you would change.",
+    "Is willpower overrated? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Every morning, Karim used to wake up, check his phone for forty minutes and then rush out of the house without breakfast."
+    },
+    {
+      "index": 2,
+      "text": "He had tried to change this routine many times, always failing within a week."
+    },
+    {
+      "index": 3,
+      "text": "What finally worked was not willpower but understanding how habits are formed."
+    },
+    {
+      "index": 4,
+      "text": "According to researchers, a habit consists of three parts: a cue that triggers the behaviour, the routine itself, and a reward."
+    },
+    {
+      "index": 5,
+      "text": "In Karim's case, the cue was his alarm, which was also on his phone; the reward was the small burst of pleasure from notifications."
+    },
+    {
+      "index": 6,
+      "text": "Rather than trying to resist the urge, he redesigned his environment."
+    },
+    {
+      "index": 7,
+      "text": "He bought an old-fashioned alarm clock and left his phone charging in the kitchen."
+    },
+    {
+      "index": 8,
+      "text": "He also attached a new habit to an existing one, a technique known as habit stacking: every time he put the kettle on, he did five minutes of stretching."
+    },
+    {
+      "index": 9,
+      "text": "Research suggests that new habits take, on average, about two months to become automatic, though this varies widely depending on the person and the behaviour."
+    },
+    {
+      "index": 10,
+      "text": "Karim stresses that setbacks are normal."
+    },
+    {
+      "index": 11,
+      "text": "'I do still slip up,' he admits."
+    },
+    {
+      "index": 12,
+      "text": "'But missing one day doesn't matter."
+    },
+    {
+      "index": 13,
+      "text": "What matters is not letting one bad day become a bad week.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

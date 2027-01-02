@@ -1,0 +1,227 @@
+{
+  "level": "B2+",
+  "module": 7,
+  "module_title_fr": "Médias et pouvoir",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m07-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "The editor's dilemma",
+  "theme_fr": "Publier ou ne pas publier",
+  "passage": {
+    "title": "The editor's dilemma",
+    "text": "Late one evening, Mira, the editor of a national news website, received a leaked document suggesting that a well-known businessman had been hiding profits abroad to avoid tax. The story seemed explosive, and a rival outlet was rumoured to be working on it. Publishing first would bring huge traffic. Yet Mira hesitated. The document was genuine, as far as her team could tell, but it told only part of the story. 'Just because something is newsworthy doesn't mean it's ready,' she told her reporters. She insisted that they contact the businessman and give him the right to reply, as her newspaper's code of conduct required. His lawyers responded the next morning with evidence that the arrangement, though aggressive, was legal and had been declared to the tax authorities. Had Mira published immediately, the site would almost certainly have faced a costly defamation lawsuit. The rival outlet did rush out a story that night, and was forced to issue a correction two days later. Mira's team eventually published a more nuanced article about legal tax avoidance, which prompted a wider debate in parliament. 'Speed matters in journalism,' she reflects, 'but credibility is the only thing we really have to sell. Once you lose it, no amount of clicks will bring it back.'",
+    "word_count": 211
+  },
+  "grammar": {
+    "title_fr": "Le conditionnel inversé au passé",
+    "explanation_fr": "Dans un style soutenu, on peut remplacer If + past perfect par Had + sujet + participe passé, sans if. Cette inversion est fréquente dans l'analyse et le journalisme pour évaluer une décision.",
+    "examples_en": [
+      "Had Mira published immediately, the site would have faced a lawsuit.",
+      "Had they checked the facts, they wouldn't have needed a correction.",
+      "Had I known, I would have called you."
+    ],
+    "tip_fr": "À la forme négative : Had she not waited… (jamais Hadn't she waited…)."
+  },
+  "vocabulary": [
+    {
+      "word": "editor",
+      "part_of_speech": "n.",
+      "form_in_text": "editor",
+      "definition_en": "the person in charge of a newspaper",
+      "translation_fr": "rédacteur en chef",
+      "example_en": "The editor decided to publish."
+    },
+    {
+      "word": "leaked",
+      "part_of_speech": "adj.",
+      "form_in_text": "leaked",
+      "definition_en": "made public secretly",
+      "translation_fr": "divulgué, ayant fuité",
+      "example_en": "A leaked report revealed the plan."
+    },
+    {
+      "word": "explosive",
+      "part_of_speech": "adj.",
+      "form_in_text": "explosive",
+      "definition_en": "likely to cause great anger or shock",
+      "translation_fr": "explosif",
+      "example_en": "The story was politically explosive."
+    },
+    {
+      "word": "outlet",
+      "part_of_speech": "n.",
+      "form_in_text": "outlet",
+      "definition_en": "a media organisation",
+      "translation_fr": "média, organe de presse",
+      "example_en": "Several news outlets covered the story."
+    },
+    {
+      "word": "traffic",
+      "part_of_speech": "n.",
+      "form_in_text": "traffic",
+      "definition_en": "the number of visitors to a website",
+      "translation_fr": "fréquentation, trafic",
+      "example_en": "The article brought a lot of traffic."
+    },
+    {
+      "word": "newsworthy",
+      "part_of_speech": "adj.",
+      "form_in_text": "newsworthy",
+      "definition_en": "interesting enough to report",
+      "translation_fr": "digne d'intérêt médiatique",
+      "example_en": "Is this really newsworthy?"
+    },
+    {
+      "word": "right to reply",
+      "part_of_speech": "n.",
+      "form_in_text": "right to reply",
+      "definition_en": "the right to answer criticism publicly",
+      "translation_fr": "droit de réponse",
+      "example_en": "He was given the right to reply."
+    },
+    {
+      "word": "code of conduct",
+      "part_of_speech": "n.",
+      "form_in_text": "code of conduct",
+      "definition_en": "a set of rules for behaviour",
+      "translation_fr": "code de déontologie",
+      "example_en": "All staff must follow the code of conduct."
+    },
+    {
+      "word": "aggressive",
+      "part_of_speech": "adj.",
+      "form_in_text": "aggressive",
+      "definition_en": "using strong or risky methods",
+      "translation_fr": "agressif",
+      "example_en": "They used an aggressive marketing strategy."
+    },
+    {
+      "word": "defamation",
+      "part_of_speech": "n.",
+      "form_in_text": "defamation",
+      "definition_en": "damaging someone's reputation with false statements",
+      "translation_fr": "diffamation",
+      "example_en": "He sued the newspaper for defamation."
+    },
+    {
+      "word": "lawsuit",
+      "part_of_speech": "n.",
+      "form_in_text": "lawsuit",
+      "definition_en": "a legal case against someone",
+      "translation_fr": "procès, poursuite",
+      "example_en": "She filed a lawsuit against the company."
+    },
+    {
+      "word": "correction",
+      "part_of_speech": "n.",
+      "form_in_text": "correction",
+      "definition_en": "a published statement fixing an error",
+      "translation_fr": "rectificatif",
+      "example_en": "The paper printed a correction."
+    },
+    {
+      "word": "nuanced",
+      "part_of_speech": "adj.",
+      "form_in_text": "nuanced",
+      "definition_en": "showing subtle differences",
+      "translation_fr": "nuancé",
+      "example_en": "She gave a nuanced answer."
+    },
+    {
+      "word": "prompt",
+      "part_of_speech": "v.",
+      "form_in_text": "prompted",
+      "definition_en": "to cause something to happen",
+      "translation_fr": "susciter, provoquer",
+      "example_en": "The news prompted a debate."
+    },
+    {
+      "word": "credibility",
+      "part_of_speech": "n.",
+      "form_in_text": "credibility",
+      "definition_en": "the quality of being believed and trusted",
+      "translation_fr": "crédibilité",
+      "example_en": "The scandal damaged his credibility."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever shared news that turned out to be false?",
+    "Evaluate a past decision using Had I… I would have…",
+    "Describe a news story that caused a big debate.",
+    "Is speed more important than accuracy in journalism today? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Late one evening, Mira, the editor of a national news website, received a leaked document suggesting that a well-known businessman had been hiding profits abroad to avoid tax."
+    },
+    {
+      "index": 2,
+      "text": "The story seemed explosive, and a rival outlet was rumoured to be working on it."
+    },
+    {
+      "index": 3,
+      "text": "Publishing first would bring huge traffic."
+    },
+    {
+      "index": 4,
+      "text": "Yet Mira hesitated."
+    },
+    {
+      "index": 5,
+      "text": "The document was genuine, as far as her team could tell, but it told only part of the story."
+    },
+    {
+      "index": 6,
+      "text": "'Just because something is newsworthy doesn't mean it's ready,' she told her reporters."
+    },
+    {
+      "index": 7,
+      "text": "She insisted that they contact the businessman and give him the right to reply, as her newspaper's code of conduct required."
+    },
+    {
+      "index": 8,
+      "text": "His lawyers responded the next morning with evidence that the arrangement, though aggressive, was legal and had been declared to the tax authorities."
+    },
+    {
+      "index": 9,
+      "text": "Had Mira published immediately, the site would almost certainly have faced a costly defamation lawsuit."
+    },
+    {
+      "index": 10,
+      "text": "The rival outlet did rush out a story that night, and was forced to issue a correction two days later."
+    },
+    {
+      "index": 11,
+      "text": "Mira's team eventually published a more nuanced article about legal tax avoidance, which prompted a wider debate in parliament."
+    },
+    {
+      "index": 12,
+      "text": "'Speed matters in journalism,' she reflects, 'but credibility is the only thing we really have to sell."
+    },
+    {
+      "index": 13,
+      "text": "Once you lose it, no amount of clicks will bring it back.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

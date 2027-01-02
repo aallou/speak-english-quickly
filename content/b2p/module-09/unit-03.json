@@ -1,0 +1,235 @@
+{
+  "level": "B2+",
+  "module": 9,
+  "module_title_fr": "Innovation",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m09-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "The robot colleague",
+  "theme_fr": "Travailler avec l'automatisation",
+  "passage": {
+    "title": "The robot colleague",
+    "text": "When the warehouse where Sandra works installed its first robots five years ago, many of her colleagues feared for their jobs. The machines, which move shelves of products to human pickers, were expected to replace dozens of workers. In the end, the reality proved more complicated. Some roles disappeared, but new ones emerged: technicians to maintain the robots, supervisors to coordinate the flow of goods. Sandra herself was retrained as a robotics technician, a job that pays considerably better than her old one. Her experience reflects a wider debate among economists. Some predict that automation, boosted by recent advances in artificial intelligence, will eliminate millions of jobs faster than new ones can be created. Others point out that similar fears accompanied previous technological revolutions, from the steam engine to the personal computer, and that employment eventually grew. What most agree on is that the transition will not be painless. Workers in routine jobs are most at risk, and retraining programmes are often underfunded or poorly matched to local needs. There is also concern about the quality of work: in some warehouses, algorithms now set the pace, monitoring every movement. Sandra is optimistic but realistic. 'The robots didn't take my job,' she says. 'They changed it. Not everyone was as lucky as I was, though.'",
+    "word_count": 214
+  },
+  "grammar": {
+    "title_fr": "Les verbes de prédiction et le futur dans le passé",
+    "explanation_fr": "Pour parler de prévisions passées, on utilise was / were expected to, was supposed to ou would. Pour des prévisions actuelles, predict, forecast, anticipate + that ou un nom. In the end et eventually (finalement) présentent le résultat réel.",
+    "examples_en": [
+      "The machines were expected to replace dozens of workers.",
+      "Some predict that automation will eliminate millions of jobs.",
+      "Employment eventually grew."
+    ],
+    "tip_fr": "Attention : eventually ne veut pas dire « éventuellement » (possibly) mais « finalement »."
+  },
+  "vocabulary": [
+    {
+      "word": "warehouse",
+      "part_of_speech": "n.",
+      "form_in_text": "warehouse",
+      "definition_en": "a large building for storing goods",
+      "translation_fr": "entrepôt",
+      "example_en": "He works in a warehouse."
+    },
+    {
+      "word": "fear for",
+      "part_of_speech": "v.",
+      "form_in_text": "feared for",
+      "definition_en": "to be worried about",
+      "translation_fr": "craindre pour",
+      "example_en": "She feared for her safety."
+    },
+    {
+      "word": "picker",
+      "part_of_speech": "n.",
+      "form_in_text": "pickers",
+      "definition_en": "a worker who collects items for orders",
+      "translation_fr": "préparateur de commandes",
+      "example_en": "The pickers work in shifts."
+    },
+    {
+      "word": "technician",
+      "part_of_speech": "n.",
+      "form_in_text": "technicians",
+      "definition_en": "a worker who maintains equipment",
+      "translation_fr": "technicien",
+      "example_en": "A technician fixed the machine."
+    },
+    {
+      "word": "maintain",
+      "part_of_speech": "v.",
+      "form_in_text": "maintain",
+      "definition_en": "to keep in good condition",
+      "translation_fr": "entretenir",
+      "example_en": "It's expensive to maintain an old car."
+    },
+    {
+      "word": "coordinate",
+      "part_of_speech": "v.",
+      "form_in_text": "coordinate",
+      "definition_en": "to organise different parts to work together",
+      "translation_fr": "coordonner",
+      "example_en": "She coordinates the project."
+    },
+    {
+      "word": "retrain",
+      "part_of_speech": "v.",
+      "form_in_text": "retrained",
+      "definition_en": "to learn new skills for a new job",
+      "translation_fr": "se reconvertir",
+      "example_en": "He retrained as a nurse."
+    },
+    {
+      "word": "automation",
+      "part_of_speech": "n.",
+      "form_in_text": "automation",
+      "definition_en": "the use of machines to do work",
+      "translation_fr": "automatisation",
+      "example_en": "Automation has changed factories."
+    },
+    {
+      "word": "eliminate",
+      "part_of_speech": "v.",
+      "form_in_text": "eliminate",
+      "definition_en": "to remove completely",
+      "translation_fr": "supprimer, éliminer",
+      "example_en": "We want to eliminate waste."
+    },
+    {
+      "word": "steam engine",
+      "part_of_speech": "n.",
+      "form_in_text": "steam engine",
+      "definition_en": "an engine powered by steam",
+      "translation_fr": "machine à vapeur",
+      "example_en": "The steam engine changed industry."
+    },
+    {
+      "word": "eventually",
+      "part_of_speech": "adv.",
+      "form_in_text": "eventually",
+      "definition_en": "finally, after a long time",
+      "translation_fr": "finalement",
+      "example_en": "Eventually, he found a job."
+    },
+    {
+      "word": "painless",
+      "part_of_speech": "adj.",
+      "form_in_text": "painless",
+      "definition_en": "without difficulty or pain",
+      "translation_fr": "indolore, sans douleur",
+      "example_en": "The process was quick and painless."
+    },
+    {
+      "word": "underfunded",
+      "part_of_speech": "adj.",
+      "form_in_text": "underfunded",
+      "definition_en": "not given enough money",
+      "translation_fr": "sous-financé",
+      "example_en": "Schools are underfunded."
+    },
+    {
+      "word": "algorithm",
+      "part_of_speech": "n.",
+      "form_in_text": "algorithms",
+      "definition_en": "a set of rules a computer follows",
+      "translation_fr": "algorithme",
+      "example_en": "The algorithm chooses what you see."
+    },
+    {
+      "word": "pace",
+      "part_of_speech": "n.",
+      "form_in_text": "pace",
+      "definition_en": "the speed of something",
+      "translation_fr": "rythme, cadence",
+      "example_en": "They work at a fast pace."
+    }
+  ],
+  "speaking_prompts": [
+    "Has technology changed your job or studies? How?",
+    "Compare what people expected in the past with what happened, using was expected to and eventually.",
+    "Describe a job that didn't exist twenty years ago.",
+    "Will AI create more jobs than it destroys? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When the warehouse where Sandra works installed its first robots five years ago, many of her colleagues feared for their jobs."
+    },
+    {
+      "index": 2,
+      "text": "The machines, which move shelves of products to human pickers, were expected to replace dozens of workers."
+    },
+    {
+      "index": 3,
+      "text": "In the end, the reality proved more complicated."
+    },
+    {
+      "index": 4,
+      "text": "Some roles disappeared, but new ones emerged: technicians to maintain the robots, supervisors to coordinate the flow of goods."
+    },
+    {
+      "index": 5,
+      "text": "Sandra herself was retrained as a robotics technician, a job that pays considerably better than her old one."
+    },
+    {
+      "index": 6,
+      "text": "Her experience reflects a wider debate among economists."
+    },
+    {
+      "index": 7,
+      "text": "Some predict that automation, boosted by recent advances in artificial intelligence, will eliminate millions of jobs faster than new ones can be created."
+    },
+    {
+      "index": 8,
+      "text": "Others point out that similar fears accompanied previous technological revolutions, from the steam engine to the personal computer, and that employment eventually grew."
+    },
+    {
+      "index": 9,
+      "text": "What most agree on is that the transition will not be painless."
+    },
+    {
+      "index": 10,
+      "text": "Workers in routine jobs are most at risk, and retraining programmes are often underfunded or poorly matched to local needs."
+    },
+    {
+      "index": 11,
+      "text": "There is also concern about the quality of work: in some warehouses, algorithms now set the pace, monitoring every movement."
+    },
+    {
+      "index": 12,
+      "text": "Sandra is optimistic but realistic."
+    },
+    {
+      "index": 13,
+      "text": "'The robots didn't take my job,' she says."
+    },
+    {
+      "index": 14,
+      "text": "'They changed it."
+    },
+    {
+      "index": 15,
+      "text": "Not everyone was as lucky as I was, though.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

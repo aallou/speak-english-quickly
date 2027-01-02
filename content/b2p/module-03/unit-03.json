@@ -1,0 +1,225 @@
+{
+  "level": "B2+",
+  "module": 3,
+  "module_title_fr": "Justice et société",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m03-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Jury duty",
+  "theme_fr": "Juger ses pairs",
+  "passage": {
+    "title": "Jury duty",
+    "text": "When Fiona received a letter summoning her for jury duty, her first reaction was irritation. She ran a small hairdressing salon and could hardly afford two weeks away. Her request to be excused was rejected, however, and she found herself in a courtroom listening to a fraud case involving a retired couple who had lost their savings to a fake investment scheme. The experience proved far more absorbing than she had expected. For ten days, she and eleven strangers listened to hours of complex financial evidence, witness statements and arguments from barristers. The judge reminded them repeatedly that they must decide only on the evidence presented in court and must not research the case online. In the deliberation room, opinions were initially divided. Two jurors were convinced of the defendant's guilt from the start; three had doubts about whether he had known the scheme was fraudulent. It took two days of heated discussion, during which they examined every document again, before they reached a unanimous verdict of guilty. Fiona was struck by how seriously everyone took their responsibility. 'I'd always been cynical about the system,' she admits. 'But watching twelve ordinary people try so hard to be fair gave me a bit more faith in humanity.'",
+    "word_count": 206
+  },
+  "grammar": {
+    "title_fr": "Les adjectifs + that / to et les noms abstraits",
+    "explanation_fr": "Certains adjectifs se construisent avec that + proposition (convinced that, aware that) ou to + base verbale (reluctant to, determined to). Les noms abstraits comme guilt, doubt, faith ou responsibility sont souvent indénombrables et suivis d'une préposition fixe : faith in, doubts about, responsibility for.",
+    "examples_en": [
+      "Two jurors were convinced of the defendant's guilt.",
+      "Three had doubts about whether he had known.",
+      "It gave me a bit more faith in humanity."
+    ],
+    "tip_fr": "On dit take responsibility for something, have faith in someone, have doubts about something."
+  },
+  "vocabulary": [
+    {
+      "word": "summon",
+      "part_of_speech": "v.",
+      "form_in_text": "summoning",
+      "definition_en": "to officially order someone to come",
+      "translation_fr": "convoquer",
+      "example_en": "He was summoned to appear in court."
+    },
+    {
+      "word": "jury duty",
+      "part_of_speech": "n.",
+      "form_in_text": "jury duty",
+      "definition_en": "the obligation to serve on a jury",
+      "translation_fr": "fonction de juré",
+      "example_en": "She was called for jury duty."
+    },
+    {
+      "word": "irritation",
+      "part_of_speech": "n.",
+      "form_in_text": "irritation",
+      "definition_en": "a feeling of annoyance",
+      "translation_fr": "agacement",
+      "example_en": "He couldn't hide his irritation."
+    },
+    {
+      "word": "excuse",
+      "part_of_speech": "v.",
+      "form_in_text": "excused",
+      "definition_en": "to free someone from a duty",
+      "translation_fr": "dispenser",
+      "example_en": "She was excused from the meeting."
+    },
+    {
+      "word": "courtroom",
+      "part_of_speech": "n.",
+      "form_in_text": "courtroom",
+      "definition_en": "the room where a trial takes place",
+      "translation_fr": "salle d'audience",
+      "example_en": "The courtroom was silent."
+    },
+    {
+      "word": "fraud",
+      "part_of_speech": "n.",
+      "form_in_text": "fraud",
+      "definition_en": "the crime of deceiving people for money",
+      "translation_fr": "fraude, escroquerie",
+      "example_en": "He was jailed for fraud."
+    },
+    {
+      "word": "absorbing",
+      "part_of_speech": "adj.",
+      "form_in_text": "absorbing",
+      "definition_en": "very interesting, holding your attention",
+      "translation_fr": "captivant",
+      "example_en": "It's an absorbing novel."
+    },
+    {
+      "word": "barrister",
+      "part_of_speech": "n.",
+      "form_in_text": "barristers",
+      "definition_en": "a lawyer who speaks in higher courts",
+      "translation_fr": "avocat plaidant",
+      "example_en": "The barrister questioned the witness.",
+      "variant_us": "trial lawyer",
+      "variant_uk": "barrister"
+    },
+    {
+      "word": "deliberation",
+      "part_of_speech": "n.",
+      "form_in_text": "deliberation",
+      "definition_en": "careful discussion before a decision",
+      "translation_fr": "délibération",
+      "example_en": "After long deliberation, they agreed."
+    },
+    {
+      "word": "defendant",
+      "part_of_speech": "n.",
+      "form_in_text": "defendant",
+      "definition_en": "the person accused in a court case",
+      "translation_fr": "accusé, prévenu",
+      "example_en": "The defendant pleaded not guilty."
+    },
+    {
+      "word": "guilt",
+      "part_of_speech": "n.",
+      "form_in_text": "guilt",
+      "definition_en": "the fact of having committed a crime",
+      "translation_fr": "culpabilité",
+      "example_en": "The evidence proved his guilt."
+    },
+    {
+      "word": "fraudulent",
+      "part_of_speech": "adj.",
+      "form_in_text": "fraudulent",
+      "definition_en": "intended to deceive",
+      "translation_fr": "frauduleux",
+      "example_en": "The company made fraudulent claims."
+    },
+    {
+      "word": "unanimous",
+      "part_of_speech": "adj.",
+      "form_in_text": "unanimous",
+      "definition_en": "agreed by everyone",
+      "translation_fr": "unanime",
+      "example_en": "The decision was unanimous."
+    },
+    {
+      "word": "verdict",
+      "part_of_speech": "n.",
+      "form_in_text": "verdict",
+      "definition_en": "the decision of a jury",
+      "translation_fr": "verdict",
+      "example_en": "The jury returned a verdict of not guilty."
+    },
+    {
+      "word": "cynical",
+      "part_of_speech": "adj.",
+      "form_in_text": "cynical",
+      "definition_en": "believing people are selfish and dishonest",
+      "translation_fr": "cynique",
+      "example_en": "He's cynical about politicians."
+    }
+  ],
+  "speaking_prompts": [
+    "Would you like to be on a jury? Why or why not?",
+    "Talk about your beliefs using faith in, doubts about and responsibility for.",
+    "Describe a court case you have followed in the news.",
+    "Should ordinary citizens judge criminal cases? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Fiona received a letter summoning her for jury duty, her first reaction was irritation."
+    },
+    {
+      "index": 2,
+      "text": "She ran a small hairdressing salon and could hardly afford two weeks away."
+    },
+    {
+      "index": 3,
+      "text": "Her request to be excused was rejected, however, and she found herself in a courtroom listening to a fraud case involving a retired couple who had lost their savings to a fake investment scheme."
+    },
+    {
+      "index": 4,
+      "text": "The experience proved far more absorbing than she had expected."
+    },
+    {
+      "index": 5,
+      "text": "For ten days, she and eleven strangers listened to hours of complex financial evidence, witness statements and arguments from barristers."
+    },
+    {
+      "index": 6,
+      "text": "The judge reminded them repeatedly that they must decide only on the evidence presented in court and must not research the case online."
+    },
+    {
+      "index": 7,
+      "text": "In the deliberation room, opinions were initially divided."
+    },
+    {
+      "index": 8,
+      "text": "Two jurors were convinced of the defendant's guilt from the start; three had doubts about whether he had known the scheme was fraudulent."
+    },
+    {
+      "index": 9,
+      "text": "It took two days of heated discussion, during which they examined every document again, before they reached a unanimous verdict of guilty."
+    },
+    {
+      "index": 10,
+      "text": "Fiona was struck by how seriously everyone took their responsibility."
+    },
+    {
+      "index": 11,
+      "text": "'I'd always been cynical about the system,' she admits."
+    },
+    {
+      "index": 12,
+      "text": "'But watching twelve ordinary people try so hard to be fair gave me a bit more faith in humanity.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

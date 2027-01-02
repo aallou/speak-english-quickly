@@ -1,0 +1,239 @@
+{
+  "level": "B2+",
+  "module": 2,
+  "module_title_fr": "Entreprendre",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2p-m02-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Starting again",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Starting again",
+    "text": "Three years ago, my friend Tomás quit his job to found a social enterprise that refurbishes old bicycles and sells them at affordable prices. His first attempt failed. He had underestimated the cost of the lease, and the location was terrible. Had he known how quiet the street was, he would never have signed. He ended up with debts he took two years to repay. Rather than giving up, he persisted. He relaunched the business from a shared workshop, employing former prisoners who often face huge barriers to employment. Banks were wary at first, but the project broke even within a year. Last month, I watched him pitch to a panel of investors. His mind went blank at the start, and I could see him panicking. Then he told the story of one of his workers, a man who had reoffended twice before joining the team and now trains apprentices. The room went quiet. Two investors offered to fund him. 'If it hadn't been for my first failure,' Tomás says frankly, 'I wouldn't have learnt how to succeed.'",
+    "word_count": 178
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "quit",
+      "from_unit": 1
+    },
+    {
+      "word": "found",
+      "from_unit": 2
+    },
+    {
+      "word": "social enterprise",
+      "from_unit": 2
+    },
+    {
+      "word": "refurbish",
+      "from_unit": 2
+    },
+    {
+      "word": "affordable",
+      "from_unit": 2
+    },
+    {
+      "word": "underestimate",
+      "from_unit": 1
+    },
+    {
+      "word": "lease",
+      "from_unit": 1
+    },
+    {
+      "word": "location",
+      "from_unit": 1
+    },
+    {
+      "word": "had I known",
+      "from_unit": 1
+    },
+    {
+      "word": "debt",
+      "from_unit": 1
+    },
+    {
+      "word": "relaunch",
+      "from_unit": 1
+    },
+    {
+      "word": "persist",
+      "from_unit": 2
+    },
+    {
+      "word": "former",
+      "from_unit": 2
+    },
+    {
+      "word": "barrier",
+      "from_unit": 2
+    },
+    {
+      "word": "wary",
+      "from_unit": 2
+    },
+    {
+      "word": "break even",
+      "from_unit": 1
+    },
+    {
+      "word": "pitch",
+      "from_unit": 3
+    },
+    {
+      "word": "panel",
+      "from_unit": 3
+    },
+    {
+      "word": "go blank",
+      "from_unit": 3
+    },
+    {
+      "word": "reoffend",
+      "from_unit": 2
+    },
+    {
+      "word": "fund",
+      "from_unit": 3
+    },
+    {
+      "word": "if it hadn't been for",
+      "from_unit": 1
+    },
+    {
+      "word": "frankly",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Conditionnels avec inversion",
+      "items": [
+        {
+          "sentence": "If he had known, he wouldn't have signed. → ___ he known, he wouldn't have signed.",
+          "answer": "Had"
+        },
+        {
+          "sentence": "If you should need help, call me. → ___ you need help, call me.",
+          "answer": "Should"
+        }
+      ]
+    },
+    {
+      "point": "Préfixes et suffixes",
+      "items": [
+        {
+          "sentence": "prices people can afford → ___ prices",
+          "answer": "affordable"
+        },
+        {
+          "sentence": "to commit a crime again → to ___",
+          "answer": "reoffend"
+        }
+      ]
+    },
+    {
+      "point": "Verbes de perception",
+      "items": [
+        {
+          "sentence": "I saw him ___ (panic) at the start. (en cours)",
+          "answer": "panicking"
+        },
+        {
+          "sentence": "We heard him ___ (tell) the whole story. (action complète)",
+          "answer": "tell"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about an entrepreneur you admire. Use at least four words from this module.",
+    "Imagine you were to start a business. What would you do? Use inversion.",
+    "Describe a business idea you have had.",
+    "Should governments support small businesses more? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Three years ago, my friend Tomás quit his job to found a social enterprise that refurbishes old bicycles and sells them at affordable prices."
+    },
+    {
+      "index": 2,
+      "text": "His first attempt failed."
+    },
+    {
+      "index": 3,
+      "text": "He had underestimated the cost of the lease, and the location was terrible."
+    },
+    {
+      "index": 4,
+      "text": "Had he known how quiet the street was, he would never have signed."
+    },
+    {
+      "index": 5,
+      "text": "He ended up with debts he took two years to repay."
+    },
+    {
+      "index": 6,
+      "text": "Rather than giving up, he persisted."
+    },
+    {
+      "index": 7,
+      "text": "He relaunched the business from a shared workshop, employing former prisoners who often face huge barriers to employment."
+    },
+    {
+      "index": 8,
+      "text": "Banks were wary at first, but the project broke even within a year."
+    },
+    {
+      "index": 9,
+      "text": "Last month, I watched him pitch to a panel of investors."
+    },
+    {
+      "index": 10,
+      "text": "His mind went blank at the start, and I could see him panicking."
+    },
+    {
+      "index": 11,
+      "text": "Then he told the story of one of his workers, a man who had reoffended twice before joining the team and now trains apprentices."
+    },
+    {
+      "index": 12,
+      "text": "The room went quiet."
+    },
+    {
+      "index": 13,
+      "text": "Two investors offered to fund him."
+    },
+    {
+      "index": 14,
+      "text": "'If it hadn't been for my first failure,' Tomás says frankly, 'I wouldn't have learnt how to succeed.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}
