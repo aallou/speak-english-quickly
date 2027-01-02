@@ -194,7 +194,7 @@ Conventions : identifiants `cuid`, tables et colonnes en `snake_case`, dates en 
 | `POST /v1/placement/answer` | Enregistre la réponse à la question en cours ; renvoie la suivante, ou le résultat après la 20ᵉ |
 | `GET /v1/placement/result` | Dernier résultat (le plus récent fait foi, le niveau conseillé est aussi copié sur le profil) |
 
-En attendant la génération des audios du test, les questions d'écoute sont lues par la synthèse vocale du navigateur, dans l'accent choisi.
+Les 18 questions d'écoute ont leur audio Kokoro dans les deux accents (`content/audio/placement/<id>.<accent>.mp3`, clés `audio_key_us` / `audio_key_uk` en base). L'API renvoie l'URL signée de l'audio dans l'accent préféré de l'apprenant ; si cet audio n'existe pas (ou sans stockage), elle renvoie la transcription et le navigateur la lit par synthèse vocale, en secours.
 
 ## 8. Audio, accents et stockage
 
@@ -210,6 +210,8 @@ Chaque unité a **deux audios** : américain (voix Kokoro `af_heart`) et britann
 1. Sur le Mac, dans `.venv-audio` : `python scripts/audio/generate_kokoro.py` génère, phrase par phrase, l'audio de chaque unité dont le statut est `to_generate`, pour les deux accents. Le fichier va dans `content/audio/<niveau>/<module>/<unité>.<accent>.mp3` (ignoré par git, MP3 si ffmpeg est installé, sinon WAV). Le JSON de l'unité reçoit la clé du fichier, la durée, l'horodatage des phrases (pour le shadowing) et celui des mots (fourni par Kokoro), avec le statut `aligned`.
 2. `pnpm db:import` envoie les fichiers absents du stockage (ou tous, avec `--force-upload`) et enregistre les horodatages en base.
 3. On commite les JSON mis à jour, pas les fichiers audio.
+
+Le même script génère aussi les questions d'écoute du test de positionnement (`python scripts/audio/generate_kokoro.py placement` pour elles seules) : un fichier par question et par accent, sans horodatage, et `content/placement/questions.json` passe en `generated`.
 
 Pour les tests et la CI, `scripts/audio/placeholder_audio.py <copie de content>` fabrique un audio provisoire (un bip par mot, horodatage régulier) au même format, sans Kokoro.
 

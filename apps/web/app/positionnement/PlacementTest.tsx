@@ -10,8 +10,8 @@ import { browserApi, errorMessage } from '../lib/api';
 import { useLocale } from '../lib/locale';
 
 /**
- * Lecture provisoire des questions d'écoute par la synthèse vocale du navigateur,
- * dans l'accent choisi, tant que les audios du test ne sont pas générés.
+ * Secours : lecture d'une question d'écoute par la synthèse vocale du navigateur,
+ * dans l'accent choisi, quand son audio Kokoro n'est pas encore généré.
  */
 function speak(text: string, accent: Accent) {
   if (typeof window === 'undefined' || !('speechSynthesis' in window)) return;

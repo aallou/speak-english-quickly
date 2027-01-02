@@ -55,7 +55,7 @@ export async function buildApp(env: AppEnv, deps?: AppDeps) {
         await scope.register(authPlugin, { db: deps.db });
         await scope.register(authRoutes, { db: deps.db, mailer: deps.mailer, env: authEnv });
         await scope.register(meRoutes, { db: deps.db, env: authEnv });
-        await scope.register(placementRoutes, { db: deps.db });
+        await scope.register(placementRoutes, { db: deps.db, storage: deps.storage });
         await scope.register(catalogRoutes, { db: deps.db });
         await scope.register(unitRoutes, { db: deps.db, storage: deps.storage });
         await scope.register(dashboardRoutes, { db: deps.db });

@@ -82,6 +82,16 @@ export const placementFileSchema = z.object({
         level: levelCodeSchema,
         prompt: z.string(),
         transcript: z.string().optional(),
+        /** Questions d'écoute : un audio par accent, généré à partir de la transcription. */
+        audio: z
+          .record(
+            accentSchema,
+            z.object({
+              status: z.enum(['to_generate', 'generated', 'reviewed']),
+              file: z.string().nullish(),
+            }),
+          )
+          .optional(),
         choices: z.array(z.string()).min(2),
         answer: z.number().int().min(0),
       }),

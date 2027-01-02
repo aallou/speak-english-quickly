@@ -16,21 +16,28 @@ import {
   type PlacementQuestion,
   type Prisma,
 } from '@speakloop/db';
+import type { Storage } from '@speakloop/storage';
 import type { FastifyPluginAsync } from 'fastify';
 import { parseBody, sendError } from '../lib/errors';
 import { requireUser } from '../plugins/auth';
 
 type StoredAnswer = PlacementAnswer & { choice: number };
 
-function toPublicQuestion(q: PlacementQuestion): PlacementQuestionPublic {
+export async function toPublicQuestion(
+  q: PlacementQuestion,
+  accent: 'us' | 'uk',
+  storage: Storage | undefined,
+): Promise<PlacementQuestionPublic> {
+  // Audio Kokoro dans l'accent de l'apprenant ; sans audio généré, le navigateur lit la transcription.
+  const key = q.skill === 'listening' ? (accent === 'uk' ? q.audioKeyUk : q.audioKeyUs) : null;
+  const audioUrl = key && storage ? await storage.signedGetUrl(key) : null;
   return {
     id: q.id,
     skill: q.skill,
     prompt: q.prompt,
     choices: q.choices,
-    // Les audios du test seront générés avec ceux des unités ; en attendant, le navigateur lit la transcription.
-    audioUrl: null,
-    speakText: q.skill === 'listening' ? q.transcript : null,
+    audioUrl,
+    speakText: q.skill === 'listening' && !audioUrl ? q.transcript : null,
   };
 }
 
@@ -51,14 +58,20 @@ function toPublicResult(r: {
 }
 
 /** Test de positionnement adaptatif (F-05) : règles dans packages/core/src/placement.ts. */
-export const placementRoutes: FastifyPluginAsync<{ db: Db }> = async (app, { db }) => {
+export const placementRoutes: FastifyPluginAsync<{ db: Db; storage?: Storage }> = async (
+  app,
+  { db, storage },
+) => {
   const loadBank = async () => {
     const rows = await db.placementQuestion.findMany({ where: { active: true } });
     return rows.map((q) => ({ ...q, level: levelCodeFromDb(q.level) }));
   };
 
   async function stateOf(attemptId: string): Promise<PlacementState> {
-    const attempt = await db.placementAttempt.findUniqueOrThrow({ where: { id: attemptId } });
+    const attempt = await db.placementAttempt.findUniqueOrThrow({
+      where: { id: attemptId },
+      include: { user: { select: { preferredAccent: true } } },
+    });
     const answers = attempt.answers as unknown as StoredAnswer[];
     const question = attempt.currentQuestionId
       ? await db.placementQuestion.findUnique({ where: { id: attempt.currentQuestionId } })
@@ -74,7 +87,9 @@ export const placementRoutes: FastifyPluginAsync<{ db: Db }> = async (app, { db 
       done: !!attempt.finishedAt,
       position: Math.min(answers.length + 1, PLACEMENT.questionCount),
       total: PLACEMENT.questionCount,
-      question: question ? toPublicQuestion(question) : null,
+      question: question
+        ? await toPublicQuestion(question, attempt.user.preferredAccent ?? 'us', storage)
+        : null,
       result: result ? toPublicResult(result) : null,
     };
   }
