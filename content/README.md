@@ -10,6 +10,16 @@ content/
 │  ├─ unit-02.json  Small steps      (instead of + -ing)
 │  ├─ unit-03.json  A new city       (used to / be used to)
 │  └─ review-01.json Starting again  (révision des unités 1 à 3)
+├─ b1/module-02/                 B1, module 2 « Au travail »
+│  ├─ unit-01.json  The interview          (will / be going to)
+│  ├─ unit-02.json  A difficult colleague  (should / shouldn't)
+│  ├─ unit-03.json  Working from home      (too / enough)
+│  └─ review-01.json A new team
+├─ b1/module-03/                 B1, module 3 « En voyage »
+│  ├─ unit-01.json  The missed train         (prétérit continu / simple)
+│  ├─ unit-02.json  Lost in translation      (if + présent, will)
+│  ├─ unit-03.json  A night in the mountains (who, which, that, where)
+│  └─ review-01.json On the road
 └─ placement/questions.json      banque du test de positionnement
 ```
 

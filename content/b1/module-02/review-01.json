@@ -1,0 +1,207 @@
+{
+  "level": "B1",
+  "module": 2,
+  "module_title_fr": "Au travail",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m02-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "A new team",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "A new team",
+    "text": "Three months ago, Omar joined a new team at a software company. Before his job interview, he was very nervous, but he had prepared well, and they decided to hire him. The first weeks were not easy. One colleague often interrupted him, and the open-plan office was too noisy for him to concentrate. Instead of complaining, Omar asked his manager for advice. She suggested two days of remote work per week. At home, he set up a proper workspace and learned to switch off at six o'clock. In the office, he started to speak more directly in meetings and to stick to the facts. Slowly, the atmosphere changed. His colleagues now respect his ideas and ask for his feedback. 'I'm going to stay here for a while,' he says. 'I've found the right balance.'",
+    "word_count": 136
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "job interview",
+      "from_unit": 1
+    },
+    {
+      "word": "nervous",
+      "from_unit": 1
+    },
+    {
+      "word": "prepare",
+      "from_unit": 1
+    },
+    {
+      "word": "hire",
+      "from_unit": 1
+    },
+    {
+      "word": "feedback",
+      "from_unit": 1
+    },
+    {
+      "word": "colleague",
+      "from_unit": 2
+    },
+    {
+      "word": "interrupt",
+      "from_unit": 2
+    },
+    {
+      "word": "complain",
+      "from_unit": 2
+    },
+    {
+      "word": "advice",
+      "from_unit": 2
+    },
+    {
+      "word": "stick to",
+      "from_unit": 2
+    },
+    {
+      "word": "atmosphere",
+      "from_unit": 2
+    },
+    {
+      "word": "remote work",
+      "from_unit": 3
+    },
+    {
+      "word": "set up",
+      "from_unit": 3
+    },
+    {
+      "word": "proper",
+      "from_unit": 3
+    },
+    {
+      "word": "workspace",
+      "from_unit": 3
+    },
+    {
+      "word": "switch off",
+      "from_unit": 3
+    },
+    {
+      "word": "balance",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Will ou be going to",
+      "items": [
+        {
+          "sentence": "Tomorrow I ___ (meet) my new team. It's in my diary.",
+          "answer": "am going to meet"
+        },
+        {
+          "sentence": "The phone is ringing. — Don't move, I ___ (answer) it!",
+          "answer": "'ll answer"
+        }
+      ]
+    },
+    {
+      "point": "Should / shouldn't",
+      "items": [
+        {
+          "sentence": "You ___ complain to your manager every day.",
+          "answer": "shouldn't"
+        },
+        {
+          "sentence": "You ___ ask your colleagues for feedback.",
+          "answer": "should"
+        }
+      ]
+    },
+    {
+      "point": "Too / enough",
+      "items": [
+        {
+          "sentence": "The office was ___ noisy to concentrate.",
+          "answer": "too"
+        },
+        {
+          "sentence": "His desk wasn't big ___ for two screens.",
+          "answer": "enough"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell the story of your first weeks in a new job, class or team. Use at least three words from this module.",
+    "What advice should a new employee follow in their first month?",
+    "What are you going to change in your work or study routine next month?",
+    "Office or remote work: which do you prefer, and why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Three months ago, Omar joined a new team at a software company."
+    },
+    {
+      "index": 2,
+      "text": "Before his job interview, he was very nervous, but he had prepared well, and they decided to hire him."
+    },
+    {
+      "index": 3,
+      "text": "The first weeks were not easy."
+    },
+    {
+      "index": 4,
+      "text": "One colleague often interrupted him, and the open-plan office was too noisy for him to concentrate."
+    },
+    {
+      "index": 5,
+      "text": "Instead of complaining, Omar asked his manager for advice."
+    },
+    {
+      "index": 6,
+      "text": "She suggested two days of remote work per week."
+    },
+    {
+      "index": 7,
+      "text": "At home, he set up a proper workspace and learned to switch off at six o'clock."
+    },
+    {
+      "index": 8,
+      "text": "In the office, he started to speak more directly in meetings and to stick to the facts."
+    },
+    {
+      "index": 9,
+      "text": "Slowly, the atmosphere changed."
+    },
+    {
+      "index": 10,
+      "text": "His colleagues now respect his ideas and ask for his feedback."
+    },
+    {
+      "index": 11,
+      "text": "'I'm going to stay here for a while,' he says."
+    },
+    {
+      "index": 12,
+      "text": "'I've found the right balance.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

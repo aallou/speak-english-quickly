@@ -27,6 +27,16 @@ test.describe('parcours apprenant', () => {
     await chooseAccentIfAsked(page);
     await page.goto('/tableau-de-bord');
     await expect(page.getByTestId('continue')).toContainText('Lire');
+    // Menu de l'application (replié derrière un bouton sur mobile).
+    const menu = page.getByRole('navigation', { name: 'Menu de l’application' });
+    await page.locator('.app-side').waitFor();
+    const toggle = page.getByRole('button', { name: /Menu/ });
+    if (await toggle.isVisible()) await toggle.click();
+    await expect(menu.getByRole('link', { name: 'Mon parcours' })).toHaveAttribute(
+      'aria-current',
+      'page',
+    );
+    await expect(menu.getByRole('link', { name: 'Mon niveau · B1' })).toBeVisible();
     await expect(page.getByTestId('streak')).toContainText('1');
     await expectAccessible(page);
   });
@@ -51,6 +61,34 @@ test.describe('parcours apprenant', () => {
     await page.goto('/compte');
     await expect(page.getByTestId('rights')).toContainText('E2E B1');
     await expectAccessible(page);
+  });
+
+  test('fin d’unité : félicitations puis retour aux unités du niveau', async ({ page }) => {
+    // Écoutes en invité (accélérées), reprises à la connexion.
+    await page.goto('/unites/b1-m01-unit-01');
+    await expect(page.getByTestId('listen-count')).toBeVisible();
+    for (let n = 1; n <= 3; n++) await listenOnce(page, n);
+    await signIn(
+      page,
+      uniqueEmail('fin'),
+      `/connexion?suite=${encodeURIComponent('/unites/b1-m01-unit-01')}`,
+    );
+    await chooseAccentIfAsked(page);
+    // Réponse orale : le micro n'existe pas en test, on valide l'étape par l'API.
+    const res = await page.request.post('http://localhost:4000/v1/units/b1-m01-unit-01/steps', {
+      data: { step: 'speak' },
+      headers: { origin: 'http://localhost:3000' },
+    });
+    expect(res.ok()).toBe(true);
+    await page.goto('/unites/b1-m01-unit-01');
+    await page.getByRole('button', { name: 'Oral' }).click();
+    await page.getByRole('button', { name: "Terminer l'unité" }).click();
+    const dialog = page.getByRole('dialog', { name: 'Félicitations !' });
+    await expect(dialog).toContainText('The first step');
+    // Contraste mesuré une fois l'animation d'apparition terminée.
+    await page.evaluate(() => Promise.all(document.getAnimations().map((a) => a.finished)));
+    await expectAccessible(page);
+    await page.waitForURL(/\/niveaux\/B1$/, { timeout: 8000 });
   });
 
   test('le test de positionnement démarre', async ({ page }) => {

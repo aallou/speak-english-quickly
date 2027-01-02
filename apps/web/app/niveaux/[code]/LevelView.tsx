@@ -56,60 +56,73 @@ export function LevelView({ code }: { code: string }) {
           {t(locale, 'catalog.unlockCta')}
         </Link>
       )}
-      {level.modules.map((m) => (
-        <section key={m.number} className="card stack">
-          <div>
-            <span className="muted small">{t(locale, 'catalog.module', { number: m.number })}</span>
-            <h2 className="module-title">{m.title}</h2>
-          </div>
-          <ol className="units">
-            {m.units.map((u) => {
-              const next = u.slug === level.nextUnitSlug;
-              const locked = u.status.startsWith('locked');
-              return (
-                <li
-                  key={u.slug}
-                  className={`unit ${locked ? 'locked' : ''} ${next ? 'next' : ''}`}
-                  data-status={u.status}
-                >
-                  <span className={`unit-icon s-${u.status}`} aria-hidden="true">
-                    {ICONS[u.status]}
-                  </span>
-                  <div className="grow">
-                    <span className="muted small">
-                      {u.kind === 'review'
-                        ? t(locale, 'catalog.review')
-                        : t(locale, 'catalog.unit', { number: u.number })}
-                      {u.wordCount > 0 && (
-                        <> · {t(locale, 'catalog.words', { count: u.wordCount })}</>
-                      )}
+      {level.modules.map((m) => {
+        // Module non activé : aucune unité accessible sans code.
+        const inactive = m.units.every((u) => u.status === 'locked_access');
+        return (
+          <section
+            key={m.number}
+            className={`card stack ${inactive ? 'module-locked' : ''}`}
+            data-testid={inactive ? 'module-locked' : undefined}
+          >
+            <div className="row between">
+              <div>
+                <span className="muted small">
+                  {t(locale, 'catalog.module', { number: m.number })}
+                </span>
+                <h2 className="module-title">{m.title}</h2>
+              </div>
+              {inactive && <span className="chip">🔒 {t(locale, 'catalog.moduleLocked')}</span>}
+            </div>
+            <ol className="units">
+              {m.units.map((u) => {
+                const next = u.slug === level.nextUnitSlug;
+                const locked = u.status.startsWith('locked');
+                return (
+                  <li
+                    key={u.slug}
+                    className={`unit ${locked ? 'locked' : ''} ${next ? 'next' : ''}`}
+                    data-status={u.status}
+                  >
+                    <span className={`unit-icon s-${u.status}`} aria-hidden="true">
+                      {ICONS[u.status]}
                     </span>
-                    {locked ? (
-                      <b lang="en">{u.title}</b>
-                    ) : (
-                      <Link href={`/unites/${u.slug}`} className="unit-link" lang="en">
-                        {u.title}
-                      </Link>
-                    )}
-                    <span className="muted small">{u.themeFr}</span>
-                  </div>
-                  <div className="unit-side">
-                    {next && <span className="pill">{t(locale, 'catalog.next')}</span>}
-                    {!next && (
-                      <span className="small muted">
-                        {t(locale, `unitStatus.${u.status}` as MessageKey)}
+                    <div className="grow">
+                      <span className="muted small">
+                        {u.kind === 'review'
+                          ? t(locale, 'catalog.review')
+                          : t(locale, 'catalog.unit', { number: u.number })}
+                        {u.wordCount > 0 && (
+                          <> · {t(locale, 'catalog.words', { count: u.wordCount })}</>
+                        )}
                       </span>
-                    )}
-                    {u.isFree && !level.hasAccess && (
-                      <span className="chip chip-ok">{t(locale, 'unitStatus.free')}</span>
-                    )}
-                  </div>
-                </li>
-              );
-            })}
-          </ol>
-        </section>
-      ))}
+                      {locked ? (
+                        <b lang="en">{u.title}</b>
+                      ) : (
+                        <Link href={`/unites/${u.slug}`} className="unit-link" lang="en">
+                          {u.title}
+                        </Link>
+                      )}
+                      <span className="muted small">{u.themeFr}</span>
+                    </div>
+                    <div className="unit-side">
+                      {next && <span className="pill">{t(locale, 'catalog.next')}</span>}
+                      {!next && (
+                        <span className="small muted">
+                          {t(locale, `unitStatus.${u.status}` as MessageKey)}
+                        </span>
+                      )}
+                      {u.isFree && !level.hasAccess && (
+                        <span className="chip chip-ok">{t(locale, 'unitStatus.free')}</span>
+                      )}
+                    </div>
+                  </li>
+                );
+              })}
+            </ol>
+          </section>
+        );
+      })}
     </div>
   );
 }

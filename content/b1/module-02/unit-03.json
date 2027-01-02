@@ -1,0 +1,223 @@
+{
+  "level": "B1",
+  "module": 2,
+  "module_title_fr": "Au travail",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m02-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Working from home",
+  "theme_fr": "Trouver son équilibre en télétravail",
+  "passage": {
+    "title": "Working from home",
+    "text": "When her company allowed remote work, Chloe was delighted. No more crowded trains, no more expensive lunches. But after a month, she realised that working from home wasn't as easy as she expected. Her flat was too small for a proper office, so she worked at the kitchen table. Her chair wasn't comfortable enough, and by Friday her back hurt. Worse, she found it hard to switch off: her laptop was always there, and she kept checking messages late at night. So she decided to make some changes. She bought a second-hand desk and set up a corner of the living room as her workspace. Now she starts and finishes at fixed times, and she goes for a walk at lunchtime to clear her head. Twice a week, she works in a café near her home to see other people. She still loves the freedom, but now she has a balance that works.",
+    "word_count": 153
+  },
+  "grammar": {
+    "title_fr": "Too et enough",
+    "explanation_fr": "Too + adjectif signifie « trop » (un problème). Adjectif + enough signifie « assez ». Au négatif, not … enough signifie « pas assez ».",
+    "examples_en": [
+      "Her flat was too small for a proper office.",
+      "Her chair wasn't comfortable enough.",
+      "Is the café quiet enough to work?"
+    ],
+    "tip_fr": "Enough se place après l'adjectif (big enough) mais avant le nom (enough space)."
+  },
+  "vocabulary": [
+    {
+      "word": "remote work",
+      "part_of_speech": "n.",
+      "form_in_text": "remote work",
+      "definition_en": "working from home or from another place, not the office",
+      "translation_fr": "télétravail",
+      "example_en": "Many companies now offer remote work."
+    },
+    {
+      "word": "delighted",
+      "part_of_speech": "adj.",
+      "form_in_text": "delighted",
+      "definition_en": "very happy",
+      "translation_fr": "ravi",
+      "example_en": "I'm delighted to meet you."
+    },
+    {
+      "word": "crowded",
+      "part_of_speech": "adj.",
+      "form_in_text": "crowded",
+      "definition_en": "full of people",
+      "translation_fr": "bondé",
+      "example_en": "The beach was very crowded on Sunday."
+    },
+    {
+      "word": "realise",
+      "part_of_speech": "v.",
+      "form_in_text": "realised",
+      "definition_en": "to suddenly understand something",
+      "translation_fr": "se rendre compte",
+      "example_en": "I realised I had forgotten my phone.",
+      "variant_us": "realize",
+      "variant_uk": "realise"
+    },
+    {
+      "word": "flat",
+      "part_of_speech": "n.",
+      "form_in_text": "flat",
+      "definition_en": "a home on one floor of a building",
+      "translation_fr": "appartement",
+      "example_en": "They live in a flat in the city centre.",
+      "variant_us": "apartment",
+      "variant_uk": "flat"
+    },
+    {
+      "word": "proper",
+      "part_of_speech": "adj.",
+      "form_in_text": "proper",
+      "definition_en": "real, correct or suitable",
+      "translation_fr": "vrai, digne de ce nom",
+      "example_en": "You need a proper breakfast before the exam."
+    },
+    {
+      "word": "comfortable",
+      "part_of_speech": "adj.",
+      "form_in_text": "comfortable",
+      "definition_en": "pleasant to sit in or to wear",
+      "translation_fr": "confortable",
+      "example_en": "These shoes are really comfortable."
+    },
+    {
+      "word": "switch off",
+      "part_of_speech": "v.",
+      "form_in_text": "switch off",
+      "definition_en": "to stop thinking about work and relax",
+      "translation_fr": "décrocher",
+      "example_en": "On holiday, I find it hard to switch off."
+    },
+    {
+      "word": "second-hand",
+      "part_of_speech": "adj.",
+      "form_in_text": "second-hand",
+      "definition_en": "already used by someone else before",
+      "translation_fr": "d'occasion",
+      "example_en": "I bought a second-hand bike."
+    },
+    {
+      "word": "set up",
+      "part_of_speech": "v.",
+      "form_in_text": "set up",
+      "definition_en": "to prepare and organise something",
+      "translation_fr": "installer, aménager",
+      "example_en": "We set up the tent before dark."
+    },
+    {
+      "word": "workspace",
+      "part_of_speech": "n.",
+      "form_in_text": "workspace",
+      "definition_en": "a place where you work",
+      "translation_fr": "espace de travail",
+      "example_en": "Keep your workspace tidy."
+    },
+    {
+      "word": "fixed",
+      "part_of_speech": "adj.",
+      "form_in_text": "fixed",
+      "definition_en": "that does not change",
+      "translation_fr": "fixe",
+      "example_en": "The shop has fixed opening hours."
+    },
+    {
+      "word": "clear your head",
+      "part_of_speech": "v.",
+      "form_in_text": "clear her head",
+      "definition_en": "to stop feeling stressed or confused",
+      "translation_fr": "s'aérer l'esprit",
+      "example_en": "A short walk helps me clear my head."
+    },
+    {
+      "word": "freedom",
+      "part_of_speech": "n.",
+      "form_in_text": "freedom",
+      "definition_en": "the right to do what you want",
+      "translation_fr": "liberté",
+      "example_en": "Teenagers want more freedom."
+    },
+    {
+      "word": "balance",
+      "part_of_speech": "n.",
+      "form_in_text": "balance",
+      "definition_en": "a good mix of different things",
+      "translation_fr": "équilibre",
+      "example_en": "It's important to find a balance between work and family."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever worked or studied from home? How was it?",
+    "Describe your home: what is too small, too noisy or not big enough?",
+    "Describe your ideal workspace.",
+    "Is remote work a good idea for everyone? Why or why not?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When her company allowed remote work, Chloe was delighted."
+    },
+    {
+      "index": 2,
+      "text": "No more crowded trains, no more expensive lunches."
+    },
+    {
+      "index": 3,
+      "text": "But after a month, she realised that working from home wasn't as easy as she expected."
+    },
+    {
+      "index": 4,
+      "text": "Her flat was too small for a proper office, so she worked at the kitchen table."
+    },
+    {
+      "index": 5,
+      "text": "Her chair wasn't comfortable enough, and by Friday her back hurt."
+    },
+    {
+      "index": 6,
+      "text": "Worse, she found it hard to switch off: her laptop was always there, and she kept checking messages late at night."
+    },
+    {
+      "index": 7,
+      "text": "So she decided to make some changes."
+    },
+    {
+      "index": 8,
+      "text": "She bought a second-hand desk and set up a corner of the living room as her workspace."
+    },
+    {
+      "index": 9,
+      "text": "Now she starts and finishes at fixed times, and she goes for a walk at lunchtime to clear her head."
+    },
+    {
+      "index": 10,
+      "text": "Twice a week, she works in a café near her home to see other people."
+    },
+    {
+      "index": 11,
+      "text": "She still loves the freedom, but now she has a balance that works."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

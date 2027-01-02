@@ -98,7 +98,9 @@ export async function HomePage({ locale }: { locale: Locale }) {
               <Link className="button secondary" href="/positionnement">
                 {x.test}
               </Link>
-              <Link href="/activer">{x.code}</Link>
+              <Link className="button secondary" href="/activer">
+                {x.code}
+              </Link>
             </div>
           </div>
         </section>
@@ -136,7 +138,10 @@ export async function HomePage({ locale }: { locale: Locale }) {
             <ul className="home-levels">
               {levels.map((level) => (
                 <li key={level.code}>
-                  <Link href={`/niveaux/${encodeURIComponent(level.code)}`} className="card plain">
+                  <Link
+                    href={`/niveaux/${encodeURIComponent(level.code)}`}
+                    className={`card plain ${level.unitsAvailable > 0 ? '' : 'level-locked'}`}
+                  >
                     <span className="level-code">{level.code}</span>
                     <b>{t(locale, `level.name.${level.code}` as MessageKey)}</b>
                     <span className="muted small">
@@ -149,7 +154,7 @@ export async function HomePage({ locale }: { locale: Locale }) {
               ))}
             </ul>
           )}
-          <div>
+          <div className="home-cta">
             <Link className="button primary" href="/niveaux">
               {x.seeLevels}
             </Link>

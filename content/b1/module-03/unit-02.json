@@ -1,0 +1,219 @@
+{
+  "level": "B1",
+  "module": 3,
+  "module_title_fr": "En voyage",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m03-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Lost in translation",
+  "theme_fr": "Se débrouiller sans parler la langue",
+  "passage": {
+    "title": "Lost in translation",
+    "text": "Before her trip to Japan, Inès was worried about the language barrier. She didn't speak a word of Japanese, and she had heard that few people spoke English outside the big cities. So she prepared a survival kit: a translation app, a small notebook of useful phrases and a lot of patience. 'If I get lost, I'll show my hotel card to a taxi driver,' she told herself. 'If nobody understands me, I'll draw pictures.' In the end, the trip was full of funny misunderstandings. Once, she ordered what she thought was chicken and received a plate of raw fish. Another time, she got on the wrong bus by mistake and ended up on the other side of the city. But people were incredibly kind and helpful. A shop owner even walked her to the right bus stop. Inès came home with one conclusion: if you smile and make an effort, people will help you.",
+    "word_count": 159
+  },
+  "grammar": {
+    "title_fr": "If + présent, will (conditionnel de type 1)",
+    "explanation_fr": "Pour une situation future possible : if + présent simple, puis will + verbe pour la conséquence. Les deux parties peuvent s'inverser.",
+    "examples_en": [
+      "If I get lost, I'll show my hotel card to a taxi driver.",
+      "If nobody understands me, I'll draw pictures.",
+      "If you smile and make an effort, people will help you."
+    ],
+    "tip_fr": "Jamais will après if dans ce type de phrase : « If I will get lost » est faux."
+  },
+  "vocabulary": [
+    {
+      "word": "worried",
+      "part_of_speech": "adj.",
+      "form_in_text": "worried",
+      "definition_en": "thinking about problems that might happen",
+      "translation_fr": "inquiet",
+      "example_en": "My mum gets worried when I come home late."
+    },
+    {
+      "word": "language barrier",
+      "part_of_speech": "n.",
+      "form_in_text": "language barrier",
+      "definition_en": "difficulty communicating because people speak different languages",
+      "translation_fr": "barrière de la langue",
+      "example_en": "We laughed a lot despite the language barrier."
+    },
+    {
+      "word": "few",
+      "part_of_speech": "det.",
+      "form_in_text": "few",
+      "definition_en": "not many",
+      "translation_fr": "peu de",
+      "example_en": "Few tourists visit this village in winter."
+    },
+    {
+      "word": "survival",
+      "part_of_speech": "n.",
+      "form_in_text": "survival",
+      "definition_en": "the fact of continuing to live or manage in a difficult situation",
+      "translation_fr": "survie",
+      "example_en": "Water is essential for survival."
+    },
+    {
+      "word": "translation",
+      "part_of_speech": "n.",
+      "form_in_text": "translation",
+      "definition_en": "words changed from one language into another",
+      "translation_fr": "traduction",
+      "example_en": "Is there an English translation of this book?"
+    },
+    {
+      "word": "useful",
+      "part_of_speech": "adj.",
+      "form_in_text": "useful",
+      "definition_en": "that helps you do something",
+      "translation_fr": "utile",
+      "example_en": "This map is very useful."
+    },
+    {
+      "word": "patience",
+      "part_of_speech": "n.",
+      "form_in_text": "patience",
+      "definition_en": "the ability to wait calmly",
+      "translation_fr": "patience",
+      "example_en": "Learning a language takes patience."
+    },
+    {
+      "word": "get lost",
+      "part_of_speech": "v.",
+      "form_in_text": "get lost",
+      "definition_en": "to not know where you are",
+      "translation_fr": "se perdre",
+      "example_en": "We got lost in the old town."
+    },
+    {
+      "word": "misunderstanding",
+      "part_of_speech": "n.",
+      "form_in_text": "misunderstandings",
+      "definition_en": "a situation where people do not understand each other correctly",
+      "translation_fr": "malentendu",
+      "example_en": "It was just a misunderstanding."
+    },
+    {
+      "word": "order",
+      "part_of_speech": "v.",
+      "form_in_text": "ordered",
+      "definition_en": "to ask for food or drinks in a restaurant",
+      "translation_fr": "commander",
+      "example_en": "I'd like to order a coffee, please."
+    },
+    {
+      "word": "raw",
+      "part_of_speech": "adj.",
+      "form_in_text": "raw",
+      "definition_en": "not cooked",
+      "translation_fr": "cru",
+      "example_en": "Do you like raw vegetables?"
+    },
+    {
+      "word": "by mistake",
+      "part_of_speech": "adv.",
+      "form_in_text": "by mistake",
+      "definition_en": "without wanting to, by accident",
+      "translation_fr": "par erreur",
+      "example_en": "I took your umbrella by mistake."
+    },
+    {
+      "word": "end up",
+      "part_of_speech": "v.",
+      "form_in_text": "ended up",
+      "definition_en": "to finally be in a place or situation you did not plan",
+      "translation_fr": "finir par se retrouver",
+      "example_en": "We ended up sleeping at the airport."
+    },
+    {
+      "word": "conclusion",
+      "part_of_speech": "n.",
+      "form_in_text": "conclusion",
+      "definition_en": "what you decide after thinking about something",
+      "translation_fr": "conclusion",
+      "example_en": "What's your conclusion after this trip?"
+    },
+    {
+      "word": "make an effort",
+      "part_of_speech": "v.",
+      "form_in_text": "make an effort",
+      "definition_en": "to try hard to do something",
+      "translation_fr": "faire un effort",
+      "example_en": "Please make an effort to be on time."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever had a funny misunderstanding in another language?",
+    "What will you do if you get lost in a foreign city?",
+    "Describe the most surprising meal you have ever eaten.",
+    "Is it important to learn a few words before visiting a country? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Before her trip to Japan, Inès was worried about the language barrier."
+    },
+    {
+      "index": 2,
+      "text": "She didn't speak a word of Japanese, and she had heard that few people spoke English outside the big cities."
+    },
+    {
+      "index": 3,
+      "text": "So she prepared a survival kit: a translation app, a small notebook of useful phrases and a lot of patience."
+    },
+    {
+      "index": 4,
+      "text": "'If I get lost, I'll show my hotel card to a taxi driver,' she told herself."
+    },
+    {
+      "index": 5,
+      "text": "'If nobody understands me, I'll draw pictures.'"
+    },
+    {
+      "index": 6,
+      "text": "In the end, the trip was full of funny misunderstandings."
+    },
+    {
+      "index": 7,
+      "text": "Once, she ordered what she thought was chicken and received a plate of raw fish."
+    },
+    {
+      "index": 8,
+      "text": "Another time, she got on the wrong bus by mistake and ended up on the other side of the city."
+    },
+    {
+      "index": 9,
+      "text": "But people were incredibly kind and helpful."
+    },
+    {
+      "index": 10,
+      "text": "A shop owner even walked her to the right bus stop."
+    },
+    {
+      "index": 11,
+      "text": "Inès came home with one conclusion: if you smile and make an effort, people will help you."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

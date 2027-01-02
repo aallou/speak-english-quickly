@@ -1,0 +1,231 @@
+{
+  "level": "B1",
+  "module": 2,
+  "module_title_fr": "Au travail",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m02-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "A difficult colleague",
+  "theme_fr": "Régler un conflit au travail",
+  "passage": {
+    "title": "A difficult colleague",
+    "text": "Sam enjoys his job at a small design studio, but one of his colleagues is making his life difficult. Greg interrupts him in meetings, takes credit for his ideas and never answers his emails on time. For weeks, Sam said nothing. He didn't want to complain or create a conflict. But the situation started to affect his mood, even at home. One evening, he asked his friend Nadia for advice. 'You shouldn't keep it all inside,' she said. 'You should talk to him directly, but stay calm and stick to the facts.' The next day, Sam invited Greg for a coffee. He explained how he felt, without blaming him. To his surprise, Greg apologised. He had no idea that his behaviour was a problem. Things are not perfect yet, but the atmosphere in the office has improved, and Sam feels respected again.",
+    "word_count": 144
+  },
+  "grammar": {
+    "title_fr": "Should / shouldn't pour conseiller",
+    "explanation_fr": "Should + verbe à la base verbale donne un conseil ; shouldn't déconseille. Should ne prend pas de -s et n'a pas besoin de do à la forme interrogative.",
+    "examples_en": [
+      "You shouldn't keep it all inside.",
+      "You should talk to him directly.",
+      "Should I tell my manager?"
+    ],
+    "tip_fr": "Jamais « should to » : should est suivi directement du verbe (you should talk)."
+  },
+  "vocabulary": [
+    {
+      "word": "colleague",
+      "part_of_speech": "n.",
+      "form_in_text": "colleagues",
+      "definition_en": "a person you work with",
+      "translation_fr": "collègue",
+      "example_en": "My colleagues organised a party for my birthday."
+    },
+    {
+      "word": "interrupt",
+      "part_of_speech": "v.",
+      "form_in_text": "interrupts",
+      "definition_en": "to start speaking while someone else is speaking",
+      "translation_fr": "interrompre",
+      "example_en": "Sorry to interrupt, but we need to leave."
+    },
+    {
+      "word": "take credit for",
+      "part_of_speech": "v.",
+      "form_in_text": "takes credit for",
+      "definition_en": "to say that you did something good that someone else did",
+      "translation_fr": "s'attribuer le mérite de",
+      "example_en": "He always takes credit for the team's work."
+    },
+    {
+      "word": "on time",
+      "part_of_speech": "adv.",
+      "form_in_text": "on time",
+      "definition_en": "at the right time, not late",
+      "translation_fr": "à l'heure",
+      "example_en": "The train arrived on time."
+    },
+    {
+      "word": "complain",
+      "part_of_speech": "v.",
+      "form_in_text": "complain",
+      "definition_en": "to say that you are not happy about something",
+      "translation_fr": "se plaindre",
+      "example_en": "The customers complained about the noise."
+    },
+    {
+      "word": "conflict",
+      "part_of_speech": "n.",
+      "form_in_text": "conflict",
+      "definition_en": "a serious disagreement",
+      "translation_fr": "conflit",
+      "example_en": "They solved the conflict by talking."
+    },
+    {
+      "word": "affect",
+      "part_of_speech": "v.",
+      "form_in_text": "affect",
+      "definition_en": "to have an influence on someone or something",
+      "translation_fr": "affecter, avoir un effet sur",
+      "example_en": "Lack of sleep affects your concentration."
+    },
+    {
+      "word": "mood",
+      "part_of_speech": "n.",
+      "form_in_text": "mood",
+      "definition_en": "the way you feel at a particular time",
+      "translation_fr": "humeur",
+      "example_en": "She's in a good mood today."
+    },
+    {
+      "word": "advice",
+      "part_of_speech": "n.",
+      "form_in_text": "advice",
+      "definition_en": "an opinion about what someone should do",
+      "translation_fr": "conseil(s)",
+      "example_en": "Can I ask you for some advice?"
+    },
+    {
+      "word": "stick to",
+      "part_of_speech": "v.",
+      "form_in_text": "stick to",
+      "definition_en": "to continue with something and not change it",
+      "translation_fr": "s'en tenir à",
+      "example_en": "Let's stick to the plan."
+    },
+    {
+      "word": "blame",
+      "part_of_speech": "v.",
+      "form_in_text": "blaming",
+      "definition_en": "to say that someone is responsible for a problem",
+      "translation_fr": "reprocher, accuser",
+      "example_en": "Don't blame me, it wasn't my fault!"
+    },
+    {
+      "word": "apologise",
+      "part_of_speech": "v.",
+      "form_in_text": "apologised",
+      "definition_en": "to say you are sorry",
+      "translation_fr": "s'excuser",
+      "example_en": "He apologised for being late.",
+      "variant_us": "apologize",
+      "variant_uk": "apologise"
+    },
+    {
+      "word": "behaviour",
+      "part_of_speech": "n.",
+      "form_in_text": "behaviour",
+      "definition_en": "the way someone acts",
+      "translation_fr": "comportement",
+      "example_en": "The children's behaviour was excellent.",
+      "variant_us": "behavior",
+      "variant_uk": "behaviour"
+    },
+    {
+      "word": "atmosphere",
+      "part_of_speech": "n.",
+      "form_in_text": "atmosphere",
+      "definition_en": "the feeling in a place or situation",
+      "translation_fr": "ambiance",
+      "example_en": "The restaurant has a friendly atmosphere."
+    },
+    {
+      "word": "respected",
+      "part_of_speech": "adj.",
+      "form_in_text": "respected",
+      "definition_en": "treated with consideration by others",
+      "translation_fr": "respecté",
+      "example_en": "She is a respected doctor in our town."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever had a problem with a colleague or a classmate? What did you do?",
+    "Your friend's neighbour is very noisy. What should your friend do? What shouldn't he do?",
+    "Describe a good atmosphere at work or at school.",
+    "Is it better to talk about a problem immediately or to wait? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Sam enjoys his job at a small design studio, but one of his colleagues is making his life difficult."
+    },
+    {
+      "index": 2,
+      "text": "Greg interrupts him in meetings, takes credit for his ideas and never answers his emails on time."
+    },
+    {
+      "index": 3,
+      "text": "For weeks, Sam said nothing."
+    },
+    {
+      "index": 4,
+      "text": "He didn't want to complain or create a conflict."
+    },
+    {
+      "index": 5,
+      "text": "But the situation started to affect his mood, even at home."
+    },
+    {
+      "index": 6,
+      "text": "One evening, he asked his friend Nadia for advice."
+    },
+    {
+      "index": 7,
+      "text": "'You shouldn't keep it all inside,' she said."
+    },
+    {
+      "index": 8,
+      "text": "'You should talk to him directly, but stay calm and stick to the facts.'"
+    },
+    {
+      "index": 9,
+      "text": "The next day, Sam invited Greg for a coffee."
+    },
+    {
+      "index": 10,
+      "text": "He explained how he felt, without blaming him."
+    },
+    {
+      "index": 11,
+      "text": "To his surprise, Greg apologised."
+    },
+    {
+      "index": 12,
+      "text": "He had no idea that his behaviour was a problem."
+    },
+    {
+      "index": 13,
+      "text": "Things are not perfect yet, but the atmosphere in the office has improved, and Sam feels respected again."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

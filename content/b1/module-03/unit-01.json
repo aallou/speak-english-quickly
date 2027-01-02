@@ -1,0 +1,221 @@
+{
+  "level": "B1",
+  "module": 3,
+  "module_title_fr": "En voyage",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m03-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The missed train",
+  "theme_fr": "Transformer un imprévu en bon souvenir",
+  "passage": {
+    "title": "The missed train",
+    "text": "Last summer, Ben was travelling across Italy by train. One morning, he was having breakfast in a small café near the station when he noticed the time. His train to Florence was leaving in five minutes! He grabbed his backpack and ran, but when he reached the platform, the doors were closing. He watched the train disappear and felt completely stupid. While he was looking for the ticket office, an elderly woman asked him if he needed help. She explained that the next train was in three hours and that his ticket was still valid. Then she offered to show him her favourite part of town. They walked through narrow streets, visited a tiny church and shared an ice cream. When Ben finally got on the next train, he was smiling. Missing the first one had given him the best memory of his trip.",
+    "word_count": 144
+  },
+  "grammar": {
+    "title_fr": "Prétérit continu et prétérit simple",
+    "explanation_fr": "Le prétérit continu (was/were + -ing) décrit une action en cours dans le passé. Le prétérit simple décrit l'action courte qui l'interrompt.",
+    "examples_en": [
+      "He was having breakfast when he noticed the time.",
+      "While he was looking for the ticket office, a woman asked him if he needed help.",
+      "When he reached the platform, the doors were closing."
+    ],
+    "tip_fr": "While introduit souvent l'action longue (prétérit continu), when l'action courte (prétérit simple)."
+  },
+  "vocabulary": [
+    {
+      "word": "travel",
+      "part_of_speech": "v.",
+      "form_in_text": "travelling",
+      "definition_en": "to go from one place to another, often far away",
+      "translation_fr": "voyager",
+      "example_en": "I love travelling by train.",
+      "variant_us": "traveling",
+      "variant_uk": "travelling"
+    },
+    {
+      "word": "notice",
+      "part_of_speech": "v.",
+      "form_in_text": "noticed",
+      "definition_en": "to see or become aware of something",
+      "translation_fr": "remarquer",
+      "example_en": "Did you notice her new haircut?"
+    },
+    {
+      "word": "grab",
+      "part_of_speech": "v.",
+      "form_in_text": "grabbed",
+      "definition_en": "to take something quickly",
+      "translation_fr": "attraper, saisir",
+      "example_en": "She grabbed her coat and left."
+    },
+    {
+      "word": "backpack",
+      "part_of_speech": "n.",
+      "form_in_text": "backpack",
+      "definition_en": "a bag you carry on your back",
+      "translation_fr": "sac à dos",
+      "example_en": "My backpack is too heavy."
+    },
+    {
+      "word": "reach",
+      "part_of_speech": "v.",
+      "form_in_text": "reached",
+      "definition_en": "to arrive at a place",
+      "translation_fr": "atteindre, arriver à",
+      "example_en": "We reached the hotel at midnight."
+    },
+    {
+      "word": "platform",
+      "part_of_speech": "n.",
+      "form_in_text": "platform",
+      "definition_en": "the place in a station where you get on a train",
+      "translation_fr": "quai",
+      "example_en": "The train leaves from platform 4."
+    },
+    {
+      "word": "disappear",
+      "part_of_speech": "v.",
+      "form_in_text": "disappear",
+      "definition_en": "to become impossible to see",
+      "translation_fr": "disparaître",
+      "example_en": "The sun disappeared behind the clouds."
+    },
+    {
+      "word": "ticket office",
+      "part_of_speech": "n.",
+      "form_in_text": "ticket office",
+      "definition_en": "the place where you buy tickets",
+      "translation_fr": "guichet",
+      "example_en": "The ticket office opens at seven."
+    },
+    {
+      "word": "elderly",
+      "part_of_speech": "adj.",
+      "form_in_text": "elderly",
+      "definition_en": "old (a polite word)",
+      "translation_fr": "âgé",
+      "example_en": "He helps his elderly neighbour with her shopping."
+    },
+    {
+      "word": "valid",
+      "part_of_speech": "adj.",
+      "form_in_text": "valid",
+      "definition_en": "that can be used officially",
+      "translation_fr": "valable",
+      "example_en": "Your passport is valid for ten years."
+    },
+    {
+      "word": "narrow",
+      "part_of_speech": "adj.",
+      "form_in_text": "narrow",
+      "definition_en": "not wide",
+      "translation_fr": "étroit",
+      "example_en": "The road was too narrow for the bus."
+    },
+    {
+      "word": "tiny",
+      "part_of_speech": "adj.",
+      "form_in_text": "tiny",
+      "definition_en": "very small",
+      "translation_fr": "minuscule",
+      "example_en": "They live in a tiny house by the sea."
+    },
+    {
+      "word": "share",
+      "part_of_speech": "v.",
+      "form_in_text": "shared",
+      "definition_en": "to have or use something with other people",
+      "translation_fr": "partager",
+      "example_en": "We shared a pizza."
+    },
+    {
+      "word": "get on",
+      "part_of_speech": "v.",
+      "form_in_text": "got on",
+      "definition_en": "to enter a train, bus or plane",
+      "translation_fr": "monter dans",
+      "example_en": "Get on the bus at the next stop."
+    },
+    {
+      "word": "memory",
+      "part_of_speech": "n.",
+      "form_in_text": "memory",
+      "definition_en": "something you remember from the past",
+      "translation_fr": "souvenir",
+      "example_en": "I have happy memories of that summer."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever missed a train, a bus or a plane? What happened?",
+    "What were you doing yesterday at eight in the evening?",
+    "Describe a town or a street you love.",
+    "Do you prefer trips that are carefully planned or full of surprises? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last summer, Ben was travelling across Italy by train."
+    },
+    {
+      "index": 2,
+      "text": "One morning, he was having breakfast in a small café near the station when he noticed the time."
+    },
+    {
+      "index": 3,
+      "text": "His train to Florence was leaving in five minutes!"
+    },
+    {
+      "index": 4,
+      "text": "He grabbed his backpack and ran, but when he reached the platform, the doors were closing."
+    },
+    {
+      "index": 5,
+      "text": "He watched the train disappear and felt completely stupid."
+    },
+    {
+      "index": 6,
+      "text": "While he was looking for the ticket office, an elderly woman asked him if he needed help."
+    },
+    {
+      "index": 7,
+      "text": "She explained that the next train was in three hours and that his ticket was still valid."
+    },
+    {
+      "index": 8,
+      "text": "Then she offered to show him her favourite part of town."
+    },
+    {
+      "index": 9,
+      "text": "They walked through narrow streets, visited a tiny church and shared an ice cream."
+    },
+    {
+      "index": 10,
+      "text": "When Ben finally got on the next train, he was smiling."
+    },
+    {
+      "index": 11,
+      "text": "Missing the first one had given him the best memory of his trip."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

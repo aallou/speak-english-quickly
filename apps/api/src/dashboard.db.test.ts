@@ -133,6 +133,6 @@ describe.skipIf(!process.env.DATABASE_URL)('tableau de bord et mode invité (bas
     expect(d.today.steps).toBe(2); // fusion invitée + shadowing
     expect(d.continue).toMatchObject({ slug: 'b1-m01-unit-01', started: true, nextStep: 'read' });
     expect(d.week).toHaveLength(7);
-    expect(d.levels.find((l) => l.code === 'B1')).toMatchObject({ completed: 0, available: 4 });
+    expect(d.levels.find((l) => l.code === 'B1')).toMatchObject({ completed: 0, available: 12 });
   });
 });
