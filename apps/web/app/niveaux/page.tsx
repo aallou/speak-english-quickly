@@ -18,7 +18,7 @@ export default async function LevelsPage() {
   const locale = await getLocale();
   return (
     <AppFrame footer={<SiteFooter locale={locale} />}>
-      <main className="container">
+      <main className="container wide">
         <LevelList />
       </main>
     </AppFrame>

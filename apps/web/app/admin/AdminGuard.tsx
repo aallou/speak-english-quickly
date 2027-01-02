@@ -47,7 +47,7 @@ export function AdminGuard({ children }: { children: ReactNode }) {
   if (state === 'loading') return <p className="container muted">…</p>;
   if (state === 'forbidden')
     return (
-      <main className="container narrow stack">
+      <main className="container wide stack">
         <h1>Accès réservé</h1>
         <p className="muted">Cette partie est réservée à l’équipe SpeakLoop.</p>
         <Link href="/">Retour à l’accueil</Link>

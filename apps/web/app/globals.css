@@ -737,6 +737,28 @@ a {
 .continue-title {
   font-size: 22px;
 }
+/* Tableau de bord sur ordinateur : l'unité à reprendre et les niveaux à gauche, en grand ;
+   la série et les statistiques dans une colonne à droite. */
+.dash-grid {
+  display: grid;
+  gap: 24px;
+}
+@media (min-width: 900px) {
+  .dash-grid {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    align-items: start;
+  }
+  .continue {
+    padding: 32px;
+    min-height: 240px;
+    justify-content: center;
+  }
+  .continue-title {
+    font-family: var(--font-heading);
+    font-size: 36px;
+    line-height: 1.1;
+  }
+}
 .continue .button {
   align-self: flex-start;
   margin-top: 6px;
