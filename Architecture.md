@@ -211,6 +211,8 @@ Chaque unité a **deux audios** : américain (voix Kokoro `af_heart`) et britann
 2. `pnpm db:import` envoie les fichiers absents du stockage (ou tous, avec `--force-upload`) et enregistre les horodatages en base.
 3. On commite les JSON mis à jour, pas les fichiers audio.
 
+Mode d'emploi pas à pas (installation, longue génération, reprise, correction) : [docs/audio.md](docs/audio.md).
+
 Le même script génère aussi les questions d'écoute du test de positionnement (`python scripts/audio/generate_kokoro.py placement` pour elles seules) : un fichier par question et par accent, sans horodatage, et `content/placement/questions.json` passe en `generated`.
 
 Pour les tests et la CI, `scripts/audio/placeholder_audio.py <copie de content>` fabrique un audio provisoire (un bip par mot, horodatage régulier) au même format, sans Kokoro.
