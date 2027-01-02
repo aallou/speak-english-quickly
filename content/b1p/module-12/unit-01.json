@@ -1,0 +1,227 @@
+{
+  "level": "B1+",
+  "module": 12,
+  "module_title_fr": "Projets et ambitions",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m12-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The plans that changed",
+  "theme_fr": "Parler de projets qui n'ont pas abouti",
+  "passage": {
+    "title": "The plans that changed",
+    "text": "Five years ago, Mateo was going to become a lawyer. He had finished his studies, and he was about to start a job in a big firm in Madrid. His parents were going to organise a party to celebrate. Then, a week before his first day, he went hiking in the Pyrenees with a friend. On the last evening, they met an old shepherd who talked about his life in the mountains with such passion that Mateo couldn't sleep. He had been going to sign the contract on Monday. Instead, he called the firm and apologised. His parents were shocked. He was supposed to be the sensible one. Today, Mateo runs a small mountain refuge with his partner and guides hikers in summer. He earns less than a lawyer, but he doesn't regret it. 'I was going to live someone else's life,' he says. 'I just didn't know it yet.'",
+    "word_count": 150
+  },
+  "grammar": {
+    "title_fr": "Le futur dans le passé",
+    "explanation_fr": "Pour parler d'un projet passé, souvent non réalisé, on utilise was / were going to + base verbale (« j'allais… »). Was about to indique une action imminente (« j'étais sur le point de »). Was supposed to exprime ce qui était prévu ou attendu.",
+    "examples_en": [
+      "Five years ago, Mateo was going to become a lawyer.",
+      "He was about to start a job in a big firm.",
+      "He was supposed to be the sensible one."
+    ],
+    "tip_fr": "Pour insister sur un projet abandonné au dernier moment, on peut aussi dire had been going to : he had been going to sign the contract."
+  },
+  "vocabulary": [
+    {
+      "word": "lawyer",
+      "part_of_speech": "n.",
+      "form_in_text": "lawyer",
+      "definition_en": "a person whose job is to give legal advice",
+      "translation_fr": "avocat",
+      "example_en": "She wants to become a lawyer."
+    },
+    {
+      "word": "studies",
+      "part_of_speech": "n.",
+      "form_in_text": "studies",
+      "definition_en": "the work of a student at university",
+      "translation_fr": "études",
+      "example_en": "He finished his studies in June."
+    },
+    {
+      "word": "firm",
+      "part_of_speech": "n.",
+      "form_in_text": "firm",
+      "definition_en": "a company, especially of lawyers or accountants",
+      "translation_fr": "cabinet, entreprise",
+      "example_en": "He works for a law firm."
+    },
+    {
+      "word": "celebrate",
+      "part_of_speech": "v.",
+      "form_in_text": "celebrate",
+      "definition_en": "to do something enjoyable for a special occasion",
+      "translation_fr": "fêter, célébrer",
+      "example_en": "Let's celebrate your birthday!"
+    },
+    {
+      "word": "shepherd",
+      "part_of_speech": "n.",
+      "form_in_text": "shepherd",
+      "definition_en": "a person who looks after sheep",
+      "translation_fr": "berger",
+      "example_en": "The shepherd walked with his dog."
+    },
+    {
+      "word": "passion",
+      "part_of_speech": "n.",
+      "form_in_text": "passion",
+      "definition_en": "a very strong feeling of love or interest",
+      "translation_fr": "passion",
+      "example_en": "She talks about music with passion."
+    },
+    {
+      "word": "contract",
+      "part_of_speech": "n.",
+      "form_in_text": "contract",
+      "definition_en": "a legal written agreement",
+      "translation_fr": "contrat",
+      "example_en": "Read the contract carefully."
+    },
+    {
+      "word": "be supposed to",
+      "part_of_speech": "expr.",
+      "form_in_text": "was supposed to",
+      "definition_en": "to be expected to",
+      "translation_fr": "être censé",
+      "example_en": "You were supposed to be here at nine."
+    },
+    {
+      "word": "sensible",
+      "part_of_speech": "adj.",
+      "form_in_text": "sensible",
+      "definition_en": "reasonable and practical",
+      "translation_fr": "raisonnable",
+      "example_en": "My sister is the sensible one."
+    },
+    {
+      "word": "refuge",
+      "part_of_speech": "n.",
+      "form_in_text": "refuge",
+      "definition_en": "a mountain hut where walkers can sleep",
+      "translation_fr": "refuge",
+      "example_en": "We slept in a refuge at 2,000 metres."
+    },
+    {
+      "word": "partner",
+      "part_of_speech": "n.",
+      "form_in_text": "partner",
+      "definition_en": "the person you live with or are in a relationship with",
+      "translation_fr": "conjoint, partenaire",
+      "example_en": "My partner is a teacher."
+    },
+    {
+      "word": "hiker",
+      "part_of_speech": "n.",
+      "form_in_text": "hikers",
+      "definition_en": "a person who walks long distances in nature",
+      "translation_fr": "randonneur",
+      "example_en": "The path is popular with hikers."
+    },
+    {
+      "word": "earn",
+      "part_of_speech": "v.",
+      "form_in_text": "earns",
+      "definition_en": "to receive money for work",
+      "translation_fr": "gagner",
+      "example_en": "She earns more than her husband."
+    },
+    {
+      "word": "regret",
+      "part_of_speech": "v.",
+      "form_in_text": "regret",
+      "definition_en": "to feel sorry about something",
+      "translation_fr": "regretter",
+      "example_en": "You won't regret it."
+    },
+    {
+      "word": "yet",
+      "part_of_speech": "adv.",
+      "form_in_text": "yet",
+      "definition_en": "until now",
+      "translation_fr": "encore (pas encore)",
+      "example_en": "I haven't finished yet."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever changed an important plan at the last minute?",
+    "Tell me about something you were going to do but didn't.",
+    "Describe the life you imagined at fifteen.",
+    "Should young people follow their parents' advice about their career? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Five years ago, Mateo was going to become a lawyer."
+    },
+    {
+      "index": 2,
+      "text": "He had finished his studies, and he was about to start a job in a big firm in Madrid."
+    },
+    {
+      "index": 3,
+      "text": "His parents were going to organise a party to celebrate."
+    },
+    {
+      "index": 4,
+      "text": "Then, a week before his first day, he went hiking in the Pyrenees with a friend."
+    },
+    {
+      "index": 5,
+      "text": "On the last evening, they met an old shepherd who talked about his life in the mountains with such passion that Mateo couldn't sleep."
+    },
+    {
+      "index": 6,
+      "text": "He had been going to sign the contract on Monday."
+    },
+    {
+      "index": 7,
+      "text": "Instead, he called the firm and apologised."
+    },
+    {
+      "index": 8,
+      "text": "His parents were shocked."
+    },
+    {
+      "index": 9,
+      "text": "He was supposed to be the sensible one."
+    },
+    {
+      "index": 10,
+      "text": "Today, Mateo runs a small mountain refuge with his partner and guides hikers in summer."
+    },
+    {
+      "index": 11,
+      "text": "He earns less than a lawyer, but he doesn't regret it."
+    },
+    {
+      "index": 12,
+      "text": "'I was going to live someone else's life,' he says."
+    },
+    {
+      "index": 13,
+      "text": "'I just didn't know it yet.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

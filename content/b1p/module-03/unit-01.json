@@ -1,0 +1,223 @@
+{
+  "level": "B1+",
+  "module": 3,
+  "module_title_fr": "Médias et information",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m03-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The viral video",
+  "theme_fr": "Comprendre la viralité sur internet",
+  "passage": {
+    "title": "The viral video",
+    "text": "Last spring, a short video of an old man dancing at a bus stop was posted online by a teenager. Within two days, it had gone viral and had been watched by more than ten million people. It has since been shared in dozens of countries and has been turned into countless memes. Journalists tried to find the man, and he was eventually identified as Walter, a retired postman from a small town in Wales. He had been waiting for the bus after his granddaughter's wedding, and he was still in a good mood. Walter has been interviewed by television channels, and his dance has been copied by famous singers. However, the attention can be exhausting. 'I can't go to the supermarket without being recognised,' he says. 'People ask me to dance next to the bread.' Still, he has decided to enjoy it. A new video will be filmed next month, with his whole family.",
+    "word_count": 155
+  },
+  "grammar": {
+    "title_fr": "Le passif à tous les temps",
+    "explanation_fr": "Le passif se forme avec be + participe passé, et c'est be qui se conjugue : is posted, was posted, has been posted, will be posted, can be posted. On l'utilise quand l'action est plus importante que la personne qui la fait.",
+    "examples_en": [
+      "The video was posted online by a teenager.",
+      "It has been shared in dozens of countries.",
+      "A new video will be filmed next month."
+    ],
+    "tip_fr": "Au passif avec un modal : modal + be + participe passé (it can be seen, it must be done)."
+  },
+  "vocabulary": [
+    {
+      "word": "viral",
+      "part_of_speech": "adj.",
+      "form_in_text": "viral",
+      "definition_en": "shared very quickly by many people online",
+      "translation_fr": "viral",
+      "example_en": "The photo went viral in a few hours."
+    },
+    {
+      "word": "post",
+      "part_of_speech": "v.",
+      "form_in_text": "posted",
+      "definition_en": "to put a message or picture online",
+      "translation_fr": "publier",
+      "example_en": "She posted a photo of her cat."
+    },
+    {
+      "word": "within",
+      "part_of_speech": "prep.",
+      "form_in_text": "Within",
+      "definition_en": "in less than a period of time",
+      "translation_fr": "en moins de, dans un délai de",
+      "example_en": "The package will arrive within a week."
+    },
+    {
+      "word": "share",
+      "part_of_speech": "v.",
+      "form_in_text": "shared",
+      "definition_en": "to send something to other people online",
+      "translation_fr": "partager",
+      "example_en": "Please share this article."
+    },
+    {
+      "word": "countless",
+      "part_of_speech": "adj.",
+      "form_in_text": "countless",
+      "definition_en": "too many to count",
+      "translation_fr": "innombrable",
+      "example_en": "I've seen this film countless times."
+    },
+    {
+      "word": "meme",
+      "part_of_speech": "n.",
+      "form_in_text": "memes",
+      "definition_en": "a funny image or video copied and shared online",
+      "translation_fr": "mème",
+      "example_en": "My brother sends me memes every day."
+    },
+    {
+      "word": "journalist",
+      "part_of_speech": "n.",
+      "form_in_text": "Journalists",
+      "definition_en": "a person who writes for news media",
+      "translation_fr": "journaliste",
+      "example_en": "The journalist asked a difficult question."
+    },
+    {
+      "word": "eventually",
+      "part_of_speech": "adv.",
+      "form_in_text": "eventually",
+      "definition_en": "in the end, after a long time",
+      "translation_fr": "finalement",
+      "example_en": "We eventually found the hotel."
+    },
+    {
+      "word": "identify",
+      "part_of_speech": "v.",
+      "form_in_text": "identified",
+      "definition_en": "to recognise and name someone",
+      "translation_fr": "identifier",
+      "example_en": "The police identified the driver."
+    },
+    {
+      "word": "postman",
+      "part_of_speech": "n.",
+      "form_in_text": "postman",
+      "definition_en": "a person who delivers letters",
+      "translation_fr": "facteur",
+      "example_en": "The postman comes at nine.",
+      "variant_us": "mailman",
+      "variant_uk": "postman"
+    },
+    {
+      "word": "in a good mood",
+      "part_of_speech": "expr.",
+      "form_in_text": "in a good mood",
+      "definition_en": "feeling happy",
+      "translation_fr": "de bonne humeur",
+      "example_en": "You're in a good mood today!"
+    },
+    {
+      "word": "channel",
+      "part_of_speech": "n.",
+      "form_in_text": "channels",
+      "definition_en": "a television station",
+      "translation_fr": "chaîne",
+      "example_en": "What's on the other channel?"
+    },
+    {
+      "word": "attention",
+      "part_of_speech": "n.",
+      "form_in_text": "attention",
+      "definition_en": "the interest that people give to someone",
+      "translation_fr": "attention",
+      "example_en": "She doesn't like attention."
+    },
+    {
+      "word": "recognise",
+      "part_of_speech": "v.",
+      "form_in_text": "recognised",
+      "definition_en": "to know someone when you see them",
+      "translation_fr": "reconnaître",
+      "example_en": "I didn't recognise her at first.",
+      "variant_us": "recognize",
+      "variant_uk": "recognise"
+    },
+    {
+      "word": "film",
+      "part_of_speech": "v.",
+      "form_in_text": "filmed",
+      "definition_en": "to record moving pictures",
+      "translation_fr": "filmer",
+      "example_en": "They filmed the wedding."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever shared a video that went viral? What was it?",
+    "Describe a famous video or photo using the passive: when was it taken, how has it been used?",
+    "Describe a funny or moving video you have seen.",
+    "Is it fair when ordinary people become famous without choosing it? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last spring, a short video of an old man dancing at a bus stop was posted online by a teenager."
+    },
+    {
+      "index": 2,
+      "text": "Within two days, it had gone viral and had been watched by more than ten million people."
+    },
+    {
+      "index": 3,
+      "text": "It has since been shared in dozens of countries and has been turned into countless memes."
+    },
+    {
+      "index": 4,
+      "text": "Journalists tried to find the man, and he was eventually identified as Walter, a retired postman from a small town in Wales."
+    },
+    {
+      "index": 5,
+      "text": "He had been waiting for the bus after his granddaughter's wedding, and he was still in a good mood."
+    },
+    {
+      "index": 6,
+      "text": "Walter has been interviewed by television channels, and his dance has been copied by famous singers."
+    },
+    {
+      "index": 7,
+      "text": "However, the attention can be exhausting."
+    },
+    {
+      "index": 8,
+      "text": "'I can't go to the supermarket without being recognised,' he says."
+    },
+    {
+      "index": 9,
+      "text": "'People ask me to dance next to the bread.'"
+    },
+    {
+      "index": 10,
+      "text": "Still, he has decided to enjoy it."
+    },
+    {
+      "index": 11,
+      "text": "A new video will be filmed next month, with his whole family."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

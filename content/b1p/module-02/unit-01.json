@@ -1,0 +1,223 @@
+{
+  "level": "B1+",
+  "module": 2,
+  "module_title_fr": "Carrière et ambitions",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m02-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The long wait",
+  "theme_fr": "Attendre une réponse importante",
+  "passage": {
+    "title": "The long wait",
+    "text": "By the time the email finally arrived, Hana had been waiting for three weeks. She had applied for a job at a design studio in Copenhagen, and the interviews had gone well. Since then, she had been checking her inbox every hour. Her friends had been telling her to relax, but she couldn't think about anything else. She had been working at the same advertising agency for six years, and she felt ready for a new challenge. When she saw the studio's name on her screen, her hands started shaking. She had been expecting a short, polite refusal. Instead, the message began with 'Congratulations'. They were offering her the position, with a higher salary and a flexible schedule. Hana read it four times before she believed it. Then she called her mother, who had been praying for her all week. 'I've been dreaming of this for years,' she whispered.",
+    "word_count": 149
+  },
+  "grammar": {
+    "title_fr": "Le past perfect continu",
+    "explanation_fr": "Le past perfect continu (had been + -ing) insiste sur la durée d'une action qui se déroulait avant un moment précis du passé. Il répond souvent à la question « depuis combien de temps… quand… ? ». C'est l'équivalent passé du present perfect continu.",
+    "examples_en": [
+      "By the time the email arrived, Hana had been waiting for three weeks.",
+      "She had been checking her inbox every hour.",
+      "She had been working at the same agency for six years."
+    ],
+    "tip_fr": "Repère utile : by the time + prétérit, puis had been + -ing pour ce qui durait déjà."
+  },
+  "vocabulary": [
+    {
+      "word": "by the time",
+      "part_of_speech": "conj.",
+      "form_in_text": "By the time",
+      "definition_en": "before or when something happens",
+      "translation_fr": "le temps que, au moment où",
+      "example_en": "By the time we arrived, the film had started."
+    },
+    {
+      "word": "apply for",
+      "part_of_speech": "v.",
+      "form_in_text": "applied for",
+      "definition_en": "to ask formally for a job or place",
+      "translation_fr": "postuler à",
+      "example_en": "She applied for a job in a bank."
+    },
+    {
+      "word": "studio",
+      "part_of_speech": "n.",
+      "form_in_text": "studio",
+      "definition_en": "a room where an artist or designer works",
+      "translation_fr": "atelier, studio",
+      "example_en": "He has a photography studio."
+    },
+    {
+      "word": "go well",
+      "part_of_speech": "v.",
+      "form_in_text": "had gone well",
+      "definition_en": "to be successful",
+      "translation_fr": "bien se passer",
+      "example_en": "I hope the exam goes well."
+    },
+    {
+      "word": "inbox",
+      "part_of_speech": "n.",
+      "form_in_text": "inbox",
+      "definition_en": "the place where new emails arrive",
+      "translation_fr": "boîte de réception",
+      "example_en": "My inbox is full of spam."
+    },
+    {
+      "word": "advertising agency",
+      "part_of_speech": "n.",
+      "form_in_text": "advertising agency",
+      "definition_en": "a company that creates adverts",
+      "translation_fr": "agence de publicité",
+      "example_en": "She works for an advertising agency."
+    },
+    {
+      "word": "shake",
+      "part_of_speech": "v.",
+      "form_in_text": "shaking",
+      "definition_en": "to move quickly from side to side or up and down",
+      "translation_fr": "trembler",
+      "example_en": "My legs were shaking."
+    },
+    {
+      "word": "refusal",
+      "part_of_speech": "n.",
+      "form_in_text": "refusal",
+      "definition_en": "the act of saying no",
+      "translation_fr": "refus",
+      "example_en": "We received a polite refusal."
+    },
+    {
+      "word": "congratulations",
+      "part_of_speech": "excl.",
+      "form_in_text": "Congratulations",
+      "definition_en": "used to praise someone for a success",
+      "translation_fr": "félicitations",
+      "example_en": "Congratulations on your new job!"
+    },
+    {
+      "word": "position",
+      "part_of_speech": "n.",
+      "form_in_text": "position",
+      "definition_en": "a job in a company",
+      "translation_fr": "poste",
+      "example_en": "There is a position open in sales."
+    },
+    {
+      "word": "flexible",
+      "part_of_speech": "adj.",
+      "form_in_text": "flexible",
+      "definition_en": "able to change easily",
+      "translation_fr": "flexible",
+      "example_en": "I have flexible working hours."
+    },
+    {
+      "word": "schedule",
+      "part_of_speech": "n.",
+      "form_in_text": "schedule",
+      "definition_en": "a plan of when things will happen",
+      "translation_fr": "emploi du temps, horaires",
+      "example_en": "My schedule is full this week."
+    },
+    {
+      "word": "pray",
+      "part_of_speech": "v.",
+      "form_in_text": "praying",
+      "definition_en": "to speak to God, or to hope very strongly",
+      "translation_fr": "prier",
+      "example_en": "We prayed for good weather."
+    },
+    {
+      "word": "dream of",
+      "part_of_speech": "v.",
+      "form_in_text": "dreaming of",
+      "definition_en": "to hope for something you would love",
+      "translation_fr": "rêver de",
+      "example_en": "He's dreaming of a house by the sea."
+    },
+    {
+      "word": "whisper",
+      "part_of_speech": "v.",
+      "form_in_text": "whispered",
+      "definition_en": "to speak very quietly",
+      "translation_fr": "chuchoter",
+      "example_en": "She whispered something in his ear."
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a time you waited a long time for important news.",
+    "Say how long you had been doing something when something changed in your life.",
+    "Describe your dream job.",
+    "Is it a good idea to change jobs often? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "By the time the email finally arrived, Hana had been waiting for three weeks."
+    },
+    {
+      "index": 2,
+      "text": "She had applied for a job at a design studio in Copenhagen, and the interviews had gone well."
+    },
+    {
+      "index": 3,
+      "text": "Since then, she had been checking her inbox every hour."
+    },
+    {
+      "index": 4,
+      "text": "Her friends had been telling her to relax, but she couldn't think about anything else."
+    },
+    {
+      "index": 5,
+      "text": "She had been working at the same advertising agency for six years, and she felt ready for a new challenge."
+    },
+    {
+      "index": 6,
+      "text": "When she saw the studio's name on her screen, her hands started shaking."
+    },
+    {
+      "index": 7,
+      "text": "She had been expecting a short, polite refusal."
+    },
+    {
+      "index": 8,
+      "text": "Instead, the message began with 'Congratulations'."
+    },
+    {
+      "index": 9,
+      "text": "They were offering her the position, with a higher salary and a flexible schedule."
+    },
+    {
+      "index": 10,
+      "text": "Hana read it four times before she believed it."
+    },
+    {
+      "index": 11,
+      "text": "Then she called her mother, who had been praying for her all week."
+    },
+    {
+      "index": 12,
+      "text": "'I've been dreaming of this for years,' she whispered."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

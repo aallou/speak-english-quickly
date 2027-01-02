@@ -1,0 +1,223 @@
+{
+  "level": "B1+",
+  "module": 12,
+  "module_title_fr": "Projets et ambitions",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m12-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "The bucket list",
+  "theme_fr": "Dresser la liste de ses rêves",
+  "passage": {
+    "title": "The bucket list",
+    "text": "When Grace turned fifty, she wrote a bucket list: fifty things she wanted to do before she turned sixty. Some items were small, like learning to make sushi or reading a book in Spanish. Others were huge, like sailing across the Atlantic or running a half-marathon. Her children thought it was a sweet idea but didn't expect her to take it seriously. They were wrong. So far, she has ticked off thirty-one items. She has learnt to dive in Egypt, slept in an ice hotel in Sweden and taken singing lessons. She is likely to finish the list early, and she is already thinking about the next one. 'People say I'm having a mid-life crisis,' she laughs. 'I'd call it a mid-life awakening.' Her advice is simple: 'Don't wait for the perfect moment. It's bound to be too late by then.'",
+    "word_count": 141
+  },
+  "grammar": {
+    "title_fr": "Be likely to, be bound to, be about to",
+    "explanation_fr": "Pour exprimer la probabilité d'un événement futur, on peut utiliser be likely to (« il est probable que »), be unlikely to (« il est peu probable que ») et be bound to (« il est certain que, c'est sûr »). Be about to indique que quelque chose va se produire très bientôt.",
+    "examples_en": [
+      "She is likely to finish the list early.",
+      "It's bound to be too late by then.",
+      "She is about to start the next one."
+    ],
+    "tip_fr": "Ces expressions sont suivies de la base verbale et se conjuguent avec be : he was likely to win, they are bound to complain."
+  },
+  "vocabulary": [
+    {
+      "word": "bucket list",
+      "part_of_speech": "n.",
+      "form_in_text": "bucket list",
+      "definition_en": "a list of things you want to do before you die",
+      "translation_fr": "liste de choses à faire avant de mourir",
+      "example_en": "Visiting Japan is on my bucket list."
+    },
+    {
+      "word": "turn",
+      "part_of_speech": "v.",
+      "form_in_text": "turned",
+      "definition_en": "to reach a particular age",
+      "translation_fr": "avoir (un âge), fêter ses",
+      "example_en": "She turned forty last week."
+    },
+    {
+      "word": "sushi",
+      "part_of_speech": "n.",
+      "form_in_text": "sushi",
+      "definition_en": "Japanese dish of rice with raw fish",
+      "translation_fr": "sushi",
+      "example_en": "Let's have sushi tonight."
+    },
+    {
+      "word": "sail",
+      "part_of_speech": "v.",
+      "form_in_text": "sailing",
+      "definition_en": "to travel on water in a boat",
+      "translation_fr": "naviguer",
+      "example_en": "They sailed around the islands."
+    },
+    {
+      "word": "half-marathon",
+      "part_of_speech": "n.",
+      "form_in_text": "half-marathon",
+      "definition_en": "a running race of about 21 kilometres",
+      "translation_fr": "semi-marathon",
+      "example_en": "He ran a half-marathon in two hours."
+    },
+    {
+      "word": "take seriously",
+      "part_of_speech": "v.",
+      "form_in_text": "take it seriously",
+      "definition_en": "to treat something as important",
+      "translation_fr": "prendre au sérieux",
+      "example_en": "Nobody took his idea seriously."
+    },
+    {
+      "word": "so far",
+      "part_of_speech": "expr.",
+      "form_in_text": "So far",
+      "definition_en": "until now",
+      "translation_fr": "jusqu'à présent",
+      "example_en": "So far, everything is going well."
+    },
+    {
+      "word": "tick off",
+      "part_of_speech": "v.",
+      "form_in_text": "ticked off",
+      "definition_en": "to mark something on a list as done",
+      "translation_fr": "cocher",
+      "example_en": "I ticked off all the tasks on my list."
+    },
+    {
+      "word": "dive",
+      "part_of_speech": "v.",
+      "form_in_text": "dive",
+      "definition_en": "to swim underwater with special equipment",
+      "translation_fr": "plonger",
+      "example_en": "We dived near the coral reef."
+    },
+    {
+      "word": "likely",
+      "part_of_speech": "adj.",
+      "form_in_text": "likely",
+      "definition_en": "probable",
+      "translation_fr": "probable",
+      "example_en": "It's likely to rain tomorrow."
+    },
+    {
+      "word": "mid-life crisis",
+      "part_of_speech": "n.",
+      "form_in_text": "mid-life crisis",
+      "definition_en": "worry and change some people feel around forty or fifty",
+      "translation_fr": "crise de la quarantaine",
+      "example_en": "He bought a sports car during his mid-life crisis."
+    },
+    {
+      "word": "awakening",
+      "part_of_speech": "n.",
+      "form_in_text": "awakening",
+      "definition_en": "the moment you start to understand or feel something new",
+      "translation_fr": "éveil",
+      "example_en": "It was a spiritual awakening."
+    },
+    {
+      "word": "advice",
+      "part_of_speech": "n.",
+      "form_in_text": "advice",
+      "definition_en": "an opinion about what someone should do",
+      "translation_fr": "conseil",
+      "example_en": "Can I give you some advice?"
+    },
+    {
+      "word": "perfect",
+      "part_of_speech": "adj.",
+      "form_in_text": "perfect",
+      "definition_en": "the best possible",
+      "translation_fr": "parfait",
+      "example_en": "It's the perfect moment to leave."
+    },
+    {
+      "word": "bound to",
+      "part_of_speech": "expr.",
+      "form_in_text": "bound to",
+      "definition_en": "certain to",
+      "translation_fr": "sûr de, forcément",
+      "example_en": "He's bound to be late."
+    }
+  ],
+  "speaking_prompts": [
+    "What would you put on your bucket list?",
+    "Tell me something you are likely to do this year, something you are unlikely to do, and something you are bound to do.",
+    "Describe an adventure you would love to have.",
+    "Is it important to have big dreams? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Grace turned fifty, she wrote a bucket list: fifty things she wanted to do before she turned sixty."
+    },
+    {
+      "index": 2,
+      "text": "Some items were small, like learning to make sushi or reading a book in Spanish."
+    },
+    {
+      "index": 3,
+      "text": "Others were huge, like sailing across the Atlantic or running a half-marathon."
+    },
+    {
+      "index": 4,
+      "text": "Her children thought it was a sweet idea but didn't expect her to take it seriously."
+    },
+    {
+      "index": 5,
+      "text": "They were wrong."
+    },
+    {
+      "index": 6,
+      "text": "So far, she has ticked off thirty-one items."
+    },
+    {
+      "index": 7,
+      "text": "She has learnt to dive in Egypt, slept in an ice hotel in Sweden and taken singing lessons."
+    },
+    {
+      "index": 8,
+      "text": "She is likely to finish the list early, and she is already thinking about the next one."
+    },
+    {
+      "index": 9,
+      "text": "'People say I'm having a mid-life crisis,' she laughs."
+    },
+    {
+      "index": 10,
+      "text": "'I'd call it a mid-life awakening.'"
+    },
+    {
+      "index": 11,
+      "text": "Her advice is simple: 'Don't wait for the perfect moment."
+    },
+    {
+      "index": 12,
+      "text": "It's bound to be too late by then.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

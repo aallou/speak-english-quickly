@@ -1,0 +1,225 @@
+{
+  "level": "B1+",
+  "module": 9,
+  "module_title_fr": "Se loger",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m09-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The tiny house",
+  "theme_fr": "Vivre dans un petit espace",
+  "passage": {
+    "title": "The tiny house",
+    "text": "When rents in her city doubled, Lou decided to build a tiny house on wheels. It measures just eighteen square metres, yet it has a kitchen, a shower, a sofa and a bed on a mezzanine. 'The smaller the house, the more creative you have to be,' she explains. Every object has two uses: the stairs are also drawers, and the dining table folds into the wall. At first, her friends thought she was crazy. But the longer she lived there, the more they envied her. She has no mortgage, her bills are tiny, and she can move whenever she wants. Last summer, she parked it in a friend's orchard for three months. Of course, there are disadvantages. Guests can't stay the night, and she has had to give away most of her books. 'The less I own,' she says, 'the freer I feel. But I do miss having a bath.'",
+    "word_count": 151
+  },
+  "grammar": {
+    "title_fr": "The… the… : plus… plus…",
+    "explanation_fr": "Pour dire que deux choses évoluent ensemble, on utilise the + comparatif, puis the + comparatif. Cette structure est très fréquente à l'oral et dans les proverbes.",
+    "examples_en": [
+      "The smaller the house, the more creative you have to be.",
+      "The longer she lived there, the more they envied her.",
+      "The less I own, the freer I feel."
+    ],
+    "tip_fr": "Expression figée à connaître : the sooner, the better (le plus tôt sera le mieux)."
+  },
+  "vocabulary": [
+    {
+      "word": "double",
+      "part_of_speech": "v.",
+      "form_in_text": "doubled",
+      "definition_en": "to become twice as big",
+      "translation_fr": "doubler",
+      "example_en": "Prices have doubled in ten years."
+    },
+    {
+      "word": "wheel",
+      "part_of_speech": "n.",
+      "form_in_text": "wheels",
+      "definition_en": "a round object that turns and lets a vehicle move",
+      "translation_fr": "roue",
+      "example_en": "A bicycle has two wheels."
+    },
+    {
+      "word": "measure",
+      "part_of_speech": "v.",
+      "form_in_text": "measures",
+      "definition_en": "to have a particular size",
+      "translation_fr": "mesurer",
+      "example_en": "The room measures four metres by five."
+    },
+    {
+      "word": "square metre",
+      "part_of_speech": "n.",
+      "form_in_text": "square metres",
+      "definition_en": "a unit for measuring area",
+      "translation_fr": "mètre carré",
+      "example_en": "The flat is sixty square metres.",
+      "variant_us": "square meter",
+      "variant_uk": "square metre"
+    },
+    {
+      "word": "mezzanine",
+      "part_of_speech": "n.",
+      "form_in_text": "mezzanine",
+      "definition_en": "a small floor between two main floors",
+      "translation_fr": "mezzanine",
+      "example_en": "The bed is on the mezzanine."
+    },
+    {
+      "word": "creative",
+      "part_of_speech": "adj.",
+      "form_in_text": "creative",
+      "definition_en": "good at having new ideas",
+      "translation_fr": "créatif",
+      "example_en": "She's a very creative designer."
+    },
+    {
+      "word": "drawer",
+      "part_of_speech": "n.",
+      "form_in_text": "drawers",
+      "definition_en": "a box that slides in and out of furniture",
+      "translation_fr": "tiroir",
+      "example_en": "My socks are in the top drawer."
+    },
+    {
+      "word": "fold",
+      "part_of_speech": "v.",
+      "form_in_text": "folds",
+      "definition_en": "to bend something so one part covers another",
+      "translation_fr": "(se) plier, (se) replier",
+      "example_en": "Fold the paper in half."
+    },
+    {
+      "word": "crazy",
+      "part_of_speech": "adj.",
+      "form_in_text": "crazy",
+      "definition_en": "mad, very strange",
+      "translation_fr": "fou",
+      "example_en": "That's a crazy idea!"
+    },
+    {
+      "word": "mortgage",
+      "part_of_speech": "n.",
+      "form_in_text": "mortgage",
+      "definition_en": "a loan to buy a house",
+      "translation_fr": "prêt immobilier",
+      "example_en": "We pay our mortgage every month."
+    },
+    {
+      "word": "bill",
+      "part_of_speech": "n.",
+      "form_in_text": "bills",
+      "definition_en": "a document showing how much you must pay",
+      "translation_fr": "facture",
+      "example_en": "The electricity bill is high this winter."
+    },
+    {
+      "word": "orchard",
+      "part_of_speech": "n.",
+      "form_in_text": "orchard",
+      "definition_en": "a piece of land with fruit trees",
+      "translation_fr": "verger",
+      "example_en": "We picked cherries in the orchard."
+    },
+    {
+      "word": "disadvantage",
+      "part_of_speech": "n.",
+      "form_in_text": "disadvantages",
+      "definition_en": "a negative point",
+      "translation_fr": "inconvénient",
+      "example_en": "The main disadvantage is the price."
+    },
+    {
+      "word": "own",
+      "part_of_speech": "v.",
+      "form_in_text": "own",
+      "definition_en": "to have something that belongs to you",
+      "translation_fr": "posséder",
+      "example_en": "They own two cars."
+    },
+    {
+      "word": "bath",
+      "part_of_speech": "n.",
+      "form_in_text": "bath",
+      "definition_en": "a long container you fill with water to wash in",
+      "translation_fr": "baignoire, bain",
+      "example_en": "I love a hot bath in winter."
+    }
+  ],
+  "speaking_prompts": [
+    "Could you live in a tiny house? Why or why not?",
+    "Complete: the more I travel, the… / the older I get, the…",
+    "Describe your ideal home.",
+    "Should cities build more small homes for young people? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When rents in her city doubled, Lou decided to build a tiny house on wheels."
+    },
+    {
+      "index": 2,
+      "text": "It measures just eighteen square metres, yet it has a kitchen, a shower, a sofa and a bed on a mezzanine."
+    },
+    {
+      "index": 3,
+      "text": "'The smaller the house, the more creative you have to be,' she explains."
+    },
+    {
+      "index": 4,
+      "text": "Every object has two uses: the stairs are also drawers, and the dining table folds into the wall."
+    },
+    {
+      "index": 5,
+      "text": "At first, her friends thought she was crazy."
+    },
+    {
+      "index": 6,
+      "text": "But the longer she lived there, the more they envied her."
+    },
+    {
+      "index": 7,
+      "text": "She has no mortgage, her bills are tiny, and she can move whenever she wants."
+    },
+    {
+      "index": 8,
+      "text": "Last summer, she parked it in a friend's orchard for three months."
+    },
+    {
+      "index": 9,
+      "text": "Of course, there are disadvantages."
+    },
+    {
+      "index": 10,
+      "text": "Guests can't stay the night, and she has had to give away most of her books."
+    },
+    {
+      "index": 11,
+      "text": "'The less I own,' she says, 'the freer I feel."
+    },
+    {
+      "index": 12,
+      "text": "But I do miss having a bath.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

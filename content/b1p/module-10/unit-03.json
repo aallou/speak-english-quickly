@@ -1,0 +1,219 @@
+{
+  "level": "B1+",
+  "module": 10,
+  "module_title_fr": "À table",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m10-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Cooking for a crowd",
+  "theme_fr": "Organiser un grand repas",
+  "passage": {
+    "title": "Cooking for a crowd",
+    "text": "When Maria offered to cook for her brother's wedding, she didn't realise what she was getting into. There would be a hundred and twenty guests, and she had never cooked for more than twelve. She started by making a list of every dish and every ingredient. Her friends were surprisingly helpful: one lent her a huge pot, another offered to bake the bread. The night before the wedding, six people were peeling potatoes in her kitchen, laughing and arguing about how much salt to put in the stew. Maria worried about everything: running out of food, burning the rice, forgetting the vegetarian guests. On the day, something did go wrong. The dessert fell on the floor as they were carrying it in. But her aunt quickly made pancakes instead, and the guests thought it was part of the plan. 'Next time,' Maria says, 'I'll hire a caterer. But I'll never forget that night in the kitchen.'",
+    "word_count": 156
+  },
+  "grammar": {
+    "title_fr": "Les verbes suivis d'une préposition + -ing",
+    "explanation_fr": "Après une préposition (about, of, at, by, without, before, after…), le verbe prend toujours la forme en -ing. C'est vrai aussi après des verbes ou adjectifs suivis d'une préposition : worry about, think of, good at, interested in.",
+    "examples_en": [
+      "She started by making a list of every dish.",
+      "Maria worried about running out of food.",
+      "She worried about forgetting the vegetarian guests."
+    ],
+    "tip_fr": "On dit I'm looking forward to seeing you : to est ici une préposition, donc -ing."
+  },
+  "vocabulary": [
+    {
+      "word": "get into",
+      "part_of_speech": "v.",
+      "form_in_text": "getting into",
+      "definition_en": "to become involved in a difficult situation",
+      "translation_fr": "se lancer dans, s'embarquer dans",
+      "example_en": "I didn't know what I was getting into."
+    },
+    {
+      "word": "guest",
+      "part_of_speech": "n.",
+      "form_in_text": "guests",
+      "definition_en": "a person invited to an event",
+      "translation_fr": "invité",
+      "example_en": "We invited fifty guests."
+    },
+    {
+      "word": "ingredient",
+      "part_of_speech": "n.",
+      "form_in_text": "ingredient",
+      "definition_en": "one of the foods used in a recipe",
+      "translation_fr": "ingrédient",
+      "example_en": "What are the main ingredients?"
+    },
+    {
+      "word": "surprisingly",
+      "part_of_speech": "adv.",
+      "form_in_text": "surprisingly",
+      "definition_en": "in an unexpected way",
+      "translation_fr": "étonnamment",
+      "example_en": "The exam was surprisingly easy."
+    },
+    {
+      "word": "pot",
+      "part_of_speech": "n.",
+      "form_in_text": "pot",
+      "definition_en": "a deep round container for cooking",
+      "translation_fr": "marmite, casserole",
+      "example_en": "Boil the water in a big pot."
+    },
+    {
+      "word": "peel",
+      "part_of_speech": "v.",
+      "form_in_text": "peeling",
+      "definition_en": "to remove the skin of fruit or vegetables",
+      "translation_fr": "éplucher",
+      "example_en": "Peel the apples first."
+    },
+    {
+      "word": "stew",
+      "part_of_speech": "n.",
+      "form_in_text": "stew",
+      "definition_en": "a dish of meat or vegetables cooked slowly in liquid",
+      "translation_fr": "ragoût",
+      "example_en": "My mother makes a great beef stew."
+    },
+    {
+      "word": "worry about",
+      "part_of_speech": "v.",
+      "form_in_text": "worried about",
+      "definition_en": "to feel anxious about something",
+      "translation_fr": "s'inquiéter de",
+      "example_en": "Don't worry about me."
+    },
+    {
+      "word": "run out of",
+      "part_of_speech": "v.",
+      "form_in_text": "running out of",
+      "definition_en": "to have no more of something",
+      "translation_fr": "être à court de",
+      "example_en": "We've run out of milk."
+    },
+    {
+      "word": "vegetarian",
+      "part_of_speech": "adj.",
+      "form_in_text": "vegetarian",
+      "definition_en": "not eating meat or fish",
+      "translation_fr": "végétarien",
+      "example_en": "Is there a vegetarian option?"
+    },
+    {
+      "word": "go wrong",
+      "part_of_speech": "v.",
+      "form_in_text": "go wrong",
+      "definition_en": "to stop happening as planned",
+      "translation_fr": "mal tourner",
+      "example_en": "Everything went wrong on our holiday."
+    },
+    {
+      "word": "dessert",
+      "part_of_speech": "n.",
+      "form_in_text": "dessert",
+      "definition_en": "sweet food eaten at the end of a meal",
+      "translation_fr": "dessert",
+      "example_en": "What's for dessert?"
+    },
+    {
+      "word": "as",
+      "part_of_speech": "conj.",
+      "form_in_text": "as",
+      "definition_en": "while, at the same time as",
+      "translation_fr": "alors que, au moment où",
+      "example_en": "She smiled as she opened the door."
+    },
+    {
+      "word": "part of the plan",
+      "part_of_speech": "expr.",
+      "form_in_text": "part of the plan",
+      "definition_en": "something that was intended",
+      "translation_fr": "prévu",
+      "example_en": "Don't worry, the delay is part of the plan."
+    },
+    {
+      "word": "caterer",
+      "part_of_speech": "n.",
+      "form_in_text": "caterer",
+      "definition_en": "a person or company that provides food for events",
+      "translation_fr": "traiteur",
+      "example_en": "We hired a caterer for the party."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever cooked for a lot of people? How did it go?",
+    "What are you good at, worried about or interested in? Use -ing after the preposition.",
+    "Describe the best party or wedding meal you have had.",
+    "Is it better to cook for guests or to go to a restaurant? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Maria offered to cook for her brother's wedding, she didn't realise what she was getting into."
+    },
+    {
+      "index": 2,
+      "text": "There would be a hundred and twenty guests, and she had never cooked for more than twelve."
+    },
+    {
+      "index": 3,
+      "text": "She started by making a list of every dish and every ingredient."
+    },
+    {
+      "index": 4,
+      "text": "Her friends were surprisingly helpful: one lent her a huge pot, another offered to bake the bread."
+    },
+    {
+      "index": 5,
+      "text": "The night before the wedding, six people were peeling potatoes in her kitchen, laughing and arguing about how much salt to put in the stew."
+    },
+    {
+      "index": 6,
+      "text": "Maria worried about everything: running out of food, burning the rice, forgetting the vegetarian guests."
+    },
+    {
+      "index": 7,
+      "text": "On the day, something did go wrong."
+    },
+    {
+      "index": 8,
+      "text": "The dessert fell on the floor as they were carrying it in."
+    },
+    {
+      "index": 9,
+      "text": "But her aunt quickly made pancakes instead, and the guests thought it was part of the plan."
+    },
+    {
+      "index": 10,
+      "text": "'Next time,' Maria says, 'I'll hire a caterer."
+    },
+    {
+      "index": 11,
+      "text": "But I'll never forget that night in the kitchen.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

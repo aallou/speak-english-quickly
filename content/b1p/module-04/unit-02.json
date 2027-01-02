@@ -1,0 +1,217 @@
+{
+  "level": "B1+",
+  "module": 4,
+  "module_title_fr": "Grands voyages",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m04-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Summers at the lake",
+  "theme_fr": "Évoquer des souvenirs d'enfance",
+  "passage": {
+    "title": "Summers at the lake",
+    "text": "When Ahmed was a boy, his family spent every summer at his grandparents' cabin by a lake in Canada. Every morning, his grandfather would wake him up at dawn to go fishing. They would sit in the small wooden boat for hours, hardly speaking, watching the mist rise from the water. His grandmother used to make blueberry pancakes, and the children would eat them on the porch, still in their pyjamas. In the afternoons, Ahmed and his cousins would swim out to a rock in the middle of the lake and dare each other to jump. At night, they used to lie on the dock and count shooting stars. The cabin was sold years ago, after his grandparents died. Last summer, Ahmed took his own children to a lake nearby. 'I wanted them to have the same memories,' he says. 'Some things shouldn't change.'",
+    "word_count": 144
+  },
+  "grammar": {
+    "title_fr": "Would et used to pour les habitudes passées",
+    "explanation_fr": "Pour parler d'actions répétées dans le passé, on peut utiliser used to ou would + base verbale. Would donne un ton plus nostalgique et ne s'utilise que pour des actions, pas pour des états. Pour un état passé (être, avoir, aimer, habiter), seul used to est possible.",
+    "examples_en": [
+      "His grandfather would wake him up at dawn.",
+      "His grandmother used to make blueberry pancakes.",
+      "At night, they used to lie on the dock."
+    ],
+    "tip_fr": "On dit I used to have a dog, jamais I would have a dog (have = état)."
+  },
+  "vocabulary": [
+    {
+      "word": "cabin",
+      "part_of_speech": "n.",
+      "form_in_text": "cabin",
+      "definition_en": "a small simple wooden house",
+      "translation_fr": "chalet, cabane",
+      "example_en": "They have a cabin in the mountains."
+    },
+    {
+      "word": "lake",
+      "part_of_speech": "n.",
+      "form_in_text": "lake",
+      "definition_en": "a large area of water surrounded by land",
+      "translation_fr": "lac",
+      "example_en": "We swam in the lake."
+    },
+    {
+      "word": "dawn",
+      "part_of_speech": "n.",
+      "form_in_text": "dawn",
+      "definition_en": "the time when the sun rises",
+      "translation_fr": "aube",
+      "example_en": "We left at dawn."
+    },
+    {
+      "word": "go fishing",
+      "part_of_speech": "v.",
+      "form_in_text": "go fishing",
+      "definition_en": "to try to catch fish",
+      "translation_fr": "aller à la pêche",
+      "example_en": "My dad goes fishing on Sundays."
+    },
+    {
+      "word": "wooden",
+      "part_of_speech": "adj.",
+      "form_in_text": "wooden",
+      "definition_en": "made of wood",
+      "translation_fr": "en bois",
+      "example_en": "A wooden table."
+    },
+    {
+      "word": "mist",
+      "part_of_speech": "n.",
+      "form_in_text": "mist",
+      "definition_en": "a thin cloud near the ground",
+      "translation_fr": "brume",
+      "example_en": "The mist disappeared at ten."
+    },
+    {
+      "word": "rise",
+      "part_of_speech": "v.",
+      "form_in_text": "rise",
+      "definition_en": "to go up",
+      "translation_fr": "s'élever, monter",
+      "example_en": "Smoke rose from the chimney."
+    },
+    {
+      "word": "blueberry",
+      "part_of_speech": "n.",
+      "form_in_text": "blueberry",
+      "definition_en": "a small dark blue fruit",
+      "translation_fr": "myrtille",
+      "example_en": "I love blueberry muffins."
+    },
+    {
+      "word": "porch",
+      "part_of_speech": "n.",
+      "form_in_text": "porch",
+      "definition_en": "a covered area at the entrance of a house",
+      "translation_fr": "porche, véranda",
+      "example_en": "We sat on the porch after dinner."
+    },
+    {
+      "word": "pyjamas",
+      "part_of_speech": "n.",
+      "form_in_text": "pyjamas",
+      "definition_en": "loose clothes for sleeping",
+      "translation_fr": "pyjama",
+      "example_en": "The kids are already in their pyjamas.",
+      "variant_us": "pajamas",
+      "variant_uk": "pyjamas"
+    },
+    {
+      "word": "rock",
+      "part_of_speech": "n.",
+      "form_in_text": "rock",
+      "definition_en": "a large piece of stone",
+      "translation_fr": "rocher",
+      "example_en": "We sat on a rock by the sea."
+    },
+    {
+      "word": "dare",
+      "part_of_speech": "v.",
+      "form_in_text": "dare",
+      "definition_en": "to challenge someone to do something brave",
+      "translation_fr": "mettre au défi",
+      "example_en": "I dare you to jump."
+    },
+    {
+      "word": "dock",
+      "part_of_speech": "n.",
+      "form_in_text": "dock",
+      "definition_en": "a wooden platform where boats stop",
+      "translation_fr": "ponton, quai",
+      "example_en": "The boat is tied to the dock."
+    },
+    {
+      "word": "shooting star",
+      "part_of_speech": "n.",
+      "form_in_text": "shooting stars",
+      "definition_en": "a piece of rock burning in the sky",
+      "translation_fr": "étoile filante",
+      "example_en": "Make a wish when you see a shooting star."
+    },
+    {
+      "word": "memory",
+      "part_of_speech": "n.",
+      "form_in_text": "memories",
+      "definition_en": "something you remember from the past",
+      "translation_fr": "souvenir",
+      "example_en": "I have happy memories of that summer."
+    }
+  ],
+  "speaking_prompts": [
+    "What did you use to do during the summer holidays as a child?",
+    "Describe a family tradition from your childhood using would and used to.",
+    "Describe a place you loved as a child.",
+    "Is it important to give children the same memories we had? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Ahmed was a boy, his family spent every summer at his grandparents' cabin by a lake in Canada."
+    },
+    {
+      "index": 2,
+      "text": "Every morning, his grandfather would wake him up at dawn to go fishing."
+    },
+    {
+      "index": 3,
+      "text": "They would sit in the small wooden boat for hours, hardly speaking, watching the mist rise from the water."
+    },
+    {
+      "index": 4,
+      "text": "His grandmother used to make blueberry pancakes, and the children would eat them on the porch, still in their pyjamas."
+    },
+    {
+      "index": 5,
+      "text": "In the afternoons, Ahmed and his cousins would swim out to a rock in the middle of the lake and dare each other to jump."
+    },
+    {
+      "index": 6,
+      "text": "At night, they used to lie on the dock and count shooting stars."
+    },
+    {
+      "index": 7,
+      "text": "The cabin was sold years ago, after his grandparents died."
+    },
+    {
+      "index": 8,
+      "text": "Last summer, Ahmed took his own children to a lake nearby."
+    },
+    {
+      "index": 9,
+      "text": "'I wanted them to have the same memories,' he says."
+    },
+    {
+      "index": 10,
+      "text": "'Some things shouldn't change.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

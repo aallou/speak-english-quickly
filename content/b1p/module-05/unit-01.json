@@ -1,0 +1,225 @@
+{
+  "level": "B1+",
+  "module": 5,
+  "module_title_fr": "Consommer autrement",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m05-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The impulse buy",
+  "theme_fr": "Regretter un achat",
+  "passage": {
+    "title": "The impulse buy",
+    "text": "Last Black Friday, Kevin bought a huge television that he didn't really need. The advert promised a discount of fifty percent for one day only, and he clicked 'buy' at two in the morning without thinking, a classic impulse buy. When the box arrived, it was so big that it didn't fit through the door of his tiny flat. He had to ask two neighbours to help him carry it up the stairs. Once it was on the wall, it took up almost the whole living room. Then he checked his bank account and felt sick. 'I wish I hadn't bought it,' he told his sister. 'I should have waited a few days.' She reminded him that he could still return it within thirty days. He did, but he had to pay for the delivery himself. 'If only I had read the conditions,' he sighs. Now he has a new rule: no shopping after ten in the evening.",
+    "word_count": 158
+  },
+  "grammar": {
+    "title_fr": "Regrets : wish + past perfect, should have",
+    "explanation_fr": "Pour regretter une action passée, on utilise I wish ou if only + past perfect (« j'aurais aimé ne pas… »). Should have + participe passé exprime ce qu'il aurait fallu faire, et shouldn't have ce qu'il n'aurait pas fallu faire.",
+    "examples_en": [
+      "I wish I hadn't bought it.",
+      "I should have waited a few days.",
+      "If only I had read the conditions."
+    ],
+    "tip_fr": "Comparez : I wish I had a car (souhait présent, prétérit) et I wish I had bought a car (regret passé, past perfect)."
+  },
+  "vocabulary": [
+    {
+      "word": "impulse buy",
+      "part_of_speech": "n.",
+      "form_in_text": "impulse buy",
+      "definition_en": "something you buy suddenly without planning",
+      "translation_fr": "achat impulsif",
+      "example_en": "These shoes were an impulse buy."
+    },
+    {
+      "word": "advert",
+      "part_of_speech": "n.",
+      "form_in_text": "advert",
+      "definition_en": "a message that tries to sell something",
+      "translation_fr": "publicité, annonce",
+      "example_en": "I saw an advert for a new phone.",
+      "variant_us": "ad",
+      "variant_uk": "advert"
+    },
+    {
+      "word": "discount",
+      "part_of_speech": "n.",
+      "form_in_text": "discount",
+      "definition_en": "a reduction in price",
+      "translation_fr": "réduction, remise",
+      "example_en": "Students get a ten percent discount."
+    },
+    {
+      "word": "click",
+      "part_of_speech": "v.",
+      "form_in_text": "clicked",
+      "definition_en": "to press a button on a mouse or screen",
+      "translation_fr": "cliquer",
+      "example_en": "Click here to continue."
+    },
+    {
+      "word": "fit",
+      "part_of_speech": "v.",
+      "form_in_text": "fit",
+      "definition_en": "to be the right size for a space",
+      "translation_fr": "rentrer, aller",
+      "example_en": "The sofa doesn't fit in the car."
+    },
+    {
+      "word": "tiny",
+      "part_of_speech": "adj.",
+      "form_in_text": "tiny",
+      "definition_en": "very small",
+      "translation_fr": "minuscule",
+      "example_en": "They live in a tiny village."
+    },
+    {
+      "word": "carry",
+      "part_of_speech": "v.",
+      "form_in_text": "carry",
+      "definition_en": "to hold something and take it somewhere",
+      "translation_fr": "porter",
+      "example_en": "Can you carry this bag for me?"
+    },
+    {
+      "word": "take up",
+      "part_of_speech": "v.",
+      "form_in_text": "took up",
+      "definition_en": "to use space or time",
+      "translation_fr": "occuper, prendre",
+      "example_en": "This table takes up too much space."
+    },
+    {
+      "word": "feel sick",
+      "part_of_speech": "expr.",
+      "form_in_text": "felt sick",
+      "definition_en": "to feel ill, as if you will vomit",
+      "translation_fr": "avoir la nausée, se sentir mal",
+      "example_en": "I felt sick when I saw the price."
+    },
+    {
+      "word": "remind",
+      "part_of_speech": "v.",
+      "form_in_text": "reminded",
+      "definition_en": "to help someone remember",
+      "translation_fr": "rappeler",
+      "example_en": "Remind me to call my mother."
+    },
+    {
+      "word": "return",
+      "part_of_speech": "v.",
+      "form_in_text": "return",
+      "definition_en": "to take something back to a shop",
+      "translation_fr": "rendre, retourner",
+      "example_en": "I returned the jacket because it was too small."
+    },
+    {
+      "word": "delivery",
+      "part_of_speech": "n.",
+      "form_in_text": "delivery",
+      "definition_en": "the act of bringing goods to a place",
+      "translation_fr": "livraison",
+      "example_en": "Delivery is free on Sundays."
+    },
+    {
+      "word": "if only",
+      "part_of_speech": "expr.",
+      "form_in_text": "If only",
+      "definition_en": "used to express a strong regret or wish",
+      "translation_fr": "si seulement",
+      "example_en": "If only I had listened!"
+    },
+    {
+      "word": "conditions",
+      "part_of_speech": "n.",
+      "form_in_text": "conditions",
+      "definition_en": "the rules of an agreement",
+      "translation_fr": "conditions",
+      "example_en": "Read the conditions before you sign."
+    },
+    {
+      "word": "sigh",
+      "part_of_speech": "v.",
+      "form_in_text": "sighs",
+      "definition_en": "to breathe out slowly to show sadness",
+      "translation_fr": "soupirer",
+      "example_en": "He sighed and closed his laptop."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever bought something you regretted?",
+    "Tell me three things you wish you had done differently this year. Use should have or wish.",
+    "Describe the way you usually shop online.",
+    "Do sales like Black Friday make people buy too much? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last Black Friday, Kevin bought a huge television that he didn't really need."
+    },
+    {
+      "index": 2,
+      "text": "The advert promised a discount of fifty percent for one day only, and he clicked 'buy' at two in the morning without thinking, a classic impulse buy."
+    },
+    {
+      "index": 3,
+      "text": "When the box arrived, it was so big that it didn't fit through the door of his tiny flat."
+    },
+    {
+      "index": 4,
+      "text": "He had to ask two neighbours to help him carry it up the stairs."
+    },
+    {
+      "index": 5,
+      "text": "Once it was on the wall, it took up almost the whole living room."
+    },
+    {
+      "index": 6,
+      "text": "Then he checked his bank account and felt sick."
+    },
+    {
+      "index": 7,
+      "text": "'I wish I hadn't bought it,' he told his sister."
+    },
+    {
+      "index": 8,
+      "text": "'I should have waited a few days.'"
+    },
+    {
+      "index": 9,
+      "text": "She reminded him that he could still return it within thirty days."
+    },
+    {
+      "index": 10,
+      "text": "He did, but he had to pay for the delivery himself."
+    },
+    {
+      "index": 11,
+      "text": "'If only I had read the conditions,' he sighs."
+    },
+    {
+      "index": 12,
+      "text": "Now he has a new rule: no shopping after ten in the evening."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

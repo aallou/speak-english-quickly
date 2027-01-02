@@ -1,0 +1,233 @@
+{
+  "level": "B1+",
+  "module": 12,
+  "module_title_fr": "Projets et ambitions",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m12-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Hopes and expectations",
+  "theme_fr": "Exprimer espoirs et attentes",
+  "passage": {
+    "title": "Hopes and expectations",
+    "text": "Next month, Ines will run for the local council for the first time. She is twenty-six, and she hopes to convince voters that young people can make a difference. She doesn't expect to win. Her opponent, who has been mayor for eighteen years, is very popular, and most people expect him to be re-elected easily. Still, Ines hopes that her campaign will change the debate. She wants more cycle lanes, a youth centre and cheaper public transport. Every evening, she knocks on doors with a group of volunteers. Some people close the door in her face. Others invite her in for coffee and talk for an hour. 'I'm looking forward to the debate on television,' she says. 'I expect it will be difficult, but I hope people will listen.' Her grandmother, who was a trade union leader, is her biggest supporter. 'She wishes I had started earlier,' Ines laughs.",
+    "word_count": 149
+  },
+  "grammar": {
+    "title_fr": "Hope, expect, look forward to, wish",
+    "explanation_fr": "Hope exprime un souhait réaliste (« espérer »). Expect exprime ce qu'on pense probable (« s'attendre à »), sans idée de désir. Look forward to + nom ou -ing exprime une impatience positive. Wish exprime un regret ou un souhait irréel.",
+    "examples_en": [
+      "She hopes to convince voters.",
+      "She doesn't expect to win.",
+      "I'm looking forward to the debate on television."
+    ],
+    "tip_fr": "Attention : après hope, on met le présent ou will (I hope you like it), mais après wish, le prétérit (I wish you liked it)."
+  },
+  "vocabulary": [
+    {
+      "word": "run for",
+      "part_of_speech": "v.",
+      "form_in_text": "run for",
+      "definition_en": "to try to be elected",
+      "translation_fr": "se présenter à (une élection)",
+      "example_en": "She's running for president."
+    },
+    {
+      "word": "council",
+      "part_of_speech": "n.",
+      "form_in_text": "council",
+      "definition_en": "a group of elected people who govern a town",
+      "translation_fr": "conseil municipal",
+      "example_en": "The council voted for the new park."
+    },
+    {
+      "word": "convince",
+      "part_of_speech": "v.",
+      "form_in_text": "convince",
+      "definition_en": "to make someone believe something",
+      "translation_fr": "convaincre",
+      "example_en": "I convinced him to come."
+    },
+    {
+      "word": "voter",
+      "part_of_speech": "n.",
+      "form_in_text": "voters",
+      "definition_en": "a person who votes in an election",
+      "translation_fr": "électeur",
+      "example_en": "Young voters often don't vote."
+    },
+    {
+      "word": "make a difference",
+      "part_of_speech": "expr.",
+      "form_in_text": "make a difference",
+      "definition_en": "to have a positive effect",
+      "translation_fr": "changer les choses",
+      "example_en": "Small actions can make a difference."
+    },
+    {
+      "word": "expect",
+      "part_of_speech": "v.",
+      "form_in_text": "expect",
+      "definition_en": "to think something will probably happen",
+      "translation_fr": "s'attendre à",
+      "example_en": "I expect he'll be late."
+    },
+    {
+      "word": "opponent",
+      "part_of_speech": "n.",
+      "form_in_text": "opponent",
+      "definition_en": "a person you compete against",
+      "translation_fr": "adversaire",
+      "example_en": "Her opponent was very strong."
+    },
+    {
+      "word": "mayor",
+      "part_of_speech": "n.",
+      "form_in_text": "mayor",
+      "definition_en": "the elected leader of a town",
+      "translation_fr": "maire",
+      "example_en": "The mayor opened the new library."
+    },
+    {
+      "word": "re-elect",
+      "part_of_speech": "v.",
+      "form_in_text": "re-elected",
+      "definition_en": "to elect someone again",
+      "translation_fr": "réélire",
+      "example_en": "He was re-elected with 60% of the votes."
+    },
+    {
+      "word": "campaign",
+      "part_of_speech": "n.",
+      "form_in_text": "campaign",
+      "definition_en": "a series of actions to achieve a goal, like winning an election",
+      "translation_fr": "campagne",
+      "example_en": "The campaign starts in May."
+    },
+    {
+      "word": "debate",
+      "part_of_speech": "n.",
+      "form_in_text": "debate",
+      "definition_en": "a formal discussion with different opinions",
+      "translation_fr": "débat",
+      "example_en": "There was a debate on TV last night."
+    },
+    {
+      "word": "cycle lane",
+      "part_of_speech": "n.",
+      "form_in_text": "cycle lanes",
+      "definition_en": "a part of the road only for bicycles",
+      "translation_fr": "piste cyclable",
+      "example_en": "The city has built new cycle lanes.",
+      "variant_us": "bike lane",
+      "variant_uk": "cycle lane"
+    },
+    {
+      "word": "public transport",
+      "part_of_speech": "n.",
+      "form_in_text": "public transport",
+      "definition_en": "buses, trains and trams for everyone",
+      "translation_fr": "transports en commun",
+      "example_en": "I use public transport every day.",
+      "variant_us": "public transportation",
+      "variant_uk": "public transport"
+    },
+    {
+      "word": "trade union",
+      "part_of_speech": "n.",
+      "form_in_text": "trade union",
+      "definition_en": "an organisation that protects workers' rights",
+      "translation_fr": "syndicat",
+      "example_en": "He's a member of a trade union.",
+      "variant_us": "labor union",
+      "variant_uk": "trade union"
+    },
+    {
+      "word": "supporter",
+      "part_of_speech": "n.",
+      "form_in_text": "supporter",
+      "definition_en": "a person who supports someone",
+      "translation_fr": "partisan, soutien",
+      "example_en": "She has many supporters."
+    }
+  ],
+  "speaking_prompts": [
+    "What do you hope to achieve in the next five years?",
+    "Tell me something you hope for, something you expect, and something you are looking forward to.",
+    "Describe a local politician or leader you know about.",
+    "Should young people get more involved in politics? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Next month, Ines will run for the local council for the first time."
+    },
+    {
+      "index": 2,
+      "text": "She is twenty-six, and she hopes to convince voters that young people can make a difference."
+    },
+    {
+      "index": 3,
+      "text": "She doesn't expect to win."
+    },
+    {
+      "index": 4,
+      "text": "Her opponent, who has been mayor for eighteen years, is very popular, and most people expect him to be re-elected easily."
+    },
+    {
+      "index": 5,
+      "text": "Still, Ines hopes that her campaign will change the debate."
+    },
+    {
+      "index": 6,
+      "text": "She wants more cycle lanes, a youth centre and cheaper public transport."
+    },
+    {
+      "index": 7,
+      "text": "Every evening, she knocks on doors with a group of volunteers."
+    },
+    {
+      "index": 8,
+      "text": "Some people close the door in her face."
+    },
+    {
+      "index": 9,
+      "text": "Others invite her in for coffee and talk for an hour."
+    },
+    {
+      "index": 10,
+      "text": "'I'm looking forward to the debate on television,' she says."
+    },
+    {
+      "index": 11,
+      "text": "'I expect it will be difficult, but I hope people will listen.'"
+    },
+    {
+      "index": 12,
+      "text": "Her grandmother, who was a trade union leader, is her biggest supporter."
+    },
+    {
+      "index": 13,
+      "text": "'She wishes I had started earlier,' Ines laughs."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

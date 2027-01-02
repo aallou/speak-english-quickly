@@ -1,0 +1,215 @@
+{
+  "level": "B1+",
+  "module": 4,
+  "module_title_fr": "Grands voyages",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m04-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The night train",
+  "theme_fr": "Raconter un voyage",
+  "passage": {
+    "title": "The night train",
+    "text": "It was nearly midnight when the train left Vienna. Zoe had booked a sleeping compartment, and she was sharing it with an elderly woman who was knitting a blue scarf. Outside, snow was falling on dark forests. Zoe had planned this journey for months, ever since she had seen an old photo of her grandfather at Kraków station. He had left Poland in 1956 and had never returned. As the train was crossing the border, the woman started talking. She had grown up in a village near Kraków, and she knew the street where Zoe's grandfather had lived. They talked until three in the morning, sharing stories and chocolate. When Zoe woke up, the woman had already got off, but she had left the finished scarf on Zoe's bed, with a note: 'For your journey home.' Zoe still wears it every winter.",
+    "word_count": 142
+  },
+  "grammar": {
+    "title_fr": "Les temps du récit",
+    "explanation_fr": "Pour raconter une histoire, on combine trois temps : le prétérit pour les actions principales, le prétérit continu pour le décor et les actions en cours, et le past perfect pour les actions qui ont eu lieu avant.",
+    "examples_en": [
+      "It was nearly midnight when the train left Vienna.",
+      "Outside, snow was falling on dark forests.",
+      "When Zoe woke up, the woman had already got off."
+    ],
+    "tip_fr": "Le past perfect permet de faire un retour en arrière sans changer de paragraphe : He had left Poland in 1956."
+  },
+  "vocabulary": [
+    {
+      "word": "nearly",
+      "part_of_speech": "adv.",
+      "form_in_text": "nearly",
+      "definition_en": "almost",
+      "translation_fr": "presque",
+      "example_en": "It's nearly time to go."
+    },
+    {
+      "word": "book",
+      "part_of_speech": "v.",
+      "form_in_text": "booked",
+      "definition_en": "to reserve a place or ticket",
+      "translation_fr": "réserver",
+      "example_en": "I've booked a table for two."
+    },
+    {
+      "word": "compartment",
+      "part_of_speech": "n.",
+      "form_in_text": "compartment",
+      "definition_en": "a separate section of a train",
+      "translation_fr": "compartiment",
+      "example_en": "Our compartment had six seats."
+    },
+    {
+      "word": "elderly",
+      "part_of_speech": "adj.",
+      "form_in_text": "elderly",
+      "definition_en": "old (a polite word)",
+      "translation_fr": "âgé",
+      "example_en": "She looks after an elderly neighbour."
+    },
+    {
+      "word": "knit",
+      "part_of_speech": "v.",
+      "form_in_text": "knitting",
+      "definition_en": "to make clothes from wool with two long needles",
+      "translation_fr": "tricoter",
+      "example_en": "My grandmother knits all our scarves."
+    },
+    {
+      "word": "forest",
+      "part_of_speech": "n.",
+      "form_in_text": "forests",
+      "definition_en": "a large area with many trees",
+      "translation_fr": "forêt",
+      "example_en": "We walked through the forest."
+    },
+    {
+      "word": "ever since",
+      "part_of_speech": "expr.",
+      "form_in_text": "ever since",
+      "definition_en": "from that time until now",
+      "translation_fr": "depuis que",
+      "example_en": "I've loved jazz ever since I was a child."
+    },
+    {
+      "word": "return",
+      "part_of_speech": "v.",
+      "form_in_text": "returned",
+      "definition_en": "to come or go back",
+      "translation_fr": "revenir, retourner",
+      "example_en": "He returned home after ten years."
+    },
+    {
+      "word": "cross",
+      "part_of_speech": "v.",
+      "form_in_text": "crossing",
+      "definition_en": "to go from one side to the other",
+      "translation_fr": "traverser",
+      "example_en": "We crossed the river by boat."
+    },
+    {
+      "word": "border",
+      "part_of_speech": "n.",
+      "form_in_text": "border",
+      "definition_en": "the line between two countries",
+      "translation_fr": "frontière",
+      "example_en": "We showed our passports at the border."
+    },
+    {
+      "word": "grow up",
+      "part_of_speech": "v.",
+      "form_in_text": "had grown up",
+      "definition_en": "to change from a child to an adult",
+      "translation_fr": "grandir",
+      "example_en": "I grew up in Marseille."
+    },
+    {
+      "word": "wake up",
+      "part_of_speech": "v.",
+      "form_in_text": "woke up",
+      "definition_en": "to stop sleeping",
+      "translation_fr": "se réveiller",
+      "example_en": "I woke up at six."
+    },
+    {
+      "word": "already",
+      "part_of_speech": "adv.",
+      "form_in_text": "already",
+      "definition_en": "before now or before then",
+      "translation_fr": "déjà",
+      "example_en": "I've already eaten."
+    },
+    {
+      "word": "note",
+      "part_of_speech": "n.",
+      "form_in_text": "note",
+      "definition_en": "a short written message",
+      "translation_fr": "mot, petit message",
+      "example_en": "She left a note on the fridge."
+    },
+    {
+      "word": "wear",
+      "part_of_speech": "v.",
+      "form_in_text": "wears",
+      "definition_en": "to have clothes on your body",
+      "translation_fr": "porter (un vêtement)",
+      "example_en": "He always wears a hat."
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a memorable journey you have made.",
+    "Tell a short story using the past simple, past continuous and past perfect.",
+    "Describe the best way to travel in your opinion.",
+    "Are train journeys better than flights? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "It was nearly midnight when the train left Vienna."
+    },
+    {
+      "index": 2,
+      "text": "Zoe had booked a sleeping compartment, and she was sharing it with an elderly woman who was knitting a blue scarf."
+    },
+    {
+      "index": 3,
+      "text": "Outside, snow was falling on dark forests."
+    },
+    {
+      "index": 4,
+      "text": "Zoe had planned this journey for months, ever since she had seen an old photo of her grandfather at Kraków station."
+    },
+    {
+      "index": 5,
+      "text": "He had left Poland in 1956 and had never returned."
+    },
+    {
+      "index": 6,
+      "text": "As the train was crossing the border, the woman started talking."
+    },
+    {
+      "index": 7,
+      "text": "She had grown up in a village near Kraków, and she knew the street where Zoe's grandfather had lived."
+    },
+    {
+      "index": 8,
+      "text": "They talked until three in the morning, sharing stories and chocolate."
+    },
+    {
+      "index": 9,
+      "text": "When Zoe woke up, the woman had already got off, but she had left the finished scarf on Zoe's bed, with a note: 'For your journey home.'"
+    },
+    {
+      "index": 10,
+      "text": "Zoe still wears it every winter."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

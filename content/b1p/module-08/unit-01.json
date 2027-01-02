@@ -1,0 +1,235 @@
+{
+  "level": "B1+",
+  "module": 8,
+  "module_title_fr": "Communiquer",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m08-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The job interview questions",
+  "theme_fr": "Rapporter des questions",
+  "passage": {
+    "title": "The job interview questions",
+    "text": "When Priya got home after her job interview, her flatmate asked her how it had gone. 'It was strange,' Priya replied. 'They didn't ask me the usual questions.' She explained that the first interviewer had asked her what her biggest failure was. Then he had wanted to know whether she had ever disagreed with a manager. The second interviewer, a young woman, asked her which book had changed her life. Priya had hesitated, then mentioned a novel about a family of immigrants. 'She asked me why it mattered to me,' Priya said. 'I ended up talking about my grandparents for ten minutes.' At the end, they asked her if she had any questions for them. She asked them what they liked most about working there. Both smiled and gave honest answers. Three days later, they called her. 'They told me that my answers had been refreshingly sincere,' she said. She got the job.",
+    "word_count": 153
+  },
+  "grammar": {
+    "title_fr": "Le discours indirect : les questions",
+    "explanation_fr": "Pour rapporter une question, on utilise ask ou want to know, puis le mot interrogatif (what, why, which…) ou if / whether pour une question fermée. L'ordre des mots devient celui d'une affirmation (sujet + verbe), sans do et sans point d'interrogation, et les temps reculent.",
+    "examples_en": [
+      "He asked her what her biggest failure was.",
+      "He wanted to know whether she had ever disagreed with a manager.",
+      "They asked her if she had any questions for them."
+    ],
+    "tip_fr": "On dit she asked me where I lived, jamais she asked me where did I live."
+  },
+  "vocabulary": [
+    {
+      "word": "interview",
+      "part_of_speech": "n.",
+      "form_in_text": "interview",
+      "definition_en": "a formal meeting to decide if someone gets a job",
+      "translation_fr": "entretien",
+      "example_en": "I have a job interview tomorrow."
+    },
+    {
+      "word": "usual",
+      "part_of_speech": "adj.",
+      "form_in_text": "usual",
+      "definition_en": "normal, expected",
+      "translation_fr": "habituel",
+      "example_en": "Let's meet at the usual place."
+    },
+    {
+      "word": "interviewer",
+      "part_of_speech": "n.",
+      "form_in_text": "interviewer",
+      "definition_en": "a person who asks questions in an interview",
+      "translation_fr": "recruteur, intervieweur",
+      "example_en": "The interviewer was very friendly."
+    },
+    {
+      "word": "failure",
+      "part_of_speech": "n.",
+      "form_in_text": "failure",
+      "definition_en": "a lack of success",
+      "translation_fr": "échec",
+      "example_en": "Failure is part of learning."
+    },
+    {
+      "word": "want to know",
+      "part_of_speech": "expr.",
+      "form_in_text": "wanted to know",
+      "definition_en": "to ask for information",
+      "translation_fr": "vouloir savoir",
+      "example_en": "She wanted to know my age."
+    },
+    {
+      "word": "disagree",
+      "part_of_speech": "v.",
+      "form_in_text": "disagreed",
+      "definition_en": "to have a different opinion",
+      "translation_fr": "ne pas être d'accord",
+      "example_en": "I disagree with you."
+    },
+    {
+      "word": "hesitate",
+      "part_of_speech": "v.",
+      "form_in_text": "hesitated",
+      "definition_en": "to pause before speaking or acting",
+      "translation_fr": "hésiter",
+      "example_en": "He hesitated before answering."
+    },
+    {
+      "word": "mention",
+      "part_of_speech": "v.",
+      "form_in_text": "mentioned",
+      "definition_en": "to speak about something briefly",
+      "translation_fr": "mentionner",
+      "example_en": "She mentioned her new job."
+    },
+    {
+      "word": "immigrant",
+      "part_of_speech": "n.",
+      "form_in_text": "immigrants",
+      "definition_en": "a person who comes to live in a new country",
+      "translation_fr": "immigré",
+      "example_en": "My grandparents were immigrants."
+    },
+    {
+      "word": "matter",
+      "part_of_speech": "v.",
+      "form_in_text": "mattered",
+      "definition_en": "to be important",
+      "translation_fr": "compter, importer",
+      "example_en": "It really mattered to him."
+    },
+    {
+      "word": "end up",
+      "part_of_speech": "v.",
+      "form_in_text": "ended up",
+      "definition_en": "to finally be in a situation you didn't plan",
+      "translation_fr": "finir par",
+      "example_en": "We ended up staying all night."
+    },
+    {
+      "word": "honest",
+      "part_of_speech": "adj.",
+      "form_in_text": "honest",
+      "definition_en": "truthful",
+      "translation_fr": "honnête",
+      "example_en": "Give me an honest opinion."
+    },
+    {
+      "word": "refreshingly",
+      "part_of_speech": "adv.",
+      "form_in_text": "refreshingly",
+      "definition_en": "in a pleasant, new and different way",
+      "translation_fr": "agréablement, de façon rafraîchissante",
+      "example_en": "The film was refreshingly simple."
+    },
+    {
+      "word": "sincere",
+      "part_of_speech": "adj.",
+      "form_in_text": "sincere",
+      "definition_en": "showing real feelings",
+      "translation_fr": "sincère",
+      "example_en": "Please accept my sincere apologies."
+    },
+    {
+      "word": "get the job",
+      "part_of_speech": "expr.",
+      "form_in_text": "got the job",
+      "definition_en": "to be chosen for a job",
+      "translation_fr": "obtenir le poste",
+      "example_en": "Guess what? I got the job!"
+    }
+  ],
+  "speaking_prompts": [
+    "What was the strangest question you have been asked in an interview or exam?",
+    "Report three questions someone asked you recently.",
+    "Describe the perfect job interview.",
+    "Should interviewers ask personal questions? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Priya got home after her job interview, her flatmate asked her how it had gone."
+    },
+    {
+      "index": 2,
+      "text": "'It was strange,' Priya replied."
+    },
+    {
+      "index": 3,
+      "text": "'They didn't ask me the usual questions.'"
+    },
+    {
+      "index": 4,
+      "text": "She explained that the first interviewer had asked her what her biggest failure was."
+    },
+    {
+      "index": 5,
+      "text": "Then he had wanted to know whether she had ever disagreed with a manager."
+    },
+    {
+      "index": 6,
+      "text": "The second interviewer, a young woman, asked her which book had changed her life."
+    },
+    {
+      "index": 7,
+      "text": "Priya had hesitated, then mentioned a novel about a family of immigrants."
+    },
+    {
+      "index": 8,
+      "text": "'She asked me why it mattered to me,' Priya said."
+    },
+    {
+      "index": 9,
+      "text": "'I ended up talking about my grandparents for ten minutes.'"
+    },
+    {
+      "index": 10,
+      "text": "At the end, they asked her if she had any questions for them."
+    },
+    {
+      "index": 11,
+      "text": "She asked them what they liked most about working there."
+    },
+    {
+      "index": 12,
+      "text": "Both smiled and gave honest answers."
+    },
+    {
+      "index": 13,
+      "text": "Three days later, they called her."
+    },
+    {
+      "index": 14,
+      "text": "'They told me that my answers had been refreshingly sincere,' she said."
+    },
+    {
+      "index": 15,
+      "text": "She got the job."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

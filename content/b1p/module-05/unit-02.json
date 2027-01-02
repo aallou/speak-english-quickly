@@ -1,0 +1,227 @@
+{
+  "level": "B1+",
+  "module": 5,
+  "module_title_fr": "Consommer autrement",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m05-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Repair café",
+  "theme_fr": "Réparer plutôt que jeter",
+  "passage": {
+    "title": "Repair café",
+    "text": "On the first Saturday of every month, the community centre in Ruth's town becomes a repair café. Volunteers with different skills sit at long tables, and neighbours bring in broken objects. Both the volunteers and the visitors work for free. Ruth brought a lamp that had stopped working. Neither the shop nor the manufacturer had offered to fix it, and both had suggested buying a new one. At the café, a retired electrician opened it and found a loose wire. He didn't just repair it: he showed her how to do it herself. All around them, people were mending jackets, sharpening knives and fixing bicycles. Either you learn something, or you meet someone interesting, Ruth thought, and usually both. Each month, the café saves around two hundred objects from the rubbish. 'Repairing is a small act of rebellion,' says the organiser. 'Things are built to break, but we don't have to accept it.'",
+    "word_count": 153
+  },
+  "grammar": {
+    "title_fr": "Both, either, neither, all, each",
+    "explanation_fr": "Both (les deux) et all (tous) sont affirmatifs. Neither (aucun des deux) est négatif mais s'utilise avec un verbe affirmatif. Either veut dire « l'un ou l'autre » et either… or « soit… soit ». Each insiste sur chaque élément pris séparément.",
+    "examples_en": [
+      "Both the volunteers and the visitors work for free.",
+      "Neither the shop nor the manufacturer had offered to fix it.",
+      "Either you learn something, or you meet someone interesting."
+    ],
+    "tip_fr": "Pas de double négation : on dit neither of them came, jamais neither of them didn't come."
+  },
+  "vocabulary": [
+    {
+      "word": "community centre",
+      "part_of_speech": "n.",
+      "form_in_text": "community centre",
+      "definition_en": "a building where people in an area meet",
+      "translation_fr": "centre social, maison de quartier",
+      "example_en": "There's a yoga class at the community centre.",
+      "variant_us": "community center",
+      "variant_uk": "community centre"
+    },
+    {
+      "word": "volunteer",
+      "part_of_speech": "n.",
+      "form_in_text": "Volunteers",
+      "definition_en": "a person who works without being paid",
+      "translation_fr": "bénévole",
+      "example_en": "We need volunteers for the festival."
+    },
+    {
+      "word": "skill",
+      "part_of_speech": "n.",
+      "form_in_text": "skills",
+      "definition_en": "the ability to do something well",
+      "translation_fr": "compétence, savoir-faire",
+      "example_en": "Cooking is a useful skill."
+    },
+    {
+      "word": "broken",
+      "part_of_speech": "adj.",
+      "form_in_text": "broken",
+      "definition_en": "damaged, not working",
+      "translation_fr": "cassé",
+      "example_en": "My watch is broken."
+    },
+    {
+      "word": "manufacturer",
+      "part_of_speech": "n.",
+      "form_in_text": "manufacturer",
+      "definition_en": "a company that makes products",
+      "translation_fr": "fabricant",
+      "example_en": "Contact the manufacturer for help."
+    },
+    {
+      "word": "fix",
+      "part_of_speech": "v.",
+      "form_in_text": "fix",
+      "definition_en": "to repair",
+      "translation_fr": "réparer",
+      "example_en": "Can you fix my bike?"
+    },
+    {
+      "word": "electrician",
+      "part_of_speech": "n.",
+      "form_in_text": "electrician",
+      "definition_en": "a person who repairs electrical systems",
+      "translation_fr": "électricien",
+      "example_en": "We called an electrician."
+    },
+    {
+      "word": "loose",
+      "part_of_speech": "adj.",
+      "form_in_text": "loose",
+      "definition_en": "not firmly attached",
+      "translation_fr": "desserré, mal fixé",
+      "example_en": "One of the screws is loose."
+    },
+    {
+      "word": "wire",
+      "part_of_speech": "n.",
+      "form_in_text": "wire",
+      "definition_en": "a thin metal thread that carries electricity",
+      "translation_fr": "fil (électrique)",
+      "example_en": "Don't touch that wire."
+    },
+    {
+      "word": "mend",
+      "part_of_speech": "v.",
+      "form_in_text": "mending",
+      "definition_en": "to repair clothes or objects",
+      "translation_fr": "raccommoder, réparer",
+      "example_en": "She mended the hole in my sock."
+    },
+    {
+      "word": "sharpen",
+      "part_of_speech": "v.",
+      "form_in_text": "sharpening",
+      "definition_en": "to make a blade sharp",
+      "translation_fr": "aiguiser",
+      "example_en": "I need to sharpen this knife."
+    },
+    {
+      "word": "either",
+      "part_of_speech": "conj.",
+      "form_in_text": "Either",
+      "definition_en": "used with or to show two possibilities",
+      "translation_fr": "soit",
+      "example_en": "Either we go now, or we stay all night."
+    },
+    {
+      "word": "save",
+      "part_of_speech": "v.",
+      "form_in_text": "saves",
+      "definition_en": "to stop something from being lost or destroyed",
+      "translation_fr": "sauver",
+      "example_en": "They saved the old cinema."
+    },
+    {
+      "word": "rebellion",
+      "part_of_speech": "n.",
+      "form_in_text": "rebellion",
+      "definition_en": "an act of refusing to accept rules",
+      "translation_fr": "rébellion",
+      "example_en": "Her short hair was a small rebellion."
+    },
+    {
+      "word": "organiser",
+      "part_of_speech": "n.",
+      "form_in_text": "organiser",
+      "definition_en": "a person who plans an event",
+      "translation_fr": "organisateur",
+      "example_en": "The organiser thanked everyone.",
+      "variant_us": "organizer",
+      "variant_uk": "organiser"
+    }
+  ],
+  "speaking_prompts": [
+    "Do you repair things yourself, or do you buy new ones?",
+    "Talk about two shops you know: what do both of them, neither of them, or each of them sell?",
+    "Describe an object you have had for many years.",
+    "Should companies be forced to make products that last longer? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "On the first Saturday of every month, the community centre in Ruth's town becomes a repair café."
+    },
+    {
+      "index": 2,
+      "text": "Volunteers with different skills sit at long tables, and neighbours bring in broken objects."
+    },
+    {
+      "index": 3,
+      "text": "Both the volunteers and the visitors work for free."
+    },
+    {
+      "index": 4,
+      "text": "Ruth brought a lamp that had stopped working."
+    },
+    {
+      "index": 5,
+      "text": "Neither the shop nor the manufacturer had offered to fix it, and both had suggested buying a new one."
+    },
+    {
+      "index": 6,
+      "text": "At the café, a retired electrician opened it and found a loose wire."
+    },
+    {
+      "index": 7,
+      "text": "He didn't just repair it: he showed her how to do it herself."
+    },
+    {
+      "index": 8,
+      "text": "All around them, people were mending jackets, sharpening knives and fixing bicycles."
+    },
+    {
+      "index": 9,
+      "text": "Either you learn something, or you meet someone interesting, Ruth thought, and usually both."
+    },
+    {
+      "index": 10,
+      "text": "Each month, the café saves around two hundred objects from the rubbish."
+    },
+    {
+      "index": 11,
+      "text": "'Repairing is a small act of rebellion,' says the organiser."
+    },
+    {
+      "index": 12,
+      "text": "'Things are built to break, but we don't have to accept it.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

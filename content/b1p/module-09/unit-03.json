@@ -1,0 +1,227 @@
+{
+  "level": "B1+",
+  "module": 9,
+  "module_title_fr": "Se loger",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m09-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Neighbours",
+  "theme_fr": "Vivre en immeuble",
+  "passage": {
+    "title": "Neighbours",
+    "text": "When Sophie moved into a flat in a noisy building in Lyon, she had two options: complain or adapt. Her upstairs neighbours, a couple with three small children, were awake at six every morning. 'You'd better talk to them,' her mother advised. 'Otherwise you'll get angrier and angrier.' But Sophie would rather avoid conflict, so she bought earplugs instead. Then, one Saturday, the youngest child knocked on her door with a drawing and an invitation to a birthday party. Sophie went, a little reluctantly. She discovered that the parents were exhausted and embarrassed about the noise. They had been too shy to apologise. Now, they exchange keys, water each other's plants and share a meal once a month. The noise hasn't changed, but Sophie's feelings have. 'I'd rather hear children laughing than live next to strangers,' she says. 'Although I'd rather they laughed after eight.'",
+    "word_count": 145
+  },
+  "grammar": {
+    "title_fr": "Had better et would rather",
+    "explanation_fr": "You'd better (you had better) + base verbale donne un conseil fort ou un avertissement : « tu ferais mieux de ». Would rather + base verbale exprime une préférence : « préférer ». Pour une préférence qui concerne quelqu'un d'autre, on dit would rather + sujet + prétérit.",
+    "examples_en": [
+      "You'd better talk to them.",
+      "Sophie would rather avoid conflict.",
+      "I'd rather they laughed after eight."
+    ],
+    "tip_fr": "À la forme négative : you'd better not forget, I'd rather not go."
+  },
+  "vocabulary": [
+    {
+      "word": "noisy",
+      "part_of_speech": "adj.",
+      "form_in_text": "noisy",
+      "definition_en": "making a lot of noise",
+      "translation_fr": "bruyant",
+      "example_en": "The street is very noisy at night."
+    },
+    {
+      "word": "option",
+      "part_of_speech": "n.",
+      "form_in_text": "options",
+      "definition_en": "a possible choice",
+      "translation_fr": "option, choix",
+      "example_en": "We have two options."
+    },
+    {
+      "word": "complain",
+      "part_of_speech": "v.",
+      "form_in_text": "complain",
+      "definition_en": "to say you are not happy about something",
+      "translation_fr": "se plaindre",
+      "example_en": "He always complains about the weather."
+    },
+    {
+      "word": "adapt",
+      "part_of_speech": "v.",
+      "form_in_text": "adapt",
+      "definition_en": "to change to fit a new situation",
+      "translation_fr": "s'adapter",
+      "example_en": "Children adapt quickly."
+    },
+    {
+      "word": "upstairs",
+      "part_of_speech": "adj.",
+      "form_in_text": "upstairs",
+      "definition_en": "on a higher floor",
+      "translation_fr": "du dessus, d'en haut",
+      "example_en": "Our upstairs neighbours are very quiet."
+    },
+    {
+      "word": "awake",
+      "part_of_speech": "adj.",
+      "form_in_text": "awake",
+      "definition_en": "not sleeping",
+      "translation_fr": "réveillé",
+      "example_en": "Are you still awake?"
+    },
+    {
+      "word": "had better",
+      "part_of_speech": "expr.",
+      "form_in_text": "better",
+      "definition_en": "should (strong advice)",
+      "translation_fr": "ferait mieux de",
+      "example_en": "You'd better leave now."
+    },
+    {
+      "word": "would rather",
+      "part_of_speech": "expr.",
+      "form_in_text": "would rather",
+      "definition_en": "to prefer",
+      "translation_fr": "préférer",
+      "example_en": "I'd rather stay home tonight."
+    },
+    {
+      "word": "conflict",
+      "part_of_speech": "n.",
+      "form_in_text": "conflict",
+      "definition_en": "a serious disagreement",
+      "translation_fr": "conflit",
+      "example_en": "They try to avoid conflict."
+    },
+    {
+      "word": "earplugs",
+      "part_of_speech": "n.",
+      "form_in_text": "earplugs",
+      "definition_en": "small things you put in your ears to block noise",
+      "translation_fr": "bouchons d'oreille",
+      "example_en": "I sleep with earplugs."
+    },
+    {
+      "word": "knock on",
+      "part_of_speech": "v.",
+      "form_in_text": "knocked on",
+      "definition_en": "to hit a door to attract attention",
+      "translation_fr": "frapper à",
+      "example_en": "Someone knocked on the door."
+    },
+    {
+      "word": "reluctantly",
+      "part_of_speech": "adv.",
+      "form_in_text": "reluctantly",
+      "definition_en": "without really wanting to",
+      "translation_fr": "à contrecœur",
+      "example_en": "He reluctantly agreed."
+    },
+    {
+      "word": "exchange",
+      "part_of_speech": "v.",
+      "form_in_text": "exchange",
+      "definition_en": "to give something and receive something else",
+      "translation_fr": "échanger",
+      "example_en": "We exchanged phone numbers."
+    },
+    {
+      "word": "stranger",
+      "part_of_speech": "n.",
+      "form_in_text": "strangers",
+      "definition_en": "a person you don't know",
+      "translation_fr": "inconnu",
+      "example_en": "Don't talk to strangers."
+    },
+    {
+      "word": "feelings",
+      "part_of_speech": "n.",
+      "form_in_text": "feelings",
+      "definition_en": "emotions",
+      "translation_fr": "sentiments",
+      "example_en": "I don't want to hurt his feelings."
+    }
+  ],
+  "speaking_prompts": [
+    "How well do you know your neighbours?",
+    "Give advice to someone with noisy neighbours, using had better. What would you rather do?",
+    "Describe the building or street where you live.",
+    "Is it important to have good relations with neighbours? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Sophie moved into a flat in a noisy building in Lyon, she had two options: complain or adapt."
+    },
+    {
+      "index": 2,
+      "text": "Her upstairs neighbours, a couple with three small children, were awake at six every morning."
+    },
+    {
+      "index": 3,
+      "text": "'You'd better talk to them,' her mother advised."
+    },
+    {
+      "index": 4,
+      "text": "'Otherwise you'll get angrier and angrier.'"
+    },
+    {
+      "index": 5,
+      "text": "But Sophie would rather avoid conflict, so she bought earplugs instead."
+    },
+    {
+      "index": 6,
+      "text": "Then, one Saturday, the youngest child knocked on her door with a drawing and an invitation to a birthday party."
+    },
+    {
+      "index": 7,
+      "text": "Sophie went, a little reluctantly."
+    },
+    {
+      "index": 8,
+      "text": "She discovered that the parents were exhausted and embarrassed about the noise."
+    },
+    {
+      "index": 9,
+      "text": "They had been too shy to apologise."
+    },
+    {
+      "index": 10,
+      "text": "Now, they exchange keys, water each other's plants and share a meal once a month."
+    },
+    {
+      "index": 11,
+      "text": "The noise hasn't changed, but Sophie's feelings have."
+    },
+    {
+      "index": 12,
+      "text": "'I'd rather hear children laughing than live next to strangers,' she says."
+    },
+    {
+      "index": 13,
+      "text": "'Although I'd rather they laughed after eight.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

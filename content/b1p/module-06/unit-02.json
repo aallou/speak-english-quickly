@@ -1,0 +1,231 @@
+{
+  "level": "B1+",
+  "module": 6,
+  "module_title_fr": "Sciences et découvertes",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m06-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The mystery in the fridge",
+  "theme_fr": "Faire des déductions",
+  "passage": {
+    "title": "The mystery in the fridge",
+    "text": "When Leo came home from a week's holiday, he noticed a strange smell in his kitchen. 'Something must be rotten,' he thought, and the mystery began. He opened the fridge, but everything looked fine. The milk couldn't be the problem, because he had finished it before leaving. He checked the bin, which was empty. 'It might be a dead mouse,' his flatmate suggested, looking worried. Leo moved the cooker and found nothing. Then he noticed that the freezer door was slightly open. 'The power must have gone off while we were away,' he said. But the light worked perfectly, so that couldn't be true. Finally, he looked behind the freezer and found the answer: a forgotten bag of fish that had fallen behind it weeks ago. 'It can't have been there since my birthday party,' he groaned. It had. Since then, Leo has checked every corner before going away.",
+    "word_count": 149
+  },
+  "grammar": {
+    "title_fr": "Les modaux de déduction",
+    "explanation_fr": "Pour faire une déduction sur le présent, on utilise must (c'est sûrement vrai), might ou could (c'est possible) et can't (c'est impossible) + base verbale. Pour une déduction sur le passé, on ajoute have + participe passé.",
+    "examples_en": [
+      "Something must be rotten.",
+      "The power must have gone off while we were away.",
+      "It can't have been there since my birthday party."
+    ],
+    "tip_fr": "Le contraire de must pour une déduction n'est pas mustn't mais can't : it can't be true."
+  },
+  "vocabulary": [
+    {
+      "word": "mystery",
+      "part_of_speech": "n.",
+      "form_in_text": "mystery",
+      "definition_en": "something that is difficult to understand or explain",
+      "translation_fr": "mystère",
+      "example_en": "His disappearance is still a mystery."
+    },
+    {
+      "word": "strange",
+      "part_of_speech": "adj.",
+      "form_in_text": "strange",
+      "definition_en": "unusual, surprising",
+      "translation_fr": "étrange",
+      "example_en": "What a strange noise!"
+    },
+    {
+      "word": "rotten",
+      "part_of_speech": "adj.",
+      "form_in_text": "rotten",
+      "definition_en": "bad because it is old (for food)",
+      "translation_fr": "pourri",
+      "example_en": "These apples are rotten."
+    },
+    {
+      "word": "look fine",
+      "part_of_speech": "expr.",
+      "form_in_text": "looked fine",
+      "definition_en": "to appear to be in good condition",
+      "translation_fr": "avoir l'air normal",
+      "example_en": "The car looks fine to me."
+    },
+    {
+      "word": "leave",
+      "part_of_speech": "v.",
+      "form_in_text": "leaving",
+      "definition_en": "to go away from a place",
+      "translation_fr": "partir",
+      "example_en": "I'm leaving at six."
+    },
+    {
+      "word": "mouse",
+      "part_of_speech": "n.",
+      "form_in_text": "mouse",
+      "definition_en": "a small animal with a long tail",
+      "translation_fr": "souris",
+      "example_en": "There's a mouse in the kitchen!"
+    },
+    {
+      "word": "worried",
+      "part_of_speech": "adj.",
+      "form_in_text": "worried",
+      "definition_en": "unhappy because you think something bad may happen",
+      "translation_fr": "inquiet",
+      "example_en": "She looked worried."
+    },
+    {
+      "word": "freezer",
+      "part_of_speech": "n.",
+      "form_in_text": "freezer",
+      "definition_en": "a machine that keeps food frozen",
+      "translation_fr": "congélateur",
+      "example_en": "Put the ice cream in the freezer."
+    },
+    {
+      "word": "slightly",
+      "part_of_speech": "adv.",
+      "form_in_text": "slightly",
+      "definition_en": "a little",
+      "translation_fr": "légèrement",
+      "example_en": "The door was slightly open."
+    },
+    {
+      "word": "power",
+      "part_of_speech": "n.",
+      "form_in_text": "power",
+      "definition_en": "electricity",
+      "translation_fr": "courant, électricité",
+      "example_en": "The power went off in the storm."
+    },
+    {
+      "word": "while",
+      "part_of_speech": "conj.",
+      "form_in_text": "while",
+      "definition_en": "during the time that",
+      "translation_fr": "pendant que",
+      "example_en": "Someone called while you were out."
+    },
+    {
+      "word": "perfectly",
+      "part_of_speech": "adv.",
+      "form_in_text": "perfectly",
+      "definition_en": "completely, very well",
+      "translation_fr": "parfaitement",
+      "example_en": "It works perfectly."
+    },
+    {
+      "word": "forgotten",
+      "part_of_speech": "adj.",
+      "form_in_text": "forgotten",
+      "definition_en": "not remembered",
+      "translation_fr": "oublié",
+      "example_en": "We found a forgotten photo."
+    },
+    {
+      "word": "groan",
+      "part_of_speech": "v.",
+      "form_in_text": "groaned",
+      "definition_en": "to make a low sound of pain or unhappiness",
+      "translation_fr": "grogner, gémir",
+      "example_en": "He groaned when he saw the bill."
+    },
+    {
+      "word": "go away",
+      "part_of_speech": "v.",
+      "form_in_text": "going away",
+      "definition_en": "to leave home for a holiday",
+      "translation_fr": "partir (en vacances)",
+      "example_en": "We're going away for the weekend."
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a mystery you solved at home or at work.",
+    "Look at a photo on your phone and make three deductions with must, might or can't.",
+    "Describe the strangest thing you have found in your home.",
+    "Are you a logical person or an intuitive person? Explain."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Leo came home from a week's holiday, he noticed a strange smell in his kitchen."
+    },
+    {
+      "index": 2,
+      "text": "'Something must be rotten,' he thought, and the mystery began."
+    },
+    {
+      "index": 3,
+      "text": "He opened the fridge, but everything looked fine."
+    },
+    {
+      "index": 4,
+      "text": "The milk couldn't be the problem, because he had finished it before leaving."
+    },
+    {
+      "index": 5,
+      "text": "He checked the bin, which was empty."
+    },
+    {
+      "index": 6,
+      "text": "'It might be a dead mouse,' his flatmate suggested, looking worried."
+    },
+    {
+      "index": 7,
+      "text": "Leo moved the cooker and found nothing."
+    },
+    {
+      "index": 8,
+      "text": "Then he noticed that the freezer door was slightly open."
+    },
+    {
+      "index": 9,
+      "text": "'The power must have gone off while we were away,' he said."
+    },
+    {
+      "index": 10,
+      "text": "But the light worked perfectly, so that couldn't be true."
+    },
+    {
+      "index": 11,
+      "text": "Finally, he looked behind the freezer and found the answer: a forgotten bag of fish that had fallen behind it weeks ago."
+    },
+    {
+      "index": 12,
+      "text": "'It can't have been there since my birthday party,' he groaned."
+    },
+    {
+      "index": 13,
+      "text": "It had."
+    },
+    {
+      "index": 14,
+      "text": "Since then, Leo has checked every corner before going away."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -2,7 +2,7 @@
 
 Généré par `python3 scripts/content/programme.py` à partir de `content/`. Ne pas modifier à la main.
 
-Total : 36 unités et 12 révisions.
+Total : 72 unités et 24 révisions.
 
 ## B1 (12 modules, 36 unités, 12 révisions)
 
@@ -56,3 +56,56 @@ Total : 36 unités et 12 révisions.
 | 12. Projets et avenir | 2 | The promise | Tenir ses engagements | Will : promesses, offres et décisions immédiates |
 | 12. Projets et avenir | 3 | If only | Regrets et souhaits | Wish + prétérit |
 | 12. Projets et avenir | R | A letter to the future | Révision des unités 1 à 3 | Révision |
+
+## B1+ (12 modules, 36 unités, 12 révisions)
+
+| Module | Unité | Titre | Thème | Grammaire |
+|---|---|---|---|---|
+| 1. Qui suis-je ? | 1 | First impressions | Se faire une opinion sur quelqu'un | Verbes d'état et verbes d'action |
+| 1. Qui suis-je ? | 2 | The boring meeting | Exprimer ses émotions avec précision | Adjectifs en -ed et en -ing |
+| 1. Qui suis-je ? | 3 | The lost suitcase | Décrire un objet avec précision | L'ordre des adjectifs |
+| 1. Qui suis-je ? | R | Not what I expected | Révision des unités 1 à 3 | Révision |
+| 2. Carrière et ambitions | 1 | The long wait | Attendre une réponse importante | Le past perfect continu |
+| 2. Carrière et ambitions | 2 | A new country, a new job | S'habituer à une nouvelle culture de travail | Be used to et get used to |
+| 2. Carrière et ambitions | 3 | Two paths | Comparer deux expériences professionnelles | Present perfect simple ou continu |
+| 2. Carrière et ambitions | R | A change of direction | Révision des unités 1 à 3 | Révision |
+| 3. Médias et information | 1 | The viral video | Comprendre la viralité sur internet | Le passif à tous les temps |
+| 3. Médias et information | 2 | Getting things done | Faire appel à des professionnels | Faire faire : have / get something done |
+| 3. Médias et information | 3 | Fake news | Vérifier une information | Les verbes introducteurs |
+| 3. Médias et information | R | Fifteen minutes of fame | Révision des unités 1 à 3 | Révision |
+| 4. Grands voyages | 1 | The night train | Raconter un voyage | Les temps du récit |
+| 4. Grands voyages | 2 | Summers at the lake | Évoquer des souvenirs d'enfance | Would et used to pour les habitudes passées |
+| 4. Grands voyages | 3 | If we hadn't missed the ferry | Imaginer un passé différent | Le troisième conditionnel (third conditional) |
+| 4. Grands voyages | R | The road trip | Révision des unités 1 à 3 | Révision |
+| 5. Consommer autrement | 1 | The impulse buy | Regretter un achat | Regrets : wish + past perfect, should have |
+| 5. Consommer autrement | 2 | Repair café | Réparer plutôt que jeter | Both, either, neither, all, each |
+| 5. Consommer autrement | 3 | Capsule wardrobe | Moins posséder | Les noms dénombrables et indénombrables pièges |
+| 5. Consommer autrement | R | A year without buying new | Révision des unités 1 à 3 | Révision |
+| 6. Sciences et découvertes | 1 | The comet hunter | Se passionner pour l'astronomie | Les relatives déterminatives et explicatives |
+| 6. Sciences et découvertes | 2 | The mystery in the fridge | Faire des déductions | Les modaux de déduction |
+| 6. Sciences et découvertes | 3 | It's time we listened | Écouter les scientifiques | It's time + prétérit |
+| 6. Sciences et découvertes | R | The garden scientists | Révision des unités 1 à 3 | Révision |
+| 7. Sport et dépassement de soi | 1 | The marathon | Se fixer un défi sportif | Stop, remember, try, forget + -ing ou to |
+| 7. Sport et dépassement de soi | 2 | Climbing despite the fear | Surmonter une peur | Despite, in spite of, although |
+| 7. Sport et dépassement de soi | 3 | The comeback | Revenir après un échec | Les mots de liaison pour raconter |
+| 7. Sport et dépassement de soi | R | Never too late | Révision des unités 1 à 3 | Révision |
+| 8. Communiquer | 1 | The job interview questions | Rapporter des questions | Le discours indirect : les questions |
+| 8. Communiquer | 2 | Messages from the boss | Rapporter des consignes et des demandes | Le discours indirect : ordres et demandes |
+| 8. Communiquer | 3 | Lost in communication | Éviter les malentendus | Verbes introducteurs : offer, suggest, admit, refuse, confess |
+| 8. Communiquer | R | The international team | Révision des unités 1 à 3 | Révision |
+| 9. Se loger | 1 | The tiny house | Vivre dans un petit espace | The… the… : plus… plus… |
+| 9. Se loger | 2 | The renovation | Rénover une vieille maison | Le futur antérieur (future perfect) |
+| 9. Se loger | 3 | Neighbours | Vivre en immeuble | Had better et would rather |
+| 9. Se loger | R | Home sweet home | Révision des unités 1 à 3 | Révision |
+| 10. À table | 1 | The family recipe | Transmettre une recette | Les articles : a, the et l'absence d'article |
+| 10. À table | 2 | The food truck | Lancer une petite entreprise | So… that et such… that |
+| 10. À table | 3 | Cooking for a crowd | Organiser un grand repas | Les verbes suivis d'une préposition + -ing |
+| 10. À table | R | The neighbourhood feast | Révision des unités 1 à 3 | Révision |
+| 11. Entraide et solidarité | 1 | The snowstorm | S'organiser face à un imprévu | L'obligation au passé |
+| 11. Entraide et solidarité | 2 | The missed chance | Critiquer avec tact | Could have, should have, might have : le reproche |
+| 11. Entraide et solidarité | 3 | The food bank | S'engager bénévolement | Les phrasal verbs à trois éléments |
+| 11. Entraide et solidarité | R | The winter volunteers | Révision des unités 1 à 3 | Révision |
+| 12. Projets et ambitions | 1 | The plans that changed | Parler de projets qui n'ont pas abouti | Le futur dans le passé |
+| 12. Projets et ambitions | 2 | Hopes and expectations | Exprimer espoirs et attentes | Hope, expect, look forward to, wish |
+| 12. Projets et ambitions | 3 | The bucket list | Dresser la liste de ses rêves | Be likely to, be bound to, be about to |
+| 12. Projets et ambitions | R | The list on the fridge | Révision des unités 1 à 3 | Révision |

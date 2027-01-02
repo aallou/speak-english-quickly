@@ -1,0 +1,237 @@
+{
+  "level": "B1+",
+  "module": 10,
+  "module_title_fr": "À table",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m10-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The family recipe",
+  "theme_fr": "Transmettre une recette",
+  "passage": {
+    "title": "The family recipe",
+    "text": "Every Sunday, Giulia's grandmother used to make the same pasta sauce, and the smell filled the whole building. When she moved into a care home, Giulia realised that nobody had ever written the recipe down. So she visited her with a notebook. 'Start with the onions,' her grandmother said. 'Not an onion, the onions. Three of them, chopped very small.' She insisted on olive oil from the south, a pinch of sugar and the patience to let the sauce simmer for two hours. 'The secret is time,' she said. 'People are always in a hurry.' Giulia tried the recipe at home the following weekend. It was good, but something was missing. She called her grandmother, who laughed. 'Did you add the basil at the end? And did you sing while you were cooking?' Giulia still doesn't know if the singing matters, but she always does it now, just in case.",
+    "word_count": 150
+  },
+  "grammar": {
+    "title_fr": "Les articles : a, the et l'absence d'article",
+    "explanation_fr": "A (ou an) présente une chose pour la première fois ou l'une parmi d'autres. The désigne une chose précise, déjà connue ou unique. Sans article, on parle d'une catégorie en général (olive oil, people, time).",
+    "examples_en": [
+      "Not an onion, the onions.",
+      "She insisted on olive oil from the south.",
+      "People are always in a hurry."
+    ],
+    "tip_fr": "Attention au français : « les gens sont pressés » se dit people are in a hurry, sans the, car on parle des gens en général."
+  },
+  "vocabulary": [
+    {
+      "word": "sauce",
+      "part_of_speech": "n.",
+      "form_in_text": "sauce",
+      "definition_en": "a liquid served with food",
+      "translation_fr": "sauce",
+      "example_en": "I love tomato sauce."
+    },
+    {
+      "word": "fill",
+      "part_of_speech": "v.",
+      "form_in_text": "filled",
+      "definition_en": "to make something full",
+      "translation_fr": "remplir",
+      "example_en": "The smell of coffee filled the room."
+    },
+    {
+      "word": "care home",
+      "part_of_speech": "n.",
+      "form_in_text": "care home",
+      "definition_en": "a place where old people live and are looked after",
+      "translation_fr": "maison de retraite",
+      "example_en": "My grandfather lives in a care home.",
+      "variant_us": "nursing home",
+      "variant_uk": "care home"
+    },
+    {
+      "word": "notebook",
+      "part_of_speech": "n.",
+      "form_in_text": "notebook",
+      "definition_en": "a small book for writing in",
+      "translation_fr": "carnet",
+      "example_en": "I always carry a notebook."
+    },
+    {
+      "word": "onion",
+      "part_of_speech": "n.",
+      "form_in_text": "onions",
+      "definition_en": "a round vegetable with a strong smell",
+      "translation_fr": "oignon",
+      "example_en": "Cutting onions makes me cry."
+    },
+    {
+      "word": "chop",
+      "part_of_speech": "v.",
+      "form_in_text": "chopped",
+      "definition_en": "to cut into small pieces",
+      "translation_fr": "hacher, couper en morceaux",
+      "example_en": "Chop the carrots finely."
+    },
+    {
+      "word": "insist on",
+      "part_of_speech": "v.",
+      "form_in_text": "insisted on",
+      "definition_en": "to demand something firmly",
+      "translation_fr": "tenir à, exiger",
+      "example_en": "She insisted on paying."
+    },
+    {
+      "word": "olive oil",
+      "part_of_speech": "n.",
+      "form_in_text": "olive oil",
+      "definition_en": "oil made from olives",
+      "translation_fr": "huile d'olive",
+      "example_en": "Fry the garlic in olive oil."
+    },
+    {
+      "word": "pinch",
+      "part_of_speech": "n.",
+      "form_in_text": "pinch",
+      "definition_en": "a very small amount held between two fingers",
+      "translation_fr": "pincée",
+      "example_en": "Add a pinch of salt."
+    },
+    {
+      "word": "simmer",
+      "part_of_speech": "v.",
+      "form_in_text": "simmer",
+      "definition_en": "to cook gently just below boiling",
+      "translation_fr": "mijoter",
+      "example_en": "Let the soup simmer for an hour."
+    },
+    {
+      "word": "secret",
+      "part_of_speech": "n.",
+      "form_in_text": "secret",
+      "definition_en": "something that other people don't know",
+      "translation_fr": "secret",
+      "example_en": "What's the secret of your success?"
+    },
+    {
+      "word": "in a hurry",
+      "part_of_speech": "expr.",
+      "form_in_text": "in a hurry",
+      "definition_en": "needing to do something quickly",
+      "translation_fr": "pressé",
+      "example_en": "Sorry, I'm in a hurry."
+    },
+    {
+      "word": "missing",
+      "part_of_speech": "adj.",
+      "form_in_text": "missing",
+      "definition_en": "not there, absent",
+      "translation_fr": "manquant",
+      "example_en": "One piece of the puzzle is missing."
+    },
+    {
+      "word": "basil",
+      "part_of_speech": "n.",
+      "form_in_text": "basil",
+      "definition_en": "a herb with a sweet smell",
+      "translation_fr": "basilic",
+      "example_en": "Add fresh basil to the salad."
+    },
+    {
+      "word": "just in case",
+      "part_of_speech": "expr.",
+      "form_in_text": "just in case",
+      "definition_en": "as a precaution",
+      "translation_fr": "au cas où",
+      "example_en": "Take an umbrella, just in case."
+    }
+  ],
+  "speaking_prompts": [
+    "Is there a family recipe you would like to keep?",
+    "Tell me about a meal: which articles do you use for the ingredients, and why?",
+    "Describe your favourite dish and how it is made.",
+    "Is home cooking disappearing? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Every Sunday, Giulia's grandmother used to make the same pasta sauce, and the smell filled the whole building."
+    },
+    {
+      "index": 2,
+      "text": "When she moved into a care home, Giulia realised that nobody had ever written the recipe down."
+    },
+    {
+      "index": 3,
+      "text": "So she visited her with a notebook."
+    },
+    {
+      "index": 4,
+      "text": "'Start with the onions,' her grandmother said."
+    },
+    {
+      "index": 5,
+      "text": "'Not an onion, the onions."
+    },
+    {
+      "index": 6,
+      "text": "Three of them, chopped very small.'"
+    },
+    {
+      "index": 7,
+      "text": "She insisted on olive oil from the south, a pinch of sugar and the patience to let the sauce simmer for two hours."
+    },
+    {
+      "index": 8,
+      "text": "'The secret is time,' she said."
+    },
+    {
+      "index": 9,
+      "text": "'People are always in a hurry.'"
+    },
+    {
+      "index": 10,
+      "text": "Giulia tried the recipe at home the following weekend."
+    },
+    {
+      "index": 11,
+      "text": "It was good, but something was missing."
+    },
+    {
+      "index": 12,
+      "text": "She called her grandmother, who laughed."
+    },
+    {
+      "index": 13,
+      "text": "'Did you add the basil at the end?"
+    },
+    {
+      "index": 14,
+      "text": "And did you sing while you were cooking?'"
+    },
+    {
+      "index": 15,
+      "text": "Giulia still doesn't know if the singing matters, but she always does it now, just in case."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

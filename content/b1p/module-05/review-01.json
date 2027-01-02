@@ -1,0 +1,215 @@
+{
+  "level": "B1+",
+  "module": 5,
+  "module_title_fr": "Consommer autrement",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m05-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "A year without buying new",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "A year without buying new",
+    "text": "Last January, my neighbour Tomás decided to stop buying new things for a whole year. He had made too many impulse buys, and his tiny flat was full. 'I wish I had started earlier,' he told me. Each time something broke, he took it to the repair café at the community centre, where volunteers with amazing skills fixed it for free. Neither his lamp nor his old radio went in the rubbish. For clothing, he built a capsule wardrobe of thirty items that went well together and gave the rest to charity. Both his wallet and his stress levels felt the difference: he spent far less money, and getting dressed became easy. Of course, there were difficult moments. When his phone wore out, he should have bought a second-hand one immediately, but he waited and missed important calls. Either way, he says it was the best year of his life.",
+    "word_count": 150
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "impulse buy",
+      "from_unit": 1
+    },
+    {
+      "word": "tiny",
+      "from_unit": 1
+    },
+    {
+      "word": "if only",
+      "from_unit": 1
+    },
+    {
+      "word": "repair café",
+      "from_unit": 2
+    },
+    {
+      "word": "community centre",
+      "from_unit": 2
+    },
+    {
+      "word": "volunteer",
+      "from_unit": 2
+    },
+    {
+      "word": "skill",
+      "from_unit": 2
+    },
+    {
+      "word": "fix",
+      "from_unit": 2
+    },
+    {
+      "word": "neither",
+      "from_unit": 2
+    },
+    {
+      "word": "both",
+      "from_unit": 2
+    },
+    {
+      "word": "either",
+      "from_unit": 2
+    },
+    {
+      "word": "clothing",
+      "from_unit": 3
+    },
+    {
+      "word": "wardrobe",
+      "from_unit": 3
+    },
+    {
+      "word": "item",
+      "from_unit": 3
+    },
+    {
+      "word": "go well together",
+      "from_unit": 3
+    },
+    {
+      "word": "charity",
+      "from_unit": 3
+    },
+    {
+      "word": "far less",
+      "from_unit": 3
+    },
+    {
+      "word": "get dressed",
+      "from_unit": 3
+    },
+    {
+      "word": "stressful",
+      "from_unit": 3
+    },
+    {
+      "word": "wear out",
+      "from_unit": 3
+    },
+    {
+      "word": "broken",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Regrets",
+      "items": [
+        {
+          "sentence": "I wish I ___ (not buy) so many things.",
+          "answer": "hadn't bought"
+        },
+        {
+          "sentence": "He should ___ (buy) a new phone immediately.",
+          "answer": "have bought"
+        }
+      ]
+    },
+    {
+      "point": "Both, either, neither",
+      "items": [
+        {
+          "sentence": "___ his lamp nor his radio went in the rubbish.",
+          "answer": "Neither"
+        },
+        {
+          "sentence": "___ his wallet and his health improved.",
+          "answer": "Both"
+        }
+      ]
+    },
+    {
+      "point": "Noms indénombrables",
+      "items": [
+        {
+          "sentence": "He gave me some good ___ . (conseil)",
+          "answer": "advice"
+        },
+        {
+          "sentence": "She kept thirty ___ of clothing.",
+          "answer": "pieces"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about something you decided to stop or reduce. Use at least three words from this module.",
+    "Tell me two things you regret buying and what you should have done.",
+    "Describe a second-hand or repaired object that you love.",
+    "Is consuming less the best way to protect the planet? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last January, my neighbour Tomás decided to stop buying new things for a whole year."
+    },
+    {
+      "index": 2,
+      "text": "He had made too many impulse buys, and his tiny flat was full."
+    },
+    {
+      "index": 3,
+      "text": "'I wish I had started earlier,' he told me."
+    },
+    {
+      "index": 4,
+      "text": "Each time something broke, he took it to the repair café at the community centre, where volunteers with amazing skills fixed it for free."
+    },
+    {
+      "index": 5,
+      "text": "Neither his lamp nor his old radio went in the rubbish."
+    },
+    {
+      "index": 6,
+      "text": "For clothing, he built a capsule wardrobe of thirty items that went well together and gave the rest to charity."
+    },
+    {
+      "index": 7,
+      "text": "Both his wallet and his stress levels felt the difference: he spent far less money, and getting dressed became easy."
+    },
+    {
+      "index": 8,
+      "text": "Of course, there were difficult moments."
+    },
+    {
+      "index": 9,
+      "text": "When his phone wore out, he should have bought a second-hand one immediately, but he waited and missed important calls."
+    },
+    {
+      "index": 10,
+      "text": "Either way, he says it was the best year of his life."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

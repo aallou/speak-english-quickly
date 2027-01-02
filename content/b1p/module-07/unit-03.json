@@ -1,0 +1,231 @@
+{
+  "level": "B1+",
+  "module": 7,
+  "module_title_fr": "Sport et dépassement de soi",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m07-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "The comeback",
+  "theme_fr": "Revenir après un échec",
+  "passage": {
+    "title": "The comeback",
+    "text": "At twenty, Nina was one of the best young tennis players in her country. Then, during an important tournament, she injured her shoulder badly. The doctors said she might never play professionally again. She spent a year in rehabilitation, doing boring exercises every day. Many sponsors abandoned her, and some journalists wrote that her career was over. Nina felt angry and lost. 'I'll show them,' she promised herself. She changed her technique to protect her shoulder and hired a new coach, who focused on her mental strength. Her first matches back were painful: she lost in the first round four times in a row. But she kept going. Eighteen months after the injury, she reached the semi-final of a major competition. She didn't win, but the crowd gave her a standing ovation. 'The result didn't matter,' she says. 'I had proved to myself that I could come back.'",
+    "word_count": 148
+  },
+  "grammar": {
+    "title_fr": "Les mots de liaison pour raconter",
+    "explanation_fr": "Pour organiser un récit, on utilise des connecteurs de temps (then, eventually, after, during), de contraste (but, however, still) et de conséquence (so, as a result). During s'utilise avec un nom (during the tournament), while avec une proposition (while she was playing).",
+    "examples_en": [
+      "During an important tournament, she injured her shoulder.",
+      "But she kept going.",
+      "Eighteen months after the injury, she reached the semi-final."
+    ],
+    "tip_fr": "Ne dites pas during three years pour une durée : on dit for three years."
+  },
+  "vocabulary": [
+    {
+      "word": "tournament",
+      "part_of_speech": "n.",
+      "form_in_text": "tournament",
+      "definition_en": "a competition with many games",
+      "translation_fr": "tournoi",
+      "example_en": "He won the chess tournament."
+    },
+    {
+      "word": "injure",
+      "part_of_speech": "v.",
+      "form_in_text": "injured",
+      "definition_en": "to hurt a part of your body",
+      "translation_fr": "blesser",
+      "example_en": "She injured her back."
+    },
+    {
+      "word": "shoulder",
+      "part_of_speech": "n.",
+      "form_in_text": "shoulder",
+      "definition_en": "the part between your neck and your arm",
+      "translation_fr": "épaule",
+      "example_en": "My shoulder hurts."
+    },
+    {
+      "word": "professionally",
+      "part_of_speech": "adv.",
+      "form_in_text": "professionally",
+      "definition_en": "as a paid job",
+      "translation_fr": "professionnellement",
+      "example_en": "He plays football professionally."
+    },
+    {
+      "word": "rehabilitation",
+      "part_of_speech": "n.",
+      "form_in_text": "rehabilitation",
+      "definition_en": "treatment to recover after an injury",
+      "translation_fr": "rééducation",
+      "example_en": "After the accident, he needed months of rehabilitation."
+    },
+    {
+      "word": "sponsor",
+      "part_of_speech": "n.",
+      "form_in_text": "sponsors",
+      "definition_en": "a company that pays an athlete",
+      "translation_fr": "sponsor",
+      "example_en": "The team has a new sponsor."
+    },
+    {
+      "word": "abandon",
+      "part_of_speech": "v.",
+      "form_in_text": "abandoned",
+      "definition_en": "to leave someone without help",
+      "translation_fr": "abandonner",
+      "example_en": "They abandoned the project."
+    },
+    {
+      "word": "career",
+      "part_of_speech": "n.",
+      "form_in_text": "career",
+      "definition_en": "the series of jobs in your working life",
+      "translation_fr": "carrière",
+      "example_en": "She had a long career in music."
+    },
+    {
+      "word": "technique",
+      "part_of_speech": "n.",
+      "form_in_text": "technique",
+      "definition_en": "a way of doing something that needs skill",
+      "translation_fr": "technique",
+      "example_en": "His swimming technique is perfect."
+    },
+    {
+      "word": "hire",
+      "part_of_speech": "v.",
+      "form_in_text": "hired",
+      "definition_en": "to employ someone",
+      "translation_fr": "engager, embaucher",
+      "example_en": "We hired a new designer."
+    },
+    {
+      "word": "focus on",
+      "part_of_speech": "v.",
+      "form_in_text": "focused on",
+      "definition_en": "to give all your attention to something",
+      "translation_fr": "se concentrer sur",
+      "example_en": "Focus on your breathing."
+    },
+    {
+      "word": "round",
+      "part_of_speech": "n.",
+      "form_in_text": "round",
+      "definition_en": "one stage of a competition",
+      "translation_fr": "tour",
+      "example_en": "They lost in the second round."
+    },
+    {
+      "word": "keep going",
+      "part_of_speech": "v.",
+      "form_in_text": "kept going",
+      "definition_en": "to continue despite difficulties",
+      "translation_fr": "persévérer, continuer",
+      "example_en": "It's hard, but keep going!"
+    },
+    {
+      "word": "semi-final",
+      "part_of_speech": "n.",
+      "form_in_text": "semi-final",
+      "definition_en": "one of the two games before the final",
+      "translation_fr": "demi-finale",
+      "example_en": "They reached the semi-final."
+    },
+    {
+      "word": "standing ovation",
+      "part_of_speech": "n.",
+      "form_in_text": "standing ovation",
+      "definition_en": "when the audience stands up to applaud",
+      "translation_fr": "ovation debout",
+      "example_en": "The actor received a standing ovation."
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a time you came back after a failure.",
+    "Tell a short story about a difficult year, using during, then, but and eventually.",
+    "Describe a sportsperson you admire.",
+    "Do athletes earn too much money? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "At twenty, Nina was one of the best young tennis players in her country."
+    },
+    {
+      "index": 2,
+      "text": "Then, during an important tournament, she injured her shoulder badly."
+    },
+    {
+      "index": 3,
+      "text": "The doctors said she might never play professionally again."
+    },
+    {
+      "index": 4,
+      "text": "She spent a year in rehabilitation, doing boring exercises every day."
+    },
+    {
+      "index": 5,
+      "text": "Many sponsors abandoned her, and some journalists wrote that her career was over."
+    },
+    {
+      "index": 6,
+      "text": "Nina felt angry and lost."
+    },
+    {
+      "index": 7,
+      "text": "'I'll show them,' she promised herself."
+    },
+    {
+      "index": 8,
+      "text": "She changed her technique to protect her shoulder and hired a new coach, who focused on her mental strength."
+    },
+    {
+      "index": 9,
+      "text": "Her first matches back were painful: she lost in the first round four times in a row."
+    },
+    {
+      "index": 10,
+      "text": "But she kept going."
+    },
+    {
+      "index": 11,
+      "text": "Eighteen months after the injury, she reached the semi-final of a major competition."
+    },
+    {
+      "index": 12,
+      "text": "She didn't win, but the crowd gave her a standing ovation."
+    },
+    {
+      "index": 13,
+      "text": "'The result didn't matter,' she says."
+    },
+    {
+      "index": 14,
+      "text": "'I had proved to myself that I could come back.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

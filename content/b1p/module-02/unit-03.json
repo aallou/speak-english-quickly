@@ -1,0 +1,223 @@
+{
+  "level": "B1+",
+  "module": 2,
+  "module_title_fr": "Carrière et ambitions",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m02-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Two paths",
+  "theme_fr": "Comparer deux expériences professionnelles",
+  "passage": {
+    "title": "Two paths",
+    "text": "Lucie and her twin brother Marc have made very different choices. Lucie has worked for the same bank since she left university. She has been promoted three times and she has just bought a flat. Marc, on the other hand, has been travelling and changing jobs for ten years. He has been teaching English in Vietnam, working on a farm in New Zealand and guiding tourists in Iceland. He hasn't saved much money, but he has collected amazing stories. At family dinners, their parents sometimes compare them. 'Lucie has been so sensible,' their father says. 'Marc has been having fun.' But the twins don't see it that way. Lucie envies her brother's freedom, and Marc sometimes wishes he had a stable home. Recently, they have been talking about a project together: a small guesthouse in the mountains, where Lucie would manage the money and Marc would welcome the guests.",
+    "word_count": 149
+  },
+  "grammar": {
+    "title_fr": "Present perfect simple ou continu",
+    "explanation_fr": "Le present perfect simple insiste sur le résultat ou le nombre de fois (she has been promoted three times). Le present perfect continu insiste sur la durée ou la répétition d'une activité, souvent encore en cours (he has been travelling for ten years).",
+    "examples_en": [
+      "She has been promoted three times.",
+      "He has been travelling and changing jobs for ten years.",
+      "Recently, they have been talking about a project together."
+    ],
+    "tip_fr": "Question de résultat : How many countries have you visited? Question de durée : How long have you been travelling?"
+  },
+  "vocabulary": [
+    {
+      "word": "twin",
+      "part_of_speech": "n.",
+      "form_in_text": "twin",
+      "definition_en": "one of two children born at the same time",
+      "translation_fr": "jumeau",
+      "example_en": "She has a twin sister."
+    },
+    {
+      "word": "choice",
+      "part_of_speech": "n.",
+      "form_in_text": "choices",
+      "definition_en": "a decision about what to do",
+      "translation_fr": "choix",
+      "example_en": "You made the right choice."
+    },
+    {
+      "word": "promote",
+      "part_of_speech": "v.",
+      "form_in_text": "promoted",
+      "definition_en": "to give someone a higher position at work",
+      "translation_fr": "promouvoir",
+      "example_en": "He was promoted to manager."
+    },
+    {
+      "word": "on the other hand",
+      "part_of_speech": "expr.",
+      "form_in_text": "on the other hand",
+      "definition_en": "used to give a different point of view",
+      "translation_fr": "d'un autre côté, en revanche",
+      "example_en": "The city is exciting. On the other hand, it's expensive."
+    },
+    {
+      "word": "guide",
+      "part_of_speech": "v.",
+      "form_in_text": "guiding",
+      "definition_en": "to show someone the way, especially tourists",
+      "translation_fr": "guider",
+      "example_en": "She guides tourists around Rome."
+    },
+    {
+      "word": "collect",
+      "part_of_speech": "v.",
+      "form_in_text": "collected",
+      "definition_en": "to bring together many things",
+      "translation_fr": "collectionner, accumuler",
+      "example_en": "He collects old coins."
+    },
+    {
+      "word": "compare",
+      "part_of_speech": "v.",
+      "form_in_text": "compare",
+      "definition_en": "to look at the differences between things",
+      "translation_fr": "comparer",
+      "example_en": "Don't compare yourself to others."
+    },
+    {
+      "word": "sensible",
+      "part_of_speech": "adj.",
+      "form_in_text": "sensible",
+      "definition_en": "reasonable and practical",
+      "translation_fr": "raisonnable, sensé",
+      "example_en": "That's a sensible decision."
+    },
+    {
+      "word": "have fun",
+      "part_of_speech": "expr.",
+      "form_in_text": "having fun",
+      "definition_en": "to enjoy yourself",
+      "translation_fr": "s'amuser",
+      "example_en": "We had fun at the party."
+    },
+    {
+      "word": "see it that way",
+      "part_of_speech": "expr.",
+      "form_in_text": "see it that way",
+      "definition_en": "to have that opinion",
+      "translation_fr": "voir les choses ainsi",
+      "example_en": "I don't see it that way at all."
+    },
+    {
+      "word": "envy",
+      "part_of_speech": "v.",
+      "form_in_text": "envies",
+      "definition_en": "to want what someone else has",
+      "translation_fr": "envier",
+      "example_en": "I envy your patience."
+    },
+    {
+      "word": "freedom",
+      "part_of_speech": "n.",
+      "form_in_text": "freedom",
+      "definition_en": "the ability to do what you want",
+      "translation_fr": "liberté",
+      "example_en": "Teenagers want more freedom."
+    },
+    {
+      "word": "stable",
+      "part_of_speech": "adj.",
+      "form_in_text": "stable",
+      "definition_en": "not likely to change",
+      "translation_fr": "stable",
+      "example_en": "He wants a stable job."
+    },
+    {
+      "word": "guesthouse",
+      "part_of_speech": "n.",
+      "form_in_text": "guesthouse",
+      "definition_en": "a small hotel, often in a private house",
+      "translation_fr": "maison d'hôtes",
+      "example_en": "We stayed in a lovely guesthouse."
+    },
+    {
+      "word": "welcome",
+      "part_of_speech": "v.",
+      "form_in_text": "welcome",
+      "definition_en": "to greet someone in a friendly way",
+      "translation_fr": "accueillir",
+      "example_en": "They welcomed us with a big meal."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you made the same choices as your brothers, sisters or friends?",
+    "Tell me what you have done this year and what you have been doing recently.",
+    "Describe a person who lives a very different life from you.",
+    "Is security more important than freedom? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Lucie and her twin brother Marc have made very different choices."
+    },
+    {
+      "index": 2,
+      "text": "Lucie has worked for the same bank since she left university."
+    },
+    {
+      "index": 3,
+      "text": "She has been promoted three times and she has just bought a flat."
+    },
+    {
+      "index": 4,
+      "text": "Marc, on the other hand, has been travelling and changing jobs for ten years."
+    },
+    {
+      "index": 5,
+      "text": "He has been teaching English in Vietnam, working on a farm in New Zealand and guiding tourists in Iceland."
+    },
+    {
+      "index": 6,
+      "text": "He hasn't saved much money, but he has collected amazing stories."
+    },
+    {
+      "index": 7,
+      "text": "At family dinners, their parents sometimes compare them."
+    },
+    {
+      "index": 8,
+      "text": "'Lucie has been so sensible,' their father says."
+    },
+    {
+      "index": 9,
+      "text": "'Marc has been having fun.'"
+    },
+    {
+      "index": 10,
+      "text": "But the twins don't see it that way."
+    },
+    {
+      "index": 11,
+      "text": "Lucie envies her brother's freedom, and Marc sometimes wishes he had a stable home."
+    },
+    {
+      "index": 12,
+      "text": "Recently, they have been talking about a project together: a small guesthouse in the mountains, where Lucie would manage the money and Marc would welcome the guests."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

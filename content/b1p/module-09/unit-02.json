@@ -1,0 +1,223 @@
+{
+  "level": "B1+",
+  "module": 9,
+  "module_title_fr": "Se loger",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m09-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The renovation",
+  "theme_fr": "Rénover une vieille maison",
+  "passage": {
+    "title": "The renovation",
+    "text": "Tom and Ayesha bought an old farmhouse in Brittany two years ago, and they are renovating it themselves. It's a long project. By next summer, they will have replaced the roof and installed new windows. By the end of next year, they will have finished the kitchen, if everything goes to plan. Of course, nothing ever goes to plan. Last winter, they discovered that the walls were damp, and they had to stop everything for three months. Their savings are shrinking, and they argue about every decision, from the colour of the tiles to the position of the sink. Still, they love the house. In the evenings, they sit by the fireplace, covered in dust, and imagine the future. 'In five years, we will have turned it into a real home,' Ayesha says. 'Or we will have got divorced,' Tom jokes. 'Probably both,' she laughs.",
+    "word_count": 145
+  },
+  "grammar": {
+    "title_fr": "Le futur antérieur (future perfect)",
+    "explanation_fr": "Le future perfect (will have + participe passé) décrit une action qui sera terminée avant un moment précis du futur. On l'utilise souvent avec by (d'ici à), by the time ou in + durée.",
+    "examples_en": [
+      "By next summer, they will have replaced the roof.",
+      "By the end of next year, they will have finished the kitchen.",
+      "In five years, we will have turned it into a real home."
+    ],
+    "tip_fr": "Comparez : next summer, we will replace the roof (on le fera à ce moment-là) et by next summer, we will have replaced it (ce sera déjà fait)."
+  },
+  "vocabulary": [
+    {
+      "word": "farmhouse",
+      "part_of_speech": "n.",
+      "form_in_text": "farmhouse",
+      "definition_en": "a house on a farm",
+      "translation_fr": "ferme, maison de campagne",
+      "example_en": "They live in an old stone farmhouse."
+    },
+    {
+      "word": "renovate",
+      "part_of_speech": "v.",
+      "form_in_text": "renovating",
+      "definition_en": "to repair and improve an old building",
+      "translation_fr": "rénover",
+      "example_en": "They renovated the whole flat."
+    },
+    {
+      "word": "roof",
+      "part_of_speech": "n.",
+      "form_in_text": "roof",
+      "definition_en": "the top covering of a building",
+      "translation_fr": "toit",
+      "example_en": "The roof needs repairing."
+    },
+    {
+      "word": "install",
+      "part_of_speech": "v.",
+      "form_in_text": "installed",
+      "definition_en": "to put equipment in place",
+      "translation_fr": "installer",
+      "example_en": "We installed solar panels."
+    },
+    {
+      "word": "go to plan",
+      "part_of_speech": "expr.",
+      "form_in_text": "goes to plan",
+      "definition_en": "to happen as planned",
+      "translation_fr": "se passer comme prévu",
+      "example_en": "If all goes to plan, we'll finish in May."
+    },
+    {
+      "word": "damp",
+      "part_of_speech": "adj.",
+      "form_in_text": "damp",
+      "definition_en": "slightly wet, often in a bad way",
+      "translation_fr": "humide",
+      "example_en": "The cellar is cold and damp."
+    },
+    {
+      "word": "shrink",
+      "part_of_speech": "v.",
+      "form_in_text": "shrinking",
+      "definition_en": "to become smaller",
+      "translation_fr": "diminuer, rétrécir",
+      "example_en": "My jumper shrank in the wash."
+    },
+    {
+      "word": "argue",
+      "part_of_speech": "v.",
+      "form_in_text": "argue",
+      "definition_en": "to disagree angrily",
+      "translation_fr": "se disputer",
+      "example_en": "They argue about money."
+    },
+    {
+      "word": "tile",
+      "part_of_speech": "n.",
+      "form_in_text": "tiles",
+      "definition_en": "a flat square piece used on floors, walls or roofs",
+      "translation_fr": "carreau, tuile",
+      "example_en": "We chose blue tiles for the bathroom."
+    },
+    {
+      "word": "sink",
+      "part_of_speech": "n.",
+      "form_in_text": "sink",
+      "definition_en": "a basin with taps, used for washing",
+      "translation_fr": "évier, lavabo",
+      "example_en": "Put the dishes in the sink."
+    },
+    {
+      "word": "fireplace",
+      "part_of_speech": "n.",
+      "form_in_text": "fireplace",
+      "definition_en": "a place in a wall for a fire",
+      "translation_fr": "cheminée",
+      "example_en": "We sat in front of the fireplace."
+    },
+    {
+      "word": "dust",
+      "part_of_speech": "n.",
+      "form_in_text": "dust",
+      "definition_en": "very small dry pieces of dirt",
+      "translation_fr": "poussière",
+      "example_en": "The furniture is covered in dust."
+    },
+    {
+      "word": "turn into",
+      "part_of_speech": "v.",
+      "form_in_text": "turned it into",
+      "definition_en": "to change something into something else",
+      "translation_fr": "transformer en",
+      "example_en": "They turned the garage into an office."
+    },
+    {
+      "word": "get divorced",
+      "part_of_speech": "v.",
+      "form_in_text": "got divorced",
+      "definition_en": "to legally end a marriage",
+      "translation_fr": "divorcer",
+      "example_en": "Her parents got divorced when she was ten."
+    },
+    {
+      "word": "probably",
+      "part_of_speech": "adv.",
+      "form_in_text": "Probably",
+      "definition_en": "very likely",
+      "translation_fr": "probablement",
+      "example_en": "It will probably rain."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever renovated or decorated a home? How did it go?",
+    "What will you have done by the end of this year?",
+    "Describe an old building you love.",
+    "Is it better to buy an old house or a new one? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Tom and Ayesha bought an old farmhouse in Brittany two years ago, and they are renovating it themselves."
+    },
+    {
+      "index": 2,
+      "text": "It's a long project."
+    },
+    {
+      "index": 3,
+      "text": "By next summer, they will have replaced the roof and installed new windows."
+    },
+    {
+      "index": 4,
+      "text": "By the end of next year, they will have finished the kitchen, if everything goes to plan."
+    },
+    {
+      "index": 5,
+      "text": "Of course, nothing ever goes to plan."
+    },
+    {
+      "index": 6,
+      "text": "Last winter, they discovered that the walls were damp, and they had to stop everything for three months."
+    },
+    {
+      "index": 7,
+      "text": "Their savings are shrinking, and they argue about every decision, from the colour of the tiles to the position of the sink."
+    },
+    {
+      "index": 8,
+      "text": "Still, they love the house."
+    },
+    {
+      "index": 9,
+      "text": "In the evenings, they sit by the fireplace, covered in dust, and imagine the future."
+    },
+    {
+      "index": 10,
+      "text": "'In five years, we will have turned it into a real home,' Ayesha says."
+    },
+    {
+      "index": 11,
+      "text": "'Or we will have got divorced,' Tom jokes."
+    },
+    {
+      "index": 12,
+      "text": "'Probably both,' she laughs."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

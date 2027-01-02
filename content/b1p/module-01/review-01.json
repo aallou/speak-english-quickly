@@ -1,0 +1,255 @@
+{
+  "level": "B1+",
+  "module": 1,
+  "module_title_fr": "Qui suis-je ?",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m01-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Not what I expected",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Not what I expected",
+    "text": "Last summer, I took a flight to Dublin to stay with a new flatmate I had met online. At the airport, my suitcase didn't appear on the baggage belt, and I felt confused and extremely worried. I went to lost property and described it: a large, old, blue suitcase with a red ribbon on the handle. The officer frowned, and I was tired of waiting. Then my flatmate, Rory, arrived. My first impression was that he seemed rude, because he hardly spoke. But in the car, he politely handed me a sandwich and a towel, because I was soaked from the rain. He was just shy. That evening, he cooked a fascinating recipe from his grandmother, full of garlic. I was amazed. The next day, the airline called: my luggage had gone to Paris by mistake. I learnt not to judge people far too quickly.",
+    "word_count": 145
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "flight",
+      "from_unit": 3
+    },
+    {
+      "word": "flatmate",
+      "from_unit": 1
+    },
+    {
+      "word": "suitcase",
+      "from_unit": 3
+    },
+    {
+      "word": "appear",
+      "from_unit": 3
+    },
+    {
+      "word": "baggage belt",
+      "from_unit": 3
+    },
+    {
+      "word": "confused",
+      "from_unit": 2
+    },
+    {
+      "word": "extremely",
+      "from_unit": 1
+    },
+    {
+      "word": "lost property",
+      "from_unit": 3
+    },
+    {
+      "word": "describe",
+      "from_unit": 3
+    },
+    {
+      "word": "ribbon",
+      "from_unit": 3
+    },
+    {
+      "word": "handle",
+      "from_unit": 3
+    },
+    {
+      "word": "frown",
+      "from_unit": 3
+    },
+    {
+      "word": "be tired of",
+      "from_unit": 2
+    },
+    {
+      "word": "first impression",
+      "from_unit": 1
+    },
+    {
+      "word": "seem",
+      "from_unit": 1
+    },
+    {
+      "word": "rude",
+      "from_unit": 1
+    },
+    {
+      "word": "politely",
+      "from_unit": 2
+    },
+    {
+      "word": "hand",
+      "from_unit": 1
+    },
+    {
+      "word": "towel",
+      "from_unit": 1
+    },
+    {
+      "word": "soaked",
+      "from_unit": 1
+    },
+    {
+      "word": "shy",
+      "from_unit": 1
+    },
+    {
+      "word": "fascinating",
+      "from_unit": 2
+    },
+    {
+      "word": "recipe",
+      "from_unit": 1
+    },
+    {
+      "word": "garlic",
+      "from_unit": 1
+    },
+    {
+      "word": "amazed",
+      "from_unit": 2
+    },
+    {
+      "word": "luggage",
+      "from_unit": 3
+    },
+    {
+      "word": "by mistake",
+      "from_unit": 3
+    },
+    {
+      "word": "judge",
+      "from_unit": 1
+    },
+    {
+      "word": "far too",
+      "from_unit": 1
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Verbes d'état et d'action",
+      "items": [
+        {
+          "sentence": "At first, he ___ (seem) rude.",
+          "answer": "seemed"
+        },
+        {
+          "sentence": "I ___ (think) of visiting him again next year.",
+          "answer": "am thinking"
+        }
+      ]
+    },
+    {
+      "point": "Adjectifs en -ed et -ing",
+      "items": [
+        {
+          "sentence": "The waiting was ___ (bore).",
+          "answer": "boring"
+        },
+        {
+          "sentence": "I was ___ (amaze) by his cooking.",
+          "answer": "amazed"
+        }
+      ]
+    },
+    {
+      "point": "L'ordre des adjectifs",
+      "items": [
+        {
+          "sentence": "a (blue / large / old) suitcase",
+          "answer": "a large old blue suitcase"
+        },
+        {
+          "sentence": "a (wool / beautiful / red) scarf",
+          "answer": "a beautiful red wool scarf"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell the story of a trip that didn't start well. Use at least three words from this module.",
+    "Describe yourself using state verbs: what do you like, know and believe?",
+    "Describe an object you would take on a desert island, with three adjectives.",
+    "Do people change, or do we just get to know them better? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last summer, I took a flight to Dublin to stay with a new flatmate I had met online."
+    },
+    {
+      "index": 2,
+      "text": "At the airport, my suitcase didn't appear on the baggage belt, and I felt confused and extremely worried."
+    },
+    {
+      "index": 3,
+      "text": "I went to lost property and described it: a large, old, blue suitcase with a red ribbon on the handle."
+    },
+    {
+      "index": 4,
+      "text": "The officer frowned, and I was tired of waiting."
+    },
+    {
+      "index": 5,
+      "text": "Then my flatmate, Rory, arrived."
+    },
+    {
+      "index": 6,
+      "text": "My first impression was that he seemed rude, because he hardly spoke."
+    },
+    {
+      "index": 7,
+      "text": "But in the car, he politely handed me a sandwich and a towel, because I was soaked from the rain."
+    },
+    {
+      "index": 8,
+      "text": "He was just shy."
+    },
+    {
+      "index": 9,
+      "text": "That evening, he cooked a fascinating recipe from his grandmother, full of garlic."
+    },
+    {
+      "index": 10,
+      "text": "I was amazed."
+    },
+    {
+      "index": 11,
+      "text": "The next day, the airline called: my luggage had gone to Paris by mistake."
+    },
+    {
+      "index": 12,
+      "text": "I learnt not to judge people far too quickly."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

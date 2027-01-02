@@ -1,0 +1,223 @@
+{
+  "level": "B1+",
+  "module": 4,
+  "module_title_fr": "Grands voyages",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m04-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "If we hadn't missed the ferry",
+  "theme_fr": "Imaginer un passé différent",
+  "passage": {
+    "title": "If we hadn't missed the ferry",
+    "text": "Three years ago, Clara and her friend Inès were backpacking around Greece. One morning, they overslept and missed the ferry to Santorini by five minutes. They were furious. If they had set an alarm, they would have caught it. Instead, they had to spend a day on a small island they had never heard of. They wandered into a tiny harbour restaurant run by a fisherman and his son, Nikos. The food was delicious, and Nikos offered to show them a hidden beach. If they hadn't missed the ferry, they would never have seen that beach. And Clara would never have met Nikos. Today, they are married and run the restaurant together. Inès visits every summer and jokes that she deserves a medal. 'If I had woken you up that morning,' she says, 'you would still be single.'",
+    "word_count": 138
+  },
+  "grammar": {
+    "title_fr": "Le troisième conditionnel (third conditional)",
+    "explanation_fr": "Pour imaginer un passé différent, avec ses conséquences imaginaires, on utilise if + past perfect, puis would have + participe passé. On l'emploie pour les regrets, les reproches ou les coups de chance.",
+    "examples_en": [
+      "If they had set an alarm, they would have caught it.",
+      "If they hadn't missed the ferry, they would never have seen that beach.",
+      "Clara would never have met Nikos."
+    ],
+    "tip_fr": "Dans la dernière phrase de l'histoire, la conséquence est au présent (you would still be single) : c'est un conditionnel mixte, possible quand le résultat dure aujourd'hui."
+  },
+  "vocabulary": [
+    {
+      "word": "backpack",
+      "part_of_speech": "v.",
+      "form_in_text": "backpacking",
+      "definition_en": "to travel cheaply with a bag on your back",
+      "translation_fr": "voyager sac au dos",
+      "example_en": "They backpacked through Asia."
+    },
+    {
+      "word": "oversleep",
+      "part_of_speech": "v.",
+      "form_in_text": "overslept",
+      "definition_en": "to sleep longer than you planned",
+      "translation_fr": "ne pas se réveiller à temps",
+      "example_en": "I overslept and missed the bus."
+    },
+    {
+      "word": "ferry",
+      "part_of_speech": "n.",
+      "form_in_text": "ferry",
+      "definition_en": "a boat that carries people and cars",
+      "translation_fr": "ferry",
+      "example_en": "We took the ferry to Corsica."
+    },
+    {
+      "word": "furious",
+      "part_of_speech": "adj.",
+      "form_in_text": "furious",
+      "definition_en": "extremely angry",
+      "translation_fr": "furieux",
+      "example_en": "She was furious with me."
+    },
+    {
+      "word": "alarm",
+      "part_of_speech": "n.",
+      "form_in_text": "alarm",
+      "definition_en": "a clock or phone sound that wakes you up",
+      "translation_fr": "réveil, alarme",
+      "example_en": "I set my alarm for seven."
+    },
+    {
+      "word": "catch",
+      "part_of_speech": "v.",
+      "form_in_text": "caught",
+      "definition_en": "to get on a bus, train or boat in time",
+      "translation_fr": "attraper (un transport)",
+      "example_en": "We caught the last train."
+    },
+    {
+      "word": "hear of",
+      "part_of_speech": "v.",
+      "form_in_text": "heard of",
+      "definition_en": "to know that something exists",
+      "translation_fr": "entendre parler de",
+      "example_en": "I've never heard of that band."
+    },
+    {
+      "word": "wander",
+      "part_of_speech": "v.",
+      "form_in_text": "wandered",
+      "definition_en": "to walk slowly without a clear direction",
+      "translation_fr": "flâner, errer",
+      "example_en": "We wandered around the old town."
+    },
+    {
+      "word": "run",
+      "part_of_speech": "v.",
+      "form_in_text": "run by",
+      "definition_en": "to manage a business",
+      "translation_fr": "tenir, gérer",
+      "example_en": "She runs a small hotel."
+    },
+    {
+      "word": "fisherman",
+      "part_of_speech": "n.",
+      "form_in_text": "fisherman",
+      "definition_en": "a person who catches fish as a job",
+      "translation_fr": "pêcheur",
+      "example_en": "The fisherman sold us fresh fish."
+    },
+    {
+      "word": "delicious",
+      "part_of_speech": "adj.",
+      "form_in_text": "delicious",
+      "definition_en": "tasting very good",
+      "translation_fr": "délicieux",
+      "example_en": "This cake is delicious."
+    },
+    {
+      "word": "hidden",
+      "part_of_speech": "adj.",
+      "form_in_text": "hidden",
+      "definition_en": "difficult to find",
+      "translation_fr": "caché",
+      "example_en": "We found a hidden path."
+    },
+    {
+      "word": "married",
+      "part_of_speech": "adj.",
+      "form_in_text": "married",
+      "definition_en": "having a husband or wife",
+      "translation_fr": "marié",
+      "example_en": "They have been married for ten years."
+    },
+    {
+      "word": "deserve",
+      "part_of_speech": "v.",
+      "form_in_text": "deserves",
+      "definition_en": "to have earned something",
+      "translation_fr": "mériter",
+      "example_en": "You deserve a holiday."
+    },
+    {
+      "word": "single",
+      "part_of_speech": "adj.",
+      "form_in_text": "single",
+      "definition_en": "not married or in a relationship",
+      "translation_fr": "célibataire",
+      "example_en": "He's still single."
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a lucky accident in your life.",
+    "What would have happened if you had made a different choice at some point? Use the third conditional.",
+    "Describe an island or a beach you remember.",
+    "Do you believe in luck or destiny? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Three years ago, Clara and her friend Inès were backpacking around Greece."
+    },
+    {
+      "index": 2,
+      "text": "One morning, they overslept and missed the ferry to Santorini by five minutes."
+    },
+    {
+      "index": 3,
+      "text": "They were furious."
+    },
+    {
+      "index": 4,
+      "text": "If they had set an alarm, they would have caught it."
+    },
+    {
+      "index": 5,
+      "text": "Instead, they had to spend a day on a small island they had never heard of."
+    },
+    {
+      "index": 6,
+      "text": "They wandered into a tiny harbour restaurant run by a fisherman and his son, Nikos."
+    },
+    {
+      "index": 7,
+      "text": "The food was delicious, and Nikos offered to show them a hidden beach."
+    },
+    {
+      "index": 8,
+      "text": "If they hadn't missed the ferry, they would never have seen that beach."
+    },
+    {
+      "index": 9,
+      "text": "And Clara would never have met Nikos."
+    },
+    {
+      "index": 10,
+      "text": "Today, they are married and run the restaurant together."
+    },
+    {
+      "index": 11,
+      "text": "Inès visits every summer and jokes that she deserves a medal."
+    },
+    {
+      "index": 12,
+      "text": "'If I had woken you up that morning,' she says, 'you would still be single.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

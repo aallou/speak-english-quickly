@@ -1,0 +1,223 @@
+{
+  "level": "B1+",
+  "module": 7,
+  "module_title_fr": "Sport et dépassement de soi",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m07-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Climbing despite the fear",
+  "theme_fr": "Surmonter une peur",
+  "passage": {
+    "title": "Climbing despite the fear",
+    "text": "Ever since she was a child, Fatou has been terrified of heights. She couldn't even climb a ladder without feeling dizzy. Despite this, last year she accepted her colleagues' invitation to an indoor climbing centre. In spite of her fear, she put on the harness and listened carefully to the instructor. The first wall was only five metres high, but her hands were sweating. Although she reached the top, she refused to look down. Her colleagues cheered anyway. She went back the next week, and the week after that. Despite a few bad moments, she slowly began to trust the rope and her own body. Six months later, she climbed a real cliff by the sea. 'I'm still afraid,' she admits, 'but fear doesn't decide for me anymore.' She now goes climbing every Saturday, and she has even persuaded her brother, who is afraid of spiders, to join her.",
+    "word_count": 149
+  },
+  "grammar": {
+    "title_fr": "Despite, in spite of, although",
+    "explanation_fr": "Despite et in spite of (« malgré ») sont suivis d'un nom, d'un pronom ou d'un verbe en -ing. Although (« bien que ») est suivi d'une proposition complète avec sujet et verbe.",
+    "examples_en": [
+      "Despite this, she accepted the invitation.",
+      "In spite of her fear, she put on the harness.",
+      "Although she reached the top, she refused to look down."
+    ],
+    "tip_fr": "On dit despite the rain ou although it was raining, jamais despite it was raining."
+  },
+  "vocabulary": [
+    {
+      "word": "heights",
+      "part_of_speech": "n.",
+      "form_in_text": "heights",
+      "definition_en": "high places",
+      "translation_fr": "hauteur, le vide",
+      "example_en": "I'm afraid of heights."
+    },
+    {
+      "word": "ladder",
+      "part_of_speech": "n.",
+      "form_in_text": "ladder",
+      "definition_en": "a set of steps you carry to reach high places",
+      "translation_fr": "échelle",
+      "example_en": "He climbed the ladder to fix the roof."
+    },
+    {
+      "word": "dizzy",
+      "part_of_speech": "adj.",
+      "form_in_text": "dizzy",
+      "definition_en": "feeling that everything is turning around you",
+      "translation_fr": "pris de vertige",
+      "example_en": "I felt dizzy on the roof."
+    },
+    {
+      "word": "despite",
+      "part_of_speech": "prep.",
+      "form_in_text": "Despite",
+      "definition_en": "without being stopped by something",
+      "translation_fr": "malgré",
+      "example_en": "Despite the rain, we went out."
+    },
+    {
+      "word": "indoor",
+      "part_of_speech": "adj.",
+      "form_in_text": "indoor",
+      "definition_en": "inside a building",
+      "translation_fr": "couvert, en salle",
+      "example_en": "There's an indoor pool near my house."
+    },
+    {
+      "word": "in spite of",
+      "part_of_speech": "prep.",
+      "form_in_text": "In spite of",
+      "definition_en": "despite",
+      "translation_fr": "en dépit de, malgré",
+      "example_en": "In spite of the noise, I slept well."
+    },
+    {
+      "word": "harness",
+      "part_of_speech": "n.",
+      "form_in_text": "harness",
+      "definition_en": "straps that hold a person safely",
+      "translation_fr": "baudrier, harnais",
+      "example_en": "Check your harness before climbing."
+    },
+    {
+      "word": "sweat",
+      "part_of_speech": "v.",
+      "form_in_text": "sweating",
+      "definition_en": "to lose water through your skin when hot or nervous",
+      "translation_fr": "transpirer",
+      "example_en": "I was sweating after the run."
+    },
+    {
+      "word": "although",
+      "part_of_speech": "conj.",
+      "form_in_text": "Although",
+      "definition_en": "despite the fact that",
+      "translation_fr": "bien que",
+      "example_en": "Although he was tired, he kept working."
+    },
+    {
+      "word": "cheer",
+      "part_of_speech": "v.",
+      "form_in_text": "cheered",
+      "definition_en": "to shout to encourage someone",
+      "translation_fr": "applaudir, encourager",
+      "example_en": "The fans cheered loudly."
+    },
+    {
+      "word": "anyway",
+      "part_of_speech": "adv.",
+      "form_in_text": "anyway",
+      "definition_en": "despite that",
+      "translation_fr": "quand même",
+      "example_en": "It was expensive, but I bought it anyway."
+    },
+    {
+      "word": "trust",
+      "part_of_speech": "v.",
+      "form_in_text": "trust",
+      "definition_en": "to believe that someone or something is reliable",
+      "translation_fr": "faire confiance",
+      "example_en": "I trust my friends."
+    },
+    {
+      "word": "rope",
+      "part_of_speech": "n.",
+      "form_in_text": "rope",
+      "definition_en": "a thick strong string",
+      "translation_fr": "corde",
+      "example_en": "Hold the rope tightly."
+    },
+    {
+      "word": "cliff",
+      "part_of_speech": "n.",
+      "form_in_text": "cliff",
+      "definition_en": "a high steep rock, often by the sea",
+      "translation_fr": "falaise",
+      "example_en": "The house is on top of a cliff."
+    },
+    {
+      "word": "not anymore",
+      "part_of_speech": "expr.",
+      "form_in_text": "anymore",
+      "definition_en": "no longer",
+      "translation_fr": "ne plus",
+      "example_en": "I don't live there anymore."
+    }
+  ],
+  "speaking_prompts": [
+    "What are you afraid of? Have you tried to overcome it?",
+    "Tell me about something you did despite a difficulty. Use despite, in spite of or although.",
+    "Describe an activity that gives you an adrenaline rush.",
+    "Is it important to face your fears? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Ever since she was a child, Fatou has been terrified of heights."
+    },
+    {
+      "index": 2,
+      "text": "She couldn't even climb a ladder without feeling dizzy."
+    },
+    {
+      "index": 3,
+      "text": "Despite this, last year she accepted her colleagues' invitation to an indoor climbing centre."
+    },
+    {
+      "index": 4,
+      "text": "In spite of her fear, she put on the harness and listened carefully to the instructor."
+    },
+    {
+      "index": 5,
+      "text": "The first wall was only five metres high, but her hands were sweating."
+    },
+    {
+      "index": 6,
+      "text": "Although she reached the top, she refused to look down."
+    },
+    {
+      "index": 7,
+      "text": "Her colleagues cheered anyway."
+    },
+    {
+      "index": 8,
+      "text": "She went back the next week, and the week after that."
+    },
+    {
+      "index": 9,
+      "text": "Despite a few bad moments, she slowly began to trust the rope and her own body."
+    },
+    {
+      "index": 10,
+      "text": "Six months later, she climbed a real cliff by the sea."
+    },
+    {
+      "index": 11,
+      "text": "'I'm still afraid,' she admits, 'but fear doesn't decide for me anymore.'"
+    },
+    {
+      "index": 12,
+      "text": "She now goes climbing every Saturday, and she has even persuaded her brother, who is afraid of spiders, to join her."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "level": "B1+",
+  "module": 5,
+  "module_title_fr": "Consommer autrement",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m05-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Capsule wardrobe",
+  "theme_fr": "Moins posséder",
+  "passage": {
+    "title": "Capsule wardrobe",
+    "text": "A year ago, Amélie's wardrobe was so full that she couldn't close the doors, yet every morning she felt she had nothing to wear. After watching a documentary about the fashion industry, she decided to try a capsule wardrobe: just thirty pieces of clothing for three months, including shoes. She kept simple items that went well together, like jeans, white shirts and a navy coat. She gave the rest to charity or sold them online. The first weeks felt strange, and she worried that her colleagues would notice. Nobody did. In fact, getting dressed became faster and much less stressful. She also spent far less money, because she only bought something when an item wore out. Now she thinks carefully before every purchase. 'Do I love it? Will I wear it at least thirty times?' she asks herself. 'Usually the answer is no, and I leave the shop happy.'",
+    "word_count": 149
+  },
+  "grammar": {
+    "title_fr": "Les noms dénombrables et indénombrables pièges",
+    "explanation_fr": "Certains noms sont indénombrables en anglais alors qu'ils se comptent en français : clothing, furniture, advice, information, news, money. Ils ne prennent pas de s et s'utilisent avec much, a little ou a piece of. Pour les compter, on dit a piece of clothing, an item of news.",
+    "examples_en": [
+      "Thirty pieces of clothing for three months.",
+      "She spent far less money.",
+      "She kept simple items that went well together."
+    ],
+    "tip_fr": "On dit some advice ou a piece of advice, jamais an advice ni advices."
+  },
+  "vocabulary": [
+    {
+      "word": "wardrobe",
+      "part_of_speech": "n.",
+      "form_in_text": "wardrobe",
+      "definition_en": "all the clothes a person owns",
+      "translation_fr": "garde-robe",
+      "example_en": "She has a very elegant wardrobe."
+    },
+    {
+      "word": "yet",
+      "part_of_speech": "conj.",
+      "form_in_text": "yet",
+      "definition_en": "but, despite this",
+      "translation_fr": "pourtant",
+      "example_en": "It's sunny, yet it's cold."
+    },
+    {
+      "word": "documentary",
+      "part_of_speech": "n.",
+      "form_in_text": "documentary",
+      "definition_en": "a film about real facts",
+      "translation_fr": "documentaire",
+      "example_en": "We watched a documentary about whales."
+    },
+    {
+      "word": "fashion industry",
+      "part_of_speech": "n.",
+      "form_in_text": "fashion industry",
+      "definition_en": "the business of making and selling clothes",
+      "translation_fr": "industrie de la mode",
+      "example_en": "The fashion industry uses a lot of water."
+    },
+    {
+      "word": "clothing",
+      "part_of_speech": "n.",
+      "form_in_text": "clothing",
+      "definition_en": "clothes in general",
+      "translation_fr": "vêtements",
+      "example_en": "Warm clothing is essential in winter."
+    },
+    {
+      "word": "item",
+      "part_of_speech": "n.",
+      "form_in_text": "items",
+      "definition_en": "one thing in a list or group",
+      "translation_fr": "article, élément",
+      "example_en": "There are ten items on the list."
+    },
+    {
+      "word": "go well together",
+      "part_of_speech": "expr.",
+      "form_in_text": "went well together",
+      "definition_en": "to look good side by side",
+      "translation_fr": "bien aller ensemble",
+      "example_en": "These colours go well together."
+    },
+    {
+      "word": "navy",
+      "part_of_speech": "adj.",
+      "form_in_text": "navy",
+      "definition_en": "dark blue",
+      "translation_fr": "bleu marine",
+      "example_en": "He wore a navy suit."
+    },
+    {
+      "word": "charity",
+      "part_of_speech": "n.",
+      "form_in_text": "charity",
+      "definition_en": "an organisation that helps people in need",
+      "translation_fr": "association caritative",
+      "example_en": "I give old books to charity."
+    },
+    {
+      "word": "get dressed",
+      "part_of_speech": "v.",
+      "form_in_text": "getting dressed",
+      "definition_en": "to put on your clothes",
+      "translation_fr": "s'habiller",
+      "example_en": "I get dressed after breakfast."
+    },
+    {
+      "word": "stressful",
+      "part_of_speech": "adj.",
+      "form_in_text": "stressful",
+      "definition_en": "making you feel worried",
+      "translation_fr": "stressant",
+      "example_en": "Moving house is stressful."
+    },
+    {
+      "word": "far less",
+      "part_of_speech": "expr.",
+      "form_in_text": "far less",
+      "definition_en": "much less",
+      "translation_fr": "beaucoup moins",
+      "example_en": "I watch far less TV than before."
+    },
+    {
+      "word": "wear out",
+      "part_of_speech": "v.",
+      "form_in_text": "wore out",
+      "definition_en": "to become unusable after a lot of use",
+      "translation_fr": "s'user",
+      "example_en": "My shoes wore out after a year."
+    },
+    {
+      "word": "purchase",
+      "part_of_speech": "n.",
+      "form_in_text": "purchase",
+      "definition_en": "something you buy",
+      "translation_fr": "achat",
+      "example_en": "Keep the receipt of your purchase."
+    },
+    {
+      "word": "at least",
+      "part_of_speech": "expr.",
+      "form_in_text": "at least",
+      "definition_en": "not less than",
+      "translation_fr": "au moins",
+      "example_en": "It takes at least an hour."
+    }
+  ],
+  "speaking_prompts": [
+    "How many clothes do you have, and how many do you really wear?",
+    "Give me some advice about shopping. Use uncountable nouns like advice, money, clothing.",
+    "Describe your favourite outfit.",
+    "Would you be happier with fewer things? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "A year ago, Amélie's wardrobe was so full that she couldn't close the doors, yet every morning she felt she had nothing to wear."
+    },
+    {
+      "index": 2,
+      "text": "After watching a documentary about the fashion industry, she decided to try a capsule wardrobe: just thirty pieces of clothing for three months, including shoes."
+    },
+    {
+      "index": 3,
+      "text": "She kept simple items that went well together, like jeans, white shirts and a navy coat."
+    },
+    {
+      "index": 4,
+      "text": "She gave the rest to charity or sold them online."
+    },
+    {
+      "index": 5,
+      "text": "The first weeks felt strange, and she worried that her colleagues would notice."
+    },
+    {
+      "index": 6,
+      "text": "Nobody did."
+    },
+    {
+      "index": 7,
+      "text": "In fact, getting dressed became faster and much less stressful."
+    },
+    {
+      "index": 8,
+      "text": "She also spent far less money, because she only bought something when an item wore out."
+    },
+    {
+      "index": 9,
+      "text": "Now she thinks carefully before every purchase."
+    },
+    {
+      "index": 10,
+      "text": "'Do I love it?"
+    },
+    {
+      "index": 11,
+      "text": "Will I wear it at least thirty times?' she asks herself."
+    },
+    {
+      "index": 12,
+      "text": "'Usually the answer is no, and I leave the shop happy.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

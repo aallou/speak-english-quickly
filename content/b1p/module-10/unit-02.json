@@ -1,0 +1,221 @@
+{
+  "level": "B1+",
+  "module": 10,
+  "module_title_fr": "À table",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m10-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The food truck",
+  "theme_fr": "Lancer une petite entreprise",
+  "passage": {
+    "title": "The food truck",
+    "text": "Karim had always dreamed of opening a restaurant, but the rent in the city centre was so expensive that he gave up the idea. Instead, he bought an old van and turned it into a food truck. Now he sells Lebanese wraps at markets and festivals. The work is so exhausting that he sometimes falls asleep in the van. He starts at five in the morning, preparing the falafel and the sauces. It's such a small kitchen that two people can barely move. But the customers love his food so much that he often sells out by two in the afternoon. Last month, a food critic wrote such an enthusiastic review that the queues doubled. Karim has now hired an assistant and is looking for a second van. 'I'm so tired,' he admits, 'but I've never been so happy. One day, maybe I'll have that restaurant after all.'",
+    "word_count": 148
+  },
+  "grammar": {
+    "title_fr": "So… that et such… that",
+    "explanation_fr": "Pour exprimer une conséquence, on utilise so + adjectif ou adverbe + that, et such (a) + (adjectif) + nom + that. So much et so many s'utilisent avec des quantités. That peut être omis à l'oral.",
+    "examples_en": [
+      "The rent was so expensive that he gave up the idea.",
+      "It's such a small kitchen that two people can barely move.",
+      "The customers love his food so much that he often sells out."
+    ],
+    "tip_fr": "Au B1, vous avez vu so et such seuls ; ici, on ajoute la conséquence avec that."
+  },
+  "vocabulary": [
+    {
+      "word": "give up",
+      "part_of_speech": "v.",
+      "form_in_text": "gave up",
+      "definition_en": "to stop trying to do something",
+      "translation_fr": "renoncer à",
+      "example_en": "He gave up his plan to move abroad."
+    },
+    {
+      "word": "van",
+      "part_of_speech": "n.",
+      "form_in_text": "van",
+      "definition_en": "a small vehicle for carrying goods",
+      "translation_fr": "camionnette",
+      "example_en": "The plumber arrived in a white van."
+    },
+    {
+      "word": "food truck",
+      "part_of_speech": "n.",
+      "form_in_text": "food truck",
+      "definition_en": "a vehicle where food is cooked and sold",
+      "translation_fr": "camion-restaurant",
+      "example_en": "There's a great food truck near the station."
+    },
+    {
+      "word": "wrap",
+      "part_of_speech": "n.",
+      "form_in_text": "wraps",
+      "definition_en": "a thin bread rolled around a filling",
+      "translation_fr": "wrap, galette roulée",
+      "example_en": "I had a chicken wrap for lunch."
+    },
+    {
+      "word": "fall asleep",
+      "part_of_speech": "v.",
+      "form_in_text": "falls asleep",
+      "definition_en": "to start sleeping",
+      "translation_fr": "s'endormir",
+      "example_en": "I fell asleep in front of the TV."
+    },
+    {
+      "word": "prepare",
+      "part_of_speech": "v.",
+      "form_in_text": "preparing",
+      "definition_en": "to make something ready",
+      "translation_fr": "préparer",
+      "example_en": "She's preparing dinner."
+    },
+    {
+      "word": "barely",
+      "part_of_speech": "adv.",
+      "form_in_text": "barely",
+      "definition_en": "almost not",
+      "translation_fr": "à peine",
+      "example_en": "I could barely see the road."
+    },
+    {
+      "word": "sell out",
+      "part_of_speech": "v.",
+      "form_in_text": "sells out",
+      "definition_en": "to sell everything so there is none left",
+      "translation_fr": "être en rupture, tout vendre",
+      "example_en": "The concert sold out in minutes."
+    },
+    {
+      "word": "critic",
+      "part_of_speech": "n.",
+      "form_in_text": "critic",
+      "definition_en": "a person who gives opinions about food, films or books",
+      "translation_fr": "critique",
+      "example_en": "The critic loved the film."
+    },
+    {
+      "word": "enthusiastic",
+      "part_of_speech": "adj.",
+      "form_in_text": "enthusiastic",
+      "definition_en": "showing a lot of excitement",
+      "translation_fr": "enthousiaste",
+      "example_en": "The audience was very enthusiastic."
+    },
+    {
+      "word": "review",
+      "part_of_speech": "n.",
+      "form_in_text": "review",
+      "definition_en": "an article giving an opinion",
+      "translation_fr": "critique, avis",
+      "example_en": "The restaurant got a great review."
+    },
+    {
+      "word": "queue",
+      "part_of_speech": "n.",
+      "form_in_text": "queues",
+      "definition_en": "a line of people waiting",
+      "translation_fr": "file d'attente",
+      "example_en": "There was a long queue at the bakery.",
+      "variant_us": "line",
+      "variant_uk": "queue"
+    },
+    {
+      "word": "assistant",
+      "part_of_speech": "n.",
+      "form_in_text": "assistant",
+      "definition_en": "a person who helps someone in their job",
+      "translation_fr": "assistant",
+      "example_en": "Her assistant answered the phone."
+    },
+    {
+      "word": "look for",
+      "part_of_speech": "v.",
+      "form_in_text": "looking for",
+      "definition_en": "to try to find",
+      "translation_fr": "chercher",
+      "example_en": "I'm looking for my glasses."
+    },
+    {
+      "word": "after all",
+      "part_of_speech": "expr.",
+      "form_in_text": "after all",
+      "definition_en": "in the end, despite what was expected",
+      "translation_fr": "finalement, après tout",
+      "example_en": "It didn't rain after all."
+    }
+  ],
+  "speaking_prompts": [
+    "Would you like to run your own food business? Why or why not?",
+    "Tell me about something so good, or such a bad day, that you remember it. Use so/such… that.",
+    "Describe a street food you love.",
+    "Are food trucks better than restaurants? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Karim had always dreamed of opening a restaurant, but the rent in the city centre was so expensive that he gave up the idea."
+    },
+    {
+      "index": 2,
+      "text": "Instead, he bought an old van and turned it into a food truck."
+    },
+    {
+      "index": 3,
+      "text": "Now he sells Lebanese wraps at markets and festivals."
+    },
+    {
+      "index": 4,
+      "text": "The work is so exhausting that he sometimes falls asleep in the van."
+    },
+    {
+      "index": 5,
+      "text": "He starts at five in the morning, preparing the falafel and the sauces."
+    },
+    {
+      "index": 6,
+      "text": "It's such a small kitchen that two people can barely move."
+    },
+    {
+      "index": 7,
+      "text": "But the customers love his food so much that he often sells out by two in the afternoon."
+    },
+    {
+      "index": 8,
+      "text": "Last month, a food critic wrote such an enthusiastic review that the queues doubled."
+    },
+    {
+      "index": 9,
+      "text": "Karim has now hired an assistant and is looking for a second van."
+    },
+    {
+      "index": 10,
+      "text": "'I'm so tired,' he admits, 'but I've never been so happy."
+    },
+    {
+      "index": 11,
+      "text": "One day, maybe I'll have that restaurant after all.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

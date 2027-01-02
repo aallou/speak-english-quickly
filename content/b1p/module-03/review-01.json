@@ -1,0 +1,235 @@
+{
+  "level": "B1+",
+  "module": 3,
+  "module_title_fr": "Médias et information",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m03-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Fifteen minutes of fame",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Fifteen minutes of fame",
+    "text": "Last year, my cousin Leila posted a short video of her cat playing the piano. Within a week, it had been watched by five million people and turned into countless memes. Journalists contacted her, and she was interviewed on two television channels. Her followers grew so fast that she had her account managed by a freelance professional. But not everything was positive. A rumour spread that the video was fake and that the cat had been trained with food. Leila denied it and insisted that the cat simply loved music. Some suspicious fans claimed she was inventing the story to earn money. Eventually, a fact-checker carried out a test and confirmed that the video was real. Leila was relieved, but a little disappointed by all the attention. 'It was fun,' she admits, 'but I refuse to let a cat control my life.'",
+    "word_count": 142
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "post",
+      "from_unit": 1
+    },
+    {
+      "word": "within",
+      "from_unit": 1
+    },
+    {
+      "word": "countless",
+      "from_unit": 1
+    },
+    {
+      "word": "meme",
+      "from_unit": 1
+    },
+    {
+      "word": "journalist",
+      "from_unit": 1
+    },
+    {
+      "word": "channel",
+      "from_unit": 1
+    },
+    {
+      "word": "follower",
+      "from_unit": 2
+    },
+    {
+      "word": "freelance",
+      "from_unit": 2
+    },
+    {
+      "word": "professional",
+      "from_unit": 2
+    },
+    {
+      "word": "rumour",
+      "from_unit": 3
+    },
+    {
+      "word": "spread",
+      "from_unit": 3
+    },
+    {
+      "word": "deny",
+      "from_unit": 3
+    },
+    {
+      "word": "insist",
+      "from_unit": 3
+    },
+    {
+      "word": "suspicious",
+      "from_unit": 3
+    },
+    {
+      "word": "fan",
+      "from_unit": 2
+    },
+    {
+      "word": "claim",
+      "from_unit": 3
+    },
+    {
+      "word": "invent",
+      "from_unit": 3
+    },
+    {
+      "word": "earn",
+      "from_unit": 2
+    },
+    {
+      "word": "eventually",
+      "from_unit": 1
+    },
+    {
+      "word": "fact-checker",
+      "from_unit": 3
+    },
+    {
+      "word": "carry out",
+      "from_unit": 3
+    },
+    {
+      "word": "disappointed",
+      "from_unit": 2
+    },
+    {
+      "word": "attention",
+      "from_unit": 1
+    },
+    {
+      "word": "refuse",
+      "from_unit": 3
+    },
+    {
+      "word": "admit",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Le passif à tous les temps",
+      "items": [
+        {
+          "sentence": "The video ___ (watch) by millions since May. (present perfect)",
+          "answer": "has been watched"
+        },
+        {
+          "sentence": "A new video ___ (post) next week. (futur)",
+          "answer": "will be posted"
+        }
+      ]
+    },
+    {
+      "point": "Have / get something done",
+      "items": [
+        {
+          "sentence": "She ___ her account managed by a professional. (prétérit)",
+          "answer": "had"
+        },
+        {
+          "sentence": "I need to get my hair ___ (cut).",
+          "answer": "cut"
+        }
+      ]
+    },
+    {
+      "point": "Les verbes introducteurs",
+      "items": [
+        {
+          "sentence": "She denied ___ (lie) about the cat.",
+          "answer": "lying"
+        },
+        {
+          "sentence": "He refused ___ (answer) the question.",
+          "answer": "to answer"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about something that went viral in your country. Use at least three words from this module.",
+    "Tell me about three things that have been done to your home or town recently. Use the passive.",
+    "Describe the media you use to follow the news.",
+    "Is social media good or bad for information? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last year, my cousin Leila posted a short video of her cat playing the piano."
+    },
+    {
+      "index": 2,
+      "text": "Within a week, it had been watched by five million people and turned into countless memes."
+    },
+    {
+      "index": 3,
+      "text": "Journalists contacted her, and she was interviewed on two television channels."
+    },
+    {
+      "index": 4,
+      "text": "Her followers grew so fast that she had her account managed by a freelance professional."
+    },
+    {
+      "index": 5,
+      "text": "But not everything was positive."
+    },
+    {
+      "index": 6,
+      "text": "A rumour spread that the video was fake and that the cat had been trained with food."
+    },
+    {
+      "index": 7,
+      "text": "Leila denied it and insisted that the cat simply loved music."
+    },
+    {
+      "index": 8,
+      "text": "Some suspicious fans claimed she was inventing the story to earn money."
+    },
+    {
+      "index": 9,
+      "text": "Eventually, a fact-checker carried out a test and confirmed that the video was real."
+    },
+    {
+      "index": 10,
+      "text": "Leila was relieved, but a little disappointed by all the attention."
+    },
+    {
+      "index": 11,
+      "text": "'It was fun,' she admits, 'but I refuse to let a cat control my life.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}
