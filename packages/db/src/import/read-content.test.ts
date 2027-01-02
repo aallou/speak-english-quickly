@@ -12,6 +12,14 @@ describe('contenu du dépôt', () => {
       'b1-m01-unit-01',
       'b1-m01-unit-02',
       'b1-m01-unit-03',
+      'b1-m02-review-01',
+      'b1-m02-unit-01',
+      'b1-m02-unit-02',
+      'b1-m02-unit-03',
+      'b1-m03-review-01',
+      'b1-m03-unit-01',
+      'b1-m03-unit-02',
+      'b1-m03-unit-03',
     ]);
     expect(units.every((u) => u.audio.us && u.audio.uk)).toBe(true);
     expect(placement?.questions).toHaveLength(72);

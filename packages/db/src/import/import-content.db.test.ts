@@ -13,13 +13,13 @@ describe.skipIf(!process.env.DATABASE_URL)('import du contenu en base', () => {
   });
   afterAll(() => db.$disconnect());
 
-  it('importe le module 1 de B1 et la banque de questions, et peut être relancé sans doublon', async () => {
+  it('importe les modules de B1 et la banque de questions, et peut être relancé sans doublon', async () => {
     const first = await importContent(db, CONTENT);
     expect(first).toEqual({
       levels: 6,
-      modules: 1,
-      units: 4,
-      vocabulary: 45,
+      modules: 3,
+      units: 12,
+      vocabulary: 135,
       placementQuestions: 72,
       audiosUploaded: 0,
     });
@@ -35,7 +35,7 @@ describe.skipIf(!process.env.DATABASE_URL)('import du contenu en base', () => {
     });
     // Mêmes identifiants : la progression des apprenants sur ces mots est conservée.
     expect(vocabAfter).toEqual(vocabBefore);
-    expect(await db.unitAudio.count()).toBe(8);
+    expect(await db.unitAudio.count()).toBe(24); // 12 unités × 2 accents
     expect(await db.unit.count({ where: { isFree: true } })).toBe(1);
   });
 });
