@@ -110,8 +110,10 @@ test.describe('parcours apprenant', () => {
       document.querySelector('audio')!.playbackRate = 4;
     });
     await page.locator('button.play').click();
+    // Sondage par minuterie : celui par défaut passe par requestAnimationFrame, coupé ici.
     await page.waitForFunction(() => document.querySelector('audio')!.ended, null, {
-      timeout: 60_000,
+      polling: 250,
+      timeout: 45_000,
     });
     await expect(page.getByTestId('listen-count')).toContainText('1 sur 3');
     await expect(page.getByText('Écoute comptée.')).toBeVisible();

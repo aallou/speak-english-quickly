@@ -172,7 +172,6 @@ export function UnitPage({ slug }: { slug: string }) {
                   type="button"
                   disabled={stepLocked}
                   aria-current={tab === s ? 'step' : undefined}
-                  aria-label={t(locale, `unit.step.${s}` as MessageKey)}
                   title={stepLocked ? t(locale, 'unit.stepLockedHint', { required }) : undefined}
                   onClick={() => setTab(s)}
                   data-testid={`step-${s}`}
