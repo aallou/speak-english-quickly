@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
+  activationStatus,
   canOpenUnitContent,
   checkActivationCode,
   entitlementExpiry,
@@ -51,6 +52,16 @@ describe('codes d’activation (R-05)', () => {
     expect(checkActivationCode({ redeemedAt: new Date('2026-12-01') }, now)).toBe('already_used');
     expect(checkActivationCode({ expiresAt: new Date('2026-12-31') }, now)).toBe('expired');
     expect(checkActivationCode({ expiresAt: new Date('2027-06-01') }, now)).toBe('ok');
+    expect(checkActivationCode({ revokedAt: new Date('2026-12-31') }, now)).toBe('revoked');
+  });
+
+  it('donne l’état d’un code pour le back-office', () => {
+    const fresh = { redeemedAt: null, expiresAt: null, revokedAt: null };
+    const past = new Date('2026-12-31');
+    expect(activationStatus(fresh, now)).toBe('available');
+    expect(activationStatus({ ...fresh, redeemedAt: past }, now)).toBe('used');
+    expect(activationStatus({ ...fresh, expiresAt: past }, now)).toBe('expired');
+    expect(activationStatus({ ...fresh, redeemedAt: past, revokedAt: past }, now)).toBe('revoked');
   });
 
   it('calcule la fin du droit accordé', () => {

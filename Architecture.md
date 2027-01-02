@@ -258,11 +258,14 @@ Une **offre** (`offers`) donne accès à un ou plusieurs niveaux, pour une duré
 
 | Route | Rôle |
 |---|---|
-| `POST /v1/activation/redeem` | Saisie d'un code `{ code }` (connexion requise). Réponses : le droit créé, ou `404 activation_unknown`, `409 activation_used`, `410 activation_expired`. 10 essais par adresse IP et par 10 minutes |
+| `POST /v1/activation/redeem` | Saisie d'un code `{ code }` (connexion requise). Réponses : le droit créé, ou `404 activation_unknown`, `409 activation_used`, `410 activation_expired`, `410 activation_revoked`. 10 essais par adresse IP et par 10 minutes |
 | `GET /v1/me/entitlements` | Les droits de l'apprenant, actifs ou expirés (écran Mon compte) |
 
 - **Format** : `SPKL-B1-XXXX-XXXX` (`ALL` ou `MIX` pour une offre de plusieurs niveaux, `B1P` pour B1+). 8 caractères tirés au hasard parmi 25 (sans 0/O, 1/I/L, 2/Z, 5/S, 8/B), soit ≈ 37 bits : avec la limite d'essais, deviner un code est hors de portée. Règles dans `packages/core/src/activation.ts` et `access.ts` ; la saisie tolère minuscules et espaces (`normalizeActivationCode`).
-- **Usage unique** (R-05) : dans une transaction, le code n'est pris que par une mise à jour conditionnelle (`redeemed_at IS NULL`) ; un double clic ou deux comptes en même temps ne peuvent pas l'utiliser deux fois.
+- **Usage unique** (R-05) : dans une transaction, le code n'est pris que par une mise à jour conditionnelle (`redeemed_at IS NULL` et `revoked_at IS NULL`) ; un double clic ou deux comptes en même temps ne peuvent pas l'utiliser deux fois.
+- **Lien code ↔ droit** : `entitlements.activation_code` garde le code qui a ouvert le droit (null pour un droit accordé à la main). La migration `revoke_codes` l'a rempli pour les droits existants.
+- **Révocation** (`revokeCodes`, `packages/db/src/codes`) : `activation_codes.revoked_at` empêche toute saisie du code, définitivement. Pour les codes déjà utilisés, l'admin choisit à chaque fois : par défaut la personne garde son accès ; avec `removeAccess`, le droit ouvert par ce code expire tout de suite. Les autres droits de la personne, sa progression et l'historique (qui, quand) ne changent pas.
+- **États d'un code** (`activationStatus`, `access.ts`) : disponible, utilisé, expiré, révoqué (l'emporte sur les autres). Le filtre « Utilisés » montre aussi les codes utilisés puis révoqués.
 - **Protection du contenu payant** : inchangée, elle se fait à chaque requête d'unité (`computeUnitStatuses` : gratuite, droit en cours, ordre imposé ou libre selon `unitOrder`). Dès que le droit existe, le niveau s'ouvre, sans déconnexion.
 - **Création des codes** : `createCodeBatch` et `exportBatchCsv` (`packages/db/src/codes`), utilisés par `pnpm codes:create` et, à l'étape 14, par le back-office.
 - **Web** : `/activer` (lien « Débloquer ce niveau avec un code » sur un niveau verrouillé, et depuis Mon compte, qui liste les accès). Un visiteur non connecté passe par la connexion puis revient sur `/activer` (`/connexion?suite=`, chemins internes seulement).
@@ -278,7 +281,7 @@ Une **offre** (`offers`) donne accès à un ou plusieurs niveaux, pour une duré
 | Audio | `POST` et `GET /v1/admin/units/:slug/audio/:accent`, `PUT /v1/admin/units/:slug/timings/:accent` | Téléversement d'un fichier par accent (40 Mo au plus), écoute, horodatage des phrases |
 | Publication | `POST /v1/admin/units/:slug/publish` et `/unpublish` | Brouillon ou publiée (F-65) |
 | Test de positionnement | `GET /v1/admin/placement-questions`, `PUT /v1/admin/placement-questions/:id` | Banque de questions, par niveau, activer ou désactiver |
-| Codes | `GET /v1/admin/offers`, `POST /v1/admin/code-batches`, `GET /v1/admin/code-batches/:id/csv` | Offres, lots, utilisation, export CSV |
+| Codes | `GET /v1/admin/codes?q=&batchId=&status=&page=`, `POST /v1/admin/codes/revoke`, `GET /v1/admin/offers`, `POST /v1/admin/code-batches`, `GET /v1/admin/code-batches/:id/csv` | Codes générés (50 par page), leur état et qui les a utilisés ; révocation d'un code, d'une sélection ou d'un lot (§8 ter) ; offres, lots, export CSV |
 | Utilisateurs | `GET /v1/admin/users?q=`, `GET`, `PATCH /v1/admin/users/:id`, `POST /v1/admin/users/:id/entitlements`, `DELETE /v1/admin/entitlements/:id` | Recherche, accès accordés à la main (source `manual`) ou retirés (ils expirent, l'historique reste), blocage, rôle |
 | Paramètres | `GET`, `PUT /v1/admin/flags` | Les réglages du §6.1, pour tous les niveaux ou un seul, sans redéployer ; `null` revient à la valeur héritée |
 
@@ -342,7 +345,7 @@ Un code à 6 chiffres est envoyé par email à chaque connexion (règle R-06b : 
 - Données hébergées en France (Scaleway), sous-traitants européens quand c'est possible (Sentry UE).
 - Aucun mot de passe stocké. Codes de connexion et jetons de session stockés sous forme d'empreinte.
 - Codes d'activation : usage unique garanti en base, essais limités par adresse IP.
-- Back-office : rôle admin vérifié par l'API à chaque requête ; les actions sensibles (droits, blocage, paramètres, lots de codes) sont journalisées.
+- Back-office : rôle admin vérifié par l'API à chaque requête ; les actions sensibles (droits, blocage, paramètres, lots et révocation de codes) sont journalisées.
 - Audios et enregistrements privés, accessibles uniquement par URL signée à durée courte.
 - Secrets dans Secret Manager et dans les secrets GitHub, jamais dans le code (`.env` est ignoré par git).
 - Suppression du compte : suppression en cascade des données de l'apprenant (progression, enregistrements).

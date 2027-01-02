@@ -54,16 +54,29 @@ export function normalizeActivationCode(input: string): string {
     .replace(/-+/g, '-');
 }
 
-export type ActivationCheck = 'ok' | 'unknown' | 'already_used' | 'expired';
+export type ActivationCheck = 'ok' | 'unknown' | 'already_used' | 'expired' | 'revoked';
 
 export function checkActivationCode(
-  code: { redeemedAt?: Date | null; expiresAt?: Date | null } | null,
+  code: { redeemedAt?: Date | null; expiresAt?: Date | null; revokedAt?: Date | null } | null,
   now: Date,
 ): ActivationCheck {
   if (!code) return 'unknown';
+  if (code.revokedAt) return 'revoked';
   if (code.redeemedAt) return 'already_used';
   if (code.expiresAt && code.expiresAt <= now) return 'expired';
   return 'ok';
+}
+
+export type ActivationStatus = 'available' | 'used' | 'expired' | 'revoked';
+
+/** État d'un code affiché dans le back-office. */
+export function activationStatus(
+  code: { redeemedAt: Date | null; expiresAt: Date | null; revokedAt: Date | null },
+  now: Date,
+): ActivationStatus {
+  const check = checkActivationCode(code, now);
+  if (check === 'already_used') return 'used';
+  return check === 'expired' || check === 'revoked' ? check : 'available';
 }
 
 /** Date de fin du droit accordé par une offre (null = sans limite). */

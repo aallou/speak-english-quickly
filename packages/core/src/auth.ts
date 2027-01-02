@@ -87,6 +87,7 @@ export const API_ERROR_CODES = [
   'activation_unknown',
   'activation_used',
   'activation_expired',
+  'activation_revoked',
   'forbidden',
   'account_blocked',
   'unit_not_publishable',
