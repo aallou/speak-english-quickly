@@ -1,0 +1,283 @@
+{
+  "level": "C1",
+  "module": 5,
+  "module_title_fr": "Art et authenticité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m05-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "The value of art",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "The value of art",
+    "text": "What gives a work of art its value? The case of Wolfgang Beltracchi suggests an uncomfortable answer. Such was his skill that experts authenticated his forgeries, and collectors paid millions for paintings whose attribution was false. His downfall came from a single pigment. If value lay only in what is on the canvas, his work would still be worth millions; the fact that it is not shows how much we prize authenticity. A forgery, however skilful, severs the link between a work and its creator. Machine-generated art raises a related question. Images produced from a simple prompt have caused outrage among illustrators losing commissions, and lawsuits over copyright are working their way through the courts. The debate turns on whether art is fundamentally an object or an act of communication. Whether these tools will reshape art or simply join the artist's toolbox remains to be seen. Finally, the question of who owns art is at once legal and moral. Museums hold countless treasures looted or seized during the colonial era, and curators increasingly investigate the provenance of their collections. Critics of restitution fear it would set a precedent, but advocates argue that such fears often conceal paternalistic attitudes towards other countries' heritage. Attitudes have shifted markedly. In each debate, the same intuition emerges: we value art not merely as a beautiful thing, but as a human story, and stories belong to those who lived them.",
+    "word_count": 235
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "authenticate",
+      "from_unit": 1
+    },
+    {
+      "word": "forge",
+      "from_unit": 1
+    },
+    {
+      "word": "collector",
+      "from_unit": 1
+    },
+    {
+      "word": "attribution",
+      "from_unit": 1
+    },
+    {
+      "word": "downfall",
+      "from_unit": 1
+    },
+    {
+      "word": "pigment",
+      "from_unit": 1
+    },
+    {
+      "word": "canvas",
+      "from_unit": 1
+    },
+    {
+      "word": "authenticity",
+      "from_unit": 1
+    },
+    {
+      "word": "skilful",
+      "from_unit": 1
+    },
+    {
+      "word": "sever",
+      "from_unit": 1
+    },
+    {
+      "word": "generate",
+      "from_unit": 2
+    },
+    {
+      "word": "prompt",
+      "from_unit": 2
+    },
+    {
+      "word": "outrage",
+      "from_unit": 2
+    },
+    {
+      "word": "illustrator",
+      "from_unit": 2
+    },
+    {
+      "word": "commission",
+      "from_unit": 2
+    },
+    {
+      "word": "copyright",
+      "from_unit": 2
+    },
+    {
+      "word": "work its way through",
+      "from_unit": 2
+    },
+    {
+      "word": "turn on",
+      "from_unit": 2
+    },
+    {
+      "word": "fundamentally",
+      "from_unit": 2
+    },
+    {
+      "word": "reshape",
+      "from_unit": 2
+    },
+    {
+      "word": "remain to be seen",
+      "from_unit": 2
+    },
+    {
+      "word": "at once",
+      "from_unit": 2
+    },
+    {
+      "word": "treasure",
+      "from_unit": 3
+    },
+    {
+      "word": "loot",
+      "from_unit": 3
+    },
+    {
+      "word": "seize",
+      "from_unit": 3
+    },
+    {
+      "word": "curator",
+      "from_unit": 3
+    },
+    {
+      "word": "provenance",
+      "from_unit": 3
+    },
+    {
+      "word": "restitution",
+      "from_unit": 3
+    },
+    {
+      "word": "set a precedent",
+      "from_unit": 3
+    },
+    {
+      "word": "conceal",
+      "from_unit": 3
+    },
+    {
+      "word": "paternalistic",
+      "from_unit": 3
+    },
+    {
+      "word": "heritage",
+      "from_unit": 3
+    },
+    {
+      "word": "markedly",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Such et however",
+      "items": [
+        {
+          "sentence": "His skill was such that experts were fooled. → ___ was his skill that experts were fooled.",
+          "answer": "Such"
+        },
+        {
+          "sentence": "A forgery, ___ skilful, severs that link.",
+          "answer": "however"
+        }
+      ]
+    },
+    {
+      "point": "Organiser une analyse",
+      "items": [
+        {
+          "sentence": "The debate ___ on what we value. (porte sur)",
+          "answer": "turns"
+        },
+        {
+          "sentence": "Whether it works remains to be ___.",
+          "answer": "seen"
+        }
+      ]
+    },
+    {
+      "point": "Incises et ellipse",
+      "items": [
+        {
+          "sentence": "Some were bought, some given, and many ___. (loot)",
+          "answer": "looted"
+        },
+        {
+          "sentence": "In the museum ___ the sculptures. (sit)",
+          "answer": "sit"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me what art means to you. Use at least four words from this module.",
+    "Build an argument about authenticity using If…, then… and On the other hand.",
+    "Describe a museum or exhibition you remember.",
+    "Who should own a work of art: the buyer, the artist or the nation? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "What gives a work of art its value?"
+    },
+    {
+      "index": 2,
+      "text": "The case of Wolfgang Beltracchi suggests an uncomfortable answer."
+    },
+    {
+      "index": 3,
+      "text": "Such was his skill that experts authenticated his forgeries, and collectors paid millions for paintings whose attribution was false."
+    },
+    {
+      "index": 4,
+      "text": "His downfall came from a single pigment."
+    },
+    {
+      "index": 5,
+      "text": "If value lay only in what is on the canvas, his work would still be worth millions; the fact that it is not shows how much we prize authenticity."
+    },
+    {
+      "index": 6,
+      "text": "A forgery, however skilful, severs the link between a work and its creator."
+    },
+    {
+      "index": 7,
+      "text": "Machine-generated art raises a related question."
+    },
+    {
+      "index": 8,
+      "text": "Images produced from a simple prompt have caused outrage among illustrators losing commissions, and lawsuits over copyright are working their way through the courts."
+    },
+    {
+      "index": 9,
+      "text": "The debate turns on whether art is fundamentally an object or an act of communication."
+    },
+    {
+      "index": 10,
+      "text": "Whether these tools will reshape art or simply join the artist's toolbox remains to be seen."
+    },
+    {
+      "index": 11,
+      "text": "Finally, the question of who owns art is at once legal and moral."
+    },
+    {
+      "index": 12,
+      "text": "Museums hold countless treasures looted or seized during the colonial era, and curators increasingly investigate the provenance of their collections."
+    },
+    {
+      "index": 13,
+      "text": "Critics of restitution fear it would set a precedent, but advocates argue that such fears often conceal paternalistic attitudes towards other countries' heritage."
+    },
+    {
+      "index": 14,
+      "text": "Attitudes have shifted markedly."
+    },
+    {
+      "index": 15,
+      "text": "In each debate, the same intuition emerges: we value art not merely as a beautiful thing, but as a human story, and stories belong to those who lived them."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

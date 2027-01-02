@@ -1,0 +1,237 @@
+{
+  "level": "C1",
+  "module": 6,
+  "module_title_fr": "Santé publique",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m06-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "The antibiotic cliff",
+  "theme_fr": "La fin des antibiotiques ?",
+  "passage": {
+    "title": "The antibiotic cliff",
+    "text": "When Alexander Fleming accepted the Nobel Prize in 1945 for his discovery of penicillin, he used his speech to issue a warning. Bacteria, he explained, could become resistant to the drug if it were used carelessly. Eighty years later, his prediction has become one of the most serious threats to global health. Antimicrobial resistance, which occurs when bacteria evolve to survive the medicines designed to kill them, was directly responsible for over a million deaths in 2019, according to a major study published in The Lancet, and contributed to several million more. Without effective antibiotics, routine procedures such as caesarean sections, hip replacements and chemotherapy would become far more dangerous. The causes are well documented. Antibiotics are frequently prescribed for viral infections, against which they are useless. Patients often stop taking them as soon as they feel better. In many countries, they are used on a massive scale in livestock, not only to treat disease but to promote growth. Meanwhile, the pipeline of new antibiotics has slowed to a trickle. Developing them is expensive, and because new drugs would be held in reserve and used sparingly, pharmaceutical companies see little prospect of profit. Governments are experimenting with new incentives, such as the 'subscription' model piloted in England, under which the health service pays a fixed annual fee for access to new antibiotics regardless of how much is used. Some researchers are exploring alternatives, including viruses that attack specific bacteria. Experts stress that the problem is not yet irreversible. But unless action is taken now, they warn, we risk returning to an era in which a simple scratch could kill.",
+    "word_count": 269
+  },
+  "grammar": {
+    "title_fr": "Les conditions avec unless, without, regardless of",
+    "explanation_fr": "Unless signifie « à moins que, sauf si » (= if… not). Without + nom exprime une condition négative. Regardless of signifie « indépendamment de, quel que soit ». If it were used carelessly est un conditionnel au style indirect passé.",
+    "examples_en": [
+      "Unless action is taken now, we risk returning to that era.",
+      "Without effective antibiotics, routine procedures would become dangerous.",
+      "The service pays a fixed fee regardless of how much is used."
+    ],
+    "tip_fr": "Attention : unless est déjà négatif ; on ne dit pas unless you don't…"
+  },
+  "vocabulary": [
+    {
+      "word": "penicillin",
+      "part_of_speech": "n.",
+      "form_in_text": "penicillin",
+      "definition_en": "the first antibiotic medicine",
+      "translation_fr": "pénicilline",
+      "example_en": "Penicillin saved millions of lives."
+    },
+    {
+      "word": "bacteria",
+      "part_of_speech": "n.",
+      "form_in_text": "Bacteria",
+      "definition_en": "very small living things that can cause disease",
+      "translation_fr": "bactéries",
+      "example_en": "Some bacteria are useful."
+    },
+    {
+      "word": "antimicrobial resistance",
+      "part_of_speech": "n.",
+      "form_in_text": "Antimicrobial resistance",
+      "definition_en": "when germs survive medicines meant to kill them",
+      "translation_fr": "résistance aux antimicrobiens",
+      "example_en": "Antimicrobial resistance is a global threat."
+    },
+    {
+      "word": "evolve",
+      "part_of_speech": "v.",
+      "form_in_text": "evolve",
+      "definition_en": "to change gradually over time",
+      "translation_fr": "évoluer",
+      "example_en": "Species evolve over millions of years."
+    },
+    {
+      "word": "routine",
+      "part_of_speech": "adj.",
+      "form_in_text": "routine",
+      "definition_en": "normal, regular",
+      "translation_fr": "courant, de routine",
+      "example_en": "It's a routine operation."
+    },
+    {
+      "word": "caesarean section",
+      "part_of_speech": "n.",
+      "form_in_text": "caesarean sections",
+      "definition_en": "an operation to deliver a baby",
+      "translation_fr": "césarienne",
+      "example_en": "She gave birth by caesarean section.",
+      "variant_us": "cesarean section",
+      "variant_uk": "caesarean section"
+    },
+    {
+      "word": "chemotherapy",
+      "part_of_speech": "n.",
+      "form_in_text": "chemotherapy",
+      "definition_en": "treatment for cancer using drugs",
+      "translation_fr": "chimiothérapie",
+      "example_en": "He's having chemotherapy."
+    },
+    {
+      "word": "viral",
+      "part_of_speech": "adj.",
+      "form_in_text": "viral",
+      "definition_en": "caused by a virus",
+      "translation_fr": "viral",
+      "example_en": "Flu is a viral infection."
+    },
+    {
+      "word": "livestock",
+      "part_of_speech": "n.",
+      "form_in_text": "livestock",
+      "definition_en": "farm animals",
+      "translation_fr": "bétail",
+      "example_en": "The farm has 200 head of livestock."
+    },
+    {
+      "word": "pipeline",
+      "part_of_speech": "n.",
+      "form_in_text": "pipeline",
+      "definition_en": "the process of developing new products",
+      "translation_fr": "pipeline, produits en développement",
+      "example_en": "The company has new drugs in the pipeline."
+    },
+    {
+      "word": "trickle",
+      "part_of_speech": "n.",
+      "form_in_text": "trickle",
+      "definition_en": "a very small amount",
+      "translation_fr": "filet, compte-gouttes",
+      "example_en": "Donations slowed to a trickle."
+    },
+    {
+      "word": "sparingly",
+      "part_of_speech": "adv.",
+      "form_in_text": "sparingly",
+      "definition_en": "in small amounts",
+      "translation_fr": "avec parcimonie",
+      "example_en": "Use salt sparingly."
+    },
+    {
+      "word": "regardless of",
+      "part_of_speech": "prep.",
+      "form_in_text": "regardless of",
+      "definition_en": "without considering",
+      "translation_fr": "indépendamment de",
+      "example_en": "Everyone pays the same, regardless of income."
+    },
+    {
+      "word": "irreversible",
+      "part_of_speech": "adj.",
+      "form_in_text": "irreversible",
+      "definition_en": "impossible to change back",
+      "translation_fr": "irréversible",
+      "example_en": "The damage is irreversible."
+    },
+    {
+      "word": "scratch",
+      "part_of_speech": "n.",
+      "form_in_text": "scratch",
+      "definition_en": "a small cut on the skin",
+      "translation_fr": "égratignure",
+      "example_en": "It's only a scratch."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you always finish your course of antibiotics?",
+    "Give three warnings using unless, without and regardless of.",
+    "Describe a medical discovery that changed lives.",
+    "Should antibiotics be banned in farming? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Alexander Fleming accepted the Nobel Prize in 1945 for his discovery of penicillin, he used his speech to issue a warning."
+    },
+    {
+      "index": 2,
+      "text": "Bacteria, he explained, could become resistant to the drug if it were used carelessly."
+    },
+    {
+      "index": 3,
+      "text": "Eighty years later, his prediction has become one of the most serious threats to global health."
+    },
+    {
+      "index": 4,
+      "text": "Antimicrobial resistance, which occurs when bacteria evolve to survive the medicines designed to kill them, was directly responsible for over a million deaths in 2019, according to a major study published in The Lancet, and contributed to several million more."
+    },
+    {
+      "index": 5,
+      "text": "Without effective antibiotics, routine procedures such as caesarean sections, hip replacements and chemotherapy would become far more dangerous."
+    },
+    {
+      "index": 6,
+      "text": "The causes are well documented."
+    },
+    {
+      "index": 7,
+      "text": "Antibiotics are frequently prescribed for viral infections, against which they are useless."
+    },
+    {
+      "index": 8,
+      "text": "Patients often stop taking them as soon as they feel better."
+    },
+    {
+      "index": 9,
+      "text": "In many countries, they are used on a massive scale in livestock, not only to treat disease but to promote growth."
+    },
+    {
+      "index": 10,
+      "text": "Meanwhile, the pipeline of new antibiotics has slowed to a trickle."
+    },
+    {
+      "index": 11,
+      "text": "Developing them is expensive, and because new drugs would be held in reserve and used sparingly, pharmaceutical companies see little prospect of profit."
+    },
+    {
+      "index": 12,
+      "text": "Governments are experimenting with new incentives, such as the 'subscription' model piloted in England, under which the health service pays a fixed annual fee for access to new antibiotics regardless of how much is used."
+    },
+    {
+      "index": 13,
+      "text": "Some researchers are exploring alternatives, including viruses that attack specific bacteria."
+    },
+    {
+      "index": 14,
+      "text": "Experts stress that the problem is not yet irreversible."
+    },
+    {
+      "index": 15,
+      "text": "But unless action is taken now, they warn, we risk returning to an era in which a simple scratch could kill."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

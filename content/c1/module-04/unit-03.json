@@ -1,0 +1,231 @@
+{
+  "level": "C1",
+  "module": 4,
+  "module_title_fr": "Villes de demain",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m04-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Smart cities, watchful cities",
+  "theme_fr": "Ville intelligente, ville surveillée",
+  "passage": {
+    "title": "Smart cities, watchful cities",
+    "text": "Sensors that adjust street lighting to the flow of pedestrians, traffic lights that respond in real time to congestion, bins that signal when they need emptying: the 'smart city' promises a more efficient, sustainable urban life driven by data. Singapore, Barcelona and Seoul are frequently cited as pioneers, using networks of sensors and digital platforms to manage everything from energy consumption to public transport. The benefits can be tangible. Adaptive traffic systems have cut journey times in several cities, and leak detection has saved significant quantities of water. Yet the same infrastructure that optimises services can also be used to monitor citizens. Cameras equipped with facial recognition, combined with data from phones and transport cards, can in principle track individuals' movements in great detail. Such concerns are far from hypothetical. A high-profile project in Toronto, led by a company affiliated with Google, was abandoned in 2020 after sustained opposition over who would own and control the data collected from residents. Critics also question whether smart city projects serve citizens or primarily the technology companies that sell them. Some promising initiatives have focused on a different model. Barcelona has experimented with 'technological sovereignty', insisting that data collected in public spaces be treated as a common good, and involving residents in decisions about how it is used. Amsterdam maintains a public register of the algorithms used by the city. So pervasive is digital technology becoming that the question is no longer whether cities will be 'smart', but on whose terms. Transparency, democratic oversight and a right to opt out, advocates argue, should be built in from the start rather than added as an afterthought.",
+    "word_count": 272
+  },
+  "grammar": {
+    "title_fr": "L'inversion après so + adjectif et les structures de focalisation",
+    "explanation_fr": "So + adjectif + be + sujet + that… est une inversion emphatique (« la technologie devient si omniprésente que… »). No longer… but… oppose l'ancienne et la nouvelle question. On whose terms signifie « selon les conditions de qui ».",
+    "examples_en": [
+      "So pervasive is digital technology becoming that the question is no longer whether cities will be smart.",
+      "Such concerns are far from hypothetical.",
+      "The question is on whose terms."
+    ],
+    "tip_fr": "Forme neutre : Digital technology is becoming so pervasive that…"
+  },
+  "vocabulary": [
+    {
+      "word": "sensor",
+      "part_of_speech": "n.",
+      "form_in_text": "Sensors",
+      "definition_en": "a device that detects changes",
+      "translation_fr": "capteur",
+      "example_en": "The sensor detects movement."
+    },
+    {
+      "word": "congestion",
+      "part_of_speech": "n.",
+      "form_in_text": "congestion",
+      "definition_en": "too much traffic",
+      "translation_fr": "embouteillages, congestion",
+      "example_en": "Congestion is a big problem in the city."
+    },
+    {
+      "word": "pioneer",
+      "part_of_speech": "n.",
+      "form_in_text": "pioneers",
+      "definition_en": "one of the first to do something",
+      "translation_fr": "pionnier",
+      "example_en": "She was a pioneer of computer science."
+    },
+    {
+      "word": "tangible",
+      "part_of_speech": "adj.",
+      "form_in_text": "tangible",
+      "definition_en": "real and able to be seen",
+      "translation_fr": "tangible, concret",
+      "example_en": "The changes brought tangible benefits."
+    },
+    {
+      "word": "adaptive",
+      "part_of_speech": "adj.",
+      "form_in_text": "Adaptive",
+      "definition_en": "able to change according to conditions",
+      "translation_fr": "adaptatif",
+      "example_en": "The car has adaptive headlights."
+    },
+    {
+      "word": "leak",
+      "part_of_speech": "n.",
+      "form_in_text": "leak",
+      "definition_en": "a hole through which liquid escapes",
+      "translation_fr": "fuite",
+      "example_en": "There's a leak in the roof."
+    },
+    {
+      "word": "infrastructure",
+      "part_of_speech": "n.",
+      "form_in_text": "infrastructure",
+      "definition_en": "basic systems like roads and networks",
+      "translation_fr": "infrastructure",
+      "example_en": "The country needs better infrastructure."
+    },
+    {
+      "word": "facial recognition",
+      "part_of_speech": "n.",
+      "form_in_text": "facial recognition",
+      "definition_en": "technology that identifies faces",
+      "translation_fr": "reconnaissance faciale",
+      "example_en": "The airport uses facial recognition."
+    },
+    {
+      "word": "hypothetical",
+      "part_of_speech": "adj.",
+      "form_in_text": "hypothetical",
+      "definition_en": "imagined rather than real",
+      "translation_fr": "hypothétique",
+      "example_en": "It's a hypothetical question."
+    },
+    {
+      "word": "affiliated",
+      "part_of_speech": "adj.",
+      "form_in_text": "affiliated",
+      "definition_en": "officially connected",
+      "translation_fr": "affilié",
+      "example_en": "The school is affiliated with the university."
+    },
+    {
+      "word": "sovereignty",
+      "part_of_speech": "n.",
+      "form_in_text": "sovereignty",
+      "definition_en": "the power to control something yourself",
+      "translation_fr": "souveraineté",
+      "example_en": "The country defended its sovereignty."
+    },
+    {
+      "word": "common good",
+      "part_of_speech": "n.",
+      "form_in_text": "common good",
+      "definition_en": "what benefits everyone",
+      "translation_fr": "bien commun",
+      "example_en": "They work for the common good."
+    },
+    {
+      "word": "pervasive",
+      "part_of_speech": "adj.",
+      "form_in_text": "pervasive",
+      "definition_en": "present everywhere",
+      "translation_fr": "omniprésent",
+      "example_en": "Advertising is pervasive."
+    },
+    {
+      "word": "oversight",
+      "part_of_speech": "n.",
+      "form_in_text": "oversight",
+      "definition_en": "supervision",
+      "translation_fr": "contrôle, surveillance",
+      "example_en": "The agency lacks proper oversight."
+    },
+    {
+      "word": "afterthought",
+      "part_of_speech": "n.",
+      "form_in_text": "afterthought",
+      "definition_en": "something added later, not planned",
+      "translation_fr": "ajout de dernière minute",
+      "example_en": "Security was added as an afterthought."
+    }
+  ],
+  "speaking_prompts": [
+    "Would you accept more surveillance in exchange for a more efficient city?",
+    "Emphasise three points using So + adjective + inversion.",
+    "Describe a piece of technology in your city that makes life easier.",
+    "Who should control the data collected in public spaces? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Sensors that adjust street lighting to the flow of pedestrians, traffic lights that respond in real time to congestion, bins that signal when they need emptying: the 'smart city' promises a more efficient, sustainable urban life driven by data."
+    },
+    {
+      "index": 2,
+      "text": "Singapore, Barcelona and Seoul are frequently cited as pioneers, using networks of sensors and digital platforms to manage everything from energy consumption to public transport."
+    },
+    {
+      "index": 3,
+      "text": "The benefits can be tangible."
+    },
+    {
+      "index": 4,
+      "text": "Adaptive traffic systems have cut journey times in several cities, and leak detection has saved significant quantities of water."
+    },
+    {
+      "index": 5,
+      "text": "Yet the same infrastructure that optimises services can also be used to monitor citizens."
+    },
+    {
+      "index": 6,
+      "text": "Cameras equipped with facial recognition, combined with data from phones and transport cards, can in principle track individuals' movements in great detail."
+    },
+    {
+      "index": 7,
+      "text": "Such concerns are far from hypothetical."
+    },
+    {
+      "index": 8,
+      "text": "A high-profile project in Toronto, led by a company affiliated with Google, was abandoned in 2020 after sustained opposition over who would own and control the data collected from residents."
+    },
+    {
+      "index": 9,
+      "text": "Critics also question whether smart city projects serve citizens or primarily the technology companies that sell them."
+    },
+    {
+      "index": 10,
+      "text": "Some promising initiatives have focused on a different model."
+    },
+    {
+      "index": 11,
+      "text": "Barcelona has experimented with 'technological sovereignty', insisting that data collected in public spaces be treated as a common good, and involving residents in decisions about how it is used."
+    },
+    {
+      "index": 12,
+      "text": "Amsterdam maintains a public register of the algorithms used by the city."
+    },
+    {
+      "index": 13,
+      "text": "So pervasive is digital technology becoming that the question is no longer whether cities will be 'smart', but on whose terms."
+    },
+    {
+      "index": 14,
+      "text": "Transparency, democratic oversight and a right to opt out, advocates argue, should be built in from the start rather than added as an afterthought."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

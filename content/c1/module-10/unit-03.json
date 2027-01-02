@@ -1,0 +1,235 @@
+{
+  "level": "C1",
+  "module": 10,
+  "module_title_fr": "Climat et responsabilité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m10-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Eco-anxiety",
+  "theme_fr": "L'angoisse climatique",
+  "passage": {
+    "title": "Eco-anxiety",
+    "text": "When a global survey of ten thousand young people aged sixteen to twenty-five was published in 2021, one figure attracted particular attention: more than half agreed with the statement that 'humanity is doomed', and three-quarters said the future was frightening. Psychologists have a name for this distress: eco-anxiety, sometimes defined as a chronic fear of environmental catastrophe. Unlike many forms of anxiety, it is not, in itself, irrational. The threats that provoke it are real and scientifically documented. For that reason, many clinicians resist treating it as a disorder to be cured. It may be better understood, they suggest, as a healthy response to an unhealthy situation, comparable to grief. The challenge is to prevent it from tipping into despair or denial, both of which can lead to disengagement. Research offers some guidance. Taking action, whether individual or collective, appears to be one of the most effective ways of coping, partly because it restores a sense of agency. Conversations matter too: many people feel isolated with their fears, assuming others do not share them, a misperception sometimes called 'climate silence'. Talking openly can be a relief, and some therapists run 'climate cafés', informal gatherings where people can express their feelings without being judged or lectured. Balanced information helps as well. Alongside sobering projections, it is important to acknowledge genuine progress: the rapid fall in the cost of renewable energy, for instance, has surpassed many experts' predictions. Hope, in this view, is not the same as optimism. Optimism assumes things will turn out well; hope, as one writer put it, is the belief that our actions can still make a difference, whatever the odds.",
+    "word_count": 273
+  },
+  "grammar": {
+    "title_fr": "Les structures de définition et de distinction",
+    "explanation_fr": "Pour définir et distinguer des notions : X is not the same as Y ; unlike… ; in itself (« en soi ») ; it may be better understood as… ; tip into (« basculer dans »). Whatever the odds signifie « quelles que soient les chances ».",
+    "examples_en": [
+      "Unlike many forms of anxiety, it is not, in itself, irrational.",
+      "It may be better understood as a healthy response.",
+      "Hope is not the same as optimism."
+    ],
+    "tip_fr": "Both of which reprend deux éléments dans une relative : despair or denial, both of which lead to disengagement."
+  },
+  "vocabulary": [
+    {
+      "word": "doomed",
+      "part_of_speech": "adj.",
+      "form_in_text": "doomed",
+      "definition_en": "certain to fail or die",
+      "translation_fr": "condamné, perdu",
+      "example_en": "The plan was doomed from the start."
+    },
+    {
+      "word": "distress",
+      "part_of_speech": "n.",
+      "form_in_text": "distress",
+      "definition_en": "great worry or suffering",
+      "translation_fr": "détresse",
+      "example_en": "She was in great distress."
+    },
+    {
+      "word": "catastrophe",
+      "part_of_speech": "n.",
+      "form_in_text": "catastrophe",
+      "definition_en": "a sudden terrible event",
+      "translation_fr": "catastrophe",
+      "example_en": "The flood was a catastrophe."
+    },
+    {
+      "word": "irrational",
+      "part_of_speech": "adj.",
+      "form_in_text": "irrational",
+      "definition_en": "not based on reason",
+      "translation_fr": "irrationnel",
+      "example_en": "He has an irrational fear of spiders."
+    },
+    {
+      "word": "clinician",
+      "part_of_speech": "n.",
+      "form_in_text": "clinicians",
+      "definition_en": "a doctor or psychologist who treats patients",
+      "translation_fr": "clinicien, praticien",
+      "example_en": "Clinicians noticed the symptoms."
+    },
+    {
+      "word": "disorder",
+      "part_of_speech": "n.",
+      "form_in_text": "disorder",
+      "definition_en": "an illness of the mind or body",
+      "translation_fr": "trouble",
+      "example_en": "She suffers from an eating disorder."
+    },
+    {
+      "word": "grief",
+      "part_of_speech": "n.",
+      "form_in_text": "grief",
+      "definition_en": "deep sadness, especially after a death",
+      "translation_fr": "chagrin, deuil",
+      "example_en": "He was overcome with grief."
+    },
+    {
+      "word": "tip into",
+      "part_of_speech": "v.",
+      "form_in_text": "tipping into",
+      "definition_en": "to change suddenly into a worse state",
+      "translation_fr": "basculer dans",
+      "example_en": "Sadness can tip into depression."
+    },
+    {
+      "word": "denial",
+      "part_of_speech": "n.",
+      "form_in_text": "denial",
+      "definition_en": "refusal to accept the truth",
+      "translation_fr": "déni",
+      "example_en": "He's in denial about his illness."
+    },
+    {
+      "word": "agency",
+      "part_of_speech": "n.",
+      "form_in_text": "agency",
+      "definition_en": "the ability to act and make choices",
+      "translation_fr": "capacité d'agir",
+      "example_en": "Voting gives people a sense of agency."
+    },
+    {
+      "word": "misperception",
+      "part_of_speech": "n.",
+      "form_in_text": "misperception",
+      "definition_en": "a wrong belief about something",
+      "translation_fr": "perception erronée",
+      "example_en": "It's a common misperception."
+    },
+    {
+      "word": "sobering",
+      "part_of_speech": "adj.",
+      "form_in_text": "sobering",
+      "definition_en": "making you serious and thoughtful",
+      "translation_fr": "qui donne à réfléchir",
+      "example_en": "The statistics are sobering."
+    },
+    {
+      "word": "projection",
+      "part_of_speech": "n.",
+      "form_in_text": "projections",
+      "definition_en": "an estimate of future trends",
+      "translation_fr": "projection, prévision",
+      "example_en": "Projections show rising temperatures."
+    },
+    {
+      "word": "surpass",
+      "part_of_speech": "v.",
+      "form_in_text": "surpassed",
+      "definition_en": "to be better or greater than",
+      "translation_fr": "dépasser, surpasser",
+      "example_en": "Sales surpassed expectations."
+    },
+    {
+      "word": "odds",
+      "part_of_speech": "n.",
+      "form_in_text": "odds",
+      "definition_en": "the probability of something happening",
+      "translation_fr": "chances, probabilités",
+      "example_en": "The odds are against us."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you sometimes feel worried about the future of the planet?",
+    "Define and distinguish two feelings using is not the same as and unlike.",
+    "Describe something that gives you hope.",
+    "Is it right to call eco-anxiety an illness? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When a global survey of ten thousand young people aged sixteen to twenty-five was published in 2021, one figure attracted particular attention: more than half agreed with the statement that 'humanity is doomed', and three-quarters said the future was frightening."
+    },
+    {
+      "index": 2,
+      "text": "Psychologists have a name for this distress: eco-anxiety, sometimes defined as a chronic fear of environmental catastrophe."
+    },
+    {
+      "index": 3,
+      "text": "Unlike many forms of anxiety, it is not, in itself, irrational."
+    },
+    {
+      "index": 4,
+      "text": "The threats that provoke it are real and scientifically documented."
+    },
+    {
+      "index": 5,
+      "text": "For that reason, many clinicians resist treating it as a disorder to be cured."
+    },
+    {
+      "index": 6,
+      "text": "It may be better understood, they suggest, as a healthy response to an unhealthy situation, comparable to grief."
+    },
+    {
+      "index": 7,
+      "text": "The challenge is to prevent it from tipping into despair or denial, both of which can lead to disengagement."
+    },
+    {
+      "index": 8,
+      "text": "Research offers some guidance."
+    },
+    {
+      "index": 9,
+      "text": "Taking action, whether individual or collective, appears to be one of the most effective ways of coping, partly because it restores a sense of agency."
+    },
+    {
+      "index": 10,
+      "text": "Conversations matter too: many people feel isolated with their fears, assuming others do not share them, a misperception sometimes called 'climate silence'."
+    },
+    {
+      "index": 11,
+      "text": "Talking openly can be a relief, and some therapists run 'climate cafés', informal gatherings where people can express their feelings without being judged or lectured."
+    },
+    {
+      "index": 12,
+      "text": "Balanced information helps as well."
+    },
+    {
+      "index": 13,
+      "text": "Alongside sobering projections, it is important to acknowledge genuine progress: the rapid fall in the cost of renewable energy, for instance, has surpassed many experts' predictions."
+    },
+    {
+      "index": 14,
+      "text": "Hope, in this view, is not the same as optimism."
+    },
+    {
+      "index": 15,
+      "text": "Optimism assumes things will turn out well; hope, as one writer put it, is the belief that our actions can still make a difference, whatever the odds."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

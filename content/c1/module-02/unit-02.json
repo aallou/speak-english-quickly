@@ -1,0 +1,227 @@
+{
+  "level": "C1",
+  "module": 2,
+  "module_title_fr": "Économie et inégalités",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m02-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The price of a postcode",
+  "theme_fr": "Inégalités et territoire",
+  "passage": {
+    "title": "The price of a postcode",
+    "text": "In London, a journey of just a few stops on the Underground can take you from one of the wealthiest neighbourhoods in Europe to one of the most deprived. Along the way, life expectancy drops by several years. This striking gap is not unique to London; similar patterns can be found in cities from Paris to Chicago. Researchers have spent decades trying to untangle why where you grow up matters so much. One of the most influential studies, led by the economist Raj Chetty, tracked millions of American children into adulthood. It found that children who moved to lower-poverty neighbourhoods at a young age earned significantly more as adults than those who remained, and the younger they moved, the greater the benefit. Crucially, the effect appeared to depend on the amount of time spent in the new environment, suggesting that neighbourhoods themselves, not just families, shape opportunities. Several factors seem to contribute: the quality of local schools, exposure to adults in stable employment, lower levels of violence and access to social networks. Policy responses vary. Some cities have invested heavily in schools and transport in disadvantaged areas; others have experimented with mixed-income housing, deliberately combining social and market-rate homes in the same developments. Critics warn that regeneration can lead to gentrification, pushing out the very residents it was intended to help as rents rise. Striking the right balance is notoriously difficult. But few researchers now doubt the central lesson: talent is distributed evenly across neighbourhoods; opportunity is not.",
+    "word_count": 248
+  },
+  "grammar": {
+    "title_fr": "Les structures comparatives progressives et les compléments d'emphase",
+    "explanation_fr": "The + comparatif…, the + comparatif exprime une corrélation. The very + nom signifie « ceux-là mêmes ». Crucially, notoriously, deliberately sont des adverbes qui commentent ou précisent une idée.",
+    "examples_en": [
+      "The younger they moved, the greater the benefit.",
+      "Regeneration can push out the very residents it was intended to help.",
+      "Striking the right balance is notoriously difficult."
+    ],
+    "tip_fr": "Strike a balance = trouver un équilibre : It's hard to strike a balance between work and family."
+  },
+  "vocabulary": [
+    {
+      "word": "deprived",
+      "part_of_speech": "adj.",
+      "form_in_text": "deprived",
+      "definition_en": "without enough money or basic things",
+      "translation_fr": "défavorisé",
+      "example_en": "She grew up in a deprived area."
+    },
+    {
+      "word": "life expectancy",
+      "part_of_speech": "n.",
+      "form_in_text": "life expectancy",
+      "definition_en": "the average length of life",
+      "translation_fr": "espérance de vie",
+      "example_en": "Life expectancy has increased."
+    },
+    {
+      "word": "untangle",
+      "part_of_speech": "v.",
+      "form_in_text": "untangle",
+      "definition_en": "to understand something complicated",
+      "translation_fr": "démêler",
+      "example_en": "It's hard to untangle the causes."
+    },
+    {
+      "word": "influential",
+      "part_of_speech": "adj.",
+      "form_in_text": "influential",
+      "definition_en": "having a lot of influence",
+      "translation_fr": "influent",
+      "example_en": "She's an influential writer."
+    },
+    {
+      "word": "track",
+      "part_of_speech": "v.",
+      "form_in_text": "tracked",
+      "definition_en": "to follow over time",
+      "translation_fr": "suivre",
+      "example_en": "The study tracked patients for ten years."
+    },
+    {
+      "word": "crucially",
+      "part_of_speech": "adv.",
+      "form_in_text": "Crucially",
+      "definition_en": "used to say something is very important",
+      "translation_fr": "point essentiel, surtout",
+      "example_en": "Crucially, the plan has public support."
+    },
+    {
+      "word": "exposure",
+      "part_of_speech": "n.",
+      "form_in_text": "exposure",
+      "definition_en": "the experience of being in contact with something",
+      "translation_fr": "exposition, contact",
+      "example_en": "Exposure to languages helps children."
+    },
+    {
+      "word": "disadvantaged",
+      "part_of_speech": "adj.",
+      "form_in_text": "disadvantaged",
+      "definition_en": "having fewer opportunities",
+      "translation_fr": "défavorisé",
+      "example_en": "The programme helps disadvantaged children."
+    },
+    {
+      "word": "mixed-income",
+      "part_of_speech": "adj.",
+      "form_in_text": "mixed-income",
+      "definition_en": "for people with different incomes",
+      "translation_fr": "à mixité sociale",
+      "example_en": "They built a mixed-income development."
+    },
+    {
+      "word": "market-rate",
+      "part_of_speech": "adj.",
+      "form_in_text": "market-rate",
+      "definition_en": "at the normal commercial price",
+      "translation_fr": "au prix du marché",
+      "example_en": "Market-rate flats are very expensive."
+    },
+    {
+      "word": "regeneration",
+      "part_of_speech": "n.",
+      "form_in_text": "regeneration",
+      "definition_en": "improvement of a run-down area",
+      "translation_fr": "réhabilitation, rénovation urbaine",
+      "example_en": "The regeneration of the docks took years."
+    },
+    {
+      "word": "gentrification",
+      "part_of_speech": "n.",
+      "form_in_text": "gentrification",
+      "definition_en": "when richer people move into a poorer area",
+      "translation_fr": "gentrification, embourgeoisement",
+      "example_en": "Gentrification has pushed up rents."
+    },
+    {
+      "word": "the very",
+      "part_of_speech": "expr.",
+      "form_in_text": "the very",
+      "definition_en": "exactly the, the same",
+      "translation_fr": "même(s)",
+      "example_en": "These are the very people we want to help."
+    },
+    {
+      "word": "strike a balance",
+      "part_of_speech": "expr.",
+      "form_in_text": "Striking the right balance",
+      "definition_en": "to find a good compromise",
+      "translation_fr": "trouver un équilibre",
+      "example_en": "We need to strike a balance between cost and quality."
+    },
+    {
+      "word": "notoriously",
+      "part_of_speech": "adv.",
+      "form_in_text": "notoriously",
+      "definition_en": "famously, in a negative way",
+      "translation_fr": "notoirement",
+      "example_en": "The roads are notoriously dangerous."
+    }
+  ],
+  "speaking_prompts": [
+    "How much did the place where you grew up shape your opportunities?",
+    "Describe a correlation using The more…, the more… and The younger…, the…",
+    "Describe a neighbourhood that has changed a lot.",
+    "Is gentrification good or bad for cities? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "In London, a journey of just a few stops on the Underground can take you from one of the wealthiest neighbourhoods in Europe to one of the most deprived."
+    },
+    {
+      "index": 2,
+      "text": "Along the way, life expectancy drops by several years."
+    },
+    {
+      "index": 3,
+      "text": "This striking gap is not unique to London; similar patterns can be found in cities from Paris to Chicago."
+    },
+    {
+      "index": 4,
+      "text": "Researchers have spent decades trying to untangle why where you grow up matters so much."
+    },
+    {
+      "index": 5,
+      "text": "One of the most influential studies, led by the economist Raj Chetty, tracked millions of American children into adulthood."
+    },
+    {
+      "index": 6,
+      "text": "It found that children who moved to lower-poverty neighbourhoods at a young age earned significantly more as adults than those who remained, and the younger they moved, the greater the benefit."
+    },
+    {
+      "index": 7,
+      "text": "Crucially, the effect appeared to depend on the amount of time spent in the new environment, suggesting that neighbourhoods themselves, not just families, shape opportunities."
+    },
+    {
+      "index": 8,
+      "text": "Several factors seem to contribute: the quality of local schools, exposure to adults in stable employment, lower levels of violence and access to social networks."
+    },
+    {
+      "index": 9,
+      "text": "Policy responses vary."
+    },
+    {
+      "index": 10,
+      "text": "Some cities have invested heavily in schools and transport in disadvantaged areas; others have experimented with mixed-income housing, deliberately combining social and market-rate homes in the same developments."
+    },
+    {
+      "index": 11,
+      "text": "Critics warn that regeneration can lead to gentrification, pushing out the very residents it was intended to help as rents rise."
+    },
+    {
+      "index": 12,
+      "text": "Striking the right balance is notoriously difficult."
+    },
+    {
+      "index": 13,
+      "text": "But few researchers now doubt the central lesson: talent is distributed evenly across neighbourhoods; opportunity is not."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

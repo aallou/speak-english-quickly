@@ -1,0 +1,225 @@
+{
+  "level": "C1",
+  "module": 9,
+  "module_title_fr": "Démocratie et citoyenneté",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m09-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The filter bubble",
+  "theme_fr": "Chacun dans sa bulle",
+  "passage": {
+    "title": "The filter bubble",
+    "text": "Two people searching for the same term online can receive strikingly different results. The platforms we use to read news and communicate are designed to show us content we are likely to engage with, and over time, critics warn, this may enclose us in 'filter bubbles' where we encounter only views that confirm our own. The internet activist Eli Pariser popularised the term in 2011, and it has since become a staple of debates about the state of democracy. The intuition is compelling: if citizens no longer share a common set of facts, how can they deliberate together? Rising political polarisation in several countries seemed to confirm the danger. The empirical picture, however, turns out to be more nuanced than the metaphor suggests. Several large studies have found that most people's online news diets are more diverse than the filter bubble hypothesis predicts, and that heavy social media users are often exposed to more opposing views, not fewer. In the United States, polarisation began rising before the internet existed and has increased fastest among older people, who use social media least. Some researchers now argue that the problem is not so much isolation from opposing views as hostile exposure to them: encountering the most extreme and provocative versions of the other side's arguments, which algorithms tend to amplify because outrage drives engagement. Understanding the mechanism matters, because the remedies differ. If people lacked exposure, more diversity would help; if exposure itself inflames, the solution might lie in changing what is amplified. Either way, few would dispute that the design of our information environment has consequences for how we argue, and whether we can still disagree productively.",
+    "word_count": 276
+  },
+  "grammar": {
+    "title_fr": "Les hypothèses contrastées et la structure not so much… as",
+    "explanation_fr": "If + prétérit… would permet de comparer deux hypothèses (If people lacked exposure, more diversity would help). Not so much X as Y signifie « moins X que Y ». Turn out to be signifie « s'avérer ».",
+    "examples_en": [
+      "The picture turns out to be more nuanced than the metaphor suggests.",
+      "The problem is not so much isolation as hostile exposure.",
+      "If exposure itself inflames, the solution might lie elsewhere."
+    ],
+    "tip_fr": "Lie in = résider dans : The solution lies in education."
+  },
+  "vocabulary": [
+    {
+      "word": "engage with",
+      "part_of_speech": "v.",
+      "form_in_text": "engage with",
+      "definition_en": "to interact with or pay attention to",
+      "translation_fr": "interagir avec, s'intéresser à",
+      "example_en": "Young people engage with news online."
+    },
+    {
+      "word": "enclose",
+      "part_of_speech": "v.",
+      "form_in_text": "enclose",
+      "definition_en": "to surround completely",
+      "translation_fr": "enfermer",
+      "example_en": "The garden is enclosed by a wall."
+    },
+    {
+      "word": "filter bubble",
+      "part_of_speech": "n.",
+      "form_in_text": "filter bubbles",
+      "definition_en": "a situation where you only see views like your own online",
+      "translation_fr": "bulle de filtres",
+      "example_en": "Algorithms create filter bubbles."
+    },
+    {
+      "word": "staple",
+      "part_of_speech": "n.",
+      "form_in_text": "staple",
+      "definition_en": "a basic, regular part of something",
+      "translation_fr": "élément de base, incontournable",
+      "example_en": "Rice is a staple food."
+    },
+    {
+      "word": "compelling",
+      "part_of_speech": "adj.",
+      "form_in_text": "compelling",
+      "definition_en": "very convincing",
+      "translation_fr": "convaincant",
+      "example_en": "She made a compelling argument."
+    },
+    {
+      "word": "polarisation",
+      "part_of_speech": "n.",
+      "form_in_text": "polarisation",
+      "definition_en": "division into opposing groups",
+      "translation_fr": "polarisation",
+      "example_en": "Political polarisation is increasing.",
+      "variant_us": "polarization",
+      "variant_uk": "polarisation"
+    },
+    {
+      "word": "empirical",
+      "part_of_speech": "adj.",
+      "form_in_text": "empirical",
+      "definition_en": "based on observation or experiment",
+      "translation_fr": "empirique",
+      "example_en": "There is little empirical evidence."
+    },
+    {
+      "word": "metaphor",
+      "part_of_speech": "n.",
+      "form_in_text": "metaphor",
+      "definition_en": "a comparison using a symbol",
+      "translation_fr": "métaphore",
+      "example_en": "'Time is money' is a metaphor."
+    },
+    {
+      "word": "diet",
+      "part_of_speech": "n.",
+      "form_in_text": "diets",
+      "definition_en": "the things you regularly consume",
+      "translation_fr": "régime, consommation",
+      "example_en": "His media diet is mostly sport."
+    },
+    {
+      "word": "opposing",
+      "part_of_speech": "adj.",
+      "form_in_text": "opposing",
+      "definition_en": "completely different, in conflict",
+      "translation_fr": "opposé",
+      "example_en": "They hold opposing views."
+    },
+    {
+      "word": "hostile",
+      "part_of_speech": "adj.",
+      "form_in_text": "hostile",
+      "definition_en": "unfriendly, aggressive",
+      "translation_fr": "hostile",
+      "example_en": "The crowd was hostile."
+    },
+    {
+      "word": "engagement",
+      "part_of_speech": "n.",
+      "form_in_text": "engagement",
+      "definition_en": "interaction with content online",
+      "translation_fr": "engagement, interaction",
+      "example_en": "The post got a lot of engagement."
+    },
+    {
+      "word": "inflame",
+      "part_of_speech": "v.",
+      "form_in_text": "inflames",
+      "definition_en": "to make a situation more heated",
+      "translation_fr": "attiser, enflammer",
+      "example_en": "His words inflamed the crowd."
+    },
+    {
+      "word": "lie in",
+      "part_of_speech": "v.",
+      "form_in_text": "lie in",
+      "definition_en": "to exist in, be found in",
+      "translation_fr": "résider dans",
+      "example_en": "The answer lies in education."
+    },
+    {
+      "word": "productively",
+      "part_of_speech": "adv.",
+      "form_in_text": "productively",
+      "definition_en": "in a useful way",
+      "translation_fr": "de manière constructive",
+      "example_en": "We need to discuss this productively."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you follow people online who disagree with you?",
+    "Compare two hypotheses using If… would and not so much… as.",
+    "Describe how you get your news.",
+    "Are social networks bad for democracy? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Two people searching for the same term online can receive strikingly different results."
+    },
+    {
+      "index": 2,
+      "text": "The platforms we use to read news and communicate are designed to show us content we are likely to engage with, and over time, critics warn, this may enclose us in 'filter bubbles' where we encounter only views that confirm our own."
+    },
+    {
+      "index": 3,
+      "text": "The internet activist Eli Pariser popularised the term in 2011, and it has since become a staple of debates about the state of democracy."
+    },
+    {
+      "index": 4,
+      "text": "The intuition is compelling: if citizens no longer share a common set of facts, how can they deliberate together?"
+    },
+    {
+      "index": 5,
+      "text": "Rising political polarisation in several countries seemed to confirm the danger."
+    },
+    {
+      "index": 6,
+      "text": "The empirical picture, however, turns out to be more nuanced than the metaphor suggests."
+    },
+    {
+      "index": 7,
+      "text": "Several large studies have found that most people's online news diets are more diverse than the filter bubble hypothesis predicts, and that heavy social media users are often exposed to more opposing views, not fewer."
+    },
+    {
+      "index": 8,
+      "text": "In the United States, polarisation began rising before the internet existed and has increased fastest among older people, who use social media least."
+    },
+    {
+      "index": 9,
+      "text": "Some researchers now argue that the problem is not so much isolation from opposing views as hostile exposure to them: encountering the most extreme and provocative versions of the other side's arguments, which algorithms tend to amplify because outrage drives engagement."
+    },
+    {
+      "index": 10,
+      "text": "Understanding the mechanism matters, because the remedies differ."
+    },
+    {
+      "index": 11,
+      "text": "If people lacked exposure, more diversity would help; if exposure itself inflames, the solution might lie in changing what is amplified."
+    },
+    {
+      "index": 12,
+      "text": "Either way, few would dispute that the design of our information environment has consequences for how we argue, and whether we can still disagree productively."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "level": "C1",
+  "module": 2,
+  "module_title_fr": "Économie et inégalités",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m02-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Rethinking value",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Rethinking value",
+    "text": "Economic debates often focus on what can be measured, yet some of the most important questions concern what is overlooked. Consider the hidden economy of care. Unpaid domestic work, much of it looking after children and ageing relatives, is excluded from gross domestic product, even though its value would represent a substantial share of national output. Because women perform most of it, they are more likely to leave paid work altogether, with lasting effects on their pensions. This invisibility is not merely a technicality; it is a blind spot. Place matters too. Studies that tracked millions of children found that those who moved from deprived areas to lower-poverty neighbourhoods earned more as adults: the younger they moved, the greater the effect. Growing up in a disadvantaged area, in other words, has a lasting cost. Crucially, regeneration must avoid gentrification, which can push out the very residents it was meant to help, and striking that balance is notoriously difficult. Finally, experiments with a universal basic income have challenged the stereotype of the idle recipient. Critics long insisted that such schemes be rejected on the grounds that they would discourage work, but pilots giving money with no strings attached found little evidence of this, and recipients reported better wellbeing. The debate is far from settled, not least because of the cost. Were it not for these experiments, however, the discussion would still rest largely on assumptions. What they share is a simple lesson: what we choose to measure shapes what we choose to value.",
+    "word_count": 252
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "overlook",
+      "from_unit": 3
+    },
+    {
+      "word": "domestic",
+      "from_unit": 3
+    },
+    {
+      "word": "ageing",
+      "from_unit": 3
+    },
+    {
+      "word": "gross domestic product",
+      "from_unit": 3
+    },
+    {
+      "word": "output",
+      "from_unit": 3
+    },
+    {
+      "word": "altogether",
+      "from_unit": 3
+    },
+    {
+      "word": "pension",
+      "from_unit": 3
+    },
+    {
+      "word": "invisibility",
+      "from_unit": 3
+    },
+    {
+      "word": "technicality",
+      "from_unit": 3
+    },
+    {
+      "word": "blind spot",
+      "from_unit": 3
+    },
+    {
+      "word": "track",
+      "from_unit": 2
+    },
+    {
+      "word": "deprived",
+      "from_unit": 2
+    },
+    {
+      "word": "disadvantaged",
+      "from_unit": 2
+    },
+    {
+      "word": "crucially",
+      "from_unit": 2
+    },
+    {
+      "word": "regeneration",
+      "from_unit": 2
+    },
+    {
+      "word": "gentrification",
+      "from_unit": 2
+    },
+    {
+      "word": "the very",
+      "from_unit": 2
+    },
+    {
+      "word": "strike a balance",
+      "from_unit": 2
+    },
+    {
+      "word": "notoriously",
+      "from_unit": 2
+    },
+    {
+      "word": "universal basic income",
+      "from_unit": 1
+    },
+    {
+      "word": "idle",
+      "from_unit": 1
+    },
+    {
+      "word": "recipient",
+      "from_unit": 1
+    },
+    {
+      "word": "on the grounds that",
+      "from_unit": 1
+    },
+    {
+      "word": "discourage",
+      "from_unit": 1
+    },
+    {
+      "word": "no strings attached",
+      "from_unit": 1
+    },
+    {
+      "word": "pilot",
+      "from_unit": 1
+    },
+    {
+      "word": "settled",
+      "from_unit": 1
+    },
+    {
+      "word": "were it not for",
+      "from_unit": 1
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Subjonctif et were it not for",
+      "items": [
+        {
+          "sentence": "Critics insisted that the scheme ___ rejected.",
+          "answer": "be"
+        },
+        {
+          "sentence": "___ it not for these experiments, we would know less.",
+          "answer": "Were"
+        }
+      ]
+    },
+    {
+      "point": "Comparatifs progressifs",
+      "items": [
+        {
+          "sentence": "The younger they moved, the ___ the effect. (great)",
+          "answer": "greater"
+        },
+        {
+          "sentence": "It can push out the ___ residents it was meant to help.",
+          "answer": "very"
+        }
+      ]
+    },
+    {
+      "point": "Propositions avec what",
+      "items": [
+        {
+          "sentence": "___ is not measured tends not to be valued.",
+          "answer": "What"
+        },
+        {
+          "sentence": "This is not ___ a technicality. (pas seulement)",
+          "answer": "merely"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about an inequality you have noticed. Use at least four words from this module.",
+    "Recommend three policies using the subjunctive: It is essential that…",
+    "Describe how your neighbourhood affects the people who live there.",
+    "What should an economy measure, apart from money? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Economic debates often focus on what can be measured, yet some of the most important questions concern what is overlooked."
+    },
+    {
+      "index": 2,
+      "text": "Consider the hidden economy of care."
+    },
+    {
+      "index": 3,
+      "text": "Unpaid domestic work, much of it looking after children and ageing relatives, is excluded from gross domestic product, even though its value would represent a substantial share of national output."
+    },
+    {
+      "index": 4,
+      "text": "Because women perform most of it, they are more likely to leave paid work altogether, with lasting effects on their pensions."
+    },
+    {
+      "index": 5,
+      "text": "This invisibility is not merely a technicality; it is a blind spot."
+    },
+    {
+      "index": 6,
+      "text": "Place matters too."
+    },
+    {
+      "index": 7,
+      "text": "Studies that tracked millions of children found that those who moved from deprived areas to lower-poverty neighbourhoods earned more as adults: the younger they moved, the greater the effect."
+    },
+    {
+      "index": 8,
+      "text": "Growing up in a disadvantaged area, in other words, has a lasting cost."
+    },
+    {
+      "index": 9,
+      "text": "Crucially, regeneration must avoid gentrification, which can push out the very residents it was meant to help, and striking that balance is notoriously difficult."
+    },
+    {
+      "index": 10,
+      "text": "Finally, experiments with a universal basic income have challenged the stereotype of the idle recipient."
+    },
+    {
+      "index": 11,
+      "text": "Critics long insisted that such schemes be rejected on the grounds that they would discourage work, but pilots giving money with no strings attached found little evidence of this, and recipients reported better wellbeing."
+    },
+    {
+      "index": 12,
+      "text": "The debate is far from settled, not least because of the cost."
+    },
+    {
+      "index": 13,
+      "text": "Were it not for these experiments, however, the discussion would still rest largely on assumptions."
+    },
+    {
+      "index": 14,
+      "text": "What they share is a simple lesson: what we choose to measure shapes what we choose to value."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

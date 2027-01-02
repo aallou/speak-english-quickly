@@ -1,0 +1,227 @@
+{
+  "level": "C1",
+  "module": 8,
+  "module_title_fr": "Mondialisation",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m08-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Bringing production home",
+  "theme_fr": "La relocalisation",
+  "passage": {
+    "title": "Bringing production home",
+    "text": "For three decades, the dominant logic of globalisation was clear: produce wherever costs are lowest. Manufacturing moved from Europe and North America to Asia, and companies built lean supply chains designed to minimise inventory and maximise efficiency. Then came a series of shocks that exposed the fragility of this model. During the pandemic, European hospitals discovered that they depended on distant suppliers for basic items such as masks and medicines. A shortage of semiconductors, most of them produced in a handful of Asian factories, brought car production lines to a standstill around the world. In 2021, a single container ship wedged in the Suez Canal held up nearly ten billion dollars' worth of trade a day. These events have prompted governments and companies to rethink. Terms like 'reshoring', bringing production back to the home country, 'nearshoring', moving it to neighbouring countries, and 'friendshoring', relocating it to political allies, have entered the vocabulary of policymakers. The United States and the European Union have committed enormous subsidies to attract semiconductor and battery factories. Whether this amounts to a genuine reversal of globalisation is doubtful. Trade flows remain close to record levels, and relocating complex supply chains takes years and costs a great deal. Economists warn that excessive protectionism could raise prices and reduce innovation, and that resilience does not necessarily require self-sufficiency: diversifying suppliers may achieve much the same result at a lower cost. What appears to be emerging is not the end of globalisation but a new version of it, in which security and reliability weigh as heavily as cost in corporate decisions.",
+    "word_count": 262
+  },
+  "grammar": {
+    "title_fr": "Les structures d'exposition et d'analyse : then came, whether this amounts to, not… but…",
+    "explanation_fr": "Then came + nom est une inversion narrative (« puis vint »). Whether this amounts to… is doubtful évalue une hypothèse. Not X but Y reformule une conclusion. Much the same signifie « à peu près le même ».",
+    "examples_en": [
+      "Then came a series of shocks.",
+      "Whether this amounts to a genuine reversal is doubtful.",
+      "What is emerging is not the end of globalisation but a new version of it."
+    ],
+    "tip_fr": "Weigh as heavily as = peser autant que."
+  },
+  "vocabulary": [
+    {
+      "word": "lean",
+      "part_of_speech": "adj.",
+      "form_in_text": "lean",
+      "definition_en": "efficient, with no waste",
+      "translation_fr": "allégé, optimisé",
+      "example_en": "The company has a lean structure."
+    },
+    {
+      "word": "inventory",
+      "part_of_speech": "n.",
+      "form_in_text": "inventory",
+      "definition_en": "the goods a company has in stock",
+      "translation_fr": "stocks",
+      "example_en": "We need to reduce our inventory."
+    },
+    {
+      "word": "fragility",
+      "part_of_speech": "n.",
+      "form_in_text": "fragility",
+      "definition_en": "the quality of being easily broken",
+      "translation_fr": "fragilité",
+      "example_en": "The crisis revealed the fragility of the system."
+    },
+    {
+      "word": "shortage",
+      "part_of_speech": "n.",
+      "form_in_text": "shortage",
+      "definition_en": "a lack of something",
+      "translation_fr": "pénurie",
+      "example_en": "There's a shortage of nurses."
+    },
+    {
+      "word": "semiconductor",
+      "part_of_speech": "n.",
+      "form_in_text": "semiconductors",
+      "definition_en": "a material used in electronic chips",
+      "translation_fr": "semi-conducteur",
+      "example_en": "Semiconductors are essential for cars."
+    },
+    {
+      "word": "standstill",
+      "part_of_speech": "n.",
+      "form_in_text": "standstill",
+      "definition_en": "a complete stop",
+      "translation_fr": "arrêt complet, paralysie",
+      "example_en": "Traffic came to a standstill."
+    },
+    {
+      "word": "wedge",
+      "part_of_speech": "v.",
+      "form_in_text": "wedged",
+      "definition_en": "to become stuck tightly",
+      "translation_fr": "coincer",
+      "example_en": "The ship was wedged in the canal."
+    },
+    {
+      "word": "hold up",
+      "part_of_speech": "v.",
+      "form_in_text": "held up",
+      "definition_en": "to delay",
+      "translation_fr": "retarder, bloquer",
+      "example_en": "The accident held up traffic."
+    },
+    {
+      "word": "reshoring",
+      "part_of_speech": "n.",
+      "form_in_text": "reshoring",
+      "definition_en": "bringing production back to the home country",
+      "translation_fr": "relocalisation",
+      "example_en": "Reshoring could create jobs."
+    },
+    {
+      "word": "subsidy",
+      "part_of_speech": "n.",
+      "form_in_text": "subsidies",
+      "definition_en": "money paid by the government to support an industry",
+      "translation_fr": "subvention",
+      "example_en": "Farmers receive subsidies."
+    },
+    {
+      "word": "amount to",
+      "part_of_speech": "v.",
+      "form_in_text": "amounts to",
+      "definition_en": "to be the same as",
+      "translation_fr": "revenir à, équivaloir à",
+      "example_en": "His answer amounts to a refusal."
+    },
+    {
+      "word": "protectionism",
+      "part_of_speech": "n.",
+      "form_in_text": "protectionism",
+      "definition_en": "protecting home industries with taxes on imports",
+      "translation_fr": "protectionnisme",
+      "example_en": "Protectionism can raise prices."
+    },
+    {
+      "word": "self-sufficiency",
+      "part_of_speech": "n.",
+      "form_in_text": "self-sufficiency",
+      "definition_en": "producing everything you need yourself",
+      "translation_fr": "autosuffisance",
+      "example_en": "The country aims for energy self-sufficiency."
+    },
+    {
+      "word": "diversify",
+      "part_of_speech": "v.",
+      "form_in_text": "diversifying",
+      "definition_en": "to vary the range of",
+      "translation_fr": "diversifier",
+      "example_en": "They diversified their suppliers."
+    },
+    {
+      "word": "weigh",
+      "part_of_speech": "v.",
+      "form_in_text": "weigh",
+      "definition_en": "to be important in a decision",
+      "translation_fr": "peser",
+      "example_en": "Cost weighs heavily in our choice."
+    }
+  ],
+  "speaking_prompts": [
+    "Would you pay more for products made in your country?",
+    "Tell a short story of change using Then came… and conclude with not… but…",
+    "Describe a shortage you have experienced.",
+    "Should countries produce essential goods themselves? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "For three decades, the dominant logic of globalisation was clear: produce wherever costs are lowest."
+    },
+    {
+      "index": 2,
+      "text": "Manufacturing moved from Europe and North America to Asia, and companies built lean supply chains designed to minimise inventory and maximise efficiency."
+    },
+    {
+      "index": 3,
+      "text": "Then came a series of shocks that exposed the fragility of this model."
+    },
+    {
+      "index": 4,
+      "text": "During the pandemic, European hospitals discovered that they depended on distant suppliers for basic items such as masks and medicines."
+    },
+    {
+      "index": 5,
+      "text": "A shortage of semiconductors, most of them produced in a handful of Asian factories, brought car production lines to a standstill around the world."
+    },
+    {
+      "index": 6,
+      "text": "In 2021, a single container ship wedged in the Suez Canal held up nearly ten billion dollars' worth of trade a day."
+    },
+    {
+      "index": 7,
+      "text": "These events have prompted governments and companies to rethink."
+    },
+    {
+      "index": 8,
+      "text": "Terms like 'reshoring', bringing production back to the home country, 'nearshoring', moving it to neighbouring countries, and 'friendshoring', relocating it to political allies, have entered the vocabulary of policymakers."
+    },
+    {
+      "index": 9,
+      "text": "The United States and the European Union have committed enormous subsidies to attract semiconductor and battery factories."
+    },
+    {
+      "index": 10,
+      "text": "Whether this amounts to a genuine reversal of globalisation is doubtful."
+    },
+    {
+      "index": 11,
+      "text": "Trade flows remain close to record levels, and relocating complex supply chains takes years and costs a great deal."
+    },
+    {
+      "index": 12,
+      "text": "Economists warn that excessive protectionism could raise prices and reduce innovation, and that resilience does not necessarily require self-sufficiency: diversifying suppliers may achieve much the same result at a lower cost."
+    },
+    {
+      "index": 13,
+      "text": "What appears to be emerging is not the end of globalisation but a new version of it, in which security and reliability weigh as heavily as cost in corporate decisions."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

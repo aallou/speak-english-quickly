@@ -1,0 +1,291 @@
+{
+  "level": "C1",
+  "module": 10,
+  "module_title_fr": "Climat et responsabilité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m10-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Facing the climate challenge",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Facing the climate challenge",
+    "text": "Climate change raises difficult questions about responsibility. The idea of a personal carbon footprint, promoted by an oil company among others, encourages individuals to reduce long-haul flights and adopt plant-rich diets. Yet try as they might, individuals cannot decarbonise the grid or transform steel production alone; the problem is systemic. Industrialised nations have emitted the bulk of historical emissions, and some argue that focusing on personal guilt is counterproductive. Whatever one's view, personal and collective change can reinforce each other. Courts have become another arena. In a landmark ruling, a Dutch court ordered the government to cut emissions, and the Supreme Court upheld the decision after the state appealed. The case opened the floodgates to climate litigation, with young plaintiffs filing cases and judges finding that governments had violated their rights by failing to act adequately. Critics say such trade-offs belong to parliaments; supporters reply that courts are simply holding governments to their own commitments. Finally, many young people feel distress, even convinced that humanity is doomed. Clinicians stress that eco-anxiety is not irrational and may resemble grief more than a disorder. The risk is that it tips into denial or paralysis. Taking action restores a sense of agency, and acknowledging that renewable energy has surpassed sobering projections can help. Hope is not the same as optimism: it is acting, whatever the odds.",
+    "word_count": 223
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "carbon footprint",
+      "from_unit": 1
+    },
+    {
+      "word": "long-haul",
+      "from_unit": 1
+    },
+    {
+      "word": "plant-rich",
+      "from_unit": 1
+    },
+    {
+      "word": "try as they might",
+      "from_unit": 1
+    },
+    {
+      "word": "decarbonise",
+      "from_unit": 1
+    },
+    {
+      "word": "grid",
+      "from_unit": 1
+    },
+    {
+      "word": "steel",
+      "from_unit": 1
+    },
+    {
+      "word": "systemic",
+      "from_unit": 1
+    },
+    {
+      "word": "industrialised",
+      "from_unit": 1
+    },
+    {
+      "word": "bulk",
+      "from_unit": 1
+    },
+    {
+      "word": "counterproductive",
+      "from_unit": 1
+    },
+    {
+      "word": "paralysis",
+      "from_unit": 1
+    },
+    {
+      "word": "ruling",
+      "from_unit": 2
+    },
+    {
+      "word": "uphold",
+      "from_unit": 2
+    },
+    {
+      "word": "appeal",
+      "from_unit": 2
+    },
+    {
+      "word": "open the floodgates",
+      "from_unit": 2
+    },
+    {
+      "word": "litigation",
+      "from_unit": 2
+    },
+    {
+      "word": "plaintiff",
+      "from_unit": 2
+    },
+    {
+      "word": "file",
+      "from_unit": 2
+    },
+    {
+      "word": "violate",
+      "from_unit": 2
+    },
+    {
+      "word": "adequately",
+      "from_unit": 2
+    },
+    {
+      "word": "trade-off",
+      "from_unit": 2
+    },
+    {
+      "word": "hold someone to",
+      "from_unit": 2
+    },
+    {
+      "word": "distress",
+      "from_unit": 3
+    },
+    {
+      "word": "doomed",
+      "from_unit": 3
+    },
+    {
+      "word": "clinician",
+      "from_unit": 3
+    },
+    {
+      "word": "irrational",
+      "from_unit": 3
+    },
+    {
+      "word": "grief",
+      "from_unit": 3
+    },
+    {
+      "word": "disorder",
+      "from_unit": 3
+    },
+    {
+      "word": "tip into",
+      "from_unit": 3
+    },
+    {
+      "word": "denial",
+      "from_unit": 3
+    },
+    {
+      "word": "agency",
+      "from_unit": 3
+    },
+    {
+      "word": "surpass",
+      "from_unit": 3
+    },
+    {
+      "word": "sobering",
+      "from_unit": 3
+    },
+    {
+      "word": "projection",
+      "from_unit": 3
+    },
+    {
+      "word": "odds",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Concessives avec inversion",
+      "items": [
+        {
+          "sentence": "___ as they might, individuals cannot do it alone.",
+          "answer": "Try"
+        },
+        {
+          "sentence": "___ one's view, change is needed. (quel que soit)",
+          "answer": "Whatever"
+        }
+      ]
+    },
+    {
+      "point": "Vocabulaire juridique",
+      "items": [
+        {
+          "sentence": "The Supreme Court ___ the decision. (confirmed, passé)",
+          "answer": "upheld"
+        },
+        {
+          "sentence": "The state ___ against the ruling. (fit appel)",
+          "answer": "appealed"
+        }
+      ]
+    },
+    {
+      "point": "Définir et distinguer",
+      "items": [
+        {
+          "sentence": "Hope is not the same ___ optimism.",
+          "answer": "as"
+        },
+        {
+          "sentence": "___ many anxieties, it is not irrational. (contrairement à)",
+          "answer": "Unlike"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me how you feel about climate change. Use at least four words from this module.",
+    "Explain who should act on climate using try as they might and whatever.",
+    "Describe an action, personal or collective, that you find inspiring.",
+    "Is there still reason to hope about the climate? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Climate change raises difficult questions about responsibility."
+    },
+    {
+      "index": 2,
+      "text": "The idea of a personal carbon footprint, promoted by an oil company among others, encourages individuals to reduce long-haul flights and adopt plant-rich diets."
+    },
+    {
+      "index": 3,
+      "text": "Yet try as they might, individuals cannot decarbonise the grid or transform steel production alone; the problem is systemic."
+    },
+    {
+      "index": 4,
+      "text": "Industrialised nations have emitted the bulk of historical emissions, and some argue that focusing on personal guilt is counterproductive."
+    },
+    {
+      "index": 5,
+      "text": "Whatever one's view, personal and collective change can reinforce each other."
+    },
+    {
+      "index": 6,
+      "text": "Courts have become another arena."
+    },
+    {
+      "index": 7,
+      "text": "In a landmark ruling, a Dutch court ordered the government to cut emissions, and the Supreme Court upheld the decision after the state appealed."
+    },
+    {
+      "index": 8,
+      "text": "The case opened the floodgates to climate litigation, with young plaintiffs filing cases and judges finding that governments had violated their rights by failing to act adequately."
+    },
+    {
+      "index": 9,
+      "text": "Critics say such trade-offs belong to parliaments; supporters reply that courts are simply holding governments to their own commitments."
+    },
+    {
+      "index": 10,
+      "text": "Finally, many young people feel distress, even convinced that humanity is doomed."
+    },
+    {
+      "index": 11,
+      "text": "Clinicians stress that eco-anxiety is not irrational and may resemble grief more than a disorder."
+    },
+    {
+      "index": 12,
+      "text": "The risk is that it tips into denial or paralysis."
+    },
+    {
+      "index": 13,
+      "text": "Taking action restores a sense of agency, and acknowledging that renewable energy has surpassed sobering projections can help."
+    },
+    {
+      "index": 14,
+      "text": "Hope is not the same as optimism: it is acting, whatever the odds."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "level": "C1",
+  "module": 11,
+  "module_title_fr": "Voyage et identité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m11-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Going home",
+  "theme_fr": "Le retour au pays",
+  "passage": {
+    "title": "Going home",
+    "text": "After twelve years in London, where she had built a successful career as an architect, Amina decided to return to Casablanca. Friends in both cities were puzzled: why would she give up a flat, a stable job and a network she had spent over a decade cultivating? Her reasons were partly practical (her parents were getting older) and partly harder to articulate. 'I'd reached a point where I felt I was watching my own country from a distance,' she explains. 'I wanted to be part of it again, not just visit it at Christmas.' Return migration, as researchers call it, is far more common than public debate often suggests. A substantial share of international migrants eventually go back to their country of origin, sometimes after retirement, often much earlier. Returnees frequently bring skills, savings, contacts and new ideas, and some governments actively court them with tax incentives and support schemes, hoping to reverse the so-called brain drain. Yet coming home is rarely as straightforward as it sounds. Many returnees describe a 'reverse culture shock': the country they left has changed, and so have they. Habits that once seemed natural can feel frustrating, while relatives may expect them to slip back into roles they outgrew long ago. Professional reintegration can be difficult, particularly if qualifications earned abroad are not recognised. Amina admits the first year was harder than she had anticipated; little by little, however, she found her footing, and she now runs a small studio specialising in sustainable housing. 'I didn't come back to the same place,' she reflects. 'I came back to a new one that happened to share my old address.'",
+    "word_count": 273
+  },
+  "grammar": {
+    "title_fr": "Révision : ellipse, substitution et inversion",
+    "explanation_fr": "Ce texte combine plusieurs procédés : and so have they (inversion après so = « eux aussi »), l'ellipse (partly practical…, partly harder to articulate), et les comparaisons (far more common than… suggests ; not as straightforward as it sounds).",
+    "examples_en": [
+      "The country has changed, and so have they.",
+      "Coming home is rarely as straightforward as it sounds.",
+      "Her reasons were partly practical and partly harder to articulate."
+    ],
+    "tip_fr": "So + auxiliaire + sujet = « … aussi » ; neither / nor + auxiliaire + sujet = « … non plus »."
+  },
+  "vocabulary": [
+    {
+      "word": "puzzled",
+      "part_of_speech": "adj.",
+      "form_in_text": "puzzled",
+      "definition_en": "confused, unable to understand",
+      "translation_fr": "perplexe",
+      "example_en": "She looked puzzled."
+    },
+    {
+      "word": "cultivate",
+      "part_of_speech": "v.",
+      "form_in_text": "cultivating",
+      "definition_en": "to develop carefully over time",
+      "translation_fr": "cultiver, entretenir",
+      "example_en": "He cultivated good relations with clients."
+    },
+    {
+      "word": "articulate",
+      "part_of_speech": "v.",
+      "form_in_text": "articulate",
+      "definition_en": "to express clearly in words",
+      "translation_fr": "formuler, exprimer",
+      "example_en": "She struggled to articulate her feelings."
+    },
+    {
+      "word": "return migration",
+      "part_of_speech": "n.",
+      "form_in_text": "Return migration",
+      "definition_en": "migrants going back to their country of origin",
+      "translation_fr": "migration de retour",
+      "example_en": "Return migration is increasing."
+    },
+    {
+      "word": "country of origin",
+      "part_of_speech": "n.",
+      "form_in_text": "country of origin",
+      "definition_en": "the country where someone was born",
+      "translation_fr": "pays d'origine",
+      "example_en": "He returned to his country of origin."
+    },
+    {
+      "word": "returnee",
+      "part_of_speech": "n.",
+      "form_in_text": "Returnees",
+      "definition_en": "a person who returns to their country",
+      "translation_fr": "personne de retour au pays",
+      "example_en": "Returnees bring new skills."
+    },
+    {
+      "word": "court",
+      "part_of_speech": "v.",
+      "form_in_text": "court",
+      "definition_en": "to try to attract",
+      "translation_fr": "courtiser, séduire",
+      "example_en": "Companies are courting young graduates."
+    },
+    {
+      "word": "brain drain",
+      "part_of_speech": "n.",
+      "form_in_text": "brain drain",
+      "definition_en": "the loss of educated people to other countries",
+      "translation_fr": "fuite des cerveaux",
+      "example_en": "The country suffers from a brain drain."
+    },
+    {
+      "word": "straightforward",
+      "part_of_speech": "adj.",
+      "form_in_text": "straightforward",
+      "definition_en": "simple, easy",
+      "translation_fr": "simple",
+      "example_en": "The process is quite straightforward."
+    },
+    {
+      "word": "reverse culture shock",
+      "part_of_speech": "n.",
+      "form_in_text": "reverse culture shock",
+      "definition_en": "difficulty readjusting to your own culture",
+      "translation_fr": "choc culturel inversé",
+      "example_en": "She experienced reverse culture shock."
+    },
+    {
+      "word": "slip back into",
+      "part_of_speech": "v.",
+      "form_in_text": "slip back into",
+      "definition_en": "to return to an old habit or role",
+      "translation_fr": "retomber dans",
+      "example_en": "He slipped back into old habits."
+    },
+    {
+      "word": "outgrow",
+      "part_of_speech": "v.",
+      "form_in_text": "outgrew",
+      "definition_en": "to become too old or mature for",
+      "translation_fr": "dépasser (avec l'âge)",
+      "example_en": "She outgrew her childhood friends."
+    },
+    {
+      "word": "reintegration",
+      "part_of_speech": "n.",
+      "form_in_text": "reintegration",
+      "definition_en": "the process of returning to a group or system",
+      "translation_fr": "réintégration",
+      "example_en": "Reintegration into work took time."
+    },
+    {
+      "word": "find your footing",
+      "part_of_speech": "expr.",
+      "form_in_text": "found her footing",
+      "definition_en": "to become confident in a new situation",
+      "translation_fr": "trouver ses marques",
+      "example_en": "It took time to find my footing."
+    },
+    {
+      "word": "happen to",
+      "part_of_speech": "v.",
+      "form_in_text": "happened to",
+      "definition_en": "to do something by chance",
+      "translation_fr": "se trouver que",
+      "example_en": "I happened to see him yesterday."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever returned to a place after a long time away?",
+    "Describe changes using and so have I and neither / nor.",
+    "Describe what 'home' means to you.",
+    "Should governments encourage emigrants to return? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "After twelve years in London, where she had built a successful career as an architect, Amina decided to return to Casablanca."
+    },
+    {
+      "index": 2,
+      "text": "Friends in both cities were puzzled: why would she give up a flat, a stable job and a network she had spent over a decade cultivating?"
+    },
+    {
+      "index": 3,
+      "text": "Her reasons were partly practical (her parents were getting older) and partly harder to articulate."
+    },
+    {
+      "index": 4,
+      "text": "'I'd reached a point where I felt I was watching my own country from a distance,' she explains."
+    },
+    {
+      "index": 5,
+      "text": "'I wanted to be part of it again, not just visit it at Christmas.'"
+    },
+    {
+      "index": 6,
+      "text": "Return migration, as researchers call it, is far more common than public debate often suggests."
+    },
+    {
+      "index": 7,
+      "text": "A substantial share of international migrants eventually go back to their country of origin, sometimes after retirement, often much earlier."
+    },
+    {
+      "index": 8,
+      "text": "Returnees frequently bring skills, savings, contacts and new ideas, and some governments actively court them with tax incentives and support schemes, hoping to reverse the so-called brain drain."
+    },
+    {
+      "index": 9,
+      "text": "Yet coming home is rarely as straightforward as it sounds."
+    },
+    {
+      "index": 10,
+      "text": "Many returnees describe a 'reverse culture shock': the country they left has changed, and so have they."
+    },
+    {
+      "index": 11,
+      "text": "Habits that once seemed natural can feel frustrating, while relatives may expect them to slip back into roles they outgrew long ago."
+    },
+    {
+      "index": 12,
+      "text": "Professional reintegration can be difficult, particularly if qualifications earned abroad are not recognised."
+    },
+    {
+      "index": 13,
+      "text": "Amina admits the first year was harder than she had anticipated; little by little, however, she found her footing, and she now runs a small studio specialising in sustainable housing."
+    },
+    {
+      "index": 14,
+      "text": "'I didn't come back to the same place,' she reflects."
+    },
+    {
+      "index": 15,
+      "text": "'I came back to a new one that happened to share my old address.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

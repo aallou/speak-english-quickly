@@ -1,0 +1,225 @@
+{
+  "level": "C1",
+  "module": 5,
+  "module_title_fr": "Art et authenticité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m05-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The perfect forgery",
+  "theme_fr": "Le faussaire de génie",
+  "passage": {
+    "title": "The perfect forgery",
+    "text": "In 2011, a German court sentenced Wolfgang Beltracchi to six years in prison for forging paintings that had been sold for millions of euros. Such was his skill that works he had painted in the style of Max Ernst, Heinrich Campendonk and other early twentieth-century artists had hung in major museums and been authenticated by leading experts. Rather than copying existing paintings, Beltracchi invented 'lost' works that the artists might plausibly have produced, supported by fake labels and photographs of his wife posing as her own grandmother, a supposed collector. His downfall came not from an expert's eye but from chemistry: one painting contained a white pigment that had not existed at the date it supposedly was painted. The case raised uncomfortable questions for the art world. If the finest specialists could not distinguish Beltracchi's paintings from genuine ones, what exactly were collectors paying for? Some commentators argued that the value of art lies largely in its attribution, not in what is actually on the canvas. Others insisted that authenticity matters precisely because a work of art is a trace of a particular person's vision at a particular moment in history; a forgery, however skilful, severs that connection. Beltracchi himself expressed little remorse, describing his paintings as homages to artists he admired. Since his release, he has sold work under his own name, at far lower prices. Experts estimate that many of his forgeries remain undetected in collections around the world. Whether their owners would rather know the truth is another question.",
+    "word_count": 252
+  },
+  "grammar": {
+    "title_fr": "Such et so en tête de phrase avec inversion",
+    "explanation_fr": "Such + be + nom + that… (« telle était sa compétence que… ») et So + adjectif + be + sujet + that… sont des inversions emphatiques du registre soutenu. However + adjectif signifie « aussi… soit-il ».",
+    "examples_en": [
+      "Such was his skill that his works hung in major museums.",
+      "A forgery, however skilful, severs that connection.",
+      "So convincing were the paintings that experts were fooled."
+    ],
+    "tip_fr": "Forme neutre : His skill was such that… / He was so skilful that…"
+  },
+  "vocabulary": [
+    {
+      "word": "forge",
+      "part_of_speech": "v.",
+      "form_in_text": "forging",
+      "definition_en": "to make an illegal copy",
+      "translation_fr": "contrefaire",
+      "example_en": "He was arrested for forging documents."
+    },
+    {
+      "word": "authenticate",
+      "part_of_speech": "v.",
+      "form_in_text": "authenticated",
+      "definition_en": "to prove that something is genuine",
+      "translation_fr": "authentifier",
+      "example_en": "The painting was authenticated by experts."
+    },
+    {
+      "word": "plausibly",
+      "part_of_speech": "adv.",
+      "form_in_text": "plausibly",
+      "definition_en": "in a way that seems believable",
+      "translation_fr": "de manière plausible",
+      "example_en": "He could plausibly claim he was unaware."
+    },
+    {
+      "word": "pose as",
+      "part_of_speech": "v.",
+      "form_in_text": "posing as",
+      "definition_en": "to pretend to be",
+      "translation_fr": "se faire passer pour",
+      "example_en": "He was posing as a police officer."
+    },
+    {
+      "word": "collector",
+      "part_of_speech": "n.",
+      "form_in_text": "collector",
+      "definition_en": "a person who collects things",
+      "translation_fr": "collectionneur",
+      "example_en": "She's an art collector."
+    },
+    {
+      "word": "downfall",
+      "part_of_speech": "n.",
+      "form_in_text": "downfall",
+      "definition_en": "the loss of power or success",
+      "translation_fr": "chute",
+      "example_en": "Pride was his downfall."
+    },
+    {
+      "word": "pigment",
+      "part_of_speech": "n.",
+      "form_in_text": "pigment",
+      "definition_en": "a substance that gives colour",
+      "translation_fr": "pigment",
+      "example_en": "Natural pigments were used."
+    },
+    {
+      "word": "attribution",
+      "part_of_speech": "n.",
+      "form_in_text": "attribution",
+      "definition_en": "saying who created a work",
+      "translation_fr": "attribution",
+      "example_en": "The attribution of the painting is uncertain."
+    },
+    {
+      "word": "canvas",
+      "part_of_speech": "n.",
+      "form_in_text": "canvas",
+      "definition_en": "the cloth an artist paints on",
+      "translation_fr": "toile",
+      "example_en": "She painted on a large canvas."
+    },
+    {
+      "word": "authenticity",
+      "part_of_speech": "n.",
+      "form_in_text": "authenticity",
+      "definition_en": "the quality of being genuine",
+      "translation_fr": "authenticité",
+      "example_en": "Experts doubted its authenticity."
+    },
+    {
+      "word": "skilful",
+      "part_of_speech": "adj.",
+      "form_in_text": "skilful",
+      "definition_en": "having great skill",
+      "translation_fr": "habile, talentueux",
+      "example_en": "He's a skilful player.",
+      "variant_us": "skillful",
+      "variant_uk": "skilful"
+    },
+    {
+      "word": "sever",
+      "part_of_speech": "v.",
+      "form_in_text": "severs",
+      "definition_en": "to cut or end completely",
+      "translation_fr": "rompre, trancher",
+      "example_en": "They severed all contact."
+    },
+    {
+      "word": "remorse",
+      "part_of_speech": "n.",
+      "form_in_text": "remorse",
+      "definition_en": "deep regret for doing wrong",
+      "translation_fr": "remords",
+      "example_en": "He showed no remorse."
+    },
+    {
+      "word": "homage",
+      "part_of_speech": "n.",
+      "form_in_text": "homages",
+      "definition_en": "something done to honour someone",
+      "translation_fr": "hommage",
+      "example_en": "The film is a homage to Hitchcock."
+    },
+    {
+      "word": "undetected",
+      "part_of_speech": "adj.",
+      "form_in_text": "undetected",
+      "definition_en": "not discovered",
+      "translation_fr": "non détecté",
+      "example_en": "The error went undetected for years."
+    }
+  ],
+  "speaking_prompts": [
+    "Would you buy a perfect copy of a famous painting?",
+    "Emphasise three facts using Such was… that and however + adjective.",
+    "Describe a work of art that moved you.",
+    "Does it matter if a beautiful painting is a fake? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "In 2011, a German court sentenced Wolfgang Beltracchi to six years in prison for forging paintings that had been sold for millions of euros."
+    },
+    {
+      "index": 2,
+      "text": "Such was his skill that works he had painted in the style of Max Ernst, Heinrich Campendonk and other early twentieth-century artists had hung in major museums and been authenticated by leading experts."
+    },
+    {
+      "index": 3,
+      "text": "Rather than copying existing paintings, Beltracchi invented 'lost' works that the artists might plausibly have produced, supported by fake labels and photographs of his wife posing as her own grandmother, a supposed collector."
+    },
+    {
+      "index": 4,
+      "text": "His downfall came not from an expert's eye but from chemistry: one painting contained a white pigment that had not existed at the date it supposedly was painted."
+    },
+    {
+      "index": 5,
+      "text": "The case raised uncomfortable questions for the art world."
+    },
+    {
+      "index": 6,
+      "text": "If the finest specialists could not distinguish Beltracchi's paintings from genuine ones, what exactly were collectors paying for?"
+    },
+    {
+      "index": 7,
+      "text": "Some commentators argued that the value of art lies largely in its attribution, not in what is actually on the canvas."
+    },
+    {
+      "index": 8,
+      "text": "Others insisted that authenticity matters precisely because a work of art is a trace of a particular person's vision at a particular moment in history; a forgery, however skilful, severs that connection."
+    },
+    {
+      "index": 9,
+      "text": "Beltracchi himself expressed little remorse, describing his paintings as homages to artists he admired."
+    },
+    {
+      "index": 10,
+      "text": "Since his release, he has sold work under his own name, at far lower prices."
+    },
+    {
+      "index": 11,
+      "text": "Experts estimate that many of his forgeries remain undetected in collections around the world."
+    },
+    {
+      "index": 12,
+      "text": "Whether their owners would rather know the truth is another question."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

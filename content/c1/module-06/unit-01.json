@@ -1,0 +1,231 @@
+{
+  "level": "C1",
+  "module": 6,
+  "module_title_fr": "Santé publique",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m06-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The sugar tax",
+  "theme_fr": "Taxer pour soigner",
+  "passage": {
+    "title": "The sugar tax",
+    "text": "When the United Kingdom introduced a levy on sugary soft drinks in 2018, critics denounced it as an example of the 'nanny state' interfering in private choices. Should the tax fail to change behaviour, they warned, it would simply punish poorer households, who spend a larger share of their income on food and drink. What happened next surprised many observers. Rather than simply passing the cost on to consumers, most manufacturers reformulated their products to fall below the sugar threshold at which the tax applied. Within a few years, the amount of sugar sold in soft drinks had fallen by more than a third, while sales volumes remained broadly stable. Subsequent research has linked the levy to a reduction in obesity among some groups of schoolchildren, although establishing a direct causal relationship is notoriously complex. Had the tax been designed differently, for instance as a simple percentage on all soft drinks, it might not have prompted such widespread reformulation. Around fifty countries and cities now tax sugary drinks in some form, from Mexico to South Africa. Public health experts generally see such taxes as one tool among many rather than a solution in themselves. Obesity, they stress, has complex causes, including poverty, marketing, the availability of cheap processed food and the design of cities that discourage walking. Opponents maintain that education is preferable to taxation. Supporters reply that decades of information campaigns have achieved little on their own, and that changing the environment in which people make choices is more effective than lecturing them. The debate, in short, is not really about sugar. It is about how far governments should go in shaping our habits for our own good.",
+    "word_count": 279
+  },
+  "grammar": {
+    "title_fr": "Les conditionnels inversés avec should et had",
+    "explanation_fr": "Dans un style soutenu, should + sujet + base verbale remplace if + présent pour une hypothèse peu probable (« si jamais »). Had + sujet + participe passé remplace if + past perfect. Ces formes s'emploient beaucoup dans l'analyse et les textes officiels.",
+    "examples_en": [
+      "Should the tax fail to change behaviour, it would punish poorer households.",
+      "Had the tax been designed differently, it might not have prompted reformulation.",
+      "Should you need help, please call."
+    ],
+    "tip_fr": "À la forme négative : Should it not work… / Had it not been…"
+  },
+  "vocabulary": [
+    {
+      "word": "levy",
+      "part_of_speech": "n.",
+      "form_in_text": "levy",
+      "definition_en": "a tax",
+      "translation_fr": "taxe, prélèvement",
+      "example_en": "The government introduced a levy on plastic bags."
+    },
+    {
+      "word": "denounce",
+      "part_of_speech": "v.",
+      "form_in_text": "denounced",
+      "definition_en": "to criticise strongly in public",
+      "translation_fr": "dénoncer",
+      "example_en": "The plan was denounced by unions."
+    },
+    {
+      "word": "nanny state",
+      "part_of_speech": "n.",
+      "form_in_text": "nanny state",
+      "definition_en": "a government that interferes too much in people's lives",
+      "translation_fr": "État-providence infantilisant",
+      "example_en": "Critics call it the nanny state."
+    },
+    {
+      "word": "interfere",
+      "part_of_speech": "v.",
+      "form_in_text": "interfering",
+      "definition_en": "to get involved where you are not wanted",
+      "translation_fr": "s'ingérer, se mêler de",
+      "example_en": "Don't interfere in my private life."
+    },
+    {
+      "word": "reformulate",
+      "part_of_speech": "v.",
+      "form_in_text": "reformulated",
+      "definition_en": "to change the recipe or composition of",
+      "translation_fr": "reformuler, modifier la recette",
+      "example_en": "The company reformulated its cereals."
+    },
+    {
+      "word": "threshold",
+      "part_of_speech": "n.",
+      "form_in_text": "threshold",
+      "definition_en": "a level at which something starts",
+      "translation_fr": "seuil",
+      "example_en": "The tax applies above a certain threshold."
+    },
+    {
+      "word": "obesity",
+      "part_of_speech": "n.",
+      "form_in_text": "obesity",
+      "definition_en": "the condition of being very overweight",
+      "translation_fr": "obésité",
+      "example_en": "Obesity is a growing problem."
+    },
+    {
+      "word": "causal",
+      "part_of_speech": "adj.",
+      "form_in_text": "causal",
+      "definition_en": "showing cause and effect",
+      "translation_fr": "causal",
+      "example_en": "There's no proven causal link."
+    },
+    {
+      "word": "widespread",
+      "part_of_speech": "adj.",
+      "form_in_text": "widespread",
+      "definition_en": "existing in many places",
+      "translation_fr": "répandu",
+      "example_en": "The problem is widespread."
+    },
+    {
+      "word": "processed food",
+      "part_of_speech": "n.",
+      "form_in_text": "processed food",
+      "definition_en": "food changed by industrial methods",
+      "translation_fr": "aliments transformés",
+      "example_en": "Processed food is often high in salt."
+    },
+    {
+      "word": "preferable",
+      "part_of_speech": "adj.",
+      "form_in_text": "preferable",
+      "definition_en": "better, more suitable",
+      "translation_fr": "préférable",
+      "example_en": "Walking is preferable to driving."
+    },
+    {
+      "word": "on their own",
+      "part_of_speech": "expr.",
+      "form_in_text": "on their own",
+      "definition_en": "alone, without help",
+      "translation_fr": "à eux seuls",
+      "example_en": "These measures won't work on their own."
+    },
+    {
+      "word": "lecture",
+      "part_of_speech": "v.",
+      "form_in_text": "lecturing",
+      "definition_en": "to criticise someone in a long serious talk",
+      "translation_fr": "sermonner, faire la morale",
+      "example_en": "Stop lecturing me!"
+    },
+    {
+      "word": "in short",
+      "part_of_speech": "expr.",
+      "form_in_text": "in short",
+      "definition_en": "in a few words",
+      "translation_fr": "bref, en résumé",
+      "example_en": "In short, it was a disaster."
+    },
+    {
+      "word": "for someone's own good",
+      "part_of_speech": "expr.",
+      "form_in_text": "for our own good",
+      "definition_en": "to benefit someone, even if they don't want it",
+      "translation_fr": "pour son propre bien",
+      "example_en": "It's for your own good."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you check the sugar content of what you eat and drink?",
+    "Make three hypotheses using Should… and Had…",
+    "Describe a public health campaign you remember.",
+    "Should governments tax unhealthy food? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When the United Kingdom introduced a levy on sugary soft drinks in 2018, critics denounced it as an example of the 'nanny state' interfering in private choices."
+    },
+    {
+      "index": 2,
+      "text": "Should the tax fail to change behaviour, they warned, it would simply punish poorer households, who spend a larger share of their income on food and drink."
+    },
+    {
+      "index": 3,
+      "text": "What happened next surprised many observers."
+    },
+    {
+      "index": 4,
+      "text": "Rather than simply passing the cost on to consumers, most manufacturers reformulated their products to fall below the sugar threshold at which the tax applied."
+    },
+    {
+      "index": 5,
+      "text": "Within a few years, the amount of sugar sold in soft drinks had fallen by more than a third, while sales volumes remained broadly stable."
+    },
+    {
+      "index": 6,
+      "text": "Subsequent research has linked the levy to a reduction in obesity among some groups of schoolchildren, although establishing a direct causal relationship is notoriously complex."
+    },
+    {
+      "index": 7,
+      "text": "Had the tax been designed differently, for instance as a simple percentage on all soft drinks, it might not have prompted such widespread reformulation."
+    },
+    {
+      "index": 8,
+      "text": "Around fifty countries and cities now tax sugary drinks in some form, from Mexico to South Africa."
+    },
+    {
+      "index": 9,
+      "text": "Public health experts generally see such taxes as one tool among many rather than a solution in themselves."
+    },
+    {
+      "index": 10,
+      "text": "Obesity, they stress, has complex causes, including poverty, marketing, the availability of cheap processed food and the design of cities that discourage walking."
+    },
+    {
+      "index": 11,
+      "text": "Opponents maintain that education is preferable to taxation."
+    },
+    {
+      "index": 12,
+      "text": "Supporters reply that decades of information campaigns have achieved little on their own, and that changing the environment in which people make choices is more effective than lecturing them."
+    },
+    {
+      "index": 13,
+      "text": "The debate, in short, is not really about sugar."
+    },
+    {
+      "index": 14,
+      "text": "It is about how far governments should go in shaping our habits for our own good."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

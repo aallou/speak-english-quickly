@@ -1,0 +1,229 @@
+{
+  "level": "C1",
+  "module": 9,
+  "module_title_fr": "Démocratie et citoyenneté",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m09-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Should voting be compulsory?",
+  "theme_fr": "Le vote obligatoire",
+  "passage": {
+    "title": "Should voting be compulsory?",
+    "text": "In Australia, failing to vote in a federal election can result in a fine. Compulsory voting was introduced there in 1924, and turnout has since consistently exceeded ninety per cent, compared with figures closer to sixty per cent in many democracies without such a requirement. Around twenty countries, including Belgium, Brazil and Argentina, have some form of mandatory voting, although enforcement varies considerably. Supporters advance several arguments. High turnout, they contend, confers greater legitimacy on governments, which can claim to represent the whole electorate rather than an engaged minority. Because those who abstain in voluntary systems tend to be younger, poorer and less educated, compulsory voting may reduce inequalities in political influence, forcing parties to address the concerns of groups they might otherwise ignore. Some researchers also argue that it moderates politics, since parties can no longer win simply by mobilising their most passionate supporters. Opponents are unpersuaded. Voting, they argue, is a right, and the freedom to exercise a right must include the freedom not to. Forcing uninterested citizens to vote may produce random or uninformed choices, a phenomenon sometimes called 'donkey voting' in Australia, where some voters simply number candidates in the order they appear on the ballot. Others worry that compulsion treats the symptom of disengagement rather than its causes. Most compulsory systems allow voters to spoil their ballot or vote for none of the candidates, which somewhat softens the objection: what is required, strictly speaking, is attendance rather than a choice. The question ultimately hinges on competing conceptions of citizenship: is it primarily a set of freedoms, or does it also entail duties?",
+    "word_count": 267
+  },
+  "grammar": {
+    "title_fr": "Les verbes d'argumentation et les structures de pesée",
+    "explanation_fr": "Pour présenter un débat : advance an argument (avancer), contend (soutenir), confer legitimacy on (conférer), be unpersuaded (ne pas être convaincu), hinge on (dépendre de). Strictly speaking (« à proprement parler ») et somewhat (« quelque peu ») affinent une idée.",
+    "examples_en": [
+      "Supporters advance several arguments.",
+      "High turnout, they contend, confers greater legitimacy on governments.",
+      "The question hinges on competing conceptions of citizenship."
+    ],
+    "tip_fr": "Entail = impliquer, comporter : Citizenship entails duties."
+  },
+  "vocabulary": [
+    {
+      "word": "compulsory",
+      "part_of_speech": "adj.",
+      "form_in_text": "compulsory",
+      "definition_en": "required by law",
+      "translation_fr": "obligatoire",
+      "example_en": "Education is compulsory until sixteen."
+    },
+    {
+      "word": "exceed",
+      "part_of_speech": "v.",
+      "form_in_text": "exceeded",
+      "definition_en": "to be more than",
+      "translation_fr": "dépasser",
+      "example_en": "Costs exceeded expectations."
+    },
+    {
+      "word": "mandatory",
+      "part_of_speech": "adj.",
+      "form_in_text": "mandatory",
+      "definition_en": "required",
+      "translation_fr": "obligatoire",
+      "example_en": "Wearing a helmet is mandatory."
+    },
+    {
+      "word": "contend",
+      "part_of_speech": "v.",
+      "form_in_text": "contend",
+      "definition_en": "to argue that something is true",
+      "translation_fr": "soutenir, affirmer",
+      "example_en": "Critics contend that the law is unfair."
+    },
+    {
+      "word": "confer",
+      "part_of_speech": "v.",
+      "form_in_text": "confers",
+      "definition_en": "to give a right or quality",
+      "translation_fr": "conférer",
+      "example_en": "The title confers certain privileges."
+    },
+    {
+      "word": "legitimacy",
+      "part_of_speech": "n.",
+      "form_in_text": "legitimacy",
+      "definition_en": "the quality of being fair and acceptable",
+      "translation_fr": "légitimité",
+      "example_en": "The election gave him legitimacy."
+    },
+    {
+      "word": "electorate",
+      "part_of_speech": "n.",
+      "form_in_text": "electorate",
+      "definition_en": "all the people who can vote",
+      "translation_fr": "électorat",
+      "example_en": "The electorate is divided."
+    },
+    {
+      "word": "abstain",
+      "part_of_speech": "v.",
+      "form_in_text": "abstain",
+      "definition_en": "to choose not to vote",
+      "translation_fr": "s'abstenir",
+      "example_en": "Many young people abstain."
+    },
+    {
+      "word": "mobilise",
+      "part_of_speech": "v.",
+      "form_in_text": "mobilising",
+      "definition_en": "to organise people for a purpose",
+      "translation_fr": "mobiliser",
+      "example_en": "The party mobilised its supporters.",
+      "variant_us": "mobilize",
+      "variant_uk": "mobilise"
+    },
+    {
+      "word": "unpersuaded",
+      "part_of_speech": "adj.",
+      "form_in_text": "unpersuaded",
+      "definition_en": "not convinced",
+      "translation_fr": "pas convaincu",
+      "example_en": "The jury remained unpersuaded."
+    },
+    {
+      "word": "ballot",
+      "part_of_speech": "n.",
+      "form_in_text": "ballot",
+      "definition_en": "the paper used to vote",
+      "translation_fr": "bulletin de vote",
+      "example_en": "Put your ballot in the box."
+    },
+    {
+      "word": "spoil",
+      "part_of_speech": "v.",
+      "form_in_text": "spoil",
+      "definition_en": "to make a vote invalid deliberately",
+      "translation_fr": "annuler (un vote)",
+      "example_en": "Some voters spoil their ballot in protest."
+    },
+    {
+      "word": "strictly speaking",
+      "part_of_speech": "expr.",
+      "form_in_text": "strictly speaking",
+      "definition_en": "in the exact sense",
+      "translation_fr": "à proprement parler",
+      "example_en": "Strictly speaking, it's not a crime."
+    },
+    {
+      "word": "hinge on",
+      "part_of_speech": "v.",
+      "form_in_text": "hinges on",
+      "definition_en": "to depend on",
+      "translation_fr": "dépendre de",
+      "example_en": "Everything hinges on his decision."
+    },
+    {
+      "word": "entail",
+      "part_of_speech": "v.",
+      "form_in_text": "entail",
+      "definition_en": "to involve",
+      "translation_fr": "impliquer, entraîner",
+      "example_en": "The job entails a lot of travel."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you always vote? Why or why not?",
+    "Present both sides of a debate using contend, advance and be unpersuaded.",
+    "Describe how elections work in your country.",
+    "Should voting be compulsory? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "In Australia, failing to vote in a federal election can result in a fine."
+    },
+    {
+      "index": 2,
+      "text": "Compulsory voting was introduced there in 1924, and turnout has since consistently exceeded ninety per cent, compared with figures closer to sixty per cent in many democracies without such a requirement."
+    },
+    {
+      "index": 3,
+      "text": "Around twenty countries, including Belgium, Brazil and Argentina, have some form of mandatory voting, although enforcement varies considerably."
+    },
+    {
+      "index": 4,
+      "text": "Supporters advance several arguments."
+    },
+    {
+      "index": 5,
+      "text": "High turnout, they contend, confers greater legitimacy on governments, which can claim to represent the whole electorate rather than an engaged minority."
+    },
+    {
+      "index": 6,
+      "text": "Because those who abstain in voluntary systems tend to be younger, poorer and less educated, compulsory voting may reduce inequalities in political influence, forcing parties to address the concerns of groups they might otherwise ignore."
+    },
+    {
+      "index": 7,
+      "text": "Some researchers also argue that it moderates politics, since parties can no longer win simply by mobilising their most passionate supporters."
+    },
+    {
+      "index": 8,
+      "text": "Opponents are unpersuaded."
+    },
+    {
+      "index": 9,
+      "text": "Voting, they argue, is a right, and the freedom to exercise a right must include the freedom not to."
+    },
+    {
+      "index": 10,
+      "text": "Forcing uninterested citizens to vote may produce random or uninformed choices, a phenomenon sometimes called 'donkey voting' in Australia, where some voters simply number candidates in the order they appear on the ballot."
+    },
+    {
+      "index": 11,
+      "text": "Others worry that compulsion treats the symptom of disengagement rather than its causes."
+    },
+    {
+      "index": 12,
+      "text": "Most compulsory systems allow voters to spoil their ballot or vote for none of the candidates, which somewhat softens the objection: what is required, strictly speaking, is attendance rather than a choice."
+    },
+    {
+      "index": 13,
+      "text": "The question ultimately hinges on competing conceptions of citizenship: is it primarily a set of freedoms, or does it also entail duties?"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

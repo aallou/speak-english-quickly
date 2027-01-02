@@ -1,0 +1,227 @@
+{
+  "level": "C1",
+  "module": 10,
+  "module_title_fr": "Climat et responsabilité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m10-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Suing for the climate",
+  "theme_fr": "Le climat devant les tribunaux",
+  "passage": {
+    "title": "Suing for the climate",
+    "text": "In 2015, a court in The Hague delivered a ruling that stunned legal experts. Responding to a case brought by the environmental group Urgenda and around nine hundred Dutch citizens, it ordered the government of the Netherlands to cut greenhouse gas emissions by at least a quarter compared with 1990 levels by 2020. The government appealed, but the Dutch Supreme Court upheld the decision in 2019, concluding that the state had a legal duty to protect its citizens from the dangers of climate change under human rights law. The Urgenda case opened the floodgates. Climate litigation has since expanded dramatically, with thousands of cases filed worldwide. Young people have been prominent plaintiffs: in Montana, a group of young residents successfully argued in 2023 that the state's failure to consider climate impacts when approving fossil fuel projects violated their constitutional right to a clean environment. In 2024, the European Court of Human Rights ruled that Switzerland had violated the rights of a group of older women, who argued that heatwaves threatened their health, by failing to act adequately on climate. Companies are also being targeted, both for their emissions and for allegedly misleading the public about the risks of their products. Not all cases succeed; many are dismissed on technical grounds, and courts are often reluctant to tell governments how to make policy. Critics argue that climate policy involves trade-offs that should be decided by elected representatives rather than judges. Supporters counter that courts are simply holding governments to commitments they have already made, such as those under the Paris Agreement. Whatever their outcome, these cases have changed the political conversation. Climate inaction, it is now clear, can carry legal as well as moral risks.",
+    "word_count": 284
+  },
+  "grammar": {
+    "title_fr": "Le vocabulaire juridique et les structures de conséquence",
+    "explanation_fr": "Le registre juridique utilise des verbes précis : deliver a ruling, appeal, uphold, file a case, dismiss, violate. Open the floodgates (« ouvrir les vannes ») et hold someone to something (« obliger quelqu'un à respecter ») sont des expressions idiomatiques courantes dans la presse.",
+    "examples_en": [
+      "The Supreme Court upheld the decision.",
+      "The Urgenda case opened the floodgates.",
+      "Courts are holding governments to their commitments."
+    ],
+    "tip_fr": "Both… and… renforce une double cible : Companies are targeted both for their emissions and for misleading the public."
+  },
+  "vocabulary": [
+    {
+      "word": "ruling",
+      "part_of_speech": "n.",
+      "form_in_text": "ruling",
+      "definition_en": "an official decision by a court",
+      "translation_fr": "décision de justice",
+      "example_en": "The court's ruling was final."
+    },
+    {
+      "word": "stun",
+      "part_of_speech": "v.",
+      "form_in_text": "stunned",
+      "definition_en": "to shock or surprise greatly",
+      "translation_fr": "stupéfier",
+      "example_en": "The news stunned everyone."
+    },
+    {
+      "word": "appeal",
+      "part_of_speech": "v.",
+      "form_in_text": "appealed",
+      "definition_en": "to ask a higher court to change a decision",
+      "translation_fr": "faire appel",
+      "example_en": "He appealed against the sentence."
+    },
+    {
+      "word": "uphold",
+      "part_of_speech": "v.",
+      "form_in_text": "upheld",
+      "definition_en": "to confirm a legal decision",
+      "translation_fr": "confirmer, maintenir",
+      "example_en": "The court upheld the verdict."
+    },
+    {
+      "word": "open the floodgates",
+      "part_of_speech": "expr.",
+      "form_in_text": "opened the floodgates",
+      "definition_en": "to allow a large number of similar things to happen",
+      "translation_fr": "ouvrir les vannes",
+      "example_en": "The decision could open the floodgates to more claims."
+    },
+    {
+      "word": "litigation",
+      "part_of_speech": "n.",
+      "form_in_text": "litigation",
+      "definition_en": "the process of taking legal action",
+      "translation_fr": "contentieux, action en justice",
+      "example_en": "The company faces expensive litigation."
+    },
+    {
+      "word": "file",
+      "part_of_speech": "v.",
+      "form_in_text": "filed",
+      "definition_en": "to officially start a legal case",
+      "translation_fr": "déposer (une plainte)",
+      "example_en": "She filed a complaint."
+    },
+    {
+      "word": "prominent",
+      "part_of_speech": "adj.",
+      "form_in_text": "prominent",
+      "definition_en": "important, well known",
+      "translation_fr": "en vue, important",
+      "example_en": "She is a prominent lawyer."
+    },
+    {
+      "word": "plaintiff",
+      "part_of_speech": "n.",
+      "form_in_text": "plaintiffs",
+      "definition_en": "a person who brings a legal case",
+      "translation_fr": "plaignant, demandeur",
+      "example_en": "The plaintiffs demanded compensation."
+    },
+    {
+      "word": "fossil fuel",
+      "part_of_speech": "n.",
+      "form_in_text": "fossil fuel",
+      "definition_en": "coal, oil or gas",
+      "translation_fr": "combustible fossile",
+      "example_en": "We must stop burning fossil fuels."
+    },
+    {
+      "word": "violate",
+      "part_of_speech": "v.",
+      "form_in_text": "violated",
+      "definition_en": "to break a law or right",
+      "translation_fr": "violer, enfreindre",
+      "example_en": "The company violated safety rules."
+    },
+    {
+      "word": "adequately",
+      "part_of_speech": "adv.",
+      "form_in_text": "adequately",
+      "definition_en": "sufficiently",
+      "translation_fr": "de manière adéquate",
+      "example_en": "The problem was not adequately addressed."
+    },
+    {
+      "word": "trade-off",
+      "part_of_speech": "n.",
+      "form_in_text": "trade-offs",
+      "definition_en": "a balance between two things you cannot have at once",
+      "translation_fr": "compromis, arbitrage",
+      "example_en": "There's a trade-off between speed and quality."
+    },
+    {
+      "word": "hold someone to",
+      "part_of_speech": "v.",
+      "form_in_text": "holding governments to",
+      "definition_en": "to make someone keep a promise",
+      "translation_fr": "obliger à tenir (une promesse)",
+      "example_en": "I'll hold you to that promise."
+    },
+    {
+      "word": "inaction",
+      "part_of_speech": "n.",
+      "form_in_text": "inaction",
+      "definition_en": "failure to act",
+      "translation_fr": "inaction",
+      "example_en": "The government was criticised for its inaction."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you heard of a climate court case in your country?",
+    "Summarise a court case using ruling, appeal and uphold.",
+    "Describe a promise a government made that it did not keep.",
+    "Should judges be able to force governments to act on climate? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "In 2015, a court in The Hague delivered a ruling that stunned legal experts."
+    },
+    {
+      "index": 2,
+      "text": "Responding to a case brought by the environmental group Urgenda and around nine hundred Dutch citizens, it ordered the government of the Netherlands to cut greenhouse gas emissions by at least a quarter compared with 1990 levels by 2020."
+    },
+    {
+      "index": 3,
+      "text": "The government appealed, but the Dutch Supreme Court upheld the decision in 2019, concluding that the state had a legal duty to protect its citizens from the dangers of climate change under human rights law."
+    },
+    {
+      "index": 4,
+      "text": "The Urgenda case opened the floodgates."
+    },
+    {
+      "index": 5,
+      "text": "Climate litigation has since expanded dramatically, with thousands of cases filed worldwide."
+    },
+    {
+      "index": 6,
+      "text": "Young people have been prominent plaintiffs: in Montana, a group of young residents successfully argued in 2023 that the state's failure to consider climate impacts when approving fossil fuel projects violated their constitutional right to a clean environment."
+    },
+    {
+      "index": 7,
+      "text": "In 2024, the European Court of Human Rights ruled that Switzerland had violated the rights of a group of older women, who argued that heatwaves threatened their health, by failing to act adequately on climate."
+    },
+    {
+      "index": 8,
+      "text": "Companies are also being targeted, both for their emissions and for allegedly misleading the public about the risks of their products."
+    },
+    {
+      "index": 9,
+      "text": "Not all cases succeed; many are dismissed on technical grounds, and courts are often reluctant to tell governments how to make policy."
+    },
+    {
+      "index": 10,
+      "text": "Critics argue that climate policy involves trade-offs that should be decided by elected representatives rather than judges."
+    },
+    {
+      "index": 11,
+      "text": "Supporters counter that courts are simply holding governments to commitments they have already made, such as those under the Paris Agreement."
+    },
+    {
+      "index": 12,
+      "text": "Whatever their outcome, these cases have changed the political conversation."
+    },
+    {
+      "index": 13,
+      "text": "Climate inaction, it is now clear, can carry legal as well as moral risks."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

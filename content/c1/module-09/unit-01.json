@@ -1,0 +1,231 @@
+{
+  "level": "C1",
+  "module": 9,
+  "module_title_fr": "Démocratie et citoyenneté",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m09-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "Citizens' assemblies",
+  "theme_fr": "Tirer les citoyens au sort",
+  "passage": {
+    "title": "Citizens' assemblies",
+    "text": "In 2016, the Irish government did something unusual. Rather than leaving the contentious question of abortion to politicians alone, it invited ninety-nine randomly selected citizens to deliberate on it. Over several weekends, the members of the Citizens' Assembly, chosen to reflect the population in terms of age, gender, region and social class, listened to doctors, lawyers, ethicists and people with personal experience, then discussed the issue in small facilitated groups. Their recommendations, which were more liberal than many observers had anticipated, paved the way for a referendum in 2018 in which two-thirds of voters supported changing the constitution. Participants must have found the experience demanding, yet many described it as transformative. They need not have been experts to reach thoughtful conclusions; what they needed was time, reliable information and the opportunity to listen to one another. The Irish model has since inspired similar assemblies on climate change in France and the United Kingdom, and permanent citizens' councils in parts of Belgium. Supporters argue that such assemblies can break deadlocks on divisive issues, because members are free from the electoral pressures and party loyalties that constrain politicians. Critics raise legitimate concerns. Who sets the agenda and selects the experts? Should unelected citizens shape laws? In France, the government's failure to implement many of the climate assembly's proposals left some participants disillusioned, suggesting that assemblies risk becoming mere window dressing if their conclusions are ignored. Most advocates see them not as a replacement for elected parliaments but as a complement. At a time of widespread distrust in politics, they offer a glimpse of what democratic deliberation might look like.",
+    "word_count": 267
+  },
+  "grammar": {
+    "title_fr": "Les modaux au passé : must have, need not have, should have",
+    "explanation_fr": "Must have + participe passé exprime une déduction sur le passé (« ont dû »). Needn't have + participe passé indique qu'une action faite n'était pas nécessaire ; didn't need to indique qu'elle n'était pas nécessaire (et souvent pas faite). Should have exprime un reproche ou un regret.",
+    "examples_en": [
+      "Participants must have found the experience demanding.",
+      "They need not have been experts to reach thoughtful conclusions.",
+      "The government should have implemented more proposals."
+    ],
+    "tip_fr": "Comparez : I needn't have worried (je me suis inquiété pour rien) / I didn't need to worry (pas besoin de m'inquiéter)."
+  },
+  "vocabulary": [
+    {
+      "word": "contentious",
+      "part_of_speech": "adj.",
+      "form_in_text": "contentious",
+      "definition_en": "causing disagreement",
+      "translation_fr": "controversé, litigieux",
+      "example_en": "Immigration is a contentious issue."
+    },
+    {
+      "word": "randomly",
+      "part_of_speech": "adv.",
+      "form_in_text": "randomly",
+      "definition_en": "by chance, without a plan",
+      "translation_fr": "au hasard",
+      "example_en": "The winners were randomly selected."
+    },
+    {
+      "word": "deliberate",
+      "part_of_speech": "v.",
+      "form_in_text": "deliberate",
+      "definition_en": "to think and discuss carefully",
+      "translation_fr": "délibérer",
+      "example_en": "The jury deliberated for hours."
+    },
+    {
+      "word": "facilitated",
+      "part_of_speech": "adj.",
+      "form_in_text": "facilitated",
+      "definition_en": "guided by a neutral person",
+      "translation_fr": "animé, encadré",
+      "example_en": "We had a facilitated discussion."
+    },
+    {
+      "word": "liberal",
+      "part_of_speech": "adj.",
+      "form_in_text": "liberal",
+      "definition_en": "tolerant of different views and behaviour",
+      "translation_fr": "libéral, progressiste",
+      "example_en": "She has liberal views."
+    },
+    {
+      "word": "pave the way",
+      "part_of_speech": "expr.",
+      "form_in_text": "paved the way",
+      "definition_en": "to make something possible",
+      "translation_fr": "ouvrir la voie",
+      "example_en": "The discovery paved the way for new treatments."
+    },
+    {
+      "word": "referendum",
+      "part_of_speech": "n.",
+      "form_in_text": "referendum",
+      "definition_en": "a vote by all citizens on one question",
+      "translation_fr": "référendum",
+      "example_en": "They held a referendum on independence."
+    },
+    {
+      "word": "transformative",
+      "part_of_speech": "adj.",
+      "form_in_text": "transformative",
+      "definition_en": "causing a big change",
+      "translation_fr": "transformateur",
+      "example_en": "It was a transformative experience."
+    },
+    {
+      "word": "need not have",
+      "part_of_speech": "expr.",
+      "form_in_text": "need not have",
+      "definition_en": "it was not necessary (but it happened)",
+      "translation_fr": "n'avoir pas eu besoin de",
+      "example_en": "You need not have brought a gift."
+    },
+    {
+      "word": "deadlock",
+      "part_of_speech": "n.",
+      "form_in_text": "deadlocks",
+      "definition_en": "a situation where no progress is possible",
+      "translation_fr": "impasse",
+      "example_en": "The talks reached a deadlock."
+    },
+    {
+      "word": "divisive",
+      "part_of_speech": "adj.",
+      "form_in_text": "divisive",
+      "definition_en": "causing people to disagree strongly",
+      "translation_fr": "clivant",
+      "example_en": "Brexit was a divisive issue."
+    },
+    {
+      "word": "constrain",
+      "part_of_speech": "v.",
+      "form_in_text": "constrain",
+      "definition_en": "to limit",
+      "translation_fr": "contraindre, limiter",
+      "example_en": "Lack of money constrains our choices."
+    },
+    {
+      "word": "disillusioned",
+      "part_of_speech": "adj.",
+      "form_in_text": "disillusioned",
+      "definition_en": "disappointed after losing belief",
+      "translation_fr": "désabusé, déçu",
+      "example_en": "Many voters are disillusioned."
+    },
+    {
+      "word": "window dressing",
+      "part_of_speech": "n.",
+      "form_in_text": "window dressing",
+      "definition_en": "something done to look good, without real effect",
+      "translation_fr": "poudre aux yeux",
+      "example_en": "The reforms are just window dressing."
+    },
+    {
+      "word": "glimpse",
+      "part_of_speech": "n.",
+      "form_in_text": "glimpse",
+      "definition_en": "a brief view",
+      "translation_fr": "aperçu",
+      "example_en": "We caught a glimpse of the future."
+    }
+  ],
+  "speaking_prompts": [
+    "Would you like to take part in a citizens' assembly?",
+    "Make three deductions about the past using must have, and one with needn't have.",
+    "Describe a political decision that divided your country.",
+    "Should randomly selected citizens help make laws? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "In 2016, the Irish government did something unusual."
+    },
+    {
+      "index": 2,
+      "text": "Rather than leaving the contentious question of abortion to politicians alone, it invited ninety-nine randomly selected citizens to deliberate on it."
+    },
+    {
+      "index": 3,
+      "text": "Over several weekends, the members of the Citizens' Assembly, chosen to reflect the population in terms of age, gender, region and social class, listened to doctors, lawyers, ethicists and people with personal experience, then discussed the issue in small facilitated groups."
+    },
+    {
+      "index": 4,
+      "text": "Their recommendations, which were more liberal than many observers had anticipated, paved the way for a referendum in 2018 in which two-thirds of voters supported changing the constitution."
+    },
+    {
+      "index": 5,
+      "text": "Participants must have found the experience demanding, yet many described it as transformative."
+    },
+    {
+      "index": 6,
+      "text": "They need not have been experts to reach thoughtful conclusions; what they needed was time, reliable information and the opportunity to listen to one another."
+    },
+    {
+      "index": 7,
+      "text": "The Irish model has since inspired similar assemblies on climate change in France and the United Kingdom, and permanent citizens' councils in parts of Belgium."
+    },
+    {
+      "index": 8,
+      "text": "Supporters argue that such assemblies can break deadlocks on divisive issues, because members are free from the electoral pressures and party loyalties that constrain politicians."
+    },
+    {
+      "index": 9,
+      "text": "Critics raise legitimate concerns."
+    },
+    {
+      "index": 10,
+      "text": "Who sets the agenda and selects the experts?"
+    },
+    {
+      "index": 11,
+      "text": "Should unelected citizens shape laws?"
+    },
+    {
+      "index": 12,
+      "text": "In France, the government's failure to implement many of the climate assembly's proposals left some participants disillusioned, suggesting that assemblies risk becoming mere window dressing if their conclusions are ignored."
+    },
+    {
+      "index": 13,
+      "text": "Most advocates see them not as a replacement for elected parliaments but as a complement."
+    },
+    {
+      "index": 14,
+      "text": "At a time of widespread distrust in politics, they offer a glimpse of what democratic deliberation might look like."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

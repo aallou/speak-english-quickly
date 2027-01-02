@@ -1,0 +1,227 @@
+{
+  "level": "C1",
+  "module": 1,
+  "module_title_fr": "Langage et pensée",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m01-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "Words that shape the world",
+  "theme_fr": "La langue façonne-t-elle la pensée ?",
+  "passage": {
+    "title": "Words that shape the world",
+    "text": "Does the language we speak influence the way we think? For much of the twentieth century, the idea that it might was dismissed by many linguists as romantic speculation. The claim, associated with the American linguist Benjamin Lee Whorf, was that our native tongue determines what we are capable of perceiving. In its strongest form, the hypothesis has been largely discredited: speakers of languages without a word for a particular colour can still see it perfectly well. Yet a more modest version has made a remarkable comeback. Experiments conducted over the past two decades suggest that language can subtly shape attention, memory and even our sense of space and time. Speakers of Guugu Yimithirr, an Aboriginal Australian language, describe positions using compass directions rather than words like 'left' and 'right'. As a consequence, they maintain an almost uncanny awareness of orientation, even in unfamiliar buildings. Russian speakers, whose language distinguishes between light and dark blue, have been shown to discriminate between those shades slightly faster than English speakers. Research on grammatical gender has produced more contested results, and critics warn against overstating small laboratory effects. What emerges from this body of work is not a prison of language but something closer to a set of habits: language does not prevent us from thinking certain thoughts, but it makes some distinctions easier to notice than others. For anyone learning a new language, that is an intriguing prospect. Acquiring a new vocabulary may mean, in a modest but real sense, acquiring a new way of paying attention to the world.",
+    "word_count": 258
+  },
+  "grammar": {
+    "title_fr": "La nominalisation",
+    "explanation_fr": "Le registre soutenu transforme souvent des verbes et des adjectifs en noms : decide → decision, aware → awareness, acquire → acquisition. Cela permet de condenser l'information et de donner un ton objectif. On l'associe à des verbes comme produce, emerge, make ou prevent.",
+    "examples_en": [
+      "They maintain an almost uncanny awareness of orientation.",
+      "Research on grammatical gender has produced more contested results.",
+      "What emerges from this body of work is not a prison of language."
+    ],
+    "tip_fr": "Comparez : Researchers found that people noticed colours faster → The findings revealed faster colour recognition."
+  },
+  "vocabulary": [
+    {
+      "word": "linguist",
+      "part_of_speech": "n.",
+      "form_in_text": "linguists",
+      "definition_en": "a person who studies languages",
+      "translation_fr": "linguiste",
+      "example_en": "Linguists study how languages change."
+    },
+    {
+      "word": "speculation",
+      "part_of_speech": "n.",
+      "form_in_text": "speculation",
+      "definition_en": "ideas formed without firm evidence",
+      "translation_fr": "spéculation, conjecture",
+      "example_en": "The report is pure speculation."
+    },
+    {
+      "word": "native tongue",
+      "part_of_speech": "n.",
+      "form_in_text": "native tongue",
+      "definition_en": "your first language",
+      "translation_fr": "langue maternelle",
+      "example_en": "Her native tongue is Arabic."
+    },
+    {
+      "word": "perceive",
+      "part_of_speech": "v.",
+      "form_in_text": "perceiving",
+      "definition_en": "to notice or become aware of",
+      "translation_fr": "percevoir",
+      "example_en": "Some animals perceive colours we cannot see."
+    },
+    {
+      "word": "hypothesis",
+      "part_of_speech": "n.",
+      "form_in_text": "hypothesis",
+      "definition_en": "an idea that has not yet been proved",
+      "translation_fr": "hypothèse",
+      "example_en": "The experiment tested the hypothesis."
+    },
+    {
+      "word": "discredit",
+      "part_of_speech": "v.",
+      "form_in_text": "discredited",
+      "definition_en": "to make people stop believing an idea",
+      "translation_fr": "discréditer",
+      "example_en": "The theory has been discredited."
+    },
+    {
+      "word": "comeback",
+      "part_of_speech": "n.",
+      "form_in_text": "comeback",
+      "definition_en": "a return to popularity",
+      "translation_fr": "retour en grâce",
+      "example_en": "Vinyl records have made a comeback."
+    },
+    {
+      "word": "subtly",
+      "part_of_speech": "adv.",
+      "form_in_text": "subtly",
+      "definition_en": "in a way that is not obvious",
+      "translation_fr": "subtilement",
+      "example_en": "The colours change subtly."
+    },
+    {
+      "word": "compass",
+      "part_of_speech": "n.",
+      "form_in_text": "compass",
+      "definition_en": "an instrument showing north, south, east and west",
+      "translation_fr": "boussole",
+      "example_en": "We used a compass to find our way."
+    },
+    {
+      "word": "uncanny",
+      "part_of_speech": "adj.",
+      "form_in_text": "uncanny",
+      "definition_en": "strange and difficult to explain",
+      "translation_fr": "troublant, étonnant",
+      "example_en": "She has an uncanny ability to guess."
+    },
+    {
+      "word": "discriminate",
+      "part_of_speech": "v.",
+      "form_in_text": "discriminate",
+      "definition_en": "to see the difference between things",
+      "translation_fr": "distinguer, discerner",
+      "example_en": "Babies can discriminate between voices."
+    },
+    {
+      "word": "shade",
+      "part_of_speech": "n.",
+      "form_in_text": "shades",
+      "definition_en": "a slightly different form of a colour",
+      "translation_fr": "nuance",
+      "example_en": "The room was painted in shades of blue."
+    },
+    {
+      "word": "contested",
+      "part_of_speech": "adj.",
+      "form_in_text": "contested",
+      "definition_en": "argued about, not agreed",
+      "translation_fr": "contesté",
+      "example_en": "The result is highly contested."
+    },
+    {
+      "word": "overstate",
+      "part_of_speech": "v.",
+      "form_in_text": "overstating",
+      "definition_en": "to say something is more important than it is",
+      "translation_fr": "exagérer",
+      "example_en": "Don't overstate the risks."
+    },
+    {
+      "word": "intriguing",
+      "part_of_speech": "adj.",
+      "form_in_text": "intriguing",
+      "definition_en": "very interesting because unusual",
+      "translation_fr": "intrigant, fascinant",
+      "example_en": "It's an intriguing question."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you feel you think differently in English and in your own language?",
+    "Rewrite three sentences using nouns instead of verbs (awareness, acquisition, decision).",
+    "Describe a word in your language that has no exact English translation.",
+    "Does learning a language change who you are? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Does the language we speak influence the way we think?"
+    },
+    {
+      "index": 2,
+      "text": "For much of the twentieth century, the idea that it might was dismissed by many linguists as romantic speculation."
+    },
+    {
+      "index": 3,
+      "text": "The claim, associated with the American linguist Benjamin Lee Whorf, was that our native tongue determines what we are capable of perceiving."
+    },
+    {
+      "index": 4,
+      "text": "In its strongest form, the hypothesis has been largely discredited: speakers of languages without a word for a particular colour can still see it perfectly well."
+    },
+    {
+      "index": 5,
+      "text": "Yet a more modest version has made a remarkable comeback."
+    },
+    {
+      "index": 6,
+      "text": "Experiments conducted over the past two decades suggest that language can subtly shape attention, memory and even our sense of space and time."
+    },
+    {
+      "index": 7,
+      "text": "Speakers of Guugu Yimithirr, an Aboriginal Australian language, describe positions using compass directions rather than words like 'left' and 'right'."
+    },
+    {
+      "index": 8,
+      "text": "As a consequence, they maintain an almost uncanny awareness of orientation, even in unfamiliar buildings."
+    },
+    {
+      "index": 9,
+      "text": "Russian speakers, whose language distinguishes between light and dark blue, have been shown to discriminate between those shades slightly faster than English speakers."
+    },
+    {
+      "index": 10,
+      "text": "Research on grammatical gender has produced more contested results, and critics warn against overstating small laboratory effects."
+    },
+    {
+      "index": 11,
+      "text": "What emerges from this body of work is not a prison of language but something closer to a set of habits: language does not prevent us from thinking certain thoughts, but it makes some distinctions easier to notice than others."
+    },
+    {
+      "index": 12,
+      "text": "For anyone learning a new language, that is an intriguing prospect."
+    },
+    {
+      "index": 13,
+      "text": "Acquiring a new vocabulary may mean, in a modest but real sense, acquiring a new way of paying attention to the world."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

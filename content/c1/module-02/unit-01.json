@@ -1,0 +1,235 @@
+{
+  "level": "C1",
+  "module": 2,
+  "module_title_fr": "Économie et inégalités",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m02-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "A basic income experiment",
+  "theme_fr": "Tester le revenu universel",
+  "passage": {
+    "title": "A basic income experiment",
+    "text": "Between 2017 and 2018, two thousand unemployed people in Finland received an unusual letter. For the next two years, it explained, they would receive 560 euros a month from the state, unconditionally. They would not have to prove they were looking for work, and the money would not be withdrawn if they found a job. The experiment was designed to test a question that has divided economists for decades: what happens when people are given money with no strings attached? Critics of a universal basic income have long insisted that it be rejected on the grounds that it would discourage work. Were it not for the obligation to earn a living, they argue, many people would simply stop working. The Finnish results offered little support for that fear. Participants worked slightly more days on average than a comparison group, although the difference was modest. More striking were the effects on wellbeing: recipients reported less stress, better health and greater confidence in the future. Similar pilots, from Kenya to California, have produced broadly comparable findings. Nevertheless, the debate is far from settled. A pilot involving a few thousand people for a limited period cannot reveal how an entire economy would respond, nor how such a scheme would be funded. Estimates of the cost of a national basic income vary enormously, depending on its level and on which existing benefits it would replace. Its supporters see it as a response to automation and insecure work; its opponents regard it as an expensive distraction. What the experiments have shown is that the stereotype of the idle recipient deserves to be questioned.",
+    "word_count": 268
+  },
+  "grammar": {
+    "title_fr": "Le subjonctif et were it not for",
+    "explanation_fr": "Après des verbes ou expressions de demande et de recommandation (insist, recommend, demand, it is essential that), l'anglais soutenu utilise le subjonctif : la base verbale sans -s, et be au lieu de is / are. Were it not for + nom est une forme inversée et soutenue de If it were not for.",
+    "examples_en": [
+      "Critics have insisted that it be rejected.",
+      "Were it not for the obligation to earn a living, many would stop working.",
+      "It is essential that every citizen receive the same amount."
+    ],
+    "tip_fr": "En anglais britannique courant, on entend aussi should : They insisted that it should be rejected."
+  },
+  "vocabulary": [
+    {
+      "word": "unemployed",
+      "part_of_speech": "adj.",
+      "form_in_text": "unemployed",
+      "definition_en": "without a job",
+      "translation_fr": "au chômage",
+      "example_en": "He has been unemployed for a year."
+    },
+    {
+      "word": "unconditionally",
+      "part_of_speech": "adv.",
+      "form_in_text": "unconditionally",
+      "definition_en": "without conditions",
+      "translation_fr": "sans condition",
+      "example_en": "She loves her children unconditionally."
+    },
+    {
+      "word": "no strings attached",
+      "part_of_speech": "expr.",
+      "form_in_text": "no strings attached",
+      "definition_en": "without special conditions",
+      "translation_fr": "sans contrepartie",
+      "example_en": "They offered help with no strings attached."
+    },
+    {
+      "word": "universal basic income",
+      "part_of_speech": "n.",
+      "form_in_text": "universal basic income",
+      "definition_en": "a regular payment to all citizens",
+      "translation_fr": "revenu universel",
+      "example_en": "Some countries are testing a universal basic income."
+    },
+    {
+      "word": "on the grounds that",
+      "part_of_speech": "expr.",
+      "form_in_text": "on the grounds that",
+      "definition_en": "because",
+      "translation_fr": "au motif que",
+      "example_en": "He was dismissed on the grounds that he was late."
+    },
+    {
+      "word": "discourage",
+      "part_of_speech": "v.",
+      "form_in_text": "discourage",
+      "definition_en": "to make someone less likely to do something",
+      "translation_fr": "décourager",
+      "example_en": "High taxes may discourage investment."
+    },
+    {
+      "word": "were it not for",
+      "part_of_speech": "expr.",
+      "form_in_text": "Were it not for",
+      "definition_en": "if it were not for",
+      "translation_fr": "n'eût été, sans",
+      "example_en": "Were it not for her help, I would have failed."
+    },
+    {
+      "word": "recipient",
+      "part_of_speech": "n.",
+      "form_in_text": "recipients",
+      "definition_en": "a person who receives something",
+      "translation_fr": "bénéficiaire",
+      "example_en": "The recipients were chosen at random."
+    },
+    {
+      "word": "pilot",
+      "part_of_speech": "n.",
+      "form_in_text": "pilots",
+      "definition_en": "a small test of a scheme",
+      "translation_fr": "projet pilote",
+      "example_en": "The pilot ran for two years."
+    },
+    {
+      "word": "comparable",
+      "part_of_speech": "adj.",
+      "form_in_text": "comparable",
+      "definition_en": "similar enough to be compared",
+      "translation_fr": "comparable",
+      "example_en": "The results were comparable."
+    },
+    {
+      "word": "settled",
+      "part_of_speech": "adj.",
+      "form_in_text": "settled",
+      "definition_en": "decided, agreed",
+      "translation_fr": "tranché, réglé",
+      "example_en": "The question is not settled yet."
+    },
+    {
+      "word": "benefit",
+      "part_of_speech": "n.",
+      "form_in_text": "benefits",
+      "definition_en": "money from the state for people in need",
+      "translation_fr": "allocation, prestation sociale",
+      "example_en": "She receives unemployment benefits."
+    },
+    {
+      "word": "insecure",
+      "part_of_speech": "adj.",
+      "form_in_text": "insecure",
+      "definition_en": "not safe or permanent",
+      "translation_fr": "précaire",
+      "example_en": "Many young people have insecure jobs."
+    },
+    {
+      "word": "distraction",
+      "part_of_speech": "n.",
+      "form_in_text": "distraction",
+      "definition_en": "something that takes attention away",
+      "translation_fr": "distraction, diversion",
+      "example_en": "The debate is a distraction from real problems."
+    },
+    {
+      "word": "idle",
+      "part_of_speech": "adj.",
+      "form_in_text": "idle",
+      "definition_en": "lazy, not working",
+      "translation_fr": "oisif",
+      "example_en": "He's not idle, he's just tired."
+    }
+  ],
+  "speaking_prompts": [
+    "Would you stop working if you received a basic income?",
+    "Make three recommendations using the subjunctive: I suggest that he be…",
+    "Describe a social benefit in your country and who receives it.",
+    "Should every citizen receive a basic income? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Between 2017 and 2018, two thousand unemployed people in Finland received an unusual letter."
+    },
+    {
+      "index": 2,
+      "text": "For the next two years, it explained, they would receive 560 euros a month from the state, unconditionally."
+    },
+    {
+      "index": 3,
+      "text": "They would not have to prove they were looking for work, and the money would not be withdrawn if they found a job."
+    },
+    {
+      "index": 4,
+      "text": "The experiment was designed to test a question that has divided economists for decades: what happens when people are given money with no strings attached?"
+    },
+    {
+      "index": 5,
+      "text": "Critics of a universal basic income have long insisted that it be rejected on the grounds that it would discourage work."
+    },
+    {
+      "index": 6,
+      "text": "Were it not for the obligation to earn a living, they argue, many people would simply stop working."
+    },
+    {
+      "index": 7,
+      "text": "The Finnish results offered little support for that fear."
+    },
+    {
+      "index": 8,
+      "text": "Participants worked slightly more days on average than a comparison group, although the difference was modest."
+    },
+    {
+      "index": 9,
+      "text": "More striking were the effects on wellbeing: recipients reported less stress, better health and greater confidence in the future."
+    },
+    {
+      "index": 10,
+      "text": "Similar pilots, from Kenya to California, have produced broadly comparable findings."
+    },
+    {
+      "index": 11,
+      "text": "Nevertheless, the debate is far from settled."
+    },
+    {
+      "index": 12,
+      "text": "A pilot involving a few thousand people for a limited period cannot reveal how an entire economy would respond, nor how such a scheme would be funded."
+    },
+    {
+      "index": 13,
+      "text": "Estimates of the cost of a national basic income vary enormously, depending on its level and on which existing benefits it would replace."
+    },
+    {
+      "index": 14,
+      "text": "Its supporters see it as a response to automation and insecure work; its opponents regard it as an expensive distraction."
+    },
+    {
+      "index": 15,
+      "text": "What the experiments have shown is that the stereotype of the idle recipient deserves to be questioned."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

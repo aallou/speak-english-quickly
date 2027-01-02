@@ -1,0 +1,227 @@
+{
+  "level": "C1",
+  "module": 12,
+  "module_title_fr": "L'avenir de l'humanité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m12-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "Living longer",
+  "theme_fr": "Vivre plus longtemps",
+  "passage": {
+    "title": "Living longer",
+    "text": "A child born in Japan or Switzerland today can expect to live well into their eighties, and demographers debate whether many of them will reach a hundred. Over the past two centuries, global life expectancy has more than doubled, one of the most remarkable achievements in human history. It is driven not primarily by exotic medical breakthroughs but by clean water, vaccination, better nutrition and the dramatic fall in child mortality. In recent years, however, a more ambitious agenda has emerged. Well-funded companies, many backed by technology billionaires, are investing heavily in research that aims not merely to treat the diseases of old age but to slow ageing itself. Some scientists believe that, were ageing to be understood as a biological process that can be modified, it might one day be treated much as we now treat high blood pressure. Experiments have extended the lifespans of worms, flies and mice, though translating these results to humans has proved elusive. Sceptics caution that extraordinary claims require extraordinary evidence, and that the history of anti-ageing promises is littered with disappointments. Even if radical life extension were achieved, it would raise formidable questions. Would it be available only to the wealthy, entrenching inequality between those who can afford longer lives and those who cannot? How would pension systems, careers and family structures adapt? Many researchers argue that the more urgent goal is to extend healthspan, the years lived in good health, rather than lifespan as such. After all, as one gerontologist remarked, the point is not to add years to life, but life to years.",
+    "word_count": 262
+  },
+  "grammar": {
+    "title_fr": "Révision : hypothèses soutenues (were to, were… to be)",
+    "explanation_fr": "Were + sujet + to + base verbale remplace if + sujet + were to dans un style soutenu, pour une hypothèse lointaine. Even if + prétérit exprime une concession hypothétique. Not merely… but… renforce un contraste.",
+    "examples_en": [
+      "Were ageing to be understood as a biological process, it might be treated.",
+      "Even if radical life extension were achieved, it would raise formidable questions.",
+      "The research aims not merely to treat diseases but to slow ageing itself."
+    ],
+    "tip_fr": "As such signifie « en tant que tel » : lifespan as such."
+  },
+  "vocabulary": [
+    {
+      "word": "demographer",
+      "part_of_speech": "n.",
+      "form_in_text": "demographers",
+      "definition_en": "an expert in population statistics",
+      "translation_fr": "démographe",
+      "example_en": "Demographers predict a falling population."
+    },
+    {
+      "word": "exotic",
+      "part_of_speech": "adj.",
+      "form_in_text": "exotic",
+      "definition_en": "unusual and exciting",
+      "translation_fr": "exotique, spectaculaire",
+      "example_en": "They don't need exotic solutions."
+    },
+    {
+      "word": "nutrition",
+      "part_of_speech": "n.",
+      "form_in_text": "nutrition",
+      "definition_en": "the process of eating healthy food",
+      "translation_fr": "nutrition, alimentation",
+      "example_en": "Good nutrition is essential for children."
+    },
+    {
+      "word": "mortality",
+      "part_of_speech": "n.",
+      "form_in_text": "mortality",
+      "definition_en": "the number of deaths",
+      "translation_fr": "mortalité",
+      "example_en": "Child mortality has fallen sharply."
+    },
+    {
+      "word": "billionaire",
+      "part_of_speech": "n.",
+      "form_in_text": "billionaires",
+      "definition_en": "a person with more than a billion dollars",
+      "translation_fr": "milliardaire",
+      "example_en": "The company is owned by a billionaire."
+    },
+    {
+      "word": "lifespan",
+      "part_of_speech": "n.",
+      "form_in_text": "lifespans",
+      "definition_en": "the length of a life",
+      "translation_fr": "durée de vie",
+      "example_en": "Dogs have a shorter lifespan than humans."
+    },
+    {
+      "word": "elusive",
+      "part_of_speech": "adj.",
+      "form_in_text": "elusive",
+      "definition_en": "difficult to find or achieve",
+      "translation_fr": "insaisissable, difficile à obtenir",
+      "example_en": "Success remained elusive."
+    },
+    {
+      "word": "littered with",
+      "part_of_speech": "adj.",
+      "form_in_text": "littered with",
+      "definition_en": "full of (negative things)",
+      "translation_fr": "jonché de, parsemé de",
+      "example_en": "His career is littered with failures."
+    },
+    {
+      "word": "formidable",
+      "part_of_speech": "adj.",
+      "form_in_text": "formidable",
+      "definition_en": "very difficult, impressive",
+      "translation_fr": "redoutable",
+      "example_en": "They face formidable challenges."
+    },
+    {
+      "word": "entrench",
+      "part_of_speech": "v.",
+      "form_in_text": "entrenching",
+      "definition_en": "to establish firmly, often negatively",
+      "translation_fr": "enraciner, ancrer",
+      "example_en": "The policy entrenched inequality."
+    },
+    {
+      "word": "healthspan",
+      "part_of_speech": "n.",
+      "form_in_text": "healthspan",
+      "definition_en": "the years lived in good health",
+      "translation_fr": "espérance de vie en bonne santé",
+      "example_en": "Exercise can extend your healthspan."
+    },
+    {
+      "word": "as such",
+      "part_of_speech": "expr.",
+      "form_in_text": "as such",
+      "definition_en": "in itself",
+      "translation_fr": "en tant que tel",
+      "example_en": "Money as such doesn't bring happiness."
+    },
+    {
+      "word": "gerontologist",
+      "part_of_speech": "n.",
+      "form_in_text": "gerontologist",
+      "definition_en": "an expert on ageing",
+      "translation_fr": "gérontologue",
+      "example_en": "The gerontologist studies older people."
+    },
+    {
+      "word": "blood pressure",
+      "part_of_speech": "n.",
+      "form_in_text": "blood pressure",
+      "definition_en": "the force of blood in the body",
+      "translation_fr": "tension artérielle",
+      "example_en": "She has high blood pressure."
+    },
+    {
+      "word": "were… to",
+      "part_of_speech": "expr.",
+      "form_in_text": "were ageing to",
+      "definition_en": "if (formal hypothesis)",
+      "translation_fr": "si jamais",
+      "example_en": "Were it to rain, we would stay inside."
+    }
+  ],
+  "speaking_prompts": [
+    "Would you like to live to a hundred and fifty? Why or why not?",
+    "Make three formal hypotheses using Were… to and Even if…",
+    "Describe an older person who lives well.",
+    "Should research into slowing ageing be a priority? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "A child born in Japan or Switzerland today can expect to live well into their eighties, and demographers debate whether many of them will reach a hundred."
+    },
+    {
+      "index": 2,
+      "text": "Over the past two centuries, global life expectancy has more than doubled, one of the most remarkable achievements in human history."
+    },
+    {
+      "index": 3,
+      "text": "It is driven not primarily by exotic medical breakthroughs but by clean water, vaccination, better nutrition and the dramatic fall in child mortality."
+    },
+    {
+      "index": 4,
+      "text": "In recent years, however, a more ambitious agenda has emerged."
+    },
+    {
+      "index": 5,
+      "text": "Well-funded companies, many backed by technology billionaires, are investing heavily in research that aims not merely to treat the diseases of old age but to slow ageing itself."
+    },
+    {
+      "index": 6,
+      "text": "Some scientists believe that, were ageing to be understood as a biological process that can be modified, it might one day be treated much as we now treat high blood pressure."
+    },
+    {
+      "index": 7,
+      "text": "Experiments have extended the lifespans of worms, flies and mice, though translating these results to humans has proved elusive."
+    },
+    {
+      "index": 8,
+      "text": "Sceptics caution that extraordinary claims require extraordinary evidence, and that the history of anti-ageing promises is littered with disappointments."
+    },
+    {
+      "index": 9,
+      "text": "Even if radical life extension were achieved, it would raise formidable questions."
+    },
+    {
+      "index": 10,
+      "text": "Would it be available only to the wealthy, entrenching inequality between those who can afford longer lives and those who cannot?"
+    },
+    {
+      "index": 11,
+      "text": "How would pension systems, careers and family structures adapt?"
+    },
+    {
+      "index": 12,
+      "text": "Many researchers argue that the more urgent goal is to extend healthspan, the years lived in good health, rather than lifespan as such."
+    },
+    {
+      "index": 13,
+      "text": "After all, as one gerontologist remarked, the point is not to add years to life, but life to years."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

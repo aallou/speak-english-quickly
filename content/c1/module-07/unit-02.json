@@ -1,0 +1,239 @@
+{
+  "level": "C1",
+  "module": 7,
+  "module_title_fr": "Le travail et le sens",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m07-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The four-day week",
+  "theme_fr": "Travailler moins, produire autant ?",
+  "passage": {
+    "title": "The four-day week",
+    "text": "In 2022, around sixty British companies, employing roughly three thousand people, took part in what was then the largest trial of a four-day working week. Employees were offered one hundred per cent of their pay for eighty per cent of their time, in exchange for a commitment to maintain at least one hundred per cent of their productivity. The results, published the following year, were striking. The vast majority of participating companies chose to continue with the shorter week after the trial ended, several of them permanently. Revenue remained broadly stable, while staff reported lower levels of stress and burnout, better sleep and an improved work-life balance. The number of employees leaving fell considerably. How could the same work be done in less time? Companies cut unnecessary meetings, reduced distractions and reorganised their workflows. Some introduced 'focus periods' during which colleagues agreed not to interrupt each other. The findings, however, come with caveats. Companies volunteered for the trial, so they were arguably those most likely to make it work. Most were relatively small and in office-based sectors; it is less obvious how the model could be applied to hospitals, schools or factories, where output is closely tied to hours worked. Critics also warn that compressing the same workload into fewer days could intensify pressure rather than relieve it. Nevertheless, further trials have taken place in countries from Spain to Japan, and some governments are watching closely. Advocates point out that the five-day week itself was once a radical innovation. There is nothing natural, they argue, about the way we currently divide our time.",
+    "word_count": 263
+  },
+  "grammar": {
+    "title_fr": "Les structures de restriction et de réserve",
+    "explanation_fr": "Pour nuancer des résultats, on utilise come with caveats (« s'accompagner de réserves »), it is less obvious how… , arguably, relatively, rather than. Those most likely to est un superlatif réduit (« ceux qui étaient les plus susceptibles de »).",
+    "examples_en": [
+      "The findings come with caveats.",
+      "They were arguably those most likely to make it work.",
+      "It is less obvious how the model could be applied to hospitals."
+    ],
+    "tip_fr": "Be tied to = être lié à : Output is tied to hours worked."
+  },
+  "vocabulary": [
+    {
+      "word": "trial",
+      "part_of_speech": "n.",
+      "form_in_text": "trial",
+      "definition_en": "a test of something new",
+      "translation_fr": "essai, expérimentation",
+      "example_en": "The drug is in clinical trials."
+    },
+    {
+      "word": "commitment",
+      "part_of_speech": "n.",
+      "form_in_text": "commitment",
+      "definition_en": "a promise to do something",
+      "translation_fr": "engagement",
+      "example_en": "The company made a commitment to reduce waste."
+    },
+    {
+      "word": "productivity",
+      "part_of_speech": "n.",
+      "form_in_text": "productivity",
+      "definition_en": "the rate of producing work",
+      "translation_fr": "productivité",
+      "example_en": "Productivity has increased."
+    },
+    {
+      "word": "permanently",
+      "part_of_speech": "adv.",
+      "form_in_text": "permanently",
+      "definition_en": "for ever",
+      "translation_fr": "définitivement",
+      "example_en": "They moved abroad permanently."
+    },
+    {
+      "word": "work-life balance",
+      "part_of_speech": "n.",
+      "form_in_text": "work-life balance",
+      "definition_en": "a healthy balance between job and private life",
+      "translation_fr": "équilibre vie pro / vie perso",
+      "example_en": "She has a good work-life balance."
+    },
+    {
+      "word": "workflow",
+      "part_of_speech": "n.",
+      "form_in_text": "workflows",
+      "definition_en": "the order of tasks in a job",
+      "translation_fr": "flux de travail",
+      "example_en": "We improved our workflow."
+    },
+    {
+      "word": "interrupt",
+      "part_of_speech": "v.",
+      "form_in_text": "interrupt",
+      "definition_en": "to stop someone while they are doing something",
+      "translation_fr": "interrompre",
+      "example_en": "Sorry to interrupt you."
+    },
+    {
+      "word": "caveat",
+      "part_of_speech": "n.",
+      "form_in_text": "caveats",
+      "definition_en": "a warning or condition",
+      "translation_fr": "réserve, mise en garde",
+      "example_en": "The offer comes with some caveats."
+    },
+    {
+      "word": "volunteer",
+      "part_of_speech": "v.",
+      "form_in_text": "volunteered",
+      "definition_en": "to offer to do something",
+      "translation_fr": "se porter volontaire",
+      "example_en": "She volunteered to help."
+    },
+    {
+      "word": "tied to",
+      "part_of_speech": "adj.",
+      "form_in_text": "tied to",
+      "definition_en": "closely connected to",
+      "translation_fr": "lié à",
+      "example_en": "His salary is tied to results."
+    },
+    {
+      "word": "compress",
+      "part_of_speech": "v.",
+      "form_in_text": "compressing",
+      "definition_en": "to make something fit in a smaller space or time",
+      "translation_fr": "comprimer, condenser",
+      "example_en": "They compressed the course into three weeks."
+    },
+    {
+      "word": "workload",
+      "part_of_speech": "n.",
+      "form_in_text": "workload",
+      "definition_en": "the amount of work to do",
+      "translation_fr": "charge de travail",
+      "example_en": "My workload is very heavy."
+    },
+    {
+      "word": "intensify",
+      "part_of_speech": "v.",
+      "form_in_text": "intensify",
+      "definition_en": "to become stronger",
+      "translation_fr": "intensifier",
+      "example_en": "The pressure intensified."
+    },
+    {
+      "word": "relieve",
+      "part_of_speech": "v.",
+      "form_in_text": "relieve",
+      "definition_en": "to make a problem less severe",
+      "translation_fr": "soulager, alléger",
+      "example_en": "This will relieve the pressure."
+    },
+    {
+      "word": "radical",
+      "part_of_speech": "adj.",
+      "form_in_text": "radical",
+      "definition_en": "very new and different",
+      "translation_fr": "radical",
+      "example_en": "It was a radical idea."
+    }
+  ],
+  "speaking_prompts": [
+    "Would you prefer a four-day week or a higher salary?",
+    "Present a study's results and then add caveats.",
+    "Describe a typical working or study week for you.",
+    "Should the four-day week become the norm? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "In 2022, around sixty British companies, employing roughly three thousand people, took part in what was then the largest trial of a four-day working week."
+    },
+    {
+      "index": 2,
+      "text": "Employees were offered one hundred per cent of their pay for eighty per cent of their time, in exchange for a commitment to maintain at least one hundred per cent of their productivity."
+    },
+    {
+      "index": 3,
+      "text": "The results, published the following year, were striking."
+    },
+    {
+      "index": 4,
+      "text": "The vast majority of participating companies chose to continue with the shorter week after the trial ended, several of them permanently."
+    },
+    {
+      "index": 5,
+      "text": "Revenue remained broadly stable, while staff reported lower levels of stress and burnout, better sleep and an improved work-life balance."
+    },
+    {
+      "index": 6,
+      "text": "The number of employees leaving fell considerably."
+    },
+    {
+      "index": 7,
+      "text": "How could the same work be done in less time?"
+    },
+    {
+      "index": 8,
+      "text": "Companies cut unnecessary meetings, reduced distractions and reorganised their workflows."
+    },
+    {
+      "index": 9,
+      "text": "Some introduced 'focus periods' during which colleagues agreed not to interrupt each other."
+    },
+    {
+      "index": 10,
+      "text": "The findings, however, come with caveats."
+    },
+    {
+      "index": 11,
+      "text": "Companies volunteered for the trial, so they were arguably those most likely to make it work."
+    },
+    {
+      "index": 12,
+      "text": "Most were relatively small and in office-based sectors; it is less obvious how the model could be applied to hospitals, schools or factories, where output is closely tied to hours worked."
+    },
+    {
+      "index": 13,
+      "text": "Critics also warn that compressing the same workload into fewer days could intensify pressure rather than relieve it."
+    },
+    {
+      "index": 14,
+      "text": "Nevertheless, further trials have taken place in countries from Spain to Japan, and some governments are watching closely."
+    },
+    {
+      "index": 15,
+      "text": "Advocates point out that the five-day week itself was once a radical innovation."
+    },
+    {
+      "index": 16,
+      "text": "There is nothing natural, they argue, about the way we currently divide our time."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

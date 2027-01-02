@@ -1,0 +1,231 @@
+{
+  "level": "C1",
+  "module": 12,
+  "module_title_fr": "L'avenir de l'humanité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m12-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "A letter to the future",
+  "theme_fr": "Écrire au futur",
+  "passage": {
+    "title": "A letter to the future",
+    "text": "Dear reader in the year 2100, it is strange to write to someone who has not yet been born, and stranger still to imagine what you will make of us. You will know things we can only guess at: how high the seas rose, whether we managed to keep warming within safe limits, what became of the technologies we built in such haste. I suspect you will find some of our habits baffling. Perhaps you will wonder why we burned fuel to move ourselves around so freely, or why we spent so many hours staring at small glowing screens. You may also be kinder than we deserve. I hope so. I would like you to know that not everyone stood by. Across the world, countless people worked to change course: scientists who spent their careers measuring what others preferred to ignore, engineers who made clean energy cheap, communities that planted forests and protected rivers, young people who refused to accept that nothing could be done. Had more of us listened sooner, your world might be easier. But it might also have been much worse. Whatever you inherit, I hope you inherit a sense that the future is not simply something that happens to us. It is something we make, choice by choice, often without knowing whether we are making it well. If there is one thing I would ask of you, it is this: be patient with your ancestors, and impatient with injustice in your own time. And if you happen to find this letter, know that somebody, long ago, was thinking of you with hope.",
+    "word_count": 266
+  },
+  "grammar": {
+    "title_fr": "Révision générale du niveau C1",
+    "explanation_fr": "Ce texte final réunit les structures du niveau : conditionnel inversé (Had more of us listened), phrases clivées et emphase (If there is one thing I would ask, it is this), ellipse (I hope so), comparatifs littéraires (stranger still), whatever et happen to.",
+    "examples_en": [
+      "Had more of us listened sooner, your world might be easier.",
+      "If there is one thing I would ask of you, it is this.",
+      "It is strange to write, and stranger still to imagine."
+    ],
+    "tip_fr": "Make of = penser de, interpréter : What do you make of it? (Qu'en penses-tu ?)"
+  },
+  "vocabulary": [
+    {
+      "word": "make of",
+      "part_of_speech": "v.",
+      "form_in_text": "make of",
+      "definition_en": "to have an opinion about, to understand",
+      "translation_fr": "penser de, comprendre",
+      "example_en": "What do you make of the news?"
+    },
+    {
+      "word": "guess at",
+      "part_of_speech": "v.",
+      "form_in_text": "guess at",
+      "definition_en": "to try to imagine without knowing",
+      "translation_fr": "deviner, supposer",
+      "example_en": "We can only guess at his reasons."
+    },
+    {
+      "word": "haste",
+      "part_of_speech": "n.",
+      "form_in_text": "haste",
+      "definition_en": "great speed, often careless",
+      "translation_fr": "hâte, précipitation",
+      "example_en": "The decision was made in haste."
+    },
+    {
+      "word": "baffling",
+      "part_of_speech": "adj.",
+      "form_in_text": "baffling",
+      "definition_en": "impossible to understand",
+      "translation_fr": "déconcertant",
+      "example_en": "The instructions were baffling."
+    },
+    {
+      "word": "glow",
+      "part_of_speech": "v.",
+      "form_in_text": "glowing",
+      "definition_en": "to produce a soft light",
+      "translation_fr": "briller, luire",
+      "example_en": "The lamp glowed in the dark."
+    },
+    {
+      "word": "deserve",
+      "part_of_speech": "v.",
+      "form_in_text": "deserve",
+      "definition_en": "to have earned something",
+      "translation_fr": "mériter",
+      "example_en": "You deserve a holiday."
+    },
+    {
+      "word": "stand by",
+      "part_of_speech": "v.",
+      "form_in_text": "stood by",
+      "definition_en": "to do nothing while something bad happens",
+      "translation_fr": "rester les bras croisés",
+      "example_en": "We can't stand by and watch."
+    },
+    {
+      "word": "change course",
+      "part_of_speech": "expr.",
+      "form_in_text": "change course",
+      "definition_en": "to change direction or policy",
+      "translation_fr": "changer de cap",
+      "example_en": "The government decided to change course."
+    },
+    {
+      "word": "inherit",
+      "part_of_speech": "v.",
+      "form_in_text": "inherit",
+      "definition_en": "to receive from a previous generation",
+      "translation_fr": "hériter",
+      "example_en": "She inherited her grandmother's house."
+    },
+    {
+      "word": "choice by choice",
+      "part_of_speech": "expr.",
+      "form_in_text": "choice by choice",
+      "definition_en": "one choice at a time",
+      "translation_fr": "choix après choix",
+      "example_en": "We build our lives choice by choice."
+    },
+    {
+      "word": "ask of",
+      "part_of_speech": "v.",
+      "form_in_text": "ask of",
+      "definition_en": "to request from someone",
+      "translation_fr": "demander à",
+      "example_en": "That's a lot to ask of a child."
+    },
+    {
+      "word": "ancestor",
+      "part_of_speech": "n.",
+      "form_in_text": "ancestors",
+      "definition_en": "a person from whom you are descended",
+      "translation_fr": "ancêtre",
+      "example_en": "My ancestors came from Italy."
+    },
+    {
+      "word": "injustice",
+      "part_of_speech": "n.",
+      "form_in_text": "injustice",
+      "definition_en": "a situation that is unfair",
+      "translation_fr": "injustice",
+      "example_en": "She fought against injustice."
+    },
+    {
+      "word": "stranger still",
+      "part_of_speech": "expr.",
+      "form_in_text": "stranger still",
+      "definition_en": "even more strange",
+      "translation_fr": "plus étrange encore",
+      "example_en": "It was odd, and stranger still, nobody noticed."
+    },
+    {
+      "word": "long ago",
+      "part_of_speech": "expr.",
+      "form_in_text": "long ago",
+      "definition_en": "a long time in the past",
+      "translation_fr": "il y a longtemps",
+      "example_en": "It happened long ago."
+    }
+  ],
+  "speaking_prompts": [
+    "What would you like to tell people living in 2100?",
+    "Write three sentences to the future using Had we…, If there is one thing… and Whatever…",
+    "Describe how you imagine life at the end of this century.",
+    "Are we responsible for future generations? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Dear reader in the year 2100, it is strange to write to someone who has not yet been born, and stranger still to imagine what you will make of us."
+    },
+    {
+      "index": 2,
+      "text": "You will know things we can only guess at: how high the seas rose, whether we managed to keep warming within safe limits, what became of the technologies we built in such haste."
+    },
+    {
+      "index": 3,
+      "text": "I suspect you will find some of our habits baffling."
+    },
+    {
+      "index": 4,
+      "text": "Perhaps you will wonder why we burned fuel to move ourselves around so freely, or why we spent so many hours staring at small glowing screens."
+    },
+    {
+      "index": 5,
+      "text": "You may also be kinder than we deserve."
+    },
+    {
+      "index": 6,
+      "text": "I hope so."
+    },
+    {
+      "index": 7,
+      "text": "I would like you to know that not everyone stood by."
+    },
+    {
+      "index": 8,
+      "text": "Across the world, countless people worked to change course: scientists who spent their careers measuring what others preferred to ignore, engineers who made clean energy cheap, communities that planted forests and protected rivers, young people who refused to accept that nothing could be done."
+    },
+    {
+      "index": 9,
+      "text": "Had more of us listened sooner, your world might be easier."
+    },
+    {
+      "index": 10,
+      "text": "But it might also have been much worse."
+    },
+    {
+      "index": 11,
+      "text": "Whatever you inherit, I hope you inherit a sense that the future is not simply something that happens to us."
+    },
+    {
+      "index": 12,
+      "text": "It is something we make, choice by choice, often without knowing whether we are making it well."
+    },
+    {
+      "index": 13,
+      "text": "If there is one thing I would ask of you, it is this: be patient with your ancestors, and impatient with injustice in your own time."
+    },
+    {
+      "index": 14,
+      "text": "And if you happen to find this letter, know that somebody, long ago, was thinking of you with hope."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

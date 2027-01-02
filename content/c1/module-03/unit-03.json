@@ -1,0 +1,229 @@
+{
+  "level": "C1",
+  "module": 3,
+  "module_title_fr": "Science et éthique",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m03-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Animals in the laboratory",
+  "theme_fr": "L'expérimentation animale",
+  "passage": {
+    "title": "Animals in the laboratory",
+    "text": "Almost every medicine you have ever taken was, at some stage, tested on animals. Regulations in most countries require new drugs to be evaluated for safety in at least one animal species before they can be given to humans. Each year, millions of mice, rats, fish and, in far smaller numbers, dogs and primates are used in research. Defenders of the practice point out that it has contributed to countless medical advances, from vaccines to cancer treatments, and that no alternative can yet fully reproduce the complexity of a living organism. Opponents counter that the suffering inflicted on animals is morally unacceptable, and that results from animals frequently fail to translate to humans: the vast majority of drugs that succeed in animal trials fail in human ones. Between these positions, a broad consensus has developed around the principle of the 'three Rs': replacing animals wherever possible, reducing the number used, and refining methods to minimise suffering. Technological progress is making replacement increasingly realistic. Scientists can now grow miniature organs, known as organoids, from human stem cells, and 'organ-on-a-chip' devices mimic the function of human tissues. Computer models can predict how certain chemicals will behave. In 2022, the United States removed the legal requirement for new drugs to be tested on animals, allowing companies to use validated alternatives instead. Most researchers believe animal testing will not disappear overnight; certain questions, particularly those involving the whole body, still cannot be answered without it. But the direction of travel seems clear. Much as it has served medicine, few scientists would mourn its gradual replacement.",
+    "word_count": 261
+  },
+  "grammar": {
+    "title_fr": "Much as et les structures de concession avancées",
+    "explanation_fr": "Much as + proposition signifie « bien que, même si » (avec une idée d'intensité). Wherever possible (« dans la mesure du possible ») et the direction of travel (« la tendance ») sont des formules fréquentes dans l'argumentation.",
+    "examples_en": [
+      "Much as it has served medicine, few would mourn its replacement.",
+      "Replace animals wherever possible.",
+      "The direction of travel seems clear."
+    ],
+    "tip_fr": "Much as I like him, I can't agree = Même si je l'apprécie beaucoup, je ne peux pas être d'accord."
+  },
+  "vocabulary": [
+    {
+      "word": "evaluate",
+      "part_of_speech": "v.",
+      "form_in_text": "evaluated",
+      "definition_en": "to judge the quality or value of",
+      "translation_fr": "évaluer",
+      "example_en": "The results were carefully evaluated."
+    },
+    {
+      "word": "primate",
+      "part_of_speech": "n.",
+      "form_in_text": "primates",
+      "definition_en": "a monkey, ape or related animal",
+      "translation_fr": "primate",
+      "example_en": "Chimpanzees are primates."
+    },
+    {
+      "word": "countless",
+      "part_of_speech": "adj.",
+      "form_in_text": "countless",
+      "definition_en": "too many to count",
+      "translation_fr": "innombrable",
+      "example_en": "I've told you countless times."
+    },
+    {
+      "word": "organism",
+      "part_of_speech": "n.",
+      "form_in_text": "organism",
+      "definition_en": "a living thing",
+      "translation_fr": "organisme",
+      "example_en": "Bacteria are tiny organisms."
+    },
+    {
+      "word": "inflict",
+      "part_of_speech": "v.",
+      "form_in_text": "inflicted",
+      "definition_en": "to cause pain or damage",
+      "translation_fr": "infliger",
+      "example_en": "The storm inflicted serious damage."
+    },
+    {
+      "word": "translate",
+      "part_of_speech": "v.",
+      "form_in_text": "translate",
+      "definition_en": "to be applicable in another situation",
+      "translation_fr": "se transposer",
+      "example_en": "The results don't always translate to humans."
+    },
+    {
+      "word": "refine",
+      "part_of_speech": "v.",
+      "form_in_text": "refining",
+      "definition_en": "to improve by small changes",
+      "translation_fr": "affiner, perfectionner",
+      "example_en": "They refined the method."
+    },
+    {
+      "word": "minimise",
+      "part_of_speech": "v.",
+      "form_in_text": "minimise",
+      "definition_en": "to reduce to the smallest amount",
+      "translation_fr": "réduire au minimum",
+      "example_en": "We must minimise the risks.",
+      "variant_us": "minimize",
+      "variant_uk": "minimise"
+    },
+    {
+      "word": "organoid",
+      "part_of_speech": "n.",
+      "form_in_text": "organoids",
+      "definition_en": "a tiny organ grown in a lab",
+      "translation_fr": "organoïde",
+      "example_en": "Scientists grew brain organoids."
+    },
+    {
+      "word": "stem cell",
+      "part_of_speech": "n.",
+      "form_in_text": "stem cells",
+      "definition_en": "a cell that can become other types of cells",
+      "translation_fr": "cellule souche",
+      "example_en": "Stem cells can repair damaged tissue."
+    },
+    {
+      "word": "mimic",
+      "part_of_speech": "v.",
+      "form_in_text": "mimic",
+      "definition_en": "to copy the behaviour of",
+      "translation_fr": "imiter",
+      "example_en": "The device mimics a human lung."
+    },
+    {
+      "word": "validated",
+      "part_of_speech": "adj.",
+      "form_in_text": "validated",
+      "definition_en": "officially proved to work",
+      "translation_fr": "validé",
+      "example_en": "They used a validated method."
+    },
+    {
+      "word": "overnight",
+      "part_of_speech": "adv.",
+      "form_in_text": "overnight",
+      "definition_en": "very quickly, suddenly",
+      "translation_fr": "du jour au lendemain",
+      "example_en": "Things won't change overnight."
+    },
+    {
+      "word": "much as",
+      "part_of_speech": "conj.",
+      "form_in_text": "Much as",
+      "definition_en": "although, even though",
+      "translation_fr": "bien que, même si",
+      "example_en": "Much as I'd like to help, I can't."
+    },
+    {
+      "word": "mourn",
+      "part_of_speech": "v.",
+      "form_in_text": "mourn",
+      "definition_en": "to feel sad about a loss",
+      "translation_fr": "pleurer, regretter",
+      "example_en": "Nobody will mourn the old system."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you think animal testing is acceptable? In which cases?",
+    "Express three concessions using Much as… and wherever possible.",
+    "Describe a technology that could replace an old practice.",
+    "Should animal testing be banned completely? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Almost every medicine you have ever taken was, at some stage, tested on animals."
+    },
+    {
+      "index": 2,
+      "text": "Regulations in most countries require new drugs to be evaluated for safety in at least one animal species before they can be given to humans."
+    },
+    {
+      "index": 3,
+      "text": "Each year, millions of mice, rats, fish and, in far smaller numbers, dogs and primates are used in research."
+    },
+    {
+      "index": 4,
+      "text": "Defenders of the practice point out that it has contributed to countless medical advances, from vaccines to cancer treatments, and that no alternative can yet fully reproduce the complexity of a living organism."
+    },
+    {
+      "index": 5,
+      "text": "Opponents counter that the suffering inflicted on animals is morally unacceptable, and that results from animals frequently fail to translate to humans: the vast majority of drugs that succeed in animal trials fail in human ones."
+    },
+    {
+      "index": 6,
+      "text": "Between these positions, a broad consensus has developed around the principle of the 'three Rs': replacing animals wherever possible, reducing the number used, and refining methods to minimise suffering."
+    },
+    {
+      "index": 7,
+      "text": "Technological progress is making replacement increasingly realistic."
+    },
+    {
+      "index": 8,
+      "text": "Scientists can now grow miniature organs, known as organoids, from human stem cells, and 'organ-on-a-chip' devices mimic the function of human tissues."
+    },
+    {
+      "index": 9,
+      "text": "Computer models can predict how certain chemicals will behave."
+    },
+    {
+      "index": 10,
+      "text": "In 2022, the United States removed the legal requirement for new drugs to be tested on animals, allowing companies to use validated alternatives instead."
+    },
+    {
+      "index": 11,
+      "text": "Most researchers believe animal testing will not disappear overnight; certain questions, particularly those involving the whole body, still cannot be answered without it."
+    },
+    {
+      "index": 12,
+      "text": "But the direction of travel seems clear."
+    },
+    {
+      "index": 13,
+      "text": "Much as it has served medicine, few scientists would mourn its gradual replacement."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,233 @@
+{
+  "level": "C1",
+  "module": 8,
+  "module_title_fr": "Mondialisation",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m08-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "One language, many Englishes",
+  "theme_fr": "L'anglais, langue du monde",
+  "passage": {
+    "title": "One language, many Englishes",
+    "text": "There are now far more people who speak English as a second or foreign language than native speakers. Estimates vary, but of the roughly one and a half billion people who use English, only around a quarter learnt it from birth. This remarkable fact has profound implications for the language itself. When a Brazilian engineer negotiates with a Korean supplier, or a German researcher presents to an audience in Nigeria, English functions as a lingua franca, a shared language between people who have different mother tongues. In such conversations, the norms of British or American English may matter less than mutual intelligibility. Researchers studying English as a lingua franca have found that successful communicators adapt skilfully: they simplify idioms, check understanding and tolerate variations in grammar and pronunciation that do not impede meaning. Strikingly, native speakers are sometimes the least effective participants, because they speak quickly, use culture-specific expressions and assume others will follow. At the same time, distinct varieties of English have developed in countries such as India, Nigeria and Singapore, each with its own vocabulary, rhythms and literary traditions. Linguists increasingly speak not of English but of 'world Englishes'. This has practical consequences for learners. Rather than striving for a perfect imitation of a native accent, many teachers now prioritise clarity, confidence and the ability to understand a wide range of speakers. That is not to say that standards do not matter; in formal writing and examinations, conventions still count. But the ownership of English, as one linguist put it, no longer lies with any single nation. It belongs to everyone who uses it.",
+    "word_count": 266
+  },
+  "grammar": {
+    "title_fr": "Les structures de conclusion et de nuance : that is not to say, as one… put it",
+    "explanation_fr": "That is not to say that… (« cela ne veut pas dire que… ») prévient une conclusion excessive. As X put it introduit une citation. Strikingly et remarkably commentent un fait surprenant.",
+    "examples_en": [
+      "That is not to say that standards do not matter.",
+      "The ownership of English, as one linguist put it, lies with no single nation.",
+      "Strikingly, native speakers are sometimes the least effective."
+    ],
+    "tip_fr": "Put it = formuler : To put it simply… / As she put it…"
+  },
+  "vocabulary": [
+    {
+      "word": "lingua franca",
+      "part_of_speech": "n.",
+      "form_in_text": "lingua franca",
+      "definition_en": "a shared language between speakers of different languages",
+      "translation_fr": "langue véhiculaire",
+      "example_en": "English is the lingua franca of science."
+    },
+    {
+      "word": "mother tongue",
+      "part_of_speech": "n.",
+      "form_in_text": "mother tongues",
+      "definition_en": "first language",
+      "translation_fr": "langue maternelle",
+      "example_en": "Her mother tongue is Spanish."
+    },
+    {
+      "word": "norm",
+      "part_of_speech": "n.",
+      "form_in_text": "norms",
+      "definition_en": "a standard or usual pattern",
+      "translation_fr": "norme",
+      "example_en": "Social norms change over time."
+    },
+    {
+      "word": "mutual",
+      "part_of_speech": "adj.",
+      "form_in_text": "mutual",
+      "definition_en": "shared by two or more people",
+      "translation_fr": "mutuel, réciproque",
+      "example_en": "They have a mutual friend."
+    },
+    {
+      "word": "intelligibility",
+      "part_of_speech": "n.",
+      "form_in_text": "intelligibility",
+      "definition_en": "the quality of being understandable",
+      "translation_fr": "intelligibilité",
+      "example_en": "Clear pronunciation improves intelligibility."
+    },
+    {
+      "word": "idiom",
+      "part_of_speech": "n.",
+      "form_in_text": "idioms",
+      "definition_en": "an expression whose meaning is not literal",
+      "translation_fr": "expression idiomatique",
+      "example_en": "'Break a leg' is an idiom."
+    },
+    {
+      "word": "tolerate",
+      "part_of_speech": "v.",
+      "form_in_text": "tolerate",
+      "definition_en": "to accept something you don't like",
+      "translation_fr": "tolérer",
+      "example_en": "I can't tolerate noise."
+    },
+    {
+      "word": "impede",
+      "part_of_speech": "v.",
+      "form_in_text": "impede",
+      "definition_en": "to slow down or block",
+      "translation_fr": "entraver, gêner",
+      "example_en": "Bad weather impeded progress."
+    },
+    {
+      "word": "strikingly",
+      "part_of_speech": "adv.",
+      "form_in_text": "Strikingly",
+      "definition_en": "in a very noticeable way",
+      "translation_fr": "de façon frappante",
+      "example_en": "Strikingly, no one complained."
+    },
+    {
+      "word": "variety",
+      "part_of_speech": "n.",
+      "form_in_text": "varieties",
+      "definition_en": "a different form of a language",
+      "translation_fr": "variété",
+      "example_en": "Indian English is a variety of English."
+    },
+    {
+      "word": "strive",
+      "part_of_speech": "v.",
+      "form_in_text": "striving",
+      "definition_en": "to try very hard",
+      "translation_fr": "s'efforcer",
+      "example_en": "We strive for excellence."
+    },
+    {
+      "word": "prioritise",
+      "part_of_speech": "v.",
+      "form_in_text": "prioritise",
+      "definition_en": "to treat as most important",
+      "translation_fr": "donner la priorité à",
+      "example_en": "You need to prioritise your tasks.",
+      "variant_us": "prioritize",
+      "variant_uk": "prioritise"
+    },
+    {
+      "word": "that is not to say",
+      "part_of_speech": "expr.",
+      "form_in_text": "That is not to say",
+      "definition_en": "this does not mean",
+      "translation_fr": "cela ne veut pas dire",
+      "example_en": "That is not to say it's easy."
+    },
+    {
+      "word": "convention",
+      "part_of_speech": "n.",
+      "form_in_text": "conventions",
+      "definition_en": "a generally accepted rule",
+      "translation_fr": "convention, usage",
+      "example_en": "Follow the conventions of academic writing."
+    },
+    {
+      "word": "ownership",
+      "part_of_speech": "n.",
+      "form_in_text": "ownership",
+      "definition_en": "the fact of owning something",
+      "translation_fr": "propriété",
+      "example_en": "Ownership of the land is disputed."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you find it easier to understand native or non-native speakers of English?",
+    "Make a claim, then nuance it with That is not to say that…",
+    "Describe a conversation in English with someone from another country.",
+    "Should learners aim for a native accent? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "There are now far more people who speak English as a second or foreign language than native speakers."
+    },
+    {
+      "index": 2,
+      "text": "Estimates vary, but of the roughly one and a half billion people who use English, only around a quarter learnt it from birth."
+    },
+    {
+      "index": 3,
+      "text": "This remarkable fact has profound implications for the language itself."
+    },
+    {
+      "index": 4,
+      "text": "When a Brazilian engineer negotiates with a Korean supplier, or a German researcher presents to an audience in Nigeria, English functions as a lingua franca, a shared language between people who have different mother tongues."
+    },
+    {
+      "index": 5,
+      "text": "In such conversations, the norms of British or American English may matter less than mutual intelligibility."
+    },
+    {
+      "index": 6,
+      "text": "Researchers studying English as a lingua franca have found that successful communicators adapt skilfully: they simplify idioms, check understanding and tolerate variations in grammar and pronunciation that do not impede meaning."
+    },
+    {
+      "index": 7,
+      "text": "Strikingly, native speakers are sometimes the least effective participants, because they speak quickly, use culture-specific expressions and assume others will follow."
+    },
+    {
+      "index": 8,
+      "text": "At the same time, distinct varieties of English have developed in countries such as India, Nigeria and Singapore, each with its own vocabulary, rhythms and literary traditions."
+    },
+    {
+      "index": 9,
+      "text": "Linguists increasingly speak not of English but of 'world Englishes'."
+    },
+    {
+      "index": 10,
+      "text": "This has practical consequences for learners."
+    },
+    {
+      "index": 11,
+      "text": "Rather than striving for a perfect imitation of a native accent, many teachers now prioritise clarity, confidence and the ability to understand a wide range of speakers."
+    },
+    {
+      "index": 12,
+      "text": "That is not to say that standards do not matter; in formal writing and examinations, conventions still count."
+    },
+    {
+      "index": 13,
+      "text": "But the ownership of English, as one linguist put it, no longer lies with any single nation."
+    },
+    {
+      "index": 14,
+      "text": "It belongs to everyone who uses it."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

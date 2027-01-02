@@ -1,0 +1,227 @@
+{
+  "level": "C1",
+  "module": 4,
+  "module_title_fr": "Villes de demain",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m04-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Cities and the heat",
+  "theme_fr": "Rafraîchir la ville",
+  "passage": {
+    "title": "Cities and the heat",
+    "text": "On a hot summer afternoon, the temperature in the centre of a large city can be several degrees higher than in the surrounding countryside. This phenomenon, known as the urban heat island effect, arises because concrete, asphalt and dark roofs absorb sunlight during the day and release it slowly at night, while the relative absence of vegetation deprives cities of natural cooling. Waste heat from air conditioners, vehicles and industry adds to the problem. As heatwaves become more frequent and intense, the consequences are increasingly deadly. The European heatwave of 2003 is estimated to have caused around seventy thousand excess deaths, the elderly and isolated being especially vulnerable. Cities are responding with a mix of high-tech and surprisingly old-fashioned solutions. Trees are perhaps the most effective: a mature tree can cool its immediate surroundings considerably through shade and the evaporation of water from its leaves. Medellín in Colombia created a network of 'green corridors' along roads and waterways, reportedly lowering local temperatures by a couple of degrees. Other cities are painting roofs white to reflect sunlight, replacing asphalt with permeable surfaces and uncovering rivers that had been buried under concrete in the twentieth century. Architects are rediscovering traditional techniques from hot climates, such as narrow shaded streets, thick walls and courtyards. Social measures matter too. Some cities have appointed 'chief heat officers', opened cool public spaces during heatwaves and created registers of vulnerable residents who can be checked on. Adapting to heat, all things considered, is less a question of technology than of political will and planning.",
+    "word_count": 257
+  },
+  "grammar": {
+    "title_fr": "Les constructions absolues et les compléments participiaux",
+    "explanation_fr": "Une construction absolue (nom + participe) ajoute une précision sans conjonction : the elderly being especially vulnerable (« les personnes âgées étant particulièrement vulnérables »). All things considered (« tout bien considéré ») et weather permitting sont des formules figées de ce type.",
+    "examples_en": [
+      "The heatwave caused seventy thousand deaths, the elderly being especially vulnerable.",
+      "All things considered, adapting to heat is a question of political will.",
+      "Weather permitting, the festival will take place outdoors."
+    ],
+    "tip_fr": "Less a question of X than of Y = c'est moins une question de X que de Y."
+  },
+  "vocabulary": [
+    {
+      "word": "phenomenon",
+      "part_of_speech": "n.",
+      "form_in_text": "phenomenon",
+      "definition_en": "an event or situation that can be observed",
+      "translation_fr": "phénomène",
+      "example_en": "Climate change is a global phenomenon."
+    },
+    {
+      "word": "heat island",
+      "part_of_speech": "n.",
+      "form_in_text": "heat island",
+      "definition_en": "a city area much warmer than the countryside",
+      "translation_fr": "îlot de chaleur",
+      "example_en": "The city centre is a heat island."
+    },
+    {
+      "word": "asphalt",
+      "part_of_speech": "n.",
+      "form_in_text": "asphalt",
+      "definition_en": "a black material used for roads",
+      "translation_fr": "bitume, asphalte",
+      "example_en": "The asphalt was melting in the heat."
+    },
+    {
+      "word": "deprive",
+      "part_of_speech": "v.",
+      "form_in_text": "deprives",
+      "definition_en": "to take something necessary away",
+      "translation_fr": "priver",
+      "example_en": "Noise deprives people of sleep."
+    },
+    {
+      "word": "heatwave",
+      "part_of_speech": "n.",
+      "form_in_text": "heatwaves",
+      "definition_en": "a period of unusually hot weather",
+      "translation_fr": "canicule",
+      "example_en": "The heatwave lasted two weeks."
+    },
+    {
+      "word": "excess",
+      "part_of_speech": "adj.",
+      "form_in_text": "excess",
+      "definition_en": "more than usual or expected",
+      "translation_fr": "excédentaire, en surnombre",
+      "example_en": "There were many excess deaths that summer."
+    },
+    {
+      "word": "vulnerable",
+      "part_of_speech": "adj.",
+      "form_in_text": "vulnerable",
+      "definition_en": "easily harmed",
+      "translation_fr": "vulnérable",
+      "example_en": "Children are especially vulnerable."
+    },
+    {
+      "word": "mature",
+      "part_of_speech": "adj.",
+      "form_in_text": "mature",
+      "definition_en": "fully grown",
+      "translation_fr": "adulte, mature",
+      "example_en": "The garden has several mature trees."
+    },
+    {
+      "word": "evaporation",
+      "part_of_speech": "n.",
+      "form_in_text": "evaporation",
+      "definition_en": "the process of liquid becoming gas",
+      "translation_fr": "évaporation",
+      "example_en": "Evaporation cools the air."
+    },
+    {
+      "word": "corridor",
+      "part_of_speech": "n.",
+      "form_in_text": "corridors",
+      "definition_en": "a long narrow area connecting places",
+      "translation_fr": "corridor",
+      "example_en": "The park is part of a green corridor."
+    },
+    {
+      "word": "reflect",
+      "part_of_speech": "v.",
+      "form_in_text": "reflect",
+      "definition_en": "to send back light or heat",
+      "translation_fr": "réfléchir, renvoyer",
+      "example_en": "White surfaces reflect sunlight."
+    },
+    {
+      "word": "permeable",
+      "part_of_speech": "adj.",
+      "form_in_text": "permeable",
+      "definition_en": "allowing liquid to pass through",
+      "translation_fr": "perméable",
+      "example_en": "Permeable paving absorbs rainwater."
+    },
+    {
+      "word": "courtyard",
+      "part_of_speech": "n.",
+      "form_in_text": "courtyards",
+      "definition_en": "an open space surrounded by buildings",
+      "translation_fr": "cour intérieure",
+      "example_en": "The house has a shady courtyard."
+    },
+    {
+      "word": "check on",
+      "part_of_speech": "v.",
+      "form_in_text": "checked on",
+      "definition_en": "to make sure someone is all right",
+      "translation_fr": "prendre des nouvelles de, vérifier",
+      "example_en": "I'll check on my neighbour tonight."
+    },
+    {
+      "word": "all things considered",
+      "part_of_speech": "expr.",
+      "form_in_text": "all things considered",
+      "definition_en": "after thinking about everything",
+      "translation_fr": "tout bien considéré",
+      "example_en": "All things considered, it was a success."
+    }
+  ],
+  "speaking_prompts": [
+    "How does your town cope with very hot weather?",
+    "Add a detail to three sentences using an absolute construction (…, the children being…).",
+    "Describe a cool, pleasant place in your city in summer.",
+    "Should cities ban air conditioning to reduce heat? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "On a hot summer afternoon, the temperature in the centre of a large city can be several degrees higher than in the surrounding countryside."
+    },
+    {
+      "index": 2,
+      "text": "This phenomenon, known as the urban heat island effect, arises because concrete, asphalt and dark roofs absorb sunlight during the day and release it slowly at night, while the relative absence of vegetation deprives cities of natural cooling."
+    },
+    {
+      "index": 3,
+      "text": "Waste heat from air conditioners, vehicles and industry adds to the problem."
+    },
+    {
+      "index": 4,
+      "text": "As heatwaves become more frequent and intense, the consequences are increasingly deadly."
+    },
+    {
+      "index": 5,
+      "text": "The European heatwave of 2003 is estimated to have caused around seventy thousand excess deaths, the elderly and isolated being especially vulnerable."
+    },
+    {
+      "index": 6,
+      "text": "Cities are responding with a mix of high-tech and surprisingly old-fashioned solutions."
+    },
+    {
+      "index": 7,
+      "text": "Trees are perhaps the most effective: a mature tree can cool its immediate surroundings considerably through shade and the evaporation of water from its leaves."
+    },
+    {
+      "index": 8,
+      "text": "Medellín in Colombia created a network of 'green corridors' along roads and waterways, reportedly lowering local temperatures by a couple of degrees."
+    },
+    {
+      "index": 9,
+      "text": "Other cities are painting roofs white to reflect sunlight, replacing asphalt with permeable surfaces and uncovering rivers that had been buried under concrete in the twentieth century."
+    },
+    {
+      "index": 10,
+      "text": "Architects are rediscovering traditional techniques from hot climates, such as narrow shaded streets, thick walls and courtyards."
+    },
+    {
+      "index": 11,
+      "text": "Social measures matter too."
+    },
+    {
+      "index": 12,
+      "text": "Some cities have appointed 'chief heat officers', opened cool public spaces during heatwaves and created registers of vulnerable residents who can be checked on."
+    },
+    {
+      "index": 13,
+      "text": "Adapting to heat, all things considered, is less a question of technology than of political will and planning."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

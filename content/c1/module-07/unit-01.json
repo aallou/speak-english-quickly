@@ -1,0 +1,241 @@
+{
+  "level": "C1",
+  "module": 7,
+  "module_title_fr": "Le travail et le sens",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m07-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The great resignation",
+  "theme_fr": "Quand les salariés partent",
+  "passage": {
+    "title": "The great resignation",
+    "text": "In the months following the first waves of the pandemic, something unusual happened in the American labour market. Millions of workers quit their jobs, many without another position lined up. At its peak, in late 2021, more than four million Americans were resigning every month, a phenomenon that the organisational psychologist Anthony Klotz had predicted and labelled 'the Great Resignation'. Its causes were debated at length. Some pointed to burnout, particularly among healthcare and retail workers who had borne the brunt of the crisis. Others emphasised that lockdowns had given people time to reflect on what they wanted from life, and that many had concluded that their jobs did not provide it. Rising wages in a tight labour market also made switching employers easier and more rewarding. Later analyses suggested that much of the churn consisted of people moving to better-paid jobs rather than leaving work altogether; so did it represent a revolution in attitudes, or simply a normal market adjustment amplified by exceptional circumstances? Probably both, to a degree. What seems undeniable is that expectations shifted. Surveys consistently found that workers placed greater value on flexibility, mental health and a sense of purpose than before. Employers responded with hybrid working arrangements, four-day week trials and, in some cases, higher pay. Whether these changes will outlast the particular conditions that produced them is uncertain. As labour markets have cooled, some companies have reversed flexible policies and demanded a return to the office. The balance of power, it seems, had shifted only temporarily. The questions raised, however, about what work is for, have not gone away.",
+    "word_count": 265
+  },
+  "grammar": {
+    "title_fr": "L'ellipse et la substitution",
+    "explanation_fr": "Pour éviter les répétitions, l'anglais remplace un verbe ou une proposition par do / so / not, ou omet des mots sous-entendus. So did it… ? reprend une idée précédente. Probably both, to a degree est une réponse elliptique.",
+    "examples_en": [
+      "Many had concluded that their jobs did not provide it.",
+      "Did it represent a revolution, or simply a market adjustment? Probably both.",
+      "Whether these changes will last is uncertain; many hope so."
+    ],
+    "tip_fr": "I think so / I hope not / I'm afraid so : so et not remplacent une proposition entière."
+  },
+  "vocabulary": [
+    {
+      "word": "labour market",
+      "part_of_speech": "n.",
+      "form_in_text": "labour market",
+      "definition_en": "the supply of and demand for workers",
+      "translation_fr": "marché du travail",
+      "example_en": "The labour market is very tight.",
+      "variant_us": "labor market",
+      "variant_uk": "labour market"
+    },
+    {
+      "word": "quit",
+      "part_of_speech": "v.",
+      "form_in_text": "quit",
+      "definition_en": "to leave a job",
+      "translation_fr": "démissionner, quitter",
+      "example_en": "She quit her job last month."
+    },
+    {
+      "word": "line up",
+      "part_of_speech": "v.",
+      "form_in_text": "lined up",
+      "definition_en": "to arrange in advance",
+      "translation_fr": "prévoir, avoir en vue",
+      "example_en": "He has a new job lined up."
+    },
+    {
+      "word": "resign",
+      "part_of_speech": "v.",
+      "form_in_text": "resigning",
+      "definition_en": "to officially leave a job",
+      "translation_fr": "démissionner",
+      "example_en": "The minister resigned yesterday."
+    },
+    {
+      "word": "at length",
+      "part_of_speech": "expr.",
+      "form_in_text": "at length",
+      "definition_en": "for a long time, in detail",
+      "translation_fr": "longuement",
+      "example_en": "They discussed the plan at length."
+    },
+    {
+      "word": "burnout",
+      "part_of_speech": "n.",
+      "form_in_text": "burnout",
+      "definition_en": "extreme exhaustion caused by work",
+      "translation_fr": "épuisement professionnel",
+      "example_en": "Many nurses suffer from burnout."
+    },
+    {
+      "word": "bear the brunt of",
+      "part_of_speech": "expr.",
+      "form_in_text": "borne the brunt of",
+      "definition_en": "to suffer the worst part of",
+      "translation_fr": "subir le plus gros de",
+      "example_en": "Small businesses bore the brunt of the crisis."
+    },
+    {
+      "word": "tight",
+      "part_of_speech": "adj.",
+      "form_in_text": "tight",
+      "definition_en": "with few workers available",
+      "translation_fr": "tendu",
+      "example_en": "It's a tight labour market."
+    },
+    {
+      "word": "churn",
+      "part_of_speech": "n.",
+      "form_in_text": "churn",
+      "definition_en": "the rate at which people leave and are replaced",
+      "translation_fr": "rotation, renouvellement",
+      "example_en": "Staff churn is high in retail."
+    },
+    {
+      "word": "amplify",
+      "part_of_speech": "v.",
+      "form_in_text": "amplified",
+      "definition_en": "to make stronger",
+      "translation_fr": "amplifier",
+      "example_en": "The media amplified the problem."
+    },
+    {
+      "word": "undeniable",
+      "part_of_speech": "adj.",
+      "form_in_text": "undeniable",
+      "definition_en": "certainly true",
+      "translation_fr": "indéniable",
+      "example_en": "Her talent is undeniable."
+    },
+    {
+      "word": "hybrid",
+      "part_of_speech": "adj.",
+      "form_in_text": "hybrid",
+      "definition_en": "combining two different things",
+      "translation_fr": "hybride",
+      "example_en": "We have a hybrid working model."
+    },
+    {
+      "word": "outlast",
+      "part_of_speech": "v.",
+      "form_in_text": "outlast",
+      "definition_en": "to last longer than",
+      "translation_fr": "survivre à, durer plus que",
+      "example_en": "The building outlasted its owners."
+    },
+    {
+      "word": "reverse",
+      "part_of_speech": "v.",
+      "form_in_text": "reversed",
+      "definition_en": "to change to the opposite",
+      "translation_fr": "revenir sur, inverser",
+      "example_en": "The government reversed its decision."
+    },
+    {
+      "word": "balance of power",
+      "part_of_speech": "n.",
+      "form_in_text": "balance of power",
+      "definition_en": "the distribution of power between groups",
+      "translation_fr": "rapport de force",
+      "example_en": "The balance of power has shifted."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever left a job or a course? Why?",
+    "Answer three questions using so, not and elliptical answers.",
+    "Describe what you expect from a job today.",
+    "Is the traditional office job disappearing? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "In the months following the first waves of the pandemic, something unusual happened in the American labour market."
+    },
+    {
+      "index": 2,
+      "text": "Millions of workers quit their jobs, many without another position lined up."
+    },
+    {
+      "index": 3,
+      "text": "At its peak, in late 2021, more than four million Americans were resigning every month, a phenomenon that the organisational psychologist Anthony Klotz had predicted and labelled 'the Great Resignation'."
+    },
+    {
+      "index": 4,
+      "text": "Its causes were debated at length."
+    },
+    {
+      "index": 5,
+      "text": "Some pointed to burnout, particularly among healthcare and retail workers who had borne the brunt of the crisis."
+    },
+    {
+      "index": 6,
+      "text": "Others emphasised that lockdowns had given people time to reflect on what they wanted from life, and that many had concluded that their jobs did not provide it."
+    },
+    {
+      "index": 7,
+      "text": "Rising wages in a tight labour market also made switching employers easier and more rewarding."
+    },
+    {
+      "index": 8,
+      "text": "Later analyses suggested that much of the churn consisted of people moving to better-paid jobs rather than leaving work altogether; so did it represent a revolution in attitudes, or simply a normal market adjustment amplified by exceptional circumstances?"
+    },
+    {
+      "index": 9,
+      "text": "Probably both, to a degree."
+    },
+    {
+      "index": 10,
+      "text": "What seems undeniable is that expectations shifted."
+    },
+    {
+      "index": 11,
+      "text": "Surveys consistently found that workers placed greater value on flexibility, mental health and a sense of purpose than before."
+    },
+    {
+      "index": 12,
+      "text": "Employers responded with hybrid working arrangements, four-day week trials and, in some cases, higher pay."
+    },
+    {
+      "index": 13,
+      "text": "Whether these changes will outlast the particular conditions that produced them is uncertain."
+    },
+    {
+      "index": 14,
+      "text": "As labour markets have cooled, some companies have reversed flexible policies and demanded a return to the office."
+    },
+    {
+      "index": 15,
+      "text": "The balance of power, it seems, had shifted only temporarily."
+    },
+    {
+      "index": 16,
+      "text": "The questions raised, however, about what work is for, have not gone away."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

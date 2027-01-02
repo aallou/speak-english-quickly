@@ -1,0 +1,259 @@
+{
+  "level": "C1",
+  "module": 9,
+  "module_title_fr": "Démocratie et citoyenneté",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m09-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Reviving democracy",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Reviving democracy",
+    "text": "Many democracies face declining trust, and several experiments aim to revive democratic participation. Citizens' assemblies, whose members are randomly selected, deliberate on contentious issues with the help of experts and facilitated discussions. In Ireland, such an assembly paved the way for a referendum; its members need not have been specialists to reach thoughtful conclusions, and they must have found the process transformative. Yet if governments ignore their proposals, participants become disillusioned and the exercise risks looking like window dressing. Meanwhile, the debate about online filter bubbles turns out to be more nuanced than the compelling metaphor suggests. Empirical studies show that many people's news diets include opposing views; the problem may be not so much isolation as hostile exposure, amplified by algorithms that reward engagement. The solution may lie in changing what is amplified. Finally, some countries have made voting compulsory, raising turnout well above ninety per cent. Supporters contend that this confers legitimacy on governments and forces parties to address groups that usually abstain. Opponents remain unpersuaded, arguing that a right entails the freedom not to exercise it, although voters can still spoil their ballot. Strictly speaking, the debate hinges on what citizenship should entail. What these experiments share is a conviction that democracy is not simply inherited; each generation must renew it.",
+    "word_count": 214
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "randomly",
+      "from_unit": 1
+    },
+    {
+      "word": "deliberate",
+      "from_unit": 1
+    },
+    {
+      "word": "contentious",
+      "from_unit": 1
+    },
+    {
+      "word": "facilitated",
+      "from_unit": 1
+    },
+    {
+      "word": "pave the way",
+      "from_unit": 1
+    },
+    {
+      "word": "referendum",
+      "from_unit": 1
+    },
+    {
+      "word": "need not have",
+      "from_unit": 1
+    },
+    {
+      "word": "transformative",
+      "from_unit": 1
+    },
+    {
+      "word": "disillusioned",
+      "from_unit": 1
+    },
+    {
+      "word": "window dressing",
+      "from_unit": 1
+    },
+    {
+      "word": "filter bubble",
+      "from_unit": 2
+    },
+    {
+      "word": "compelling",
+      "from_unit": 2
+    },
+    {
+      "word": "metaphor",
+      "from_unit": 2
+    },
+    {
+      "word": "empirical",
+      "from_unit": 2
+    },
+    {
+      "word": "diet",
+      "from_unit": 2
+    },
+    {
+      "word": "opposing",
+      "from_unit": 2
+    },
+    {
+      "word": "hostile",
+      "from_unit": 2
+    },
+    {
+      "word": "engagement",
+      "from_unit": 2
+    },
+    {
+      "word": "lie in",
+      "from_unit": 2
+    },
+    {
+      "word": "compulsory",
+      "from_unit": 3
+    },
+    {
+      "word": "contend",
+      "from_unit": 3
+    },
+    {
+      "word": "confer",
+      "from_unit": 3
+    },
+    {
+      "word": "legitimacy",
+      "from_unit": 3
+    },
+    {
+      "word": "abstain",
+      "from_unit": 3
+    },
+    {
+      "word": "unpersuaded",
+      "from_unit": 3
+    },
+    {
+      "word": "entail",
+      "from_unit": 3
+    },
+    {
+      "word": "spoil",
+      "from_unit": 3
+    },
+    {
+      "word": "ballot",
+      "from_unit": 3
+    },
+    {
+      "word": "strictly speaking",
+      "from_unit": 3
+    },
+    {
+      "word": "hinge on",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Modaux au passé",
+      "items": [
+        {
+          "sentence": "They ___ have found it demanding. (déduction)",
+          "answer": "must"
+        },
+        {
+          "sentence": "They ___ not have been experts. (ce n'était pas nécessaire)",
+          "answer": "need"
+        }
+      ]
+    },
+    {
+      "point": "Not so much… as",
+      "items": [
+        {
+          "sentence": "The problem is not so much isolation ___ hostile exposure.",
+          "answer": "as"
+        },
+        {
+          "sentence": "The picture turns ___ to be more nuanced.",
+          "answer": "out"
+        }
+      ]
+    },
+    {
+      "point": "Argumenter",
+      "items": [
+        {
+          "sentence": "Supporters ___ that it confers legitimacy. (soutiennent)",
+          "answer": "contend"
+        },
+        {
+          "sentence": "The debate ___ on what citizenship means. (dépend)",
+          "answer": "hinges"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me how you take part in democratic life. Use at least four words from this module.",
+    "Present two sides of a political debate using contend and remain unpersuaded.",
+    "Describe a vote or election that mattered to you.",
+    "How could democracy be improved? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Many democracies face declining trust, and several experiments aim to revive democratic participation."
+    },
+    {
+      "index": 2,
+      "text": "Citizens' assemblies, whose members are randomly selected, deliberate on contentious issues with the help of experts and facilitated discussions."
+    },
+    {
+      "index": 3,
+      "text": "In Ireland, such an assembly paved the way for a referendum; its members need not have been specialists to reach thoughtful conclusions, and they must have found the process transformative."
+    },
+    {
+      "index": 4,
+      "text": "Yet if governments ignore their proposals, participants become disillusioned and the exercise risks looking like window dressing."
+    },
+    {
+      "index": 5,
+      "text": "Meanwhile, the debate about online filter bubbles turns out to be more nuanced than the compelling metaphor suggests."
+    },
+    {
+      "index": 6,
+      "text": "Empirical studies show that many people's news diets include opposing views; the problem may be not so much isolation as hostile exposure, amplified by algorithms that reward engagement."
+    },
+    {
+      "index": 7,
+      "text": "The solution may lie in changing what is amplified."
+    },
+    {
+      "index": 8,
+      "text": "Finally, some countries have made voting compulsory, raising turnout well above ninety per cent."
+    },
+    {
+      "index": 9,
+      "text": "Supporters contend that this confers legitimacy on governments and forces parties to address groups that usually abstain."
+    },
+    {
+      "index": 10,
+      "text": "Opponents remain unpersuaded, arguing that a right entails the freedom not to exercise it, although voters can still spoil their ballot."
+    },
+    {
+      "index": 11,
+      "text": "Strictly speaking, the debate hinges on what citizenship should entail."
+    },
+    {
+      "index": 12,
+      "text": "What these experiments share is a conviction that democracy is not simply inherited; each generation must renew it."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

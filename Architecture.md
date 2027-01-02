@@ -327,7 +327,10 @@ Un code à 6 chiffres est envoyé par email à chaque connexion (règle R-06b : 
 ![Fabrication du contenu](docs/architecture/05-pipeline-contenu.drawio.svg)
 
 - Le format des fichiers est décrit dans [`content/schema/unit.schema.json`](content/schema/unit.schema.json) et vérifié à l'import par `packages/db/src/import/content-schema.ts` (15 mots par unité, chaque mot présent dans le texte, un audio par accent).
-- La synthèse vocale tourne en local sur le Mac (Kokoro, gratuit). Les fichiers produits sont convertis en MP3 puis envoyés dans l'Object Storage (outillage à écrire avec la génération des audios de l'étape 3).
+- **Volume** : 6 demi-niveaux (A2, B1, B1+, B2, B2+, C1) × 12 modules, chaque module ayant 3 unités et 1 révision, soit 216 unités et 72 révisions. La liste complète (thèmes, points de grammaire) est dans [`docs/programme.md`](docs/programme.md), générée par `python3 scripts/content/programme.py`.
+- **Rédaction** : chaque module est écrit dans un fichier source compact (une ligne par élément : texte, grammaire, 15 mots, questions orales, et pour la révision les mots repris et les exercices de rappel), puis `python3 scripts/content/build_units.py <sources…>` produit les 4 fichiers JSON du module. Le script découpe le texte en phrases et vérifie les règles du niveau : nombre de mots du texte (de 80–135 en A2 à 205–295 en C1), 5 à 16 phrases, 15 mots présents dans le texte, 4 questions orales, au moins 12 mots repris dans la révision. Les sources sont gardées hors du dépôt ; ce sont les JSON de `content/` qui font foi.
+- **Tests** : les tests d'import, du catalogue et du tableau de bord calculent les volumes attendus à partir de `content/` : ajouter un module ne demande pas de les modifier.
+- La synthèse vocale tourne en local sur le Mac (Kokoro, gratuit), voir la section sur les audios : les unités ajoutées restent en `to_generate` tant que le script n'a pas été lancé.
 
 ## 11. Qualité, CI et déploiement
 

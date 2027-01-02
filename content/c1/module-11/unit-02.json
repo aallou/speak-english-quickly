@@ -1,0 +1,231 @@
+{
+  "level": "C1",
+  "module": 11,
+  "module_title_fr": "Voyage et identité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m11-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The ethics of travel",
+  "theme_fr": "Voyager sans abîmer",
+  "passage": {
+    "title": "The ethics of travel",
+    "text": "Every summer, the narrow streets of Venice, Dubrovnik and Barcelona fill with visitors in such numbers that residents have taken to calling the phenomenon 'overtourism'. In Venice, where the resident population of the historic centre has fallen below fifty thousand, cruise ships were banned from the lagoon in 2021, and in 2024 the city introduced an entry fee for day-trippers on peak days. Barcelona has capped the number of tourist apartments, and some residents have staged protests, spraying tourists with water pistols to draw attention to rising rents. Mass tourism brings undeniable economic benefits, supporting one in ten jobs worldwide by some estimates. But the costs tend to be unevenly distributed. Profits often flow to international companies, while locals bear the burden of crowding, noise and housing shortages as apartments are converted into short-term rentals. Environmental pressures are considerable too: aviation is one of the fastest-growing sources of emissions. For the conscientious traveller, there is no shortage of advice, some of it contradictory. Travelling off-season, staying longer in fewer places and choosing locally owned accommodation can spread benefits more fairly. Taking the train rather than flying, where feasible, dramatically reduces emissions. Some writers go further, questioning the assumption that travel is inherently enriching. It is entirely possible, they point out, to fly across the world and return unchanged, having seen only what the brochure promised. Others defend travel as one of the few experiences that genuinely confronts us with other ways of living. Perhaps the distinction lies less in where we go than in how we go: with curiosity and humility, or as consumers ticking off sights.",
+    "word_count": 267
+  },
+  "grammar": {
+    "title_fr": "Révision des structures d'emphase et de nuance",
+    "explanation_fr": "Take to + -ing (« se mettre à »), there is no shortage of (« les… ne manquent pas »), where feasible (« lorsque c'est possible »), it is entirely possible to… et less in X than in Y combinent nuance et emphase.",
+    "examples_en": [
+      "Residents have taken to calling the phenomenon overtourism.",
+      "There is no shortage of advice.",
+      "The distinction lies less in where we go than in how we go."
+    ],
+    "tip_fr": "Tick off = cocher, faire la liste : tourists ticking off sights."
+  },
+  "vocabulary": [
+    {
+      "word": "take to",
+      "part_of_speech": "v.",
+      "form_in_text": "taken to",
+      "definition_en": "to start doing something as a habit",
+      "translation_fr": "se mettre à",
+      "example_en": "He has taken to walking every evening."
+    },
+    {
+      "word": "overtourism",
+      "part_of_speech": "n.",
+      "form_in_text": "overtourism",
+      "definition_en": "too many tourists in one place",
+      "translation_fr": "surtourisme",
+      "example_en": "Venice suffers from overtourism."
+    },
+    {
+      "word": "lagoon",
+      "part_of_speech": "n.",
+      "form_in_text": "lagoon",
+      "definition_en": "an area of sea separated by land or reefs",
+      "translation_fr": "lagune",
+      "example_en": "The city is built on a lagoon."
+    },
+    {
+      "word": "day-tripper",
+      "part_of_speech": "n.",
+      "form_in_text": "day-trippers",
+      "definition_en": "a person who visits a place for one day",
+      "translation_fr": "excursionniste",
+      "example_en": "The town is full of day-trippers."
+    },
+    {
+      "word": "cap",
+      "part_of_speech": "v.",
+      "form_in_text": "capped",
+      "definition_en": "to set a limit on",
+      "translation_fr": "plafonner",
+      "example_en": "Rents have been capped."
+    },
+    {
+      "word": "stage",
+      "part_of_speech": "v.",
+      "form_in_text": "staged",
+      "definition_en": "to organise a public event",
+      "translation_fr": "organiser",
+      "example_en": "Workers staged a strike."
+    },
+    {
+      "word": "unevenly",
+      "part_of_speech": "adv.",
+      "form_in_text": "unevenly",
+      "definition_en": "not equally",
+      "translation_fr": "inégalement",
+      "example_en": "Wealth is unevenly distributed."
+    },
+    {
+      "word": "burden",
+      "part_of_speech": "n.",
+      "form_in_text": "burden",
+      "definition_en": "a heavy responsibility or difficulty",
+      "translation_fr": "fardeau",
+      "example_en": "The cost is a burden on families."
+    },
+    {
+      "word": "short-term rental",
+      "part_of_speech": "n.",
+      "form_in_text": "short-term rentals",
+      "definition_en": "renting a home for a few days",
+      "translation_fr": "location de courte durée",
+      "example_en": "Short-term rentals push up prices."
+    },
+    {
+      "word": "conscientious",
+      "part_of_speech": "adj.",
+      "form_in_text": "conscientious",
+      "definition_en": "careful to do what is right",
+      "translation_fr": "consciencieux",
+      "example_en": "She's a conscientious student."
+    },
+    {
+      "word": "off-season",
+      "part_of_speech": "adv.",
+      "form_in_text": "off-season",
+      "definition_en": "outside the busy period",
+      "translation_fr": "hors saison",
+      "example_en": "It's cheaper to travel off-season."
+    },
+    {
+      "word": "feasible",
+      "part_of_speech": "adj.",
+      "form_in_text": "feasible",
+      "definition_en": "possible and practical",
+      "translation_fr": "faisable",
+      "example_en": "The plan is not feasible."
+    },
+    {
+      "word": "inherently",
+      "part_of_speech": "adv.",
+      "form_in_text": "inherently",
+      "definition_en": "naturally, as a basic quality",
+      "translation_fr": "intrinsèquement",
+      "example_en": "No job is inherently boring."
+    },
+    {
+      "word": "humility",
+      "part_of_speech": "n.",
+      "form_in_text": "humility",
+      "definition_en": "the quality of not being proud",
+      "translation_fr": "humilité",
+      "example_en": "She accepted the prize with humility."
+    },
+    {
+      "word": "tick off",
+      "part_of_speech": "v.",
+      "form_in_text": "ticking off",
+      "definition_en": "to mark items on a list as done",
+      "translation_fr": "cocher",
+      "example_en": "I ticked off everything on my list."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever visited a place with too many tourists?",
+    "Give travel advice using where feasible, there is no shortage of and take to.",
+    "Describe a trip that changed the way you think.",
+    "Should popular cities limit the number of tourists? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Every summer, the narrow streets of Venice, Dubrovnik and Barcelona fill with visitors in such numbers that residents have taken to calling the phenomenon 'overtourism'."
+    },
+    {
+      "index": 2,
+      "text": "In Venice, where the resident population of the historic centre has fallen below fifty thousand, cruise ships were banned from the lagoon in 2021, and in 2024 the city introduced an entry fee for day-trippers on peak days."
+    },
+    {
+      "index": 3,
+      "text": "Barcelona has capped the number of tourist apartments, and some residents have staged protests, spraying tourists with water pistols to draw attention to rising rents."
+    },
+    {
+      "index": 4,
+      "text": "Mass tourism brings undeniable economic benefits, supporting one in ten jobs worldwide by some estimates."
+    },
+    {
+      "index": 5,
+      "text": "But the costs tend to be unevenly distributed."
+    },
+    {
+      "index": 6,
+      "text": "Profits often flow to international companies, while locals bear the burden of crowding, noise and housing shortages as apartments are converted into short-term rentals."
+    },
+    {
+      "index": 7,
+      "text": "Environmental pressures are considerable too: aviation is one of the fastest-growing sources of emissions."
+    },
+    {
+      "index": 8,
+      "text": "For the conscientious traveller, there is no shortage of advice, some of it contradictory."
+    },
+    {
+      "index": 9,
+      "text": "Travelling off-season, staying longer in fewer places and choosing locally owned accommodation can spread benefits more fairly."
+    },
+    {
+      "index": 10,
+      "text": "Taking the train rather than flying, where feasible, dramatically reduces emissions."
+    },
+    {
+      "index": 11,
+      "text": "Some writers go further, questioning the assumption that travel is inherently enriching."
+    },
+    {
+      "index": 12,
+      "text": "It is entirely possible, they point out, to fly across the world and return unchanged, having seen only what the brochure promised."
+    },
+    {
+      "index": 13,
+      "text": "Others defend travel as one of the few experiences that genuinely confronts us with other ways of living."
+    },
+    {
+      "index": 14,
+      "text": "Perhaps the distinction lies less in where we go than in how we go: with curiosity and humility, or as consumers ticking off sights."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

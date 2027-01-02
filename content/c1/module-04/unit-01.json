@@ -1,0 +1,235 @@
+{
+  "level": "C1",
+  "module": 4,
+  "module_title_fr": "Villes de demain",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m04-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The fifteen-minute city",
+  "theme_fr": "Tout à un quart d'heure",
+  "passage": {
+    "title": "The fifteen-minute city",
+    "text": "Imagine being able to reach your workplace, your children's school, a doctor, a park and a bakery within fifteen minutes of your front door, on foot or by bicycle. That, in essence, is the idea behind the 'fifteen-minute city', a concept developed by the urbanist Carlos Moreno and championed by Paris mayor Anne Hidalgo. Rather than organising cities around the car, with residential suburbs separated from business districts, the model aims to bring daily services back into every neighbourhood. Proponents argue that it would reduce traffic, pollution and commuting time, while revitalising local shops and strengthening community life. Paris has pedestrianised streets, converted car lanes into cycle paths and opened school playgrounds to the public at weekends. Cities from Melbourne to Barcelona have adopted variations of the idea. Remarkably, a concept that sounds almost common-sense has provoked fierce controversy. In some places, it has become entangled with conspiracy theories claiming that residents would be confined to their districts, a misunderstanding its designers have repeatedly rejected. More serious criticisms concern equity. Critics point out that wealthier central neighbourhoods already enjoy the density of services the model promotes, whereas outer suburbs would require massive investment to catch up. There is also a risk that improving a neighbourhood's amenities pushes up property prices, excluding the very people who would benefit most. Urban planners generally agree that the fifteen-minute city is best understood not as a rigid rule but as a direction. Its central insight, that proximity can matter more than speed, is hard to dispute. How fairly it can be implemented is another matter altogether.",
+    "word_count": 262
+  },
+  "grammar": {
+    "title_fr": "Les participiales et les structures absolues",
+    "explanation_fr": "Une proposition participiale peut compléter une phrase pour ajouter une circonstance : with + nom + participe (with residential suburbs separated from business districts). Rather than + -ing oppose deux options. In essence résume une idée.",
+    "examples_en": [
+      "Rather than organising cities around the car, the model brings services back.",
+      "With residential suburbs separated from business districts, people drive more.",
+      "That, in essence, is the idea."
+    ],
+    "tip_fr": "Another matter altogether signifie « une tout autre affaire »."
+  },
+  "vocabulary": [
+    {
+      "word": "in essence",
+      "part_of_speech": "expr.",
+      "form_in_text": "in essence",
+      "definition_en": "basically, at its core",
+      "translation_fr": "en substance, au fond",
+      "example_en": "In essence, the plan is simple."
+    },
+    {
+      "word": "urbanist",
+      "part_of_speech": "n.",
+      "form_in_text": "urbanist",
+      "definition_en": "an expert in city planning",
+      "translation_fr": "urbaniste",
+      "example_en": "The urbanist redesigned the district."
+    },
+    {
+      "word": "champion",
+      "part_of_speech": "v.",
+      "form_in_text": "championed",
+      "definition_en": "to publicly support an idea",
+      "translation_fr": "défendre, promouvoir",
+      "example_en": "She championed women's rights."
+    },
+    {
+      "word": "residential",
+      "part_of_speech": "adj.",
+      "form_in_text": "residential",
+      "definition_en": "where people live rather than work",
+      "translation_fr": "résidentiel",
+      "example_en": "It's a quiet residential area."
+    },
+    {
+      "word": "proponent",
+      "part_of_speech": "n.",
+      "form_in_text": "Proponents",
+      "definition_en": "a supporter of an idea",
+      "translation_fr": "partisan, défenseur",
+      "example_en": "Proponents say it will save money."
+    },
+    {
+      "word": "revitalise",
+      "part_of_speech": "v.",
+      "form_in_text": "revitalising",
+      "definition_en": "to give new life to",
+      "translation_fr": "redynamiser",
+      "example_en": "The project aims to revitalise the town centre.",
+      "variant_us": "revitalize",
+      "variant_uk": "revitalise"
+    },
+    {
+      "word": "pedestrianise",
+      "part_of_speech": "v.",
+      "form_in_text": "pedestrianised",
+      "definition_en": "to close a street to cars",
+      "translation_fr": "rendre piéton",
+      "example_en": "The main street was pedestrianised.",
+      "variant_us": "pedestrianize",
+      "variant_uk": "pedestrianise"
+    },
+    {
+      "word": "fierce",
+      "part_of_speech": "adj.",
+      "form_in_text": "fierce",
+      "definition_en": "very strong or intense",
+      "translation_fr": "féroce, vif",
+      "example_en": "There was fierce opposition."
+    },
+    {
+      "word": "entangled",
+      "part_of_speech": "adj.",
+      "form_in_text": "entangled",
+      "definition_en": "mixed up in a complicated situation",
+      "translation_fr": "empêtré, mêlé",
+      "example_en": "The issue became entangled with politics."
+    },
+    {
+      "word": "conspiracy theory",
+      "part_of_speech": "n.",
+      "form_in_text": "conspiracy theories",
+      "definition_en": "a belief that a secret group is behind events",
+      "translation_fr": "théorie du complot",
+      "example_en": "The internet is full of conspiracy theories."
+    },
+    {
+      "word": "equity",
+      "part_of_speech": "n.",
+      "form_in_text": "equity",
+      "definition_en": "fairness",
+      "translation_fr": "équité",
+      "example_en": "The policy raises questions of equity."
+    },
+    {
+      "word": "density",
+      "part_of_speech": "n.",
+      "form_in_text": "density",
+      "definition_en": "the number of things in an area",
+      "translation_fr": "densité",
+      "example_en": "The city has a high population density."
+    },
+    {
+      "word": "amenity",
+      "part_of_speech": "n.",
+      "form_in_text": "amenities",
+      "definition_en": "a useful service or facility",
+      "translation_fr": "équipement, commodité",
+      "example_en": "The area lacks basic amenities."
+    },
+    {
+      "word": "proximity",
+      "part_of_speech": "n.",
+      "form_in_text": "proximity",
+      "definition_en": "nearness",
+      "translation_fr": "proximité",
+      "example_en": "The hotel's main advantage is its proximity to the beach."
+    },
+    {
+      "word": "dispute",
+      "part_of_speech": "v.",
+      "form_in_text": "dispute",
+      "definition_en": "to question whether something is true",
+      "translation_fr": "contester",
+      "example_en": "Nobody disputes the facts."
+    }
+  ],
+  "speaking_prompts": [
+    "How many services can you reach within fifteen minutes of your home?",
+    "Describe your city using Rather than…, With… and In essence.",
+    "Describe a neighbourhood you find well designed.",
+    "Is the fifteen-minute city realistic everywhere? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Imagine being able to reach your workplace, your children's school, a doctor, a park and a bakery within fifteen minutes of your front door, on foot or by bicycle."
+    },
+    {
+      "index": 2,
+      "text": "That, in essence, is the idea behind the 'fifteen-minute city', a concept developed by the urbanist Carlos Moreno and championed by Paris mayor Anne Hidalgo."
+    },
+    {
+      "index": 3,
+      "text": "Rather than organising cities around the car, with residential suburbs separated from business districts, the model aims to bring daily services back into every neighbourhood."
+    },
+    {
+      "index": 4,
+      "text": "Proponents argue that it would reduce traffic, pollution and commuting time, while revitalising local shops and strengthening community life."
+    },
+    {
+      "index": 5,
+      "text": "Paris has pedestrianised streets, converted car lanes into cycle paths and opened school playgrounds to the public at weekends."
+    },
+    {
+      "index": 6,
+      "text": "Cities from Melbourne to Barcelona have adopted variations of the idea."
+    },
+    {
+      "index": 7,
+      "text": "Remarkably, a concept that sounds almost common-sense has provoked fierce controversy."
+    },
+    {
+      "index": 8,
+      "text": "In some places, it has become entangled with conspiracy theories claiming that residents would be confined to their districts, a misunderstanding its designers have repeatedly rejected."
+    },
+    {
+      "index": 9,
+      "text": "More serious criticisms concern equity."
+    },
+    {
+      "index": 10,
+      "text": "Critics point out that wealthier central neighbourhoods already enjoy the density of services the model promotes, whereas outer suburbs would require massive investment to catch up."
+    },
+    {
+      "index": 11,
+      "text": "There is also a risk that improving a neighbourhood's amenities pushes up property prices, excluding the very people who would benefit most."
+    },
+    {
+      "index": 12,
+      "text": "Urban planners generally agree that the fifteen-minute city is best understood not as a rigid rule but as a direction."
+    },
+    {
+      "index": 13,
+      "text": "Its central insight, that proximity can matter more than speed, is hard to dispute."
+    },
+    {
+      "index": 14,
+      "text": "How fairly it can be implemented is another matter altogether."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}
