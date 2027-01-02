@@ -52,6 +52,8 @@ enum AudioStatus {
 enum EntitlementSource {
   code
   subscription
+  /// Accordé à la main depuis le back-office.
+  manual
 }
 
 enum FlagScope {
@@ -99,6 +101,8 @@ model User {
   /// Fuseau horaire IANA de l'apprenant, pour le jour local du streak (R-07).
   timeZone        String     @default("Europe/Paris") @map("time_zone")
   role            Role       @default(learner)
+  /// Compte bloqué depuis le back-office : plus de connexion ni de session valide.
+  blockedAt       DateTime?  @map("blocked_at")
   createdAt       DateTime   @default(now()) @map("created_at")
 
   sessions          Session[]

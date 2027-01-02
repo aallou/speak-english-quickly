@@ -1,4 +1,21 @@
 import {
+  adminContentSchema,
+  adminFlagsSchema,
+  adminOffersSchema,
+  adminPlacementListSchema,
+  adminPlacementQuestionSchema,
+  adminUserDetailSchema,
+  adminUsersSchema,
+  createBatchResponseSchema,
+  unitFileSchema,
+  type AdminContent,
+  type AdminFlags,
+  type AdminOffers,
+  type AdminPlacementQuestion,
+  type CreateBatchBody,
+  type LevelCode,
+  type TimingsBody,
+  type UnitFile,
   activityPingResponseSchema,
   entitlementsResponseSchema,
   redeemResponseSchema,
@@ -49,6 +66,8 @@ export class ApiError extends Error {
     /** Code d'erreur de l'API (ex. invalid_code), quand elle en renvoie un. */
     public readonly code?: string,
     public readonly attemptsLeft?: number,
+    /** Liste des problèmes (validation d'une unité, publication refusée). */
+    public readonly issues?: string[],
   ) {
     super(message);
   }
@@ -65,6 +84,88 @@ export interface ApiClientOptions {
 }
 
 const okSchema = z.object({ ok: z.literal(true) });
+
+type RequestFn = <T>(
+  method: string,
+  path: string,
+  schema: z.ZodType<T>,
+  body?: unknown,
+  raw?: { data: Blob; type: string },
+) => Promise<T>;
+
+const unitEditSchema = z.object({ unit: unitFileSchema, publishIssues: z.array(z.string()) });
+
+function adminClient(request: RequestFn) {
+  const slug = (s: string) => encodeURIComponent(s);
+  return {
+    me: () => request('GET', '/v1/admin/me', z.object({ id: z.string(), email: z.string() })),
+    content: (): Promise<AdminContent> => request('GET', '/v1/admin/content', adminContentSchema),
+    renameModule: (id: string, titleFr: string) =>
+      request(
+        'PATCH',
+        `/v1/admin/modules/${id}`,
+        z.object({ id: z.string(), titleFr: z.string() }),
+        {
+          titleFr,
+        },
+      ),
+    unit: (s: string) => request('GET', `/v1/admin/units/${slug(s)}`, unitEditSchema),
+    createUnit: (u: UnitFile) => request('POST', '/v1/admin/units', unitEditSchema, u),
+    saveUnit: (u: UnitFile) => request('PUT', `/v1/admin/units/${slug(u.id)}`, unitEditSchema, u),
+    publish: (s: string) =>
+      request('POST', `/v1/admin/units/${slug(s)}/publish`, z.object({ status: z.string() }), {}),
+    unpublish: (s: string) =>
+      request('POST', `/v1/admin/units/${slug(s)}/unpublish`, z.object({ status: z.string() }), {}),
+    audioUrl: (s: string, accent: Accent) =>
+      request(
+        'GET',
+        `/v1/admin/units/${slug(s)}/audio/${accent}`,
+        z.object({ url: z.string().nullable() }),
+      ),
+    uploadAudio: (s: string, accent: Accent, file: Blob, durationMs: number) =>
+      request(
+        'POST',
+        `/v1/admin/units/${slug(s)}/audio/${accent}?durationMs=${Math.round(durationMs)}`,
+        z.object({
+          accent: z.string(),
+          storageKey: z.string().nullable(),
+          durationMs: z.number().nullable(),
+        }),
+        undefined,
+        { data: file, type: file.type || 'audio/mpeg' },
+      ),
+    saveTimings: (s: string, accent: Accent, body: TimingsBody) =>
+      request('PUT', `/v1/admin/units/${slug(s)}/timings/${accent}`, unitEditSchema, body),
+
+    placementQuestions: () =>
+      request('GET', '/v1/admin/placement-questions', adminPlacementListSchema),
+    savePlacementQuestion: (q: AdminPlacementQuestion) =>
+      request(
+        'PUT',
+        `/v1/admin/placement-questions/${slug(q.id)}`,
+        adminPlacementQuestionSchema,
+        q,
+      ),
+
+    offers: (): Promise<AdminOffers> => request('GET', '/v1/admin/offers', adminOffersSchema),
+    createBatch: (body: CreateBatchBody) =>
+      request('POST', '/v1/admin/code-batches', createBatchResponseSchema, body),
+
+    users: (q: string) =>
+      request('GET', `/v1/admin/users?q=${encodeURIComponent(q)}`, adminUsersSchema),
+    user: (id: string) => request('GET', `/v1/admin/users/${id}`, adminUserDetailSchema),
+    updateUser: (id: string, body: { blocked?: boolean; role?: 'learner' | 'admin' }) =>
+      request('PATCH', `/v1/admin/users/${id}`, adminUserDetailSchema, body),
+    grant: (id: string, offerId: string) =>
+      request('POST', `/v1/admin/users/${id}/entitlements`, adminUserDetailSchema, { offerId }),
+    revoke: (entitlementId: string) =>
+      request('DELETE', `/v1/admin/entitlements/${entitlementId}`, adminUserDetailSchema),
+
+    flags: (): Promise<AdminFlags> => request('GET', '/v1/admin/flags', adminFlagsSchema),
+    setFlag: (key: string, level: LevelCode | null, value: unknown) =>
+      request('PUT', '/v1/admin/flags', z.object({ ok: z.boolean() }), { key, level, value }),
+  };
+}
 
 /** Client typé de l'API, partagé par le site web et, plus tard, l'application mobile. */
 export function createApiClient(
@@ -100,7 +201,7 @@ export function createApiClient(
       const parsed = apiErrorSchema.safeParse(data);
       if (parsed.success) {
         const e = parsed.data.error;
-        throw new ApiError(res.status, e.message, e.code, e.attemptsLeft);
+        throw new ApiError(res.status, e.message, e.code, e.attemptsLeft, e.issues);
       }
       throw new ApiError(res.status, `${method} ${path} a échoué (${res.status})`);
     }
@@ -137,6 +238,9 @@ export function createApiClient(
 
     dashboard: (): Promise<Dashboard> => request('GET', '/v1/dashboard', dashboardSchema),
     activityPing: () => request('POST', '/v1/activity/ping', activityPingResponseSchema, {}),
+    /** Back-office (réservé aux admins). */
+    admin: adminClient(request),
+
     /** Saisie d'un code d'activation (F-51). */
     redeemCode: (code: string) =>
       request('POST', '/v1/activation/redeem', redeemResponseSchema, { code }),

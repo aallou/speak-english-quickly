@@ -35,7 +35,7 @@ content/
 
 ## Relecture (à faire par vous)
 
-Pour chaque unité, vérifier : le texte sonne naturel et reste au niveau ; les 15 mots sont utiles ; la grammaire est juste ; les questions donnent envie de parler. Passer `status` de `draft` à `reviewed` une fois relu.
+Pour chaque unité, vérifier : le texte sonne naturel et reste au niveau ; les 15 mots sont utiles ; la grammaire est juste ; les questions donnent envie de parler. Passer `status` de `draft` à `published` une fois relu : seules les unités publiées sont visibles des apprenants (le back-office permet aussi de publier).
 
 ## Test de positionnement
 

@@ -17,7 +17,8 @@
     "infra:down": "docker compose -f infra/docker-compose.yml down",
     "db:migrate": "pnpm --filter @speakloop/db migrate:dev",
     "db:import": "pnpm --filter @speakloop/db import:content",
-    "codes:create": "pnpm --filter @speakloop/db codes:create"
+    "codes:create": "pnpm --filter @speakloop/db codes:create",
+    "admin:grant": "pnpm --filter @speakloop/db admin:grant"
   },
   "devDependencies": {
     "@speakloop/config": "workspace:*",

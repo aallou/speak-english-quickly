@@ -16,3 +16,5 @@ export * from './auth';
 export * from './placement';
 export * from './placement-api';
 export * from './health';
+export * from './content';
+export * from './admin';

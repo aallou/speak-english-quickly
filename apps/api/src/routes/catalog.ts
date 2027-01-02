@@ -13,18 +13,21 @@ import {
 import { levelCodeFromDb, levelCodeToDb, type Db } from '@speakloop/db';
 import type { FastifyPluginAsync } from 'fastify';
 import { sendError } from '../lib/errors';
-import { learnerContext, type LearnerContext } from '../lib/learner';
+import { learnerContext, visibleUnits, type LearnerContext } from '../lib/learner';
 
 /**
  * Catalogue (F-10, F-11). Accessible sans compte : un visiteur voit les unités gratuites
  * ouvertes et les autres verrouillées. Règles de statut dans packages/core/src/unit-status.ts.
  */
 export const catalogRoutes: FastifyPluginAsync<{ db: Db }> = async (app, { db }) => {
-  const loadLevels = () =>
+  const loadLevels = (ctx: LearnerContext) =>
     db.level.findMany({
       orderBy: { order: 'asc' },
       include: {
-        modules: { orderBy: { number: 'asc' }, include: { units: { orderBy: { number: 'asc' } } } },
+        modules: {
+          orderBy: { number: 'asc' },
+          include: { units: { where: visibleUnits(ctx), orderBy: { number: 'asc' } } },
+        },
       },
     });
   type LevelRow = Awaited<ReturnType<typeof loadLevels>>[number];
@@ -52,16 +55,16 @@ export const catalogRoutes: FastifyPluginAsync<{ db: Db }> = async (app, { db })
   app.get('/levels', async (req): Promise<LevelCard[]> => {
     const ctx = await learnerContext(db, req.user?.id);
     const now = new Date();
-    return (await loadLevels()).map((l) => build(l, ctx, now).card);
+    return (await loadLevels(ctx)).map((l) => build(l, ctx, now).card);
   });
 
   app.get<{ Params: { code: string } }>('/levels/:code', async (req, reply) => {
     const parsed = levelCodeSchema.safeParse(req.params.code.toUpperCase());
     if (!parsed.success) return sendError(reply, 404, 'not_found', 'Niveau inconnu');
     const code: LevelCode = parsed.data;
-    const level = (await loadLevels()).find((l) => l.code === levelCodeToDb(code));
-    if (!level) return sendError(reply, 404, 'not_found', 'Niveau inconnu');
     const ctx = await learnerContext(db, req.user?.id);
+    const level = (await loadLevels(ctx)).find((l) => l.code === levelCodeToDb(code));
+    if (!level) return sendError(reply, 404, 'not_found', 'Niveau inconnu');
     const { card, flags, statuses, units } = build(level, ctx, new Date());
     const slugOf = new Map(units.map((u) => [u.id, u.slug]));
     const next = nextUnitId(statuses);

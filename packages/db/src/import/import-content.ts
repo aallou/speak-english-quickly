@@ -6,7 +6,7 @@ import { DEFAULT_FLAGS, isFreeUnit, type LEVEL_CODES, listLevels } from '@speakl
 import type { Db } from '../client';
 import type { Prisma } from '../generated/client';
 import { levelCodeToDb } from '../level-code';
-import type { UnitFile } from './content-schema';
+import type { UnitFile } from '@speakloop/core';
 import { readContent } from './read-content';
 
 const LEVEL_TITLES: Record<(typeof LEVEL_CODES)[number], string> = {
@@ -136,6 +136,22 @@ export async function importContent(
     report.placementQuestions++;
   }
   return report;
+}
+
+/**
+ * Enregistre une unité au format des fichiers de contenu (utilisé par le back-office) :
+ * crée le module s'il manque, puis met à jour l'unité comme le fait l'import.
+ */
+export async function saveUnit(db: Db, u: UnitFile): Promise<{ unitId: string }> {
+  const level = await db.level.findUniqueOrThrow({ where: { code: levelCodeToDb(u.level) } });
+  const mod = await db.module.upsert({
+    where: { levelId_number: { levelId: level.id, number: u.module } },
+    create: { levelId: level.id, number: u.module, titleFr: u.module_title_fr },
+    update: { titleFr: u.module_title_fr },
+  });
+  await importUnit(db, u, mod.id);
+  const unit = await db.unit.findUniqueOrThrow({ where: { slug: u.id }, select: { id: true } });
+  return { unitId: unit.id };
 }
 
 async function importUnit(db: Db, u: UnitFile, moduleId: string): Promise<number> {

@@ -87,9 +87,19 @@ export const API_ERROR_CODES = [
   'activation_unknown',
   'activation_used',
   'activation_expired',
+  'forbidden',
+  'account_blocked',
+  'unit_not_publishable',
+  'conflict',
   'internal',
 ] as const;
 export type ApiErrorCode = (typeof API_ERROR_CODES)[number];
 export const apiErrorSchema = z.object({
-  error: z.object({ code: z.string(), message: z.string(), attemptsLeft: z.number().optional() }),
+  error: z.object({
+    code: z.string(),
+    message: z.string(),
+    attemptsLeft: z.number().optional(),
+    /** Détail des problèmes de validation (back-office). */
+    issues: z.array(z.string()).optional(),
+  }),
 });
