@@ -42,15 +42,19 @@ export const activationRoutes: FastifyPluginAsync<{ db: Db }> = async (app, { db
       if (check !== 'ok') return { check } as const;
       // Usage unique même en cas de double clic : seule la première mise à jour trouve le code libre.
       const taken = await tx.activationCode.updateMany({
-        where: { code, redeemedAt: null },
+        where: { code, redeemedAt: null, revokedAt: null },
         data: { redeemedAt: now, redeemedBy: userId },
       });
-      if (taken.count !== 1) return { check: 'already_used' } as const;
+      if (taken.count !== 1) {
+        const fresh = await tx.activationCode.findUnique({ where: { code } });
+        return { check: fresh?.revokedAt ? 'revoked' : 'already_used' } as const;
+      }
       const entitlement = await tx.entitlement.create({
         data: {
           userId,
           offerId: row!.offerId,
           source: 'code',
+          activationCodeId: code,
           grantedAt: now,
           expiresAt: entitlementExpiry(now, row!.offer.durationDays),
         },
@@ -65,6 +69,8 @@ export const activationRoutes: FastifyPluginAsync<{ db: Db }> = async (app, { db
       return sendError(reply, 409, 'activation_used', 'Ce code a déjà été utilisé.');
     if (result.check === 'expired')
       return sendError(reply, 410, 'activation_expired', "Ce code n'est plus valable.");
+    if (result.check === 'revoked')
+      return sendError(reply, 410, 'activation_revoked', 'Ce code a été désactivé.');
     const { entitlement } = result;
     if (!entitlement) return sendError(reply, 500, 'internal', 'Erreur interne.');
     req.log.info({ userId, offerId: entitlement.offerId }, 'code activé');

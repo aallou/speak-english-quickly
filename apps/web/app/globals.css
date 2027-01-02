@@ -918,6 +918,58 @@ a {
   flex-wrap: nowrap;
 }
 
+.code-text {
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 13px;
+  white-space: nowrap;
+}
+.admin .admin-table input[type='checkbox'],
+.admin .check-line input {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  margin: 0;
+  vertical-align: middle;
+}
+.table-scroll .admin-table td,
+.table-scroll .admin-table th {
+  vertical-align: middle;
+}
+.table-scroll {
+  overflow-x: auto;
+}
+.pill-muted {
+  background: var(--color-surface-alt);
+}
+.pill-revoked {
+  background: var(--color-ink);
+  color: var(--color-white);
+}
+dialog.revoke {
+  border: none;
+  max-width: 480px;
+  width: calc(100% - 32px);
+  box-sizing: border-box;
+  color: var(--color-ink);
+}
+dialog.revoke h2,
+dialog.revoke p {
+  margin: 0;
+}
+dialog.revoke:not([open]) {
+  display: none;
+}
+dialog.revoke::backdrop {
+  background: rgb(58 42 59 / 45%);
+}
+.admin .check-line {
+  display: flex;
+  flex-direction: row;
+  font-size: 15px;
+  align-items: flex-start;
+  gap: 10px;
+}
+
 /* ─── Site public ─────────────────────────────────────────── */
 .site-header {
   display: flex;

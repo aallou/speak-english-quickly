@@ -66,7 +66,33 @@ export async function createCodeBatch(db: Db, input: CodeBatchInput): Promise<Co
   return { batchId, offerId: offer.id, codes: stored.map((c) => c.code) };
 }
 
-/** Export CSV d'un lot : code, offre, expiration, utilisation. */
+/**
+ * Révoque des codes : ils ne peuvent plus être saisis. Avec `removeAccess`, les droits déjà
+ * ouverts par ces codes expirent maintenant (l'historique et la progression sont gardés).
+ */
+export async function revokeCodes(
+  db: Db,
+  input: { codes?: string[]; batchId?: string; removeAccess: boolean },
+  now = new Date(),
+): Promise<{ revoked: number; accessRemoved: number }> {
+  if (!input.codes === !input.batchId) throw new Error('Indiquer des codes ou un lot');
+  const target = input.codes ? { code: { in: input.codes } } : { batchId: input.batchId! };
+  return db.$transaction(async (tx) => {
+    // Les codes d'abord : une activation en cours au même moment se termine avant le retrait des droits.
+    const codes = await tx.activationCode.updateMany({
+      where: { ...target, revokedAt: null },
+      data: { revokedAt: now },
+    });
+    if (!input.removeAccess) return { revoked: codes.count, accessRemoved: 0 };
+    const rights = await tx.entitlement.updateMany({
+      where: { activationCode: target, OR: [{ expiresAt: null }, { expiresAt: { gt: now } }] },
+      data: { expiresAt: now },
+    });
+    return { revoked: codes.count, accessRemoved: rights.count };
+  });
+}
+
+/** Export CSV d'un lot : code, offre, expiration, utilisation, révocation. */
 export async function exportBatchCsv(db: Db, batchId: string): Promise<string> {
   const rows = await db.activationCode.findMany({
     where: { batchId },
@@ -74,7 +100,7 @@ export async function exportBatchCsv(db: Db, batchId: string): Promise<string> {
     orderBy: { code: 'asc' },
   });
   const esc = (v: string) => (/[",\n;]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v);
-  const lines = ['code,offre,expire_le,utilise_le,utilise_par'];
+  const lines = ['code,offre,expire_le,utilise_le,utilise_par,revoque_le'];
   for (const r of rows) {
     lines.push(
       [
@@ -83,6 +109,7 @@ export async function exportBatchCsv(db: Db, batchId: string): Promise<string> {
         r.expiresAt?.toISOString().slice(0, 10) ?? '',
         r.redeemedAt?.toISOString() ?? '',
         r.user?.email ?? '',
+        r.revokedAt?.toISOString() ?? '',
       ].join(','),
     );
   }

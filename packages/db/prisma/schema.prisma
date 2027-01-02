@@ -334,15 +334,18 @@ model Offer {
 }
 
 model Entitlement {
-  id        String            @id @default(cuid())
-  userId    String            @map("user_id")
-  offerId   String            @map("offer_id")
-  source    EntitlementSource
-  grantedAt DateTime          @default(now()) @map("granted_at")
-  expiresAt DateTime?         @map("expires_at")
+  id               String            @id @default(cuid())
+  userId           String            @map("user_id")
+  offerId          String            @map("offer_id")
+  source           EntitlementSource
+  grantedAt        DateTime          @default(now()) @map("granted_at")
+  expiresAt        DateTime?         @map("expires_at")
+  /// Code d'activation qui a créé ce droit (source = code) : permet de le retirer avec le code.
+  activationCodeId String?           @unique @map("activation_code")
 
-  user  User  @relation(fields: [userId], references: [id], onDelete: Cascade)
-  offer Offer @relation(fields: [offerId], references: [id])
+  user           User            @relation(fields: [userId], references: [id], onDelete: Cascade)
+  offer          Offer           @relation(fields: [offerId], references: [id])
+  activationCode ActivationCode? @relation(fields: [activationCodeId], references: [code], onDelete: SetNull)
 
   @@index([userId])
   @@map("entitlements")
@@ -356,10 +359,13 @@ model ActivationCode {
   redeemedBy String?   @map("redeemed_by")
   redeemedAt DateTime? @map("redeemed_at")
   expiresAt  DateTime? @map("expires_at")
+  /// Code révoqué depuis le back-office : il ne peut plus être saisi.
+  revokedAt  DateTime? @map("revoked_at")
   createdAt  DateTime  @default(now()) @map("created_at")
 
-  offer Offer @relation(fields: [offerId], references: [id])
-  user  User? @relation(fields: [redeemedBy], references: [id], onDelete: SetNull)
+  offer       Offer        @relation(fields: [offerId], references: [id])
+  user        User?        @relation(fields: [redeemedBy], references: [id], onDelete: SetNull)
+  entitlement Entitlement?
 
   @@index([batchId])
   @@map("activation_codes")

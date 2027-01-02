@@ -199,6 +199,7 @@ export const fr = {
   'error.activation_unknown': "Ce code n'existe pas. Vérifiez chaque caractère.",
   'error.activation_used': 'Ce code a déjà été utilisé.',
   'error.activation_expired': "Ce code n'est plus valable.",
+  'error.activation_revoked': 'Ce code a été désactivé.',
   'activate.title': "Saisir un code d'activation",
   'activate.intro':
     "Le code figure sur votre carte ou dans l'email reçu après l'achat. Il ne sert qu'une fois.",

@@ -105,6 +105,9 @@ export const adminOffersSchema = z.object({
           createdAt: z.string(),
           total: z.number(),
           redeemed: z.number(),
+          revoked: z.number(),
+          /** Accès en cours ouverts par les codes de ce lot. */
+          activeAccess: z.number(),
           expiresAt: z.string().nullable(),
         }),
       ),
@@ -136,6 +139,54 @@ export const createBatchResponseSchema = z.object({
   count: z.number(),
 });
 
+export const ADMIN_CODES_PAGE_SIZE = 50;
+
+/** `used` regroupe tous les codes utilisés, même révoqués ensuite. */
+export const adminCodesQuerySchema = z.object({
+  /** Morceau de code, d'email ou de prénom. */
+  q: z.string().trim().max(200).optional(),
+  batchId: z.string().optional(),
+  status: z.enum(['available', 'used', 'expired', 'revoked']).optional(),
+  page: z.coerce.number().int().min(1).default(1),
+});
+export type AdminCodesQuery = z.input<typeof adminCodesQuerySchema>;
+
+export const adminCodeRowSchema = z.object({
+  code: z.string(),
+  batchId: z.string(),
+  offerName: z.string(),
+  levels: z.array(levelCodeSchema),
+  status: z.enum(['available', 'used', 'expired', 'revoked']),
+  createdAt: z.string(),
+  expiresAt: z.string().nullable(),
+  redeemedAt: z.string().nullable(),
+  revokedAt: z.string().nullable(),
+  /** Qui l'a utilisé (null si le code est libre, ou si le compte a été supprimé). */
+  user: z.object({ id: z.string(), email: z.string(), name: z.string().nullable() }).nullable(),
+  /** L'accès ouvert par ce code est-il encore en cours ? */
+  accessActive: z.boolean(),
+});
+export type AdminCodeRow = z.infer<typeof adminCodeRowSchema>;
+export const adminCodesSchema = z.object({
+  codes: z.array(adminCodeRowSchema),
+  total: z.number(),
+});
+
+/** Révocation d'une sélection de codes ou d'un lot entier. */
+export const revokeCodesBodySchema = z
+  .object({
+    codes: z.array(z.string()).min(1).max(5000).optional(),
+    batchId: z.string().min(1).optional(),
+    /** Retirer aussi l'accès des personnes qui ont déjà utilisé ces codes. */
+    removeAccess: z.boolean(),
+  })
+  .refine((b) => !!b.codes !== !!b.batchId, { message: 'Choisir des codes ou un lot' });
+export type RevokeCodesBody = z.infer<typeof revokeCodesBodySchema>;
+export const revokeCodesResponseSchema = z.object({
+  revoked: z.number(),
+  accessRemoved: z.number(),
+});
+
 // ─── Utilisateurs ───────────────────────────────────────────
 
 export const adminUserRowSchema = z.object({
@@ -158,6 +209,8 @@ export const adminUserDetailSchema = adminUserRowSchema.extend({
       offerName: z.string(),
       levels: z.array(levelCodeSchema),
       source: z.enum(['code', 'subscription', 'manual']),
+      /** Code d'activation à l'origine du droit. */
+      code: z.string().nullable(),
       grantedAt: z.string(),
       expiresAt: z.string().nullable(),
       active: z.boolean(),
