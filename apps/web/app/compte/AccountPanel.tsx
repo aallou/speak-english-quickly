@@ -139,7 +139,7 @@ export function AccountPanel() {
           >
             {[5, 10, 15, 20, 30, 45, 60].map((m) => (
               <option key={m} value={m}>
-                {m}
+                {m} min
               </option>
             ))}
           </select>
