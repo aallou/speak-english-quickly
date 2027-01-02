@@ -9,7 +9,7 @@
   "scripts": {
     "postinstall": "prisma generate",
     "generate": "prisma generate",
-    "migrate:dev": "prisma migrate dev",
+    "migrate:dev": "prisma generate && prisma migrate dev",
     "migrate:deploy": "prisma migrate deploy",
     "import:content": "tsx --env-file-if-exists=../../.env scripts/import-content.ts",
     "lint": "eslint .",
