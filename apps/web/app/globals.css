@@ -653,31 +653,6 @@ a {
 }
 
 /* ─── Back-office ─────────────────────────────────────────── */
-.admin-bar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 16px 24px;
-  padding: 12px 24px;
-  background: var(--color-petrol);
-  color: var(--color-white);
-}
-.admin-bar nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 16px;
-  flex: 1;
-}
-.admin-bar a {
-  color: var(--color-white);
-  text-decoration: none;
-  opacity: 0.8;
-}
-.admin-bar a[aria-current='page'] {
-  opacity: 1;
-  text-decoration: underline;
-  text-underline-offset: 4px;
-}
 .admin-main {
   max-width: 1100px;
   margin: 0 auto;
@@ -1133,4 +1108,20 @@ a {
 .level-locked .level-code,
 .level-locked b {
   color: var(--color-muted);
+}
+.app-side .app-back {
+  color: var(--color-white);
+  padding: 4px 0;
+}
+.admin-main {
+  min-width: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+.app-user-name {
+  min-width: 0;
+}
+.app-user-name .app-sub {
+  overflow: hidden;
+  text-overflow: ellipsis;
 }

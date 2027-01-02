@@ -11,6 +11,11 @@ test.describe('back-office', () => {
     await signIn(page, state().admin, `/connexion?suite=${encodeURIComponent('/admin')}`);
     if (!page.url().endsWith('/admin')) await page.goto('/admin');
     await expect(page.getByRole('heading', { name: 'Contenu' })).toBeVisible();
+    const menu = page.getByRole('navigation', { name: 'Menu du back-office' });
+    await expect(menu.getByRole('link', { name: 'Contenu' })).toHaveAttribute(
+      'aria-current',
+      'page',
+    );
     await expectAccessible(page);
 
     await page.getByRole('link', { name: 'The first step' }).click();
