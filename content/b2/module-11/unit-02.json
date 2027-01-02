@@ -1,0 +1,243 @@
+{
+  "level": "B2",
+  "module": 11,
+  "module_title_fr": "Apprendre autrement",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m11-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Learning from failure",
+  "theme_fr": "Rebondir après un échec",
+  "passage": {
+    "title": "Learning from failure",
+    "text": "When Jamal failed his final medical exams, he felt that his life was over. He had spent six years studying, his parents had made enormous sacrifices, and all his friends had passed. He remembers sitting in his car outside the university, unable to call his mother. For weeks, he regretted not having studied differently and blamed himself for every hour spent on his phone. Then his tutor, Dr Haddad, asked to meet him. She admitted to having failed the same exam twenty years earlier. 'It doesn't define you,' she told him, 'what defines you is what you do next.' Together, they analysed what had gone wrong. Jamal realised he had been memorising facts rather than understanding how to apply them to real patients. He changed his methods completely, forming a study group and practising with simulated cases, and he also started seeing a counsellor to manage his anxiety. A year later, he passed with one of the highest scores in his year. Now a junior doctor, Jamal often talks to students who are struggling. 'I don't regret failing anymore,' he says. 'I regret having been so ashamed of it. If I hadn't failed, I would never have learnt how to learn.'",
+    "word_count": 201
+  },
+  "grammar": {
+    "title_fr": "Le gérondif passé",
+    "explanation_fr": "Having + participe passé est la forme passée du gérondif. On l'utilise après des verbes comme regret, admit, deny, remember ou après une préposition, pour insister sur le fait que l'action est antérieure. Dans la langue courante, le gérondif simple suffit souvent.",
+    "examples_en": [
+      "He regretted not having studied differently.",
+      "She admitted to having failed the same exam.",
+      "I regret having been so ashamed of it."
+    ],
+    "tip_fr": "La négation se place avant having : I regret not having called her."
+  },
+  "vocabulary": [
+    {
+      "word": "medical",
+      "part_of_speech": "adj.",
+      "form_in_text": "medical",
+      "definition_en": "relating to medicine",
+      "translation_fr": "médical",
+      "example_en": "She's a medical student."
+    },
+    {
+      "word": "sacrifice",
+      "part_of_speech": "n.",
+      "form_in_text": "sacrifices",
+      "definition_en": "giving up something important for another reason",
+      "translation_fr": "sacrifice",
+      "example_en": "Her parents made sacrifices for her education."
+    },
+    {
+      "word": "regret",
+      "part_of_speech": "v.",
+      "form_in_text": "regretted",
+      "definition_en": "to feel sorry about something you did or didn't do",
+      "translation_fr": "regretter",
+      "example_en": "I regret not learning the piano."
+    },
+    {
+      "word": "blame",
+      "part_of_speech": "v.",
+      "form_in_text": "blamed",
+      "definition_en": "to hold someone responsible for something bad",
+      "translation_fr": "blâmer, reprocher",
+      "example_en": "Don't blame yourself."
+    },
+    {
+      "word": "tutor",
+      "part_of_speech": "n.",
+      "form_in_text": "tutor",
+      "definition_en": "a teacher who supports a student",
+      "translation_fr": "tuteur, directeur d'études",
+      "example_en": "My tutor helped me choose my courses."
+    },
+    {
+      "word": "admit to",
+      "part_of_speech": "v.",
+      "form_in_text": "admitted to",
+      "definition_en": "to accept that something bad is true",
+      "translation_fr": "reconnaître, avouer",
+      "example_en": "He admitted to taking the money."
+    },
+    {
+      "word": "define",
+      "part_of_speech": "v.",
+      "form_in_text": "define",
+      "definition_en": "to show the character of something",
+      "translation_fr": "définir",
+      "example_en": "Your choices define you."
+    },
+    {
+      "word": "analyse",
+      "part_of_speech": "v.",
+      "form_in_text": "analysed",
+      "definition_en": "to examine in detail",
+      "translation_fr": "analyser",
+      "example_en": "We analysed the results.",
+      "variant_us": "analyze",
+      "variant_uk": "analyse"
+    },
+    {
+      "word": "memorise",
+      "part_of_speech": "v.",
+      "form_in_text": "memorising",
+      "definition_en": "to learn something so you remember it exactly",
+      "translation_fr": "mémoriser",
+      "example_en": "I memorised the poem.",
+      "variant_us": "memorize",
+      "variant_uk": "memorise"
+    },
+    {
+      "word": "apply",
+      "part_of_speech": "v.",
+      "form_in_text": "apply",
+      "definition_en": "to use knowledge in a practical situation",
+      "translation_fr": "appliquer",
+      "example_en": "Apply the rule to this example."
+    },
+    {
+      "word": "simulated",
+      "part_of_speech": "adj.",
+      "form_in_text": "simulated",
+      "definition_en": "made to look real",
+      "translation_fr": "simulé",
+      "example_en": "Pilots train in simulated flights."
+    },
+    {
+      "word": "counsellor",
+      "part_of_speech": "n.",
+      "form_in_text": "counsellor",
+      "definition_en": "a person trained to help with personal problems",
+      "translation_fr": "psychologue, conseiller",
+      "example_en": "She sees a counsellor every week.",
+      "variant_us": "counselor",
+      "variant_uk": "counsellor"
+    },
+    {
+      "word": "junior doctor",
+      "part_of_speech": "n.",
+      "form_in_text": "junior doctor",
+      "definition_en": "a doctor in the first years after qualifying",
+      "translation_fr": "interne, jeune médecin",
+      "example_en": "Junior doctors work very long hours.",
+      "variant_us": "resident",
+      "variant_uk": "junior doctor"
+    },
+    {
+      "word": "struggle",
+      "part_of_speech": "v.",
+      "form_in_text": "struggling",
+      "definition_en": "to find something difficult",
+      "translation_fr": "avoir du mal",
+      "example_en": "She's struggling with maths."
+    },
+    {
+      "word": "ashamed",
+      "part_of_speech": "adj.",
+      "form_in_text": "ashamed",
+      "definition_en": "feeling guilty or embarrassed",
+      "translation_fr": "honteux",
+      "example_en": "He was ashamed of his behaviour."
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a failure that taught you something important.",
+    "Tell me something you regret having done and something you regret not having done.",
+    "Describe a mentor who helped you.",
+    "Is failure necessary for success? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Jamal failed his final medical exams, he felt that his life was over."
+    },
+    {
+      "index": 2,
+      "text": "He had spent six years studying, his parents had made enormous sacrifices, and all his friends had passed."
+    },
+    {
+      "index": 3,
+      "text": "He remembers sitting in his car outside the university, unable to call his mother."
+    },
+    {
+      "index": 4,
+      "text": "For weeks, he regretted not having studied differently and blamed himself for every hour spent on his phone."
+    },
+    {
+      "index": 5,
+      "text": "Then his tutor, Dr Haddad, asked to meet him."
+    },
+    {
+      "index": 6,
+      "text": "She admitted to having failed the same exam twenty years earlier."
+    },
+    {
+      "index": 7,
+      "text": "'It doesn't define you,' she told him, 'what defines you is what you do next.'"
+    },
+    {
+      "index": 8,
+      "text": "Together, they analysed what had gone wrong."
+    },
+    {
+      "index": 9,
+      "text": "Jamal realised he had been memorising facts rather than understanding how to apply them to real patients."
+    },
+    {
+      "index": 10,
+      "text": "He changed his methods completely, forming a study group and practising with simulated cases, and he also started seeing a counsellor to manage his anxiety."
+    },
+    {
+      "index": 11,
+      "text": "A year later, he passed with one of the highest scores in his year."
+    },
+    {
+      "index": 12,
+      "text": "Now a junior doctor, Jamal often talks to students who are struggling."
+    },
+    {
+      "index": 13,
+      "text": "'I don't regret failing anymore,' he says."
+    },
+    {
+      "index": 14,
+      "text": "'I regret having been so ashamed of it."
+    },
+    {
+      "index": 15,
+      "text": "If I hadn't failed, I would never have learnt how to learn.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

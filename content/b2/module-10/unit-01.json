@@ -1,0 +1,227 @@
+{
+  "level": "B2",
+  "module": 10,
+  "module_title_fr": "Planète et climat",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m10-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The rewilding project",
+  "theme_fr": "Rendre la nature à elle-même",
+  "passage": {
+    "title": "The rewilding project",
+    "text": "Twenty years ago, the Knepp estate in southern England was a struggling farm that had been losing money for decades. Its owners took a radical decision: they stopped farming altogether and let nature take over. Provided that the land was left alone, they believed, wildlife would return. Fences were removed, and herds of old breeds of cattle, pigs and ponies were released to roam freely, mimicking the wild animals that once shaped European landscapes. The results have exceeded all expectations. Rare species that had disappeared from the region, such as nightingales, turtle doves and purple emperor butterflies, have come back in large numbers. Beavers, which had been extinct in England for four hundred years, are now being reintroduced. Not everyone was enthusiastic at first. Neighbouring farmers complained that the estate looked messy and worried about weeds spreading onto their fields. Some critics argue that rewilding is a luxury only wealthy landowners can afford. Suppose every farmer did the same, they ask, how would we feed the population? Supporters reply that rewilding should complement farming rather than replace it, and that it can work on a small scale too, as long as land is connected. Meanwhile, the estate earns money from eco-tourism, and visitors come from all over the world to see what happens when nature is given a chance.",
+    "word_count": 219
+  },
+  "grammar": {
+    "title_fr": "Les conditions sans if",
+    "explanation_fr": "Pour exprimer une condition, on peut remplacer if par provided (that) ou as long as (« à condition que »), unless (« à moins que ») ou suppose / supposing (« imaginons que »). Comme après if, on utilise le présent pour le futur.",
+    "examples_en": [
+      "Provided that the land was left alone, wildlife would return.",
+      "It can work on a small scale, as long as land is connected.",
+      "Suppose every farmer did the same, how would we feed the population?"
+    ],
+    "tip_fr": "Le passif continu (is being + participe passé) décrit une action en cours : Beavers are now being reintroduced."
+  },
+  "vocabulary": [
+    {
+      "word": "estate",
+      "part_of_speech": "n.",
+      "form_in_text": "estate",
+      "definition_en": "a large area of land owned by one person or family",
+      "translation_fr": "domaine",
+      "example_en": "The family owns a large estate in Scotland."
+    },
+    {
+      "word": "radical",
+      "part_of_speech": "adj.",
+      "form_in_text": "radical",
+      "definition_en": "very new and different",
+      "translation_fr": "radical",
+      "example_en": "They made radical changes."
+    },
+    {
+      "word": "altogether",
+      "part_of_speech": "adv.",
+      "form_in_text": "altogether",
+      "definition_en": "completely",
+      "translation_fr": "complètement",
+      "example_en": "He stopped smoking altogether."
+    },
+    {
+      "word": "take over",
+      "part_of_speech": "v.",
+      "form_in_text": "take over",
+      "definition_en": "to take control",
+      "translation_fr": "prendre le dessus, prendre le contrôle",
+      "example_en": "Weeds took over the garden."
+    },
+    {
+      "word": "provided that",
+      "part_of_speech": "conj.",
+      "form_in_text": "Provided that",
+      "definition_en": "on condition that",
+      "translation_fr": "à condition que",
+      "example_en": "You can go provided that you finish your homework."
+    },
+    {
+      "word": "wildlife",
+      "part_of_speech": "n.",
+      "form_in_text": "wildlife",
+      "definition_en": "animals and plants living in nature",
+      "translation_fr": "faune et flore sauvages",
+      "example_en": "The park is full of wildlife."
+    },
+    {
+      "word": "herd",
+      "part_of_speech": "n.",
+      "form_in_text": "herds",
+      "definition_en": "a large group of animals",
+      "translation_fr": "troupeau",
+      "example_en": "A herd of cows crossed the road."
+    },
+    {
+      "word": "roam",
+      "part_of_speech": "v.",
+      "form_in_text": "roam",
+      "definition_en": "to move freely over a large area",
+      "translation_fr": "errer, vagabonder",
+      "example_en": "Wild horses roam the hills."
+    },
+    {
+      "word": "mimic",
+      "part_of_speech": "v.",
+      "form_in_text": "mimicking",
+      "definition_en": "to copy the behaviour of something",
+      "translation_fr": "imiter",
+      "example_en": "The robot mimics human movements."
+    },
+    {
+      "word": "exceed",
+      "part_of_speech": "v.",
+      "form_in_text": "exceeded",
+      "definition_en": "to be greater than",
+      "translation_fr": "dépasser",
+      "example_en": "The results exceeded our expectations."
+    },
+    {
+      "word": "species",
+      "part_of_speech": "n.",
+      "form_in_text": "species",
+      "definition_en": "a group of similar animals or plants",
+      "translation_fr": "espèce",
+      "example_en": "Many species are in danger."
+    },
+    {
+      "word": "extinct",
+      "part_of_speech": "adj.",
+      "form_in_text": "extinct",
+      "definition_en": "no longer existing",
+      "translation_fr": "éteint, disparu",
+      "example_en": "Dinosaurs are extinct."
+    },
+    {
+      "word": "reintroduce",
+      "part_of_speech": "v.",
+      "form_in_text": "reintroduced",
+      "definition_en": "to bring an animal back to a place where it used to live",
+      "translation_fr": "réintroduire",
+      "example_en": "Wolves were reintroduced into the park."
+    },
+    {
+      "word": "weed",
+      "part_of_speech": "n.",
+      "form_in_text": "weeds",
+      "definition_en": "a wild plant growing where it isn't wanted",
+      "translation_fr": "mauvaise herbe",
+      "example_en": "The garden is full of weeds."
+    },
+    {
+      "word": "complement",
+      "part_of_speech": "v.",
+      "form_in_text": "complement",
+      "definition_en": "to go well with something and improve it",
+      "translation_fr": "compléter",
+      "example_en": "The wine complements the meal."
+    }
+  ],
+  "speaking_prompts": [
+    "Is there a natural area near you that is protected or neglected?",
+    "Complete: I'd support rewilding provided that… / unless… / as long as…",
+    "Describe an animal or plant that has disappeared from your region.",
+    "Should farmland be given back to nature? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Twenty years ago, the Knepp estate in southern England was a struggling farm that had been losing money for decades."
+    },
+    {
+      "index": 2,
+      "text": "Its owners took a radical decision: they stopped farming altogether and let nature take over."
+    },
+    {
+      "index": 3,
+      "text": "Provided that the land was left alone, they believed, wildlife would return."
+    },
+    {
+      "index": 4,
+      "text": "Fences were removed, and herds of old breeds of cattle, pigs and ponies were released to roam freely, mimicking the wild animals that once shaped European landscapes."
+    },
+    {
+      "index": 5,
+      "text": "The results have exceeded all expectations."
+    },
+    {
+      "index": 6,
+      "text": "Rare species that had disappeared from the region, such as nightingales, turtle doves and purple emperor butterflies, have come back in large numbers."
+    },
+    {
+      "index": 7,
+      "text": "Beavers, which had been extinct in England for four hundred years, are now being reintroduced."
+    },
+    {
+      "index": 8,
+      "text": "Not everyone was enthusiastic at first."
+    },
+    {
+      "index": 9,
+      "text": "Neighbouring farmers complained that the estate looked messy and worried about weeds spreading onto their fields."
+    },
+    {
+      "index": 10,
+      "text": "Some critics argue that rewilding is a luxury only wealthy landowners can afford."
+    },
+    {
+      "index": 11,
+      "text": "Suppose every farmer did the same, they ask, how would we feed the population?"
+    },
+    {
+      "index": 12,
+      "text": "Supporters reply that rewilding should complement farming rather than replace it, and that it can work on a small scale too, as long as land is connected."
+    },
+    {
+      "index": 13,
+      "text": "Meanwhile, the estate earns money from eco-tourism, and visitors come from all over the world to see what happens when nature is given a chance."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

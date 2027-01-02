@@ -1,0 +1,235 @@
+{
+  "level": "B2",
+  "module": 1,
+  "module_title_fr": "Caractères",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m01-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "The optimist",
+  "theme_fr": "Réagir face à l'adversité",
+  "passage": {
+    "title": "The optimist",
+    "text": "Grandad Frank is famous in our family for his relentless optimism. When his car broke down on the motorway last winter, he called it 'an unexpected chance to admire the view'. When the restaurant lost his booking for his eightieth birthday, he persuaded the owner to let us have a picnic in the garden instead, which turned out to be the best party we've ever had. I used to find his attitude slightly irritating. Teenagers are naturally sceptical, and I assumed he simply refused to see problems. But as I've got older, I've realised that his optimism is a deliberate choice rather than naivety. Frank grew up in poverty and lost his first wife when he was only thirty. He is well aware that life can be cruel. 'Worrying has never solved anything,' he told me once. 'It just makes you suffer twice.' Psychologists seem to agree with him. Studies suggest that optimistic people tend to recover faster from illness and cope better with stress, partly because they're more likely to take action rather than dwell on difficulties. I'm not naturally cheerful, but I've started copying Frank's habit of finding one positive thing in every setback. Last week, I missed my train, so I finally finished the book I'd been meaning to read for months.",
+    "word_count": 215
+  },
+  "grammar": {
+    "title_fr": "Adjectifs suivis d'une préposition",
+    "explanation_fr": "Beaucoup d'adjectifs sont suivis d'une préposition fixe, qu'il faut apprendre avec eux : aware of, famous for, good at, keen on, sceptical about, responsible for. Si un verbe suit la préposition, il prend la forme en -ing.",
+    "examples_en": [
+      "Grandad Frank is famous for his relentless optimism.",
+      "He is well aware that life can be cruel.",
+      "Optimistic people are more likely to take action."
+    ],
+    "tip_fr": "Certains adjectifs changent de sens selon la préposition : good at (doué pour) / good for (bon pour) / good to (gentil avec)."
+  },
+  "vocabulary": [
+    {
+      "word": "relentless",
+      "part_of_speech": "adj.",
+      "form_in_text": "relentless",
+      "definition_en": "continuing without stopping",
+      "translation_fr": "implacable, inlassable",
+      "example_en": "His relentless energy amazes me."
+    },
+    {
+      "word": "break down",
+      "part_of_speech": "v.",
+      "form_in_text": "broke down",
+      "definition_en": "(of a machine) to stop working",
+      "translation_fr": "tomber en panne",
+      "example_en": "Our car broke down in the desert."
+    },
+    {
+      "word": "motorway",
+      "part_of_speech": "n.",
+      "form_in_text": "motorway",
+      "definition_en": "a wide fast road between cities",
+      "translation_fr": "autoroute",
+      "example_en": "Take the motorway to Lyon.",
+      "variant_us": "highway",
+      "variant_uk": "motorway"
+    },
+    {
+      "word": "persuade",
+      "part_of_speech": "v.",
+      "form_in_text": "persuaded",
+      "definition_en": "to convince someone to do something",
+      "translation_fr": "persuader",
+      "example_en": "She persuaded me to stay."
+    },
+    {
+      "word": "attitude",
+      "part_of_speech": "n.",
+      "form_in_text": "attitude",
+      "definition_en": "the way you think and feel about something",
+      "translation_fr": "attitude",
+      "example_en": "He has a positive attitude."
+    },
+    {
+      "word": "sceptical",
+      "part_of_speech": "adj.",
+      "form_in_text": "sceptical",
+      "definition_en": "doubting that something is true",
+      "translation_fr": "sceptique",
+      "example_en": "I'm sceptical about his promises.",
+      "variant_us": "skeptical",
+      "variant_uk": "sceptical"
+    },
+    {
+      "word": "assume",
+      "part_of_speech": "v.",
+      "form_in_text": "assumed",
+      "definition_en": "to believe something without proof",
+      "translation_fr": "supposer, présumer",
+      "example_en": "I assumed you knew."
+    },
+    {
+      "word": "deliberate",
+      "part_of_speech": "adj.",
+      "form_in_text": "deliberate",
+      "definition_en": "done on purpose",
+      "translation_fr": "délibéré, volontaire",
+      "example_en": "It was a deliberate decision."
+    },
+    {
+      "word": "naivety",
+      "part_of_speech": "n.",
+      "form_in_text": "naivety",
+      "definition_en": "lack of experience or judgement",
+      "translation_fr": "naïveté",
+      "example_en": "His naivety surprised me."
+    },
+    {
+      "word": "poverty",
+      "part_of_speech": "n.",
+      "form_in_text": "poverty",
+      "definition_en": "the state of being very poor",
+      "translation_fr": "pauvreté",
+      "example_en": "Millions live in poverty."
+    },
+    {
+      "word": "aware",
+      "part_of_speech": "adj.",
+      "form_in_text": "aware",
+      "definition_en": "knowing that something exists",
+      "translation_fr": "conscient",
+      "example_en": "Are you aware of the risks?"
+    },
+    {
+      "word": "suffer",
+      "part_of_speech": "v.",
+      "form_in_text": "suffer",
+      "definition_en": "to experience pain or difficulty",
+      "translation_fr": "souffrir",
+      "example_en": "She suffers from headaches."
+    },
+    {
+      "word": "dwell on",
+      "part_of_speech": "v.",
+      "form_in_text": "dwell on",
+      "definition_en": "to keep thinking about something negative",
+      "translation_fr": "ressasser",
+      "example_en": "Don't dwell on your mistakes."
+    },
+    {
+      "word": "setback",
+      "part_of_speech": "n.",
+      "form_in_text": "setback",
+      "definition_en": "a problem that delays progress",
+      "translation_fr": "revers, contretemps",
+      "example_en": "Losing the match was a small setback."
+    },
+    {
+      "word": "mean to",
+      "part_of_speech": "v.",
+      "form_in_text": "been meaning to",
+      "definition_en": "to intend to do something",
+      "translation_fr": "avoir l'intention de",
+      "example_en": "I've been meaning to call you."
+    }
+  ],
+  "speaking_prompts": [
+    "Are you an optimist or a pessimist? Give an example.",
+    "Describe a person in your family, using adjectives with prepositions (famous for, aware of, keen on…).",
+    "Describe a setback that turned into something positive.",
+    "Can people learn to be optimistic? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Grandad Frank is famous in our family for his relentless optimism."
+    },
+    {
+      "index": 2,
+      "text": "When his car broke down on the motorway last winter, he called it 'an unexpected chance to admire the view'."
+    },
+    {
+      "index": 3,
+      "text": "When the restaurant lost his booking for his eightieth birthday, he persuaded the owner to let us have a picnic in the garden instead, which turned out to be the best party we've ever had."
+    },
+    {
+      "index": 4,
+      "text": "I used to find his attitude slightly irritating."
+    },
+    {
+      "index": 5,
+      "text": "Teenagers are naturally sceptical, and I assumed he simply refused to see problems."
+    },
+    {
+      "index": 6,
+      "text": "But as I've got older, I've realised that his optimism is a deliberate choice rather than naivety."
+    },
+    {
+      "index": 7,
+      "text": "Frank grew up in poverty and lost his first wife when he was only thirty."
+    },
+    {
+      "index": 8,
+      "text": "He is well aware that life can be cruel."
+    },
+    {
+      "index": 9,
+      "text": "'Worrying has never solved anything,' he told me once."
+    },
+    {
+      "index": 10,
+      "text": "'It just makes you suffer twice.'"
+    },
+    {
+      "index": 11,
+      "text": "Psychologists seem to agree with him."
+    },
+    {
+      "index": 12,
+      "text": "Studies suggest that optimistic people tend to recover faster from illness and cope better with stress, partly because they're more likely to take action rather than dwell on difficulties."
+    },
+    {
+      "index": 13,
+      "text": "I'm not naturally cheerful, but I've started copying Frank's habit of finding one positive thing in every setback."
+    },
+    {
+      "index": 14,
+      "text": "Last week, I missed my train, so I finally finished the book I'd been meaning to read for months."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

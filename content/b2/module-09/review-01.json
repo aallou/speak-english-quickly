@@ -1,0 +1,211 @@
+{
+  "level": "B2",
+  "module": 9,
+  "module_title_fr": "La ville de demain",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m09-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "My city in 2050",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "My city in 2050",
+    "text": "Last month, our school organised a competition to imagine our city in 2050. My team designed a fifteen-minute city, where everyone could reach shops, schools and doctors on foot. Moreover, we replaced the car parks on the outskirts with vertical farms, where nutrient-rich crops would be grown around the clock. We knew that the energy-hungry lights were a problem, so we suggested powering them with solar panels. What's more, we had the teachers check our calculations, and we got a local urban planner to give us feedback. Since heatwaves are becoming more frequent, we designed narrow, shaded streets with courtyards and fountains, inspired by traditional towns. We also created climate shelters for the elderly and the homeless, who are the most vulnerable in extreme heat. Some classmates thought our ideas were unrealistic, especially for sprawling suburbs. Furthermore, the judges pointed out that our plan was expensive. Nevertheless, we won second prize. The real reward was realising that the city of the future is not a fantasy: it depends on choices we make today.",
+    "word_count": 173
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "fifteen-minute city",
+      "from_unit": 1
+    },
+    {
+      "word": "reach",
+      "from_unit": 1
+    },
+    {
+      "word": "moreover",
+      "from_unit": 1
+    },
+    {
+      "word": "outskirts",
+      "from_unit": 3
+    },
+    {
+      "word": "vertical farm",
+      "from_unit": 3
+    },
+    {
+      "word": "nutrient",
+      "from_unit": 3
+    },
+    {
+      "word": "crop",
+      "from_unit": 3
+    },
+    {
+      "word": "around the clock",
+      "from_unit": 3
+    },
+    {
+      "word": "what's more",
+      "from_unit": 1
+    },
+    {
+      "word": "urban planner",
+      "from_unit": 1
+    },
+    {
+      "word": "heatwave",
+      "from_unit": 2
+    },
+    {
+      "word": "courtyard",
+      "from_unit": 2
+    },
+    {
+      "word": "fountain",
+      "from_unit": 2
+    },
+    {
+      "word": "the elderly",
+      "from_unit": 2
+    },
+    {
+      "word": "the homeless",
+      "from_unit": 2
+    },
+    {
+      "word": "vulnerable",
+      "from_unit": 2
+    },
+    {
+      "word": "sprawling",
+      "from_unit": 1
+    },
+    {
+      "word": "suburb",
+      "from_unit": 1
+    },
+    {
+      "word": "furthermore",
+      "from_unit": 1
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Ajouter des arguments",
+      "items": [
+        {
+          "sentence": "___ , we designed vertical farms. (de plus)",
+          "answer": "Moreover"
+        },
+        {
+          "sentence": "It's cheap. What's ___ , it's green.",
+          "answer": "more"
+        }
+      ]
+    },
+    {
+      "point": "Le causatif",
+      "items": [
+        {
+          "sentence": "We had the teachers ___ (check) our work.",
+          "answer": "check"
+        },
+        {
+          "sentence": "We got an expert ___ (give) us feedback.",
+          "answer": "to give"
+        }
+      ]
+    },
+    {
+      "point": "The + adjectif",
+      "items": [
+        {
+          "sentence": "Shelters for old people → shelters for the ___",
+          "answer": "elderly"
+        },
+        {
+          "sentence": "People without homes → the ___",
+          "answer": "homeless"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about your vision of the city of the future. Use at least four words from this module.",
+    "Argue for three changes in your town, using moreover, furthermore and what's more.",
+    "Describe the ideal neighbourhood for families.",
+    "Will cities be better or worse places to live in 2050? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last month, our school organised a competition to imagine our city in 2050."
+    },
+    {
+      "index": 2,
+      "text": "My team designed a fifteen-minute city, where everyone could reach shops, schools and doctors on foot."
+    },
+    {
+      "index": 3,
+      "text": "Moreover, we replaced the car parks on the outskirts with vertical farms, where nutrient-rich crops would be grown around the clock."
+    },
+    {
+      "index": 4,
+      "text": "We knew that the energy-hungry lights were a problem, so we suggested powering them with solar panels."
+    },
+    {
+      "index": 5,
+      "text": "What's more, we had the teachers check our calculations, and we got a local urban planner to give us feedback."
+    },
+    {
+      "index": 6,
+      "text": "Since heatwaves are becoming more frequent, we designed narrow, shaded streets with courtyards and fountains, inspired by traditional towns."
+    },
+    {
+      "index": 7,
+      "text": "We also created climate shelters for the elderly and the homeless, who are the most vulnerable in extreme heat."
+    },
+    {
+      "index": 8,
+      "text": "Some classmates thought our ideas were unrealistic, especially for sprawling suburbs."
+    },
+    {
+      "index": 9,
+      "text": "Furthermore, the judges pointed out that our plan was expensive."
+    },
+    {
+      "index": 10,
+      "text": "Nevertheless, we won second prize."
+    },
+    {
+      "index": 11,
+      "text": "The real reward was realising that the city of the future is not a fantasy: it depends on choices we make today."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

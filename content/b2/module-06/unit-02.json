@@ -1,0 +1,223 @@
+{
+  "level": "B2",
+  "module": 6,
+  "module_title_fr": "Santé et science",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m06-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The placebo effect",
+  "theme_fr": "Le pouvoir de l'esprit",
+  "passage": {
+    "title": "The placebo effect",
+    "text": "In a famous experiment, a group of patients suffering from chronic back pain were given pills and told that they contained a new painkiller. In reality, the pills were made of sugar. Yet more than a third of the patients reported that their pain had improved significantly. This phenomenon, known as the placebo effect, has fascinated scientists for decades. Even more surprising is the finding that placebos can work when patients know they are fake. In one study, people with irritable bowel syndrome were openly told they were receiving sugar pills, and many still felt better. Researchers believe the effect may be linked to expectation and ritual: the act of taking a pill, being examined by a caring doctor or following a treatment plan seems to trigger real changes in the brain, including the release of natural painkillers. The placebo effect has a dark twin, known as the nocebo effect. Patients warned about possible side effects are more likely to experience them, even if they have been given a placebo. Doctors therefore face a delicate balance between honesty and reassurance. 'The mind isn't separate from the body,' says one neuroscientist. 'How a treatment is delivered can matter almost as much as what is delivered.'",
+    "word_count": 204
+  },
+  "grammar": {
+    "title_fr": "Les relatives réduites",
+    "explanation_fr": "On peut raccourcir une relative en supprimant le pronom et le verbe be. Avec un sens passif, on garde le participe passé (known as = which is known as). Avec un sens actif, on utilise le participe présent (suffering from = who suffer from).",
+    "examples_en": [
+      "Patients suffering from chronic back pain were given pills.",
+      "This phenomenon, known as the placebo effect, has fascinated scientists.",
+      "Patients warned about possible side effects are more likely to experience them."
+    ],
+    "tip_fr": "C'est un style dense, fréquent dans les articles scientifiques et journalistiques."
+  },
+  "vocabulary": [
+    {
+      "word": "experiment",
+      "part_of_speech": "n.",
+      "form_in_text": "experiment",
+      "definition_en": "a scientific test",
+      "translation_fr": "expérience",
+      "example_en": "They did an experiment on mice."
+    },
+    {
+      "word": "chronic",
+      "part_of_speech": "adj.",
+      "form_in_text": "chronic",
+      "definition_en": "lasting for a long time",
+      "translation_fr": "chronique",
+      "example_en": "She has chronic back pain."
+    },
+    {
+      "word": "pill",
+      "part_of_speech": "n.",
+      "form_in_text": "pills",
+      "definition_en": "a small solid medicine you swallow",
+      "translation_fr": "comprimé, pilule",
+      "example_en": "Take one pill a day."
+    },
+    {
+      "word": "painkiller",
+      "part_of_speech": "n.",
+      "form_in_text": "painkiller",
+      "definition_en": "a medicine that reduces pain",
+      "translation_fr": "antidouleur",
+      "example_en": "I took a painkiller for my headache."
+    },
+    {
+      "word": "significantly",
+      "part_of_speech": "adv.",
+      "form_in_text": "significantly",
+      "definition_en": "in an important or noticeable way",
+      "translation_fr": "de manière significative",
+      "example_en": "Sales increased significantly."
+    },
+    {
+      "word": "phenomenon",
+      "part_of_speech": "n.",
+      "form_in_text": "phenomenon",
+      "definition_en": "something that happens and can be observed",
+      "translation_fr": "phénomène",
+      "example_en": "Fog is a natural phenomenon."
+    },
+    {
+      "word": "fake",
+      "part_of_speech": "adj.",
+      "form_in_text": "fake",
+      "definition_en": "not real",
+      "translation_fr": "faux",
+      "example_en": "The painting was fake."
+    },
+    {
+      "word": "expectation",
+      "part_of_speech": "n.",
+      "form_in_text": "expectation",
+      "definition_en": "a belief that something will happen",
+      "translation_fr": "attente",
+      "example_en": "The film didn't meet my expectations."
+    },
+    {
+      "word": "ritual",
+      "part_of_speech": "n.",
+      "form_in_text": "ritual",
+      "definition_en": "a set of actions always done in the same way",
+      "translation_fr": "rituel",
+      "example_en": "Coffee in the morning is my ritual."
+    },
+    {
+      "word": "trigger",
+      "part_of_speech": "v.",
+      "form_in_text": "trigger",
+      "definition_en": "to cause something to start",
+      "translation_fr": "déclencher",
+      "example_en": "Stress can trigger headaches."
+    },
+    {
+      "word": "release",
+      "part_of_speech": "n.",
+      "form_in_text": "release",
+      "definition_en": "the act of letting something out",
+      "translation_fr": "libération",
+      "example_en": "The release of hormones affects mood."
+    },
+    {
+      "word": "side effect",
+      "part_of_speech": "n.",
+      "form_in_text": "side effects",
+      "definition_en": "an unwanted effect of a medicine",
+      "translation_fr": "effet secondaire",
+      "example_en": "This medicine has few side effects."
+    },
+    {
+      "word": "delicate",
+      "part_of_speech": "adj.",
+      "form_in_text": "delicate",
+      "definition_en": "needing careful handling",
+      "translation_fr": "délicat",
+      "example_en": "It's a delicate situation."
+    },
+    {
+      "word": "reassurance",
+      "part_of_speech": "n.",
+      "form_in_text": "reassurance",
+      "definition_en": "words that make someone feel less worried",
+      "translation_fr": "réconfort, réassurance",
+      "example_en": "She needed some reassurance."
+    },
+    {
+      "word": "neuroscientist",
+      "part_of_speech": "n.",
+      "form_in_text": "neuroscientist",
+      "definition_en": "a scientist who studies the brain",
+      "translation_fr": "neuroscientifique",
+      "example_en": "Neuroscientists study how memory works."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you believe in the placebo effect? Have you experienced it?",
+    "Rewrite three sentences about medicine using reduced relative clauses.",
+    "Describe a remedy your family uses that may not be scientific.",
+    "Should doctors ever give placebos to patients? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "In a famous experiment, a group of patients suffering from chronic back pain were given pills and told that they contained a new painkiller."
+    },
+    {
+      "index": 2,
+      "text": "In reality, the pills were made of sugar."
+    },
+    {
+      "index": 3,
+      "text": "Yet more than a third of the patients reported that their pain had improved significantly."
+    },
+    {
+      "index": 4,
+      "text": "This phenomenon, known as the placebo effect, has fascinated scientists for decades."
+    },
+    {
+      "index": 5,
+      "text": "Even more surprising is the finding that placebos can work when patients know they are fake."
+    },
+    {
+      "index": 6,
+      "text": "In one study, people with irritable bowel syndrome were openly told they were receiving sugar pills, and many still felt better."
+    },
+    {
+      "index": 7,
+      "text": "Researchers believe the effect may be linked to expectation and ritual: the act of taking a pill, being examined by a caring doctor or following a treatment plan seems to trigger real changes in the brain, including the release of natural painkillers."
+    },
+    {
+      "index": 8,
+      "text": "The placebo effect has a dark twin, known as the nocebo effect."
+    },
+    {
+      "index": 9,
+      "text": "Patients warned about possible side effects are more likely to experience them, even if they have been given a placebo."
+    },
+    {
+      "index": 10,
+      "text": "Doctors therefore face a delicate balance between honesty and reassurance."
+    },
+    {
+      "index": 11,
+      "text": "'The mind isn't separate from the body,' says one neuroscientist."
+    },
+    {
+      "index": 12,
+      "text": "'How a treatment is delivered can matter almost as much as what is delivered.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

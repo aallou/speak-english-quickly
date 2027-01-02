@@ -1,0 +1,211 @@
+{
+  "level": "B2",
+  "module": 5,
+  "module_title_fr": "Argent et économie",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m05-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "A cheaper, better life",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "A cheaper, better life",
+    "text": "Last year, my sister decided to rethink the way she spends money. Having tracked every expense for a month, she realised she was spending far more on fast fashion than on food. Most of her clothes, many of which she had worn only a handful of times, came from high-street shops. After watching a documentary about garment factories, she vowed to change. She now buys second-hand, and she has joined a swap group, most of whose members are students. She puts aside a fixed amount every month so as to be ready for unexpected expenses. She has also stopped carrying cash, although she keeps a few coins for the elderly man who sells newspapers near her flat, since he has no card machine. Hardly anyone in our family thought she would keep it up. Yet her savings have grown considerably, and she is nowhere near as stressed as before. 'As long as I know where my money goes,' she says, 'I feel in control. It's not about buying nothing. It's about buying with my eyes open.'",
+    "word_count": 176
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "rethink",
+      "from_unit": 1
+    },
+    {
+      "word": "track",
+      "from_unit": 1
+    },
+    {
+      "word": "expense",
+      "from_unit": 1
+    },
+    {
+      "word": "far more",
+      "from_unit": 1
+    },
+    {
+      "word": "garment",
+      "from_unit": 3
+    },
+    {
+      "word": "a handful of",
+      "from_unit": 3
+    },
+    {
+      "word": "high-street",
+      "from_unit": 3
+    },
+    {
+      "word": "vow",
+      "from_unit": 3
+    },
+    {
+      "word": "put aside",
+      "from_unit": 1
+    },
+    {
+      "word": "so as to",
+      "from_unit": 1
+    },
+    {
+      "word": "cash",
+      "from_unit": 2
+    },
+    {
+      "word": "coin",
+      "from_unit": 2
+    },
+    {
+      "word": "hardly any",
+      "from_unit": 1
+    },
+    {
+      "word": "considerably",
+      "from_unit": 1
+    },
+    {
+      "word": "nowhere near",
+      "from_unit": 1
+    },
+    {
+      "word": "as long as",
+      "from_unit": 2
+    },
+    {
+      "word": "bargain",
+      "from_unit": 3
+    },
+    {
+      "word": "ethical",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Comparatifs nuancés",
+      "items": [
+        {
+          "sentence": "She is ___ near as stressed as before.",
+          "answer": "nowhere"
+        },
+        {
+          "sentence": "Her savings have grown ___ . (considérablement)",
+          "answer": "considerably"
+        }
+      ]
+    },
+    {
+      "point": "Pronoms indéfinis",
+      "items": [
+        {
+          "sentence": "___ anyone thought she would keep it up. (presque personne)",
+          "answer": "Hardly"
+        },
+        {
+          "sentence": "Everyone has ___ own opinion.",
+          "answer": "their"
+        }
+      ]
+    },
+    {
+      "point": "Relatives avec quantifieur",
+      "items": [
+        {
+          "sentence": "Her clothes, many of ___ she had worn once, came from big shops.",
+          "answer": "which"
+        },
+        {
+          "sentence": "The group, most of ___ are students, meets on Sundays.",
+          "answer": "whom"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a change someone made to their spending habits. Use at least four words from this module.",
+    "Compare your life with your parents' at your age, using nuanced comparatives.",
+    "Describe the best bargain you have ever found.",
+    "Does money make people happy? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last year, my sister decided to rethink the way she spends money."
+    },
+    {
+      "index": 2,
+      "text": "Having tracked every expense for a month, she realised she was spending far more on fast fashion than on food."
+    },
+    {
+      "index": 3,
+      "text": "Most of her clothes, many of which she had worn only a handful of times, came from high-street shops."
+    },
+    {
+      "index": 4,
+      "text": "After watching a documentary about garment factories, she vowed to change."
+    },
+    {
+      "index": 5,
+      "text": "She now buys second-hand, and she has joined a swap group, most of whose members are students."
+    },
+    {
+      "index": 6,
+      "text": "She puts aside a fixed amount every month so as to be ready for unexpected expenses."
+    },
+    {
+      "index": 7,
+      "text": "She has also stopped carrying cash, although she keeps a few coins for the elderly man who sells newspapers near her flat, since he has no card machine."
+    },
+    {
+      "index": 8,
+      "text": "Hardly anyone in our family thought she would keep it up."
+    },
+    {
+      "index": 9,
+      "text": "Yet her savings have grown considerably, and she is nowhere near as stressed as before."
+    },
+    {
+      "index": 10,
+      "text": "'As long as I know where my money goes,' she says, 'I feel in control."
+    },
+    {
+      "index": 11,
+      "text": "It's not about buying nothing."
+    },
+    {
+      "index": 12,
+      "text": "It's about buying with my eyes open.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "level": "B2",
+  "module": 8,
+  "module_title_fr": "Vie numérique",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m08-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Growing up online",
+  "theme_fr": "Protéger les enfants sur internet",
+  "passage": {
+    "title": "Growing up online",
+    "text": "Fourteen-year-old Léa got her first smartphone at ten, like most of her classmates. Her mother, Nathalie, set strict rules: no phone in the bedroom, no social media until thirteen, and screen time limited to an hour a day. Nevertheless, Nathalie admits that she often felt she was fighting a losing battle. Léa's friends were constantly sharing photos and messages, and being excluded from group chats felt like social death. Studies on the effects of social media on teenagers are still debated. Some suggest a link between heavy use and anxiety, poor sleep and low self-esteem, particularly among girls. Others argue that the relationship is more complicated and that online communities can offer vital support to isolated young people. Several countries are now considering laws to ban social media for under-fifteens, while others prefer to focus on education. Léa herself has mixed feelings. 'It's how I stay in touch with my cousins in Canada,' she says. 'But I do compare myself to influencers, even though I know their lives aren't real.' Last month, her class took part in a workshop on digital wellbeing, in which students analysed edited photos and discussed online bullying. 'It didn't make me delete my accounts,' Léa says, 'but it made me notice how I feel after scrolling.'",
+    "word_count": 211
+  },
+  "grammar": {
+    "title_fr": "Les noms composés et les préfixes",
+    "explanation_fr": "L'anglais forme beaucoup de mots nouveaux avec des préfixes : under- (under-fifteens), over- (overuse), self- (self-esteem), dis- (disconnect), mis- (misuse). Les noms composés (screen time, group chat, social media) sont très fréquents dans le vocabulaire numérique.",
+    "examples_en": [
+      "Several countries are considering laws for under-fifteens.",
+      "Heavy use is linked to low self-esteem.",
+      "Screen time was limited to an hour a day."
+    ],
+    "tip_fr": "Dans un nom composé, le premier nom joue le rôle d'adjectif et ne prend pas de s : a group chat, not a groups chat."
+  },
+  "vocabulary": [
+    {
+      "word": "classmate",
+      "part_of_speech": "n.",
+      "form_in_text": "classmates",
+      "definition_en": "a person in the same class at school",
+      "translation_fr": "camarade de classe",
+      "example_en": "My classmates are very friendly."
+    },
+    {
+      "word": "strict",
+      "part_of_speech": "adj.",
+      "form_in_text": "strict",
+      "definition_en": "demanding that rules are obeyed",
+      "translation_fr": "strict",
+      "example_en": "Our teacher is very strict."
+    },
+    {
+      "word": "social media",
+      "part_of_speech": "n.",
+      "form_in_text": "social media",
+      "definition_en": "websites and apps for sharing content",
+      "translation_fr": "réseaux sociaux",
+      "example_en": "I spend too much time on social media."
+    },
+    {
+      "word": "screen time",
+      "part_of_speech": "n.",
+      "form_in_text": "screen time",
+      "definition_en": "time spent looking at a screen",
+      "translation_fr": "temps d'écran",
+      "example_en": "Doctors recommend limiting screen time."
+    },
+    {
+      "word": "fight a losing battle",
+      "part_of_speech": "expr.",
+      "form_in_text": "fighting a losing battle",
+      "definition_en": "to try to do something that will probably fail",
+      "translation_fr": "mener un combat perdu d'avance",
+      "example_en": "Trying to keep the house clean with three dogs is a losing battle."
+    },
+    {
+      "word": "exclude",
+      "part_of_speech": "v.",
+      "form_in_text": "excluded",
+      "definition_en": "to leave someone out",
+      "translation_fr": "exclure",
+      "example_en": "She felt excluded from the group."
+    },
+    {
+      "word": "self-esteem",
+      "part_of_speech": "n.",
+      "form_in_text": "self-esteem",
+      "definition_en": "confidence in your own value",
+      "translation_fr": "estime de soi",
+      "example_en": "Sport can improve self-esteem."
+    },
+    {
+      "word": "vital",
+      "part_of_speech": "adj.",
+      "form_in_text": "vital",
+      "definition_en": "extremely important",
+      "translation_fr": "vital, essentiel",
+      "example_en": "Water is vital for life."
+    },
+    {
+      "word": "isolated",
+      "part_of_speech": "adj.",
+      "form_in_text": "isolated",
+      "definition_en": "alone, without contact with others",
+      "translation_fr": "isolé",
+      "example_en": "Many elderly people feel isolated."
+    },
+    {
+      "word": "mixed feelings",
+      "part_of_speech": "expr.",
+      "form_in_text": "mixed feelings",
+      "definition_en": "both positive and negative feelings",
+      "translation_fr": "sentiments mitigés",
+      "example_en": "I have mixed feelings about moving."
+    },
+    {
+      "word": "stay in touch",
+      "part_of_speech": "expr.",
+      "form_in_text": "stay in touch",
+      "definition_en": "to continue communicating",
+      "translation_fr": "rester en contact",
+      "example_en": "Let's stay in touch after the course."
+    },
+    {
+      "word": "influencer",
+      "part_of_speech": "n.",
+      "form_in_text": "influencers",
+      "definition_en": "a person paid to promote products online",
+      "translation_fr": "influenceur",
+      "example_en": "She follows several fitness influencers."
+    },
+    {
+      "word": "wellbeing",
+      "part_of_speech": "n.",
+      "form_in_text": "wellbeing",
+      "definition_en": "the state of being healthy and happy",
+      "translation_fr": "bien-être",
+      "example_en": "Sport is good for your wellbeing."
+    },
+    {
+      "word": "bullying",
+      "part_of_speech": "n.",
+      "form_in_text": "bullying",
+      "definition_en": "repeatedly hurting or frightening someone weaker",
+      "translation_fr": "harcèlement",
+      "example_en": "The school has a policy against bullying."
+    },
+    {
+      "word": "delete",
+      "part_of_speech": "v.",
+      "form_in_text": "delete",
+      "definition_en": "to remove something from a computer",
+      "translation_fr": "supprimer",
+      "example_en": "I deleted the photo."
+    }
+  ],
+  "speaking_prompts": [
+    "At what age should children get a smartphone?",
+    "Create five words using the prefixes under-, over-, self-, dis- and mis-, and use them in sentences.",
+    "Describe how you used technology as a teenager.",
+    "Should social media be banned for under-fifteens? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Fourteen-year-old Léa got her first smartphone at ten, like most of her classmates."
+    },
+    {
+      "index": 2,
+      "text": "Her mother, Nathalie, set strict rules: no phone in the bedroom, no social media until thirteen, and screen time limited to an hour a day."
+    },
+    {
+      "index": 3,
+      "text": "Nevertheless, Nathalie admits that she often felt she was fighting a losing battle."
+    },
+    {
+      "index": 4,
+      "text": "Léa's friends were constantly sharing photos and messages, and being excluded from group chats felt like social death."
+    },
+    {
+      "index": 5,
+      "text": "Studies on the effects of social media on teenagers are still debated."
+    },
+    {
+      "index": 6,
+      "text": "Some suggest a link between heavy use and anxiety, poor sleep and low self-esteem, particularly among girls."
+    },
+    {
+      "index": 7,
+      "text": "Others argue that the relationship is more complicated and that online communities can offer vital support to isolated young people."
+    },
+    {
+      "index": 8,
+      "text": "Several countries are now considering laws to ban social media for under-fifteens, while others prefer to focus on education."
+    },
+    {
+      "index": 9,
+      "text": "Léa herself has mixed feelings."
+    },
+    {
+      "index": 10,
+      "text": "'It's how I stay in touch with my cousins in Canada,' she says."
+    },
+    {
+      "index": 11,
+      "text": "'But I do compare myself to influencers, even though I know their lives aren't real.'"
+    },
+    {
+      "index": 12,
+      "text": "Last month, her class took part in a workshop on digital wellbeing, in which students analysed edited photos and discussed online bullying."
+    },
+    {
+      "index": 13,
+      "text": "'It didn't make me delete my accounts,' Léa says, 'but it made me notice how I feel after scrolling.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

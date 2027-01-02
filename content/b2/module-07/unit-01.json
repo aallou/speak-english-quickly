@@ -1,0 +1,223 @@
+{
+  "level": "B2",
+  "module": 7,
+  "module_title_fr": "Arts et créativité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m07-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The forged painting",
+  "theme_fr": "Démêler le vrai du faux",
+  "passage": {
+    "title": "The forged painting",
+    "text": "For almost forty years, a small portrait of a young woman hung in a provincial museum in the Netherlands, attributed to a minor seventeenth-century painter. Visitors rarely stopped to look at it. Then, in 2021, a curator noticed something odd: the pigment used for the woman's blue dress seemed to have been invented two centuries after the painter's death. Further tests confirmed the suspicion. The painting was a forgery, and a brilliant one. It looked as if it had been painted by a master, with fine cracks in the varnish and dust carefully rubbed into the frame. Investigators eventually traced it to a forger who had died in the 1990s and is believed to have produced hundreds of fakes, many of which may still be hanging in museums around the world. The discovery embarrassed the museum, which had paid a considerable sum for the portrait. Yet, surprisingly, visitor numbers have tripled since the story broke. People now queue to see the fake, as though its deception made it more fascinating than any genuine work. The museum has decided to keep it on display, with a new label explaining its history. 'It is a fake,' the director admits, 'but it does tell a true story about the art market.'",
+    "word_count": 208
+  },
+  "grammar": {
+    "title_fr": "As if, as though et l'infinitif passé",
+    "explanation_fr": "As if et as though signifient « comme si ». Suivis du prétérit ou du past perfect, ils expriment une comparaison irréelle. L'infinitif passé (to have + participe passé) s'utilise après seem, appear, be believed ou be said pour parler d'une action antérieure.",
+    "examples_en": [
+      "It looked as if it had been painted by a master.",
+      "The pigment seemed to have been invented two centuries later.",
+      "The forger is believed to have produced hundreds of fakes."
+    ],
+    "tip_fr": "Do, does ou did placé avant le verbe sert à insister : It is a fake, but it does tell a true story."
+  },
+  "vocabulary": [
+    {
+      "word": "portrait",
+      "part_of_speech": "n.",
+      "form_in_text": "portrait",
+      "definition_en": "a painting or photo of a person",
+      "translation_fr": "portrait",
+      "example_en": "A portrait of the queen hung on the wall."
+    },
+    {
+      "word": "provincial",
+      "part_of_speech": "adj.",
+      "form_in_text": "provincial",
+      "definition_en": "outside the capital city",
+      "translation_fr": "de province",
+      "example_en": "She grew up in a provincial town."
+    },
+    {
+      "word": "attribute",
+      "part_of_speech": "v.",
+      "form_in_text": "attributed",
+      "definition_en": "to say that something was made by someone",
+      "translation_fr": "attribuer",
+      "example_en": "The poem is attributed to Shakespeare."
+    },
+    {
+      "word": "curator",
+      "part_of_speech": "n.",
+      "form_in_text": "curator",
+      "definition_en": "a person in charge of a museum collection",
+      "translation_fr": "conservateur",
+      "example_en": "The curator chose the paintings for the exhibition."
+    },
+    {
+      "word": "odd",
+      "part_of_speech": "adj.",
+      "form_in_text": "odd",
+      "definition_en": "strange, unusual",
+      "translation_fr": "bizarre",
+      "example_en": "There's something odd about him."
+    },
+    {
+      "word": "pigment",
+      "part_of_speech": "n.",
+      "form_in_text": "pigment",
+      "definition_en": "a substance that gives colour",
+      "translation_fr": "pigment",
+      "example_en": "Natural pigments were used in old paintings."
+    },
+    {
+      "word": "suspicion",
+      "part_of_speech": "n.",
+      "form_in_text": "suspicion",
+      "definition_en": "a feeling that something is wrong",
+      "translation_fr": "soupçon",
+      "example_en": "Her suspicion was confirmed."
+    },
+    {
+      "word": "forgery",
+      "part_of_speech": "n.",
+      "form_in_text": "forgery",
+      "definition_en": "a copy made to deceive",
+      "translation_fr": "faux, contrefaçon",
+      "example_en": "The signature was a forgery."
+    },
+    {
+      "word": "varnish",
+      "part_of_speech": "n.",
+      "form_in_text": "varnish",
+      "definition_en": "a clear liquid that protects wood or paint",
+      "translation_fr": "vernis",
+      "example_en": "The varnish has turned yellow."
+    },
+    {
+      "word": "trace",
+      "part_of_speech": "v.",
+      "form_in_text": "traced",
+      "definition_en": "to find the origin of something",
+      "translation_fr": "retrouver la trace de",
+      "example_en": "The police traced the call."
+    },
+    {
+      "word": "considerable",
+      "part_of_speech": "adj.",
+      "form_in_text": "considerable",
+      "definition_en": "large in size or amount",
+      "translation_fr": "considérable",
+      "example_en": "They spent a considerable amount of money."
+    },
+    {
+      "word": "triple",
+      "part_of_speech": "v.",
+      "form_in_text": "tripled",
+      "definition_en": "to become three times bigger",
+      "translation_fr": "tripler",
+      "example_en": "Sales have tripled this year."
+    },
+    {
+      "word": "break",
+      "part_of_speech": "v.",
+      "form_in_text": "broke",
+      "definition_en": "(of news) to become public",
+      "translation_fr": "éclater, être révélé",
+      "example_en": "The scandal broke last week."
+    },
+    {
+      "word": "deception",
+      "part_of_speech": "n.",
+      "form_in_text": "deception",
+      "definition_en": "the act of making someone believe something false",
+      "translation_fr": "tromperie",
+      "example_en": "The whole story was a deception."
+    },
+    {
+      "word": "on display",
+      "part_of_speech": "expr.",
+      "form_in_text": "on display",
+      "definition_en": "shown to the public",
+      "translation_fr": "exposé",
+      "example_en": "The jewels are on display in the museum."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever been fooled by something fake?",
+    "Describe a situation using as if or as though, and a fact using seem to have.",
+    "Describe a museum or artwork that impressed you.",
+    "Does it matter if a beautiful painting is fake? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "For almost forty years, a small portrait of a young woman hung in a provincial museum in the Netherlands, attributed to a minor seventeenth-century painter."
+    },
+    {
+      "index": 2,
+      "text": "Visitors rarely stopped to look at it."
+    },
+    {
+      "index": 3,
+      "text": "Then, in 2021, a curator noticed something odd: the pigment used for the woman's blue dress seemed to have been invented two centuries after the painter's death."
+    },
+    {
+      "index": 4,
+      "text": "Further tests confirmed the suspicion."
+    },
+    {
+      "index": 5,
+      "text": "The painting was a forgery, and a brilliant one."
+    },
+    {
+      "index": 6,
+      "text": "It looked as if it had been painted by a master, with fine cracks in the varnish and dust carefully rubbed into the frame."
+    },
+    {
+      "index": 7,
+      "text": "Investigators eventually traced it to a forger who had died in the 1990s and is believed to have produced hundreds of fakes, many of which may still be hanging in museums around the world."
+    },
+    {
+      "index": 8,
+      "text": "The discovery embarrassed the museum, which had paid a considerable sum for the portrait."
+    },
+    {
+      "index": 9,
+      "text": "Yet, surprisingly, visitor numbers have tripled since the story broke."
+    },
+    {
+      "index": 10,
+      "text": "People now queue to see the fake, as though its deception made it more fascinating than any genuine work."
+    },
+    {
+      "index": 11,
+      "text": "The museum has decided to keep it on display, with a new label explaining its history."
+    },
+    {
+      "index": 12,
+      "text": "'It is a fake,' the director admits, 'but it does tell a true story about the art market.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

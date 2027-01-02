@@ -1,0 +1,227 @@
+{
+  "level": "B2",
+  "module": 6,
+  "module_title_fr": "Santé et science",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m06-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Could it have been prevented?",
+  "theme_fr": "Tirer les leçons d'une crise sanitaire",
+  "passage": {
+    "title": "Could it have been prevented?",
+    "text": "When a new strain of flu swept through the small town of Westbrook, the local hospital was quickly overwhelmed. Within three weeks, beds had run out, and patients were being treated in corridors. An independent inquiry was set up to find out what had gone wrong. Its report, published last month, makes uncomfortable reading. According to the inquiry, the outbreak could have been contained much earlier. Warnings from a local doctor, who had noticed an unusual number of cases, should have been passed on to the regional health authority, but they were ignored for ten days. Stocks of protective equipment ought to have been checked regularly, yet some had expired years earlier. Vaccination rates in the town were lower than the national average, partly because of misinformation spread on social media. The report also praises the extraordinary efforts of nurses and volunteers, some of whom worked double shifts for weeks. It concludes that the crisis must not be seen simply as bad luck. 'Lessons must be learnt,' says the chair of the inquiry. 'The next outbreak is not a question of if, but when.' The hospital has since appointed an emergency planning officer, and the region is running a vaccination campaign.",
+    "word_count": 201
+  },
+  "grammar": {
+    "title_fr": "Modaux au passé et passif",
+    "explanation_fr": "Pour parler d'une possibilité ou d'une obligation passée non réalisée, on combine un modal avec have + participe passé. Au passif, on utilise modal + have been + participe passé : could have been contained, should have been passed on, ought to have been checked.",
+    "examples_en": [
+      "The outbreak could have been contained much earlier.",
+      "Warnings should have been passed on to the authority.",
+      "Stocks ought to have been checked regularly."
+    ],
+    "tip_fr": "Ought to have a le même sens que should have, avec un ton un peu plus formel."
+  },
+  "vocabulary": [
+    {
+      "word": "strain",
+      "part_of_speech": "n.",
+      "form_in_text": "strain",
+      "definition_en": "a particular type of a virus or disease",
+      "translation_fr": "souche",
+      "example_en": "A new strain of the virus was found."
+    },
+    {
+      "word": "sweep through",
+      "part_of_speech": "v.",
+      "form_in_text": "swept through",
+      "definition_en": "to spread quickly through a place",
+      "translation_fr": "se propager dans",
+      "example_en": "The fire swept through the forest."
+    },
+    {
+      "word": "overwhelmed",
+      "part_of_speech": "adj.",
+      "form_in_text": "overwhelmed",
+      "definition_en": "unable to cope because of too much work",
+      "translation_fr": "débordé, submergé",
+      "example_en": "The staff were overwhelmed."
+    },
+    {
+      "word": "corridor",
+      "part_of_speech": "n.",
+      "form_in_text": "corridors",
+      "definition_en": "a long passage inside a building",
+      "translation_fr": "couloir",
+      "example_en": "Her office is at the end of the corridor."
+    },
+    {
+      "word": "inquiry",
+      "part_of_speech": "n.",
+      "form_in_text": "inquiry",
+      "definition_en": "an official investigation",
+      "translation_fr": "enquête",
+      "example_en": "There will be a public inquiry."
+    },
+    {
+      "word": "outbreak",
+      "part_of_speech": "n.",
+      "form_in_text": "outbreak",
+      "definition_en": "the sudden start of a disease",
+      "translation_fr": "épidémie, foyer",
+      "example_en": "There was an outbreak of measles."
+    },
+    {
+      "word": "contain",
+      "part_of_speech": "v.",
+      "form_in_text": "contained",
+      "definition_en": "to stop something from spreading",
+      "translation_fr": "contenir, endiguer",
+      "example_en": "Firefighters contained the fire."
+    },
+    {
+      "word": "authority",
+      "part_of_speech": "n.",
+      "form_in_text": "authority",
+      "definition_en": "an official organisation with power",
+      "translation_fr": "autorité",
+      "example_en": "Contact the local health authority."
+    },
+    {
+      "word": "ought to",
+      "part_of_speech": "mod.",
+      "form_in_text": "ought to",
+      "definition_en": "should",
+      "translation_fr": "devrait",
+      "example_en": "You ought to see a doctor."
+    },
+    {
+      "word": "expire",
+      "part_of_speech": "v.",
+      "form_in_text": "expired",
+      "definition_en": "to no longer be valid after a date",
+      "translation_fr": "expirer, être périmé",
+      "example_en": "My passport has expired."
+    },
+    {
+      "word": "misinformation",
+      "part_of_speech": "n.",
+      "form_in_text": "misinformation",
+      "definition_en": "false information",
+      "translation_fr": "désinformation",
+      "example_en": "Misinformation spreads fast online."
+    },
+    {
+      "word": "praise",
+      "part_of_speech": "v.",
+      "form_in_text": "praises",
+      "definition_en": "to express admiration",
+      "translation_fr": "louer, saluer",
+      "example_en": "The manager praised her work."
+    },
+    {
+      "word": "double shift",
+      "part_of_speech": "n.",
+      "form_in_text": "double shifts",
+      "definition_en": "two work periods one after the other",
+      "translation_fr": "double garde",
+      "example_en": "Nurses worked double shifts."
+    },
+    {
+      "word": "appoint",
+      "part_of_speech": "v.",
+      "form_in_text": "appointed",
+      "definition_en": "to choose someone officially for a job",
+      "translation_fr": "nommer",
+      "example_en": "She was appointed director."
+    },
+    {
+      "word": "campaign",
+      "part_of_speech": "n.",
+      "form_in_text": "campaign",
+      "definition_en": "a series of actions with a goal",
+      "translation_fr": "campagne",
+      "example_en": "There's a campaign to reduce smoking."
+    }
+  ],
+  "speaking_prompts": [
+    "What lessons did your country learn from a recent health crisis?",
+    "Think of a problem in your town. What should have been done? What could have been done?",
+    "Describe the work of someone in the health sector.",
+    "Are we better prepared for the next pandemic? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When a new strain of flu swept through the small town of Westbrook, the local hospital was quickly overwhelmed."
+    },
+    {
+      "index": 2,
+      "text": "Within three weeks, beds had run out, and patients were being treated in corridors."
+    },
+    {
+      "index": 3,
+      "text": "An independent inquiry was set up to find out what had gone wrong."
+    },
+    {
+      "index": 4,
+      "text": "Its report, published last month, makes uncomfortable reading."
+    },
+    {
+      "index": 5,
+      "text": "According to the inquiry, the outbreak could have been contained much earlier."
+    },
+    {
+      "index": 6,
+      "text": "Warnings from a local doctor, who had noticed an unusual number of cases, should have been passed on to the regional health authority, but they were ignored for ten days."
+    },
+    {
+      "index": 7,
+      "text": "Stocks of protective equipment ought to have been checked regularly, yet some had expired years earlier."
+    },
+    {
+      "index": 8,
+      "text": "Vaccination rates in the town were lower than the national average, partly because of misinformation spread on social media."
+    },
+    {
+      "index": 9,
+      "text": "The report also praises the extraordinary efforts of nurses and volunteers, some of whom worked double shifts for weeks."
+    },
+    {
+      "index": 10,
+      "text": "It concludes that the crisis must not be seen simply as bad luck."
+    },
+    {
+      "index": 11,
+      "text": "'Lessons must be learnt,' says the chair of the inquiry."
+    },
+    {
+      "index": 12,
+      "text": "'The next outbreak is not a question of if, but when.'"
+    },
+    {
+      "index": 13,
+      "text": "The hospital has since appointed an emergency planning officer, and the region is running a vaccination campaign."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

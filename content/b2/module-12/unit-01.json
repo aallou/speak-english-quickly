@@ -1,0 +1,237 @@
+{
+  "level": "B2",
+  "module": 12,
+  "module_title_fr": "Rencontres et cultures",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m12-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "Never have I felt so welcome",
+  "theme_fr": "Découvrir l'hospitalité",
+  "passage": {
+    "title": "Never have I felt so welcome",
+    "text": "When Hannah set off to cycle across Iran alone, her friends and family were horrified. They had read alarming news reports and begged her to change her plans. Not only did she ignore their advice, but she also decided to stay with local families rather than in hotels, using an online hospitality network. Never had she experienced such generosity. On her second day, a farmer stopped his truck and insisted on carrying her bike to the next village, where his sister cooked her a feast. In Isfahan, a family she had met only an hour earlier gave her their best room and refused to accept any money. Strangers bought her tea, invited her to weddings and shared stories about their lives, their frustrations and their hopes. Hannah is careful not to romanticise her trip. She was aware of the political tensions and respected local customs, such as covering her hair in public. She also acknowledges that her experience as a foreign tourist was very different from the daily reality of many Iranians. Still, the journey changed her. 'Rarely have I felt so welcome anywhere,' she says. 'The news shows you governments. Travel shows you people. We are much more alike than we are led to believe.'",
+    "word_count": 206
+  },
+  "grammar": {
+    "title_fr": "L'inversion après un adverbe négatif",
+    "explanation_fr": "Dans un style soutenu ou pour insister, on peut placer un adverbe négatif ou restrictif en tête de phrase (never, rarely, seldom, not only, hardly, little). On inverse alors le sujet et l'auxiliaire, comme dans une question.",
+    "examples_en": [
+      "Never had she experienced such generosity.",
+      "Not only did she ignore their advice, but she also decided to stay with local families.",
+      "Rarely have I felt so welcome anywhere."
+    ],
+    "tip_fr": "Sans auxiliaire, on ajoute do, does ou did : Not only did she go."
+  },
+  "vocabulary": [
+    {
+      "word": "set off",
+      "part_of_speech": "v.",
+      "form_in_text": "set off",
+      "definition_en": "to start a journey",
+      "translation_fr": "partir, se mettre en route",
+      "example_en": "We set off at dawn."
+    },
+    {
+      "word": "horrified",
+      "part_of_speech": "adj.",
+      "form_in_text": "horrified",
+      "definition_en": "very shocked",
+      "translation_fr": "horrifié",
+      "example_en": "I was horrified by the news."
+    },
+    {
+      "word": "alarming",
+      "part_of_speech": "adj.",
+      "form_in_text": "alarming",
+      "definition_en": "causing worry or fear",
+      "translation_fr": "alarmant",
+      "example_en": "The situation is alarming."
+    },
+    {
+      "word": "beg",
+      "part_of_speech": "v.",
+      "form_in_text": "begged",
+      "definition_en": "to ask for something urgently",
+      "translation_fr": "supplier",
+      "example_en": "She begged him to stay."
+    },
+    {
+      "word": "hospitality",
+      "part_of_speech": "n.",
+      "form_in_text": "hospitality",
+      "definition_en": "friendly welcome to guests",
+      "translation_fr": "hospitalité",
+      "example_en": "Thank you for your hospitality."
+    },
+    {
+      "word": "generosity",
+      "part_of_speech": "n.",
+      "form_in_text": "generosity",
+      "definition_en": "the quality of giving freely",
+      "translation_fr": "générosité",
+      "example_en": "I was touched by her generosity."
+    },
+    {
+      "word": "insist on",
+      "part_of_speech": "v.",
+      "form_in_text": "insisted on",
+      "definition_en": "to demand firmly",
+      "translation_fr": "tenir à, insister pour",
+      "example_en": "He insisted on paying."
+    },
+    {
+      "word": "feast",
+      "part_of_speech": "n.",
+      "form_in_text": "feast",
+      "definition_en": "a large special meal",
+      "translation_fr": "festin",
+      "example_en": "They prepared a feast for the wedding."
+    },
+    {
+      "word": "romanticise",
+      "part_of_speech": "v.",
+      "form_in_text": "romanticise",
+      "definition_en": "to make something seem better than it is",
+      "translation_fr": "idéaliser",
+      "example_en": "Don't romanticise the past.",
+      "variant_us": "romanticize",
+      "variant_uk": "romanticise"
+    },
+    {
+      "word": "tension",
+      "part_of_speech": "n.",
+      "form_in_text": "tensions",
+      "definition_en": "a situation of conflict or nervousness",
+      "translation_fr": "tension",
+      "example_en": "There are tensions between the two countries."
+    },
+    {
+      "word": "custom",
+      "part_of_speech": "n.",
+      "form_in_text": "customs",
+      "definition_en": "a traditional way of behaving",
+      "translation_fr": "coutume",
+      "example_en": "It's a local custom to remove your shoes."
+    },
+    {
+      "word": "acknowledge",
+      "part_of_speech": "v.",
+      "form_in_text": "acknowledges",
+      "definition_en": "to accept that something is true",
+      "translation_fr": "reconnaître",
+      "example_en": "He acknowledged his mistake."
+    },
+    {
+      "word": "reality",
+      "part_of_speech": "n.",
+      "form_in_text": "reality",
+      "definition_en": "the real situation",
+      "translation_fr": "réalité",
+      "example_en": "The reality was very different."
+    },
+    {
+      "word": "rarely",
+      "part_of_speech": "adv.",
+      "form_in_text": "Rarely",
+      "definition_en": "not often",
+      "translation_fr": "rarement",
+      "example_en": "I rarely eat meat."
+    },
+    {
+      "word": "alike",
+      "part_of_speech": "adj.",
+      "form_in_text": "alike",
+      "definition_en": "similar",
+      "translation_fr": "semblable",
+      "example_en": "The two sisters are very alike."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever been surprised by the hospitality of strangers?",
+    "Tell me about an experience using inversion: Never have I… / Not only did I…",
+    "Describe a custom from another country that you admire.",
+    "Does the news give a fair image of other countries? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Hannah set off to cycle across Iran alone, her friends and family were horrified."
+    },
+    {
+      "index": 2,
+      "text": "They had read alarming news reports and begged her to change her plans."
+    },
+    {
+      "index": 3,
+      "text": "Not only did she ignore their advice, but she also decided to stay with local families rather than in hotels, using an online hospitality network."
+    },
+    {
+      "index": 4,
+      "text": "Never had she experienced such generosity."
+    },
+    {
+      "index": 5,
+      "text": "On her second day, a farmer stopped his truck and insisted on carrying her bike to the next village, where his sister cooked her a feast."
+    },
+    {
+      "index": 6,
+      "text": "In Isfahan, a family she had met only an hour earlier gave her their best room and refused to accept any money."
+    },
+    {
+      "index": 7,
+      "text": "Strangers bought her tea, invited her to weddings and shared stories about their lives, their frustrations and their hopes."
+    },
+    {
+      "index": 8,
+      "text": "Hannah is careful not to romanticise her trip."
+    },
+    {
+      "index": 9,
+      "text": "She was aware of the political tensions and respected local customs, such as covering her hair in public."
+    },
+    {
+      "index": 10,
+      "text": "She also acknowledges that her experience as a foreign tourist was very different from the daily reality of many Iranians."
+    },
+    {
+      "index": 11,
+      "text": "Still, the journey changed her."
+    },
+    {
+      "index": 12,
+      "text": "'Rarely have I felt so welcome anywhere,' she says."
+    },
+    {
+      "index": 13,
+      "text": "'The news shows you governments."
+    },
+    {
+      "index": 14,
+      "text": "Travel shows you people."
+    },
+    {
+      "index": 15,
+      "text": "We are much more alike than we are led to believe.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

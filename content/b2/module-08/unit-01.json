@@ -1,0 +1,235 @@
+{
+  "level": "B2",
+  "module": 8,
+  "module_title_fr": "Vie numérique",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m08-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "If only he would put the phone down",
+  "theme_fr": "Se plaindre du comportement des autres",
+  "passage": {
+    "title": "If only he would put the phone down",
+    "text": "Sophie and her husband, Mark, used to spend their evenings talking, cooking together or watching films. Over the past two years, things have changed. Mark, who works in sales, is constantly checking his phone, even during dinner. 'I wish you would put that thing down,' Sophie told him last week, when he answered an email in the middle of her story about her day. Mark apologised, but five minutes later he was scrolling again. He insists that he has to be available for clients, and that it's no use pretending otherwise in his industry. Sophie thinks it's become a habit he can't control. 'I wish he would admit it's a problem,' she told her sister. 'If only his company wouldn't expect him to answer at midnight.' Their teenage daughter, ironically, is the one who found a solution. She suggested a 'phone basket' by the front door, where all devices go from seven to nine every evening, including her own. The first week was tense. Mark kept wandering towards the basket, and he admits he couldn't help checking it once or twice. But after a month, the family noticed that conversations were longer and dinners calmer. 'There's no point in being connected to everyone,' Mark says, 'if you're disconnected from the people in the room.'",
+    "word_count": 214
+  },
+  "grammar": {
+    "title_fr": "Wish + would et expressions + -ing",
+    "explanation_fr": "I wish + sujet + would + base verbale exprime le souhait qu'une autre personne change de comportement, souvent avec agacement. If only + would a le même sens, plus fort. Certaines expressions sont suivies de -ing : it's no use, there's no point (in), can't help.",
+    "examples_en": [
+      "I wish you would put that thing down.",
+      "It's no use pretending otherwise.",
+      "He couldn't help checking it once or twice."
+    ],
+    "tip_fr": "On n'utilise pas I wish I would : pour soi-même, on dit I wish I could ou I wish I + prétérit."
+  },
+  "vocabulary": [
+    {
+      "word": "constantly",
+      "part_of_speech": "adv.",
+      "form_in_text": "constantly",
+      "definition_en": "all the time",
+      "translation_fr": "constamment",
+      "example_en": "The phone rings constantly."
+    },
+    {
+      "word": "scroll",
+      "part_of_speech": "v.",
+      "form_in_text": "scrolling",
+      "definition_en": "to move text or images up and down on a screen",
+      "translation_fr": "faire défiler",
+      "example_en": "I spent an hour scrolling through photos."
+    },
+    {
+      "word": "insist",
+      "part_of_speech": "v.",
+      "form_in_text": "insists",
+      "definition_en": "to say firmly that something is true or necessary",
+      "translation_fr": "insister, affirmer",
+      "example_en": "He insists that he is right."
+    },
+    {
+      "word": "available",
+      "part_of_speech": "adj.",
+      "form_in_text": "available",
+      "definition_en": "free to talk or do something",
+      "translation_fr": "disponible",
+      "example_en": "Are you available on Monday?"
+    },
+    {
+      "word": "it's no use",
+      "part_of_speech": "expr.",
+      "form_in_text": "it's no use",
+      "definition_en": "it is useless",
+      "translation_fr": "ça ne sert à rien de",
+      "example_en": "It's no use crying about it."
+    },
+    {
+      "word": "pretend",
+      "part_of_speech": "v.",
+      "form_in_text": "pretending",
+      "definition_en": "to behave as if something is true when it isn't",
+      "translation_fr": "faire semblant",
+      "example_en": "She pretended to be asleep."
+    },
+    {
+      "word": "industry",
+      "part_of_speech": "n.",
+      "form_in_text": "industry",
+      "definition_en": "a type of business",
+      "translation_fr": "secteur, industrie",
+      "example_en": "He works in the music industry."
+    },
+    {
+      "word": "if only",
+      "part_of_speech": "expr.",
+      "form_in_text": "If only",
+      "definition_en": "used to express a strong wish",
+      "translation_fr": "si seulement",
+      "example_en": "If only I had more time!"
+    },
+    {
+      "word": "ironically",
+      "part_of_speech": "adv.",
+      "form_in_text": "ironically",
+      "definition_en": "in a way that is the opposite of what you expect",
+      "translation_fr": "ironiquement",
+      "example_en": "Ironically, the fire station burned down."
+    },
+    {
+      "word": "basket",
+      "part_of_speech": "n.",
+      "form_in_text": "basket",
+      "definition_en": "a container made of woven material",
+      "translation_fr": "panier",
+      "example_en": "Put the fruit in the basket."
+    },
+    {
+      "word": "device",
+      "part_of_speech": "n.",
+      "form_in_text": "devices",
+      "definition_en": "a phone, tablet or computer",
+      "translation_fr": "appareil",
+      "example_en": "Switch off all devices."
+    },
+    {
+      "word": "tense",
+      "part_of_speech": "adj.",
+      "form_in_text": "tense",
+      "definition_en": "nervous and unable to relax",
+      "translation_fr": "tendu",
+      "example_en": "The atmosphere was tense."
+    },
+    {
+      "word": "wander",
+      "part_of_speech": "v.",
+      "form_in_text": "wandering",
+      "definition_en": "to walk slowly without a clear aim",
+      "translation_fr": "se promener, errer",
+      "example_en": "He wandered around the house."
+    },
+    {
+      "word": "can't help",
+      "part_of_speech": "expr.",
+      "form_in_text": "couldn't help",
+      "definition_en": "to be unable to stop yourself doing something",
+      "translation_fr": "ne pas pouvoir s'empêcher de",
+      "example_en": "I couldn't help laughing."
+    },
+    {
+      "word": "there's no point",
+      "part_of_speech": "expr.",
+      "form_in_text": "There's no point",
+      "definition_en": "it is useless",
+      "translation_fr": "ça ne sert à rien",
+      "example_en": "There's no point in waiting."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you think you use your phone too much?",
+    "Tell me three things you wish people around you would do or stop doing.",
+    "Describe a family rule about technology that you know.",
+    "Should companies be allowed to contact employees after working hours? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Sophie and her husband, Mark, used to spend their evenings talking, cooking together or watching films."
+    },
+    {
+      "index": 2,
+      "text": "Over the past two years, things have changed."
+    },
+    {
+      "index": 3,
+      "text": "Mark, who works in sales, is constantly checking his phone, even during dinner."
+    },
+    {
+      "index": 4,
+      "text": "'I wish you would put that thing down,' Sophie told him last week, when he answered an email in the middle of her story about her day."
+    },
+    {
+      "index": 5,
+      "text": "Mark apologised, but five minutes later he was scrolling again."
+    },
+    {
+      "index": 6,
+      "text": "He insists that he has to be available for clients, and that it's no use pretending otherwise in his industry."
+    },
+    {
+      "index": 7,
+      "text": "Sophie thinks it's become a habit he can't control."
+    },
+    {
+      "index": 8,
+      "text": "'I wish he would admit it's a problem,' she told her sister."
+    },
+    {
+      "index": 9,
+      "text": "'If only his company wouldn't expect him to answer at midnight.'"
+    },
+    {
+      "index": 10,
+      "text": "Their teenage daughter, ironically, is the one who found a solution."
+    },
+    {
+      "index": 11,
+      "text": "She suggested a 'phone basket' by the front door, where all devices go from seven to nine every evening, including her own."
+    },
+    {
+      "index": 12,
+      "text": "The first week was tense."
+    },
+    {
+      "index": 13,
+      "text": "Mark kept wandering towards the basket, and he admits he couldn't help checking it once or twice."
+    },
+    {
+      "index": 14,
+      "text": "But after a month, the family noticed that conversations were longer and dinners calmer."
+    },
+    {
+      "index": 15,
+      "text": "'There's no point in being connected to everyone,' Mark says, 'if you're disconnected from the people in the room.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "level": "B2",
+  "module": 11,
+  "module_title_fr": "Apprendre autrement",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m11-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Never too late to learn",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Never too late to learn",
+    "text": "My grandfather was a retired miner who had left school at fourteen. He always regretted not having studied, and he blamed himself for giving up so early. At seventy-two, he was supposed to be enjoying a quiet retirement. Instead, he enrolled on a history course at the local university. Some relatives accused him of wasting his pension, but he ignored them. His tutor congratulated him on his curiosity and encouraged him to draw on his own experience of the mining industry. At first, he struggled. He had never written an essay, and his first assessment came back covered in comments. He admitted to having felt ashamed. But he analysed his mistakes, joined a study group and learnt to collaborate with students fifty years younger. He didn't need to memorise facts; he needed to think critically. Two years later, he gave a speech at his graduation ceremony. 'I needn't have been so afraid,' he said. 'Learning doesn't stop at school, and failure doesn't define you. It's never too late to start.'",
+    "word_count": 170
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "retire",
+      "from_unit": 3
+    },
+    {
+      "word": "regret",
+      "from_unit": 2
+    },
+    {
+      "word": "blame",
+      "from_unit": 2
+    },
+    {
+      "word": "be supposed to",
+      "from_unit": 1
+    },
+    {
+      "word": "accuse",
+      "from_unit": 1
+    },
+    {
+      "word": "tutor",
+      "from_unit": 2
+    },
+    {
+      "word": "congratulate",
+      "from_unit": 1
+    },
+    {
+      "word": "draw on",
+      "from_unit": 3
+    },
+    {
+      "word": "struggle",
+      "from_unit": 2
+    },
+    {
+      "word": "assessment",
+      "from_unit": 1
+    },
+    {
+      "word": "admit to",
+      "from_unit": 2
+    },
+    {
+      "word": "ashamed",
+      "from_unit": 2
+    },
+    {
+      "word": "analyse",
+      "from_unit": 2
+    },
+    {
+      "word": "collaborate",
+      "from_unit": 1
+    },
+    {
+      "word": "memorise",
+      "from_unit": 2
+    },
+    {
+      "word": "speech",
+      "from_unit": 3
+    },
+    {
+      "word": "needn't have",
+      "from_unit": 3
+    },
+    {
+      "word": "define",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Verbes avec préposition",
+      "items": [
+        {
+          "sentence": "They accused him ___ wasting his money.",
+          "answer": "of"
+        },
+        {
+          "sentence": "His tutor congratulated him ___ his curiosity.",
+          "answer": "on"
+        }
+      ]
+    },
+    {
+      "point": "Le gérondif passé",
+      "items": [
+        {
+          "sentence": "He regretted not ___ studied.",
+          "answer": "having"
+        },
+        {
+          "sentence": "He admitted to ___ (feel) ashamed.",
+          "answer": "having felt"
+        }
+      ]
+    },
+    {
+      "point": "Didn't need to / needn't have",
+      "items": [
+        {
+          "sentence": "I ___ have been so afraid. (j'ai eu peur pour rien)",
+          "answer": "needn't"
+        },
+        {
+          "sentence": "He didn't need ___ memorise facts.",
+          "answer": "to"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a person who learnt something late in life. Use at least four words from this module.",
+    "Report three things people accused, blamed or thanked you for.",
+    "Describe the most useful thing you have learnt as an adult.",
+    "What should schools teach that they don't? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "My grandfather was a retired miner who had left school at fourteen."
+    },
+    {
+      "index": 2,
+      "text": "He always regretted not having studied, and he blamed himself for giving up so early."
+    },
+    {
+      "index": 3,
+      "text": "At seventy-two, he was supposed to be enjoying a quiet retirement."
+    },
+    {
+      "index": 4,
+      "text": "Instead, he enrolled on a history course at the local university."
+    },
+    {
+      "index": 5,
+      "text": "Some relatives accused him of wasting his pension, but he ignored them."
+    },
+    {
+      "index": 6,
+      "text": "His tutor congratulated him on his curiosity and encouraged him to draw on his own experience of the mining industry."
+    },
+    {
+      "index": 7,
+      "text": "At first, he struggled."
+    },
+    {
+      "index": 8,
+      "text": "He had never written an essay, and his first assessment came back covered in comments."
+    },
+    {
+      "index": 9,
+      "text": "He admitted to having felt ashamed."
+    },
+    {
+      "index": 10,
+      "text": "But he analysed his mistakes, joined a study group and learnt to collaborate with students fifty years younger."
+    },
+    {
+      "index": 11,
+      "text": "He didn't need to memorise facts; he needed to think critically."
+    },
+    {
+      "index": 12,
+      "text": "Two years later, he gave a speech at his graduation ceremony."
+    },
+    {
+      "index": 13,
+      "text": "'I needn't have been so afraid,' he said."
+    },
+    {
+      "index": 14,
+      "text": "'Learning doesn't stop at school, and failure doesn't define you."
+    },
+    {
+      "index": 15,
+      "text": "It's never too late to start.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,237 @@
+{
+  "level": "B2",
+  "module": 5,
+  "module_title_fr": "Argent et économie",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m05-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The cashless café",
+  "theme_fr": "Payer sans argent liquide",
+  "passage": {
+    "title": "The cashless café",
+    "text": "When Hugo opened his café in Stockholm, he decided not to accept cash at all. Customers pay by card or phone, and a small sign by the till explains why: fewer robberies, faster service and no trips to the bank. In Sweden, where fewer than one in ten purchases is now made with cash, hardly anyone complains. Some economists predict that the country will be completely cashless within a decade. Yet not everyone is enthusiastic. Last month, an elderly woman came in and tried to pay with coins. She had never used a bank card and didn't own a smartphone. Hugo was embarrassed and offered her a coffee for free, but the incident made him think. Critics argue that a cashless society excludes vulnerable groups, such as the elderly, the homeless and undocumented migrants. Others warn about privacy, since every digital payment leaves a trace that banks and governments can access. There are also concerns about resilience: what happens if the network breaks down? Partly in response to these worries, the Swedish government has introduced rules requiring banks to keep handling cash. Hugo has since changed his policy too. He now accepts cash from anyone who has no alternative. 'Progress is great,' he says, 'as long as nobody gets left behind.'",
+    "word_count": 211
+  },
+  "grammar": {
+    "title_fr": "Les pronoms et déterminants indéfinis",
+    "explanation_fr": "Anyone, anybody, no one, nobody, everyone, someone et hardly anyone s'accordent au singulier. Pour reprendre ces pronoms, on utilise souvent they, même pour une seule personne. Any dans une phrase affirmative veut dire « n'importe quel ».",
+    "examples_en": [
+      "Hardly anyone complains.",
+      "He now accepts cash from anyone who has no alternative.",
+      "As long as nobody gets left behind."
+    ],
+    "tip_fr": "On dit Everyone has their own opinion, avec un verbe au singulier mais their."
+  },
+  "vocabulary": [
+    {
+      "word": "cash",
+      "part_of_speech": "n.",
+      "form_in_text": "cash",
+      "definition_en": "money in coins or notes",
+      "translation_fr": "argent liquide",
+      "example_en": "Do you have any cash?"
+    },
+    {
+      "word": "till",
+      "part_of_speech": "n.",
+      "form_in_text": "till",
+      "definition_en": "the machine where money is kept in a shop",
+      "translation_fr": "caisse",
+      "example_en": "Please pay at the till.",
+      "variant_us": "register",
+      "variant_uk": "till"
+    },
+    {
+      "word": "robbery",
+      "part_of_speech": "n.",
+      "form_in_text": "robberies",
+      "definition_en": "the crime of stealing from a place",
+      "translation_fr": "vol, braquage",
+      "example_en": "There was a robbery at the bank."
+    },
+    {
+      "word": "purchase",
+      "part_of_speech": "n.",
+      "form_in_text": "purchases",
+      "definition_en": "something you buy",
+      "translation_fr": "achat",
+      "example_en": "Keep the receipt for your purchases."
+    },
+    {
+      "word": "economist",
+      "part_of_speech": "n.",
+      "form_in_text": "economists",
+      "definition_en": "an expert on the economy",
+      "translation_fr": "économiste",
+      "example_en": "Economists expect growth next year."
+    },
+    {
+      "word": "cashless",
+      "part_of_speech": "adj.",
+      "form_in_text": "cashless",
+      "definition_en": "using no physical money",
+      "translation_fr": "sans argent liquide",
+      "example_en": "We're moving towards a cashless society."
+    },
+    {
+      "word": "coin",
+      "part_of_speech": "n.",
+      "form_in_text": "coins",
+      "definition_en": "a small round piece of metal money",
+      "translation_fr": "pièce de monnaie",
+      "example_en": "I need coins for the parking meter."
+    },
+    {
+      "word": "incident",
+      "part_of_speech": "n.",
+      "form_in_text": "incident",
+      "definition_en": "an event, often an unpleasant one",
+      "translation_fr": "incident",
+      "example_en": "The police reported the incident."
+    },
+    {
+      "word": "exclude",
+      "part_of_speech": "v.",
+      "form_in_text": "excludes",
+      "definition_en": "to leave someone out",
+      "translation_fr": "exclure",
+      "example_en": "Nobody should be excluded."
+    },
+    {
+      "word": "vulnerable",
+      "part_of_speech": "adj.",
+      "form_in_text": "vulnerable",
+      "definition_en": "easily hurt or harmed",
+      "translation_fr": "vulnérable",
+      "example_en": "Children are vulnerable to scams."
+    },
+    {
+      "word": "privacy",
+      "part_of_speech": "n.",
+      "form_in_text": "privacy",
+      "definition_en": "the right to keep personal matters secret",
+      "translation_fr": "vie privée",
+      "example_en": "Apps should respect our privacy."
+    },
+    {
+      "word": "trace",
+      "part_of_speech": "n.",
+      "form_in_text": "trace",
+      "definition_en": "a sign that something existed or happened",
+      "translation_fr": "trace",
+      "example_en": "The thief left no trace."
+    },
+    {
+      "word": "resilience",
+      "part_of_speech": "n.",
+      "form_in_text": "resilience",
+      "definition_en": "the ability to recover from problems",
+      "translation_fr": "résilience",
+      "example_en": "The system needs more resilience."
+    },
+    {
+      "word": "as long as",
+      "part_of_speech": "conj.",
+      "form_in_text": "as long as",
+      "definition_en": "on condition that",
+      "translation_fr": "du moment que, à condition que",
+      "example_en": "You can borrow it as long as you return it."
+    },
+    {
+      "word": "leave behind",
+      "part_of_speech": "v.",
+      "form_in_text": "gets left behind",
+      "definition_en": "to fail to include someone in progress",
+      "translation_fr": "laisser de côté",
+      "example_en": "We must not leave the poorest behind."
+    }
+  ],
+  "speaking_prompts": [
+    "How do you usually pay for things?",
+    "Tell me what everyone, no one and hardly anyone does in your town.",
+    "Describe how payment has changed in your lifetime.",
+    "Should cash be protected by law? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Hugo opened his café in Stockholm, he decided not to accept cash at all."
+    },
+    {
+      "index": 2,
+      "text": "Customers pay by card or phone, and a small sign by the till explains why: fewer robberies, faster service and no trips to the bank."
+    },
+    {
+      "index": 3,
+      "text": "In Sweden, where fewer than one in ten purchases is now made with cash, hardly anyone complains."
+    },
+    {
+      "index": 4,
+      "text": "Some economists predict that the country will be completely cashless within a decade."
+    },
+    {
+      "index": 5,
+      "text": "Yet not everyone is enthusiastic."
+    },
+    {
+      "index": 6,
+      "text": "Last month, an elderly woman came in and tried to pay with coins."
+    },
+    {
+      "index": 7,
+      "text": "She had never used a bank card and didn't own a smartphone."
+    },
+    {
+      "index": 8,
+      "text": "Hugo was embarrassed and offered her a coffee for free, but the incident made him think."
+    },
+    {
+      "index": 9,
+      "text": "Critics argue that a cashless society excludes vulnerable groups, such as the elderly, the homeless and undocumented migrants."
+    },
+    {
+      "index": 10,
+      "text": "Others warn about privacy, since every digital payment leaves a trace that banks and governments can access."
+    },
+    {
+      "index": 11,
+      "text": "There are also concerns about resilience: what happens if the network breaks down?"
+    },
+    {
+      "index": 12,
+      "text": "Partly in response to these worries, the Swedish government has introduced rules requiring banks to keep handling cash."
+    },
+    {
+      "index": 13,
+      "text": "Hugo has since changed his policy too."
+    },
+    {
+      "index": 14,
+      "text": "He now accepts cash from anyone who has no alternative."
+    },
+    {
+      "index": 15,
+      "text": "'Progress is great,' he says, 'as long as nobody gets left behind.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

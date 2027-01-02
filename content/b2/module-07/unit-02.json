@@ -1,0 +1,237 @@
+{
+  "level": "B2",
+  "module": 7,
+  "module_title_fr": "Arts et créativité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m07-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Writer's block",
+  "theme_fr": "Retrouver l'inspiration",
+  "passage": {
+    "title": "Writer's block",
+    "text": "After her first novel became an unexpected bestseller, Ruth found herself unable to write a single page. For eighteen months, she sat at her desk every morning, staring at a blank screen as though it were a wall. Her publisher kept sending polite emails asking about the next book. Friends suggested she take a holiday, join a writing group or simply 'wait for inspiration', advice she found deeply irritating. The breakthrough came from an unlikely source. Her seven-year-old nephew, staying with her for a week, asked her to make up a bedtime story about a dragon who was afraid of fire. Ruth invented it on the spot, and the next night he demanded another episode. Without noticing, she had written twenty pages in a week. She realised that the pressure to repeat her success had paralysed her. Writing for a child who didn't care about reviews or sales reminded her why she had started in the first place. She did finish her second novel, which is, perhaps unsurprisingly, about a woman who rediscovers her imagination through a child. The dragon stories have also become a children's book. 'I used to think creativity was a gift,' she says. 'Now I think it's more like a muscle. It gets stiff if you only use it under pressure.'",
+    "word_count": 215
+  },
+  "grammar": {
+    "title_fr": "Le subjonctif et les verbes de suggestion",
+    "explanation_fr": "Après suggest, recommend, insist, demand ou it's important that, l'anglais soutenu utilise parfois la base verbale sans -s, même à la troisième personne : c'est le subjonctif. Dans la langue courante, on dit aussi suggest (that) she should take ou suggest taking.",
+    "examples_en": [
+      "Friends suggested she take a holiday.",
+      "Her nephew demanded another episode.",
+      "It's essential that a writer feel free."
+    ],
+    "tip_fr": "On ne dit jamais suggested her to take : après suggest, pas de complément + to."
+  },
+  "vocabulary": [
+    {
+      "word": "bestseller",
+      "part_of_speech": "n.",
+      "form_in_text": "bestseller",
+      "definition_en": "a book that sells a very large number of copies",
+      "translation_fr": "best-seller",
+      "example_en": "Her novel became a bestseller."
+    },
+    {
+      "word": "blank",
+      "part_of_speech": "adj.",
+      "form_in_text": "blank",
+      "definition_en": "with nothing written on it",
+      "translation_fr": "vide, blanc",
+      "example_en": "Start on a blank page."
+    },
+    {
+      "word": "publisher",
+      "part_of_speech": "n.",
+      "form_in_text": "publisher",
+      "definition_en": "a company that produces books",
+      "translation_fr": "éditeur",
+      "example_en": "The publisher accepted her manuscript."
+    },
+    {
+      "word": "inspiration",
+      "part_of_speech": "n.",
+      "form_in_text": "inspiration",
+      "definition_en": "a sudden good idea or the desire to create",
+      "translation_fr": "inspiration",
+      "example_en": "Nature is my greatest inspiration."
+    },
+    {
+      "word": "irritating",
+      "part_of_speech": "adj.",
+      "form_in_text": "irritating",
+      "definition_en": "annoying",
+      "translation_fr": "agaçant",
+      "example_en": "His laugh is really irritating."
+    },
+    {
+      "word": "breakthrough",
+      "part_of_speech": "n.",
+      "form_in_text": "breakthrough",
+      "definition_en": "an important development or discovery",
+      "translation_fr": "percée, déclic",
+      "example_en": "There was a breakthrough in the negotiations."
+    },
+    {
+      "word": "unlikely",
+      "part_of_speech": "adj.",
+      "form_in_text": "unlikely",
+      "definition_en": "not expected",
+      "translation_fr": "improbable, inattendu",
+      "example_en": "They became friends in unlikely circumstances."
+    },
+    {
+      "word": "nephew",
+      "part_of_speech": "n.",
+      "form_in_text": "nephew",
+      "definition_en": "the son of your brother or sister",
+      "translation_fr": "neveu",
+      "example_en": "My nephew is starting school."
+    },
+    {
+      "word": "make up",
+      "part_of_speech": "v.",
+      "form_in_text": "make up",
+      "definition_en": "to invent a story",
+      "translation_fr": "inventer",
+      "example_en": "He made up an excuse."
+    },
+    {
+      "word": "on the spot",
+      "part_of_speech": "expr.",
+      "form_in_text": "on the spot",
+      "definition_en": "immediately, without preparation",
+      "translation_fr": "sur-le-champ",
+      "example_en": "She answered on the spot."
+    },
+    {
+      "word": "demand",
+      "part_of_speech": "v.",
+      "form_in_text": "demanded",
+      "definition_en": "to ask for something very firmly",
+      "translation_fr": "exiger",
+      "example_en": "The customer demanded a refund."
+    },
+    {
+      "word": "paralyse",
+      "part_of_speech": "v.",
+      "form_in_text": "paralysed",
+      "definition_en": "to make someone unable to act",
+      "translation_fr": "paralyser",
+      "example_en": "Fear paralysed him.",
+      "variant_us": "paralyze",
+      "variant_uk": "paralyse"
+    },
+    {
+      "word": "in the first place",
+      "part_of_speech": "expr.",
+      "form_in_text": "in the first place",
+      "definition_en": "at the beginning, originally",
+      "translation_fr": "au départ",
+      "example_en": "Why did you choose this job in the first place?"
+    },
+    {
+      "word": "imagination",
+      "part_of_speech": "n.",
+      "form_in_text": "imagination",
+      "definition_en": "the ability to create pictures and ideas in your mind",
+      "translation_fr": "imagination",
+      "example_en": "Children have a wonderful imagination."
+    },
+    {
+      "word": "stiff",
+      "part_of_speech": "adj.",
+      "form_in_text": "stiff",
+      "definition_en": "hard to move",
+      "translation_fr": "raide, courbaturé",
+      "example_en": "My legs are stiff after the run."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever felt blocked when you had to create or write something?",
+    "Give a friend advice about creativity, using suggest, recommend and insist.",
+    "Describe a book or story you loved as a child.",
+    "Is creativity a gift or a skill that can be learnt? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "After her first novel became an unexpected bestseller, Ruth found herself unable to write a single page."
+    },
+    {
+      "index": 2,
+      "text": "For eighteen months, she sat at her desk every morning, staring at a blank screen as though it were a wall."
+    },
+    {
+      "index": 3,
+      "text": "Her publisher kept sending polite emails asking about the next book."
+    },
+    {
+      "index": 4,
+      "text": "Friends suggested she take a holiday, join a writing group or simply 'wait for inspiration', advice she found deeply irritating."
+    },
+    {
+      "index": 5,
+      "text": "The breakthrough came from an unlikely source."
+    },
+    {
+      "index": 6,
+      "text": "Her seven-year-old nephew, staying with her for a week, asked her to make up a bedtime story about a dragon who was afraid of fire."
+    },
+    {
+      "index": 7,
+      "text": "Ruth invented it on the spot, and the next night he demanded another episode."
+    },
+    {
+      "index": 8,
+      "text": "Without noticing, she had written twenty pages in a week."
+    },
+    {
+      "index": 9,
+      "text": "She realised that the pressure to repeat her success had paralysed her."
+    },
+    {
+      "index": 10,
+      "text": "Writing for a child who didn't care about reviews or sales reminded her why she had started in the first place."
+    },
+    {
+      "index": 11,
+      "text": "She did finish her second novel, which is, perhaps unsurprisingly, about a woman who rediscovers her imagination through a child."
+    },
+    {
+      "index": 12,
+      "text": "The dragon stories have also become a children's book."
+    },
+    {
+      "index": 13,
+      "text": "'I used to think creativity was a gift,' she says."
+    },
+    {
+      "index": 14,
+      "text": "'Now I think it's more like a muscle."
+    },
+    {
+      "index": 15,
+      "text": "It gets stiff if you only use it under pressure.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

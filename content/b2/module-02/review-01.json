@@ -1,0 +1,227 @@
+{
+  "level": "B2",
+  "module": 2,
+  "module_title_fr": "Travail et carrière",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m02-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "A different kind of career",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "A different kind of career",
+    "text": "It is estimated that most young people today will change careers at least five times. My cousin Nadia is a good example. After university, she joined a large insurance company, where she struggled with the intense pace and long commute. Within two years, she felt completely burnt out. On a whim, she took up photography and started posting her pictures online. To her surprise, she was flooded with requests from local businesses. For a while, she juggled both jobs, taking photos at weekends and occasionally during her lunch breaks. Her manager was reluctant to let her go part-time, but eventually agreed to a six-month trial. The results were striking: her side hustle became profitable far sooner than anyone expected. By next spring, she will have been working as a freelance photographer for three years. She admits that she isn't entitled to sick pay and that some months are financially stressful. 'Whatever happens,' she says, 'at the very least I'll never wonder what might have been.' Her long-term goal is to open a small studio, which is due to happen next year if everything goes to plan.",
+    "word_count": 186
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "estimate",
+      "from_unit": 3
+    },
+    {
+      "word": "insurance",
+      "from_unit": 2
+    },
+    {
+      "word": "struggle",
+      "from_unit": 1
+    },
+    {
+      "word": "intense",
+      "from_unit": 1
+    },
+    {
+      "word": "commute",
+      "from_unit": 2
+    },
+    {
+      "word": "burnt out",
+      "from_unit": 2
+    },
+    {
+      "word": "on a whim",
+      "from_unit": 2
+    },
+    {
+      "word": "take up",
+      "from_unit": 2
+    },
+    {
+      "word": "be flooded with",
+      "from_unit": 2
+    },
+    {
+      "word": "juggle",
+      "from_unit": 2
+    },
+    {
+      "word": "occasionally",
+      "from_unit": 2
+    },
+    {
+      "word": "reluctant",
+      "from_unit": 2
+    },
+    {
+      "word": "trial",
+      "from_unit": 1
+    },
+    {
+      "word": "striking",
+      "from_unit": 1
+    },
+    {
+      "word": "side hustle",
+      "from_unit": 2
+    },
+    {
+      "word": "profitable",
+      "from_unit": 1
+    },
+    {
+      "word": "be entitled to",
+      "from_unit": 3
+    },
+    {
+      "word": "financially",
+      "from_unit": 2
+    },
+    {
+      "word": "at the very least",
+      "from_unit": 3
+    },
+    {
+      "word": "long-term",
+      "from_unit": 2
+    },
+    {
+      "word": "be due to",
+      "from_unit": 1
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Futur antérieur",
+      "items": [
+        {
+          "sentence": "By next spring, she ___ (work) as a photographer for three years. (durée)",
+          "answer": "will have been working"
+        },
+        {
+          "sentence": "By 2030, she ___ (open) a studio.",
+          "answer": "will have opened"
+        }
+      ]
+    },
+    {
+      "point": "Whatever, whoever, wherever",
+      "items": [
+        {
+          "sentence": "___ happens, I'll never regret it.",
+          "answer": "Whatever"
+        },
+        {
+          "sentence": "She can work ___ she wants. (où que)",
+          "answer": "wherever"
+        }
+      ]
+    },
+    {
+      "point": "Le passif de rapport",
+      "items": [
+        {
+          "sentence": "People say she is talented. → She is said ___ talented.",
+          "answer": "to be"
+        },
+        {
+          "sentence": "People believe the company made a mistake. → It ___ believed that the company made a mistake.",
+          "answer": "is"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about someone who changed career. Use at least four words from this module.",
+    "What will you have achieved in ten years?",
+    "Describe the best or worst job you have had.",
+    "Is job security more important than job satisfaction? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "It is estimated that most young people today will change careers at least five times."
+    },
+    {
+      "index": 2,
+      "text": "My cousin Nadia is a good example."
+    },
+    {
+      "index": 3,
+      "text": "After university, she joined a large insurance company, where she struggled with the intense pace and long commute."
+    },
+    {
+      "index": 4,
+      "text": "Within two years, she felt completely burnt out."
+    },
+    {
+      "index": 5,
+      "text": "On a whim, she took up photography and started posting her pictures online."
+    },
+    {
+      "index": 6,
+      "text": "To her surprise, she was flooded with requests from local businesses."
+    },
+    {
+      "index": 7,
+      "text": "For a while, she juggled both jobs, taking photos at weekends and occasionally during her lunch breaks."
+    },
+    {
+      "index": 8,
+      "text": "Her manager was reluctant to let her go part-time, but eventually agreed to a six-month trial."
+    },
+    {
+      "index": 9,
+      "text": "The results were striking: her side hustle became profitable far sooner than anyone expected."
+    },
+    {
+      "index": 10,
+      "text": "By next spring, she will have been working as a freelance photographer for three years."
+    },
+    {
+      "index": 11,
+      "text": "She admits that she isn't entitled to sick pay and that some months are financially stressful."
+    },
+    {
+      "index": 12,
+      "text": "'Whatever happens,' she says, 'at the very least I'll never wonder what might have been.'"
+    },
+    {
+      "index": 13,
+      "text": "Her long-term goal is to open a small studio, which is due to happen next year if everything goes to plan."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

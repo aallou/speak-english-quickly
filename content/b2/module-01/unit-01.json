@@ -1,0 +1,235 @@
+{
+  "level": "B2",
+  "module": 1,
+  "module_title_fr": "Caractères",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m01-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The flatmate from hell",
+  "theme_fr": "Parler des habitudes agaçantes",
+  "passage": {
+    "title": "The flatmate from hell",
+    "text": "When Laura moved into a shared house in Bristol, she thought she had found the perfect flatmates. Within a month, she had changed her mind about one of them. Josh was charming and funny, but he was always borrowing her things without asking. Her shampoo kept disappearing, her phone charger would vanish for days, and she once found her favourite jumper on the back of his chair. He also tended to leave dirty dishes in the sink for days, claiming he would 'deal with them later'. Laura isn't the confrontational type, so at first she dropped hints. She would label her food, or leave a polite note on the fridge. Josh would apologise cheerfully and then carry on exactly as before. Eventually, she lost her temper after he used her last eggs on a Sunday morning. To her surprise, he looked genuinely embarrassed. It turned out that nobody had ever told him directly that his habits were annoying. His parents had always tidied up after him. Things have improved since then, although he still has a tendency to sing loudly in the shower at six in the morning. 'I can live with that,' Laura says. 'At least he's not singing in my jumper.'",
+    "word_count": 203
+  },
+  "grammar": {
+    "title_fr": "Habitudes agaçantes et tendances",
+    "explanation_fr": "Pour parler d'une habitude qui agace, on utilise always + présent continu (he's always borrowing), ou keep + -ing. Will et would + base verbale décrivent un comportement typique, au présent ou au passé. Tend to et have a tendency to expriment une tendance générale.",
+    "examples_en": [
+      "He was always borrowing her things without asking.",
+      "Her phone charger would vanish for days.",
+      "He tended to leave dirty dishes in the sink."
+    ],
+    "tip_fr": "Accentué à l'oral, will exprime l'exaspération : He WILL leave his socks everywhere !"
+  },
+  "vocabulary": [
+    {
+      "word": "shared house",
+      "part_of_speech": "n.",
+      "form_in_text": "shared house",
+      "definition_en": "a house where several unrelated people live",
+      "translation_fr": "colocation",
+      "example_en": "I lived in a shared house as a student."
+    },
+    {
+      "word": "change your mind",
+      "part_of_speech": "expr.",
+      "form_in_text": "changed her mind",
+      "definition_en": "to have a different opinion than before",
+      "translation_fr": "changer d'avis",
+      "example_en": "I was going to come, but I changed my mind."
+    },
+    {
+      "word": "charming",
+      "part_of_speech": "adj.",
+      "form_in_text": "charming",
+      "definition_en": "pleasant and attractive",
+      "translation_fr": "charmant",
+      "example_en": "He's a charming host."
+    },
+    {
+      "word": "borrow",
+      "part_of_speech": "v.",
+      "form_in_text": "borrowing",
+      "definition_en": "to take something temporarily with permission",
+      "translation_fr": "emprunter",
+      "example_en": "Can I borrow your car?"
+    },
+    {
+      "word": "vanish",
+      "part_of_speech": "v.",
+      "form_in_text": "vanish",
+      "definition_en": "to disappear suddenly",
+      "translation_fr": "disparaître",
+      "example_en": "My keys seem to vanish every morning."
+    },
+    {
+      "word": "tend to",
+      "part_of_speech": "v.",
+      "form_in_text": "tended to",
+      "definition_en": "to usually do something",
+      "translation_fr": "avoir tendance à",
+      "example_en": "I tend to eat too fast."
+    },
+    {
+      "word": "deal with",
+      "part_of_speech": "v.",
+      "form_in_text": "deal with",
+      "definition_en": "to take action to solve a problem",
+      "translation_fr": "s'occuper de, gérer",
+      "example_en": "I'll deal with the emails tomorrow."
+    },
+    {
+      "word": "confrontational",
+      "part_of_speech": "adj.",
+      "form_in_text": "confrontational",
+      "definition_en": "likely to argue or cause conflict",
+      "translation_fr": "conflictuel, qui aime l'affrontement",
+      "example_en": "She avoids confrontational situations."
+    },
+    {
+      "word": "drop a hint",
+      "part_of_speech": "expr.",
+      "form_in_text": "dropped hints",
+      "definition_en": "to suggest something indirectly",
+      "translation_fr": "faire des allusions",
+      "example_en": "She dropped hints about her birthday present."
+    },
+    {
+      "word": "label",
+      "part_of_speech": "v.",
+      "form_in_text": "label",
+      "definition_en": "to attach a piece of paper with information",
+      "translation_fr": "étiqueter",
+      "example_en": "Label your boxes before moving."
+    },
+    {
+      "word": "carry on",
+      "part_of_speech": "v.",
+      "form_in_text": "carry on",
+      "definition_en": "to continue",
+      "translation_fr": "continuer",
+      "example_en": "Carry on, I'm listening."
+    },
+    {
+      "word": "lose your temper",
+      "part_of_speech": "expr.",
+      "form_in_text": "lost her temper",
+      "definition_en": "to suddenly become very angry",
+      "translation_fr": "s'emporter",
+      "example_en": "He lost his temper with the children."
+    },
+    {
+      "word": "genuinely",
+      "part_of_speech": "adv.",
+      "form_in_text": "genuinely",
+      "definition_en": "really, sincerely",
+      "translation_fr": "sincèrement, vraiment",
+      "example_en": "She was genuinely surprised."
+    },
+    {
+      "word": "it turned out",
+      "part_of_speech": "expr.",
+      "form_in_text": "It turned out",
+      "definition_en": "it became known in the end",
+      "translation_fr": "il s'est avéré que",
+      "example_en": "It turned out that he was right."
+    },
+    {
+      "word": "tendency",
+      "part_of_speech": "n.",
+      "form_in_text": "tendency",
+      "definition_en": "a habit or likely way of behaving",
+      "translation_fr": "tendance",
+      "example_en": "He has a tendency to exaggerate."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever lived with someone who had annoying habits?",
+    "Describe someone's annoying habits, using always + -ing, keep + -ing and would.",
+    "Describe the ideal flatmate.",
+    "Is it better to say what annoys you immediately or to wait? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Laura moved into a shared house in Bristol, she thought she had found the perfect flatmates."
+    },
+    {
+      "index": 2,
+      "text": "Within a month, she had changed her mind about one of them."
+    },
+    {
+      "index": 3,
+      "text": "Josh was charming and funny, but he was always borrowing her things without asking."
+    },
+    {
+      "index": 4,
+      "text": "Her shampoo kept disappearing, her phone charger would vanish for days, and she once found her favourite jumper on the back of his chair."
+    },
+    {
+      "index": 5,
+      "text": "He also tended to leave dirty dishes in the sink for days, claiming he would 'deal with them later'."
+    },
+    {
+      "index": 6,
+      "text": "Laura isn't the confrontational type, so at first she dropped hints."
+    },
+    {
+      "index": 7,
+      "text": "She would label her food, or leave a polite note on the fridge."
+    },
+    {
+      "index": 8,
+      "text": "Josh would apologise cheerfully and then carry on exactly as before."
+    },
+    {
+      "index": 9,
+      "text": "Eventually, she lost her temper after he used her last eggs on a Sunday morning."
+    },
+    {
+      "index": 10,
+      "text": "To her surprise, he looked genuinely embarrassed."
+    },
+    {
+      "index": 11,
+      "text": "It turned out that nobody had ever told him directly that his habits were annoying."
+    },
+    {
+      "index": 12,
+      "text": "His parents had always tidied up after him."
+    },
+    {
+      "index": 13,
+      "text": "Things have improved since then, although he still has a tendency to sing loudly in the shower at six in the morning."
+    },
+    {
+      "index": 14,
+      "text": "'I can live with that,' Laura says."
+    },
+    {
+      "index": 15,
+      "text": "'At least he's not singing in my jumper.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

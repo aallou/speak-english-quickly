@@ -1,0 +1,225 @@
+{
+  "level": "B2",
+  "module": 5,
+  "module_title_fr": "Argent et économie",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m05-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "The price of fast fashion",
+  "theme_fr": "Comprendre le coût réel des choses",
+  "passage": {
+    "title": "The price of fast fashion",
+    "text": "A T-shirt that costs five euros in a high-street shop seems like a bargain. Yet, as the journalist Amara Diallo discovered while researching her latest documentary, someone, somewhere, is paying the real price. Diallo travelled to a garment factory in Bangladesh, where workers, most of whom are young women, sew for up to twelve hours a day for wages that barely cover their rent. She then visited a cotton farm where pesticides had contaminated the local water supply. Finally, she filmed a landfill in Ghana, where mountains of second-hand clothes from Europe, many of which had been worn only a handful of times, are dumped every week. The documentary, which was released last spring, provoked a wave of reactions. Several brands announced plans to improve conditions in their supply chains, although activists remain sceptical about promises that are rarely checked. Some viewers vowed to stop buying fast fashion altogether, while others admitted that ethical clothes are simply too expensive for them. Diallo understands this dilemma. 'I'm not asking people to feel guilty,' she explains. 'I'm asking them to buy less, to buy second-hand, and to ask questions. The cheapest clothes in the shop are never cheap for everyone.'",
+    "word_count": 198
+  },
+  "grammar": {
+    "title_fr": "Les relatives avec quantifieur",
+    "explanation_fr": "Dans une relative explicative, on peut combiner un quantifieur et of whom (personnes) ou of which (choses) : most of whom, many of which, some of whom, all of which. Cette structure est fréquente à l'écrit et dans les médias.",
+    "examples_en": [
+      "Workers, most of whom are young women, sew for up to twelve hours a day.",
+      "Second-hand clothes, many of which had been worn only a handful of times.",
+      "The documentary, which was released last spring, provoked reactions."
+    ],
+    "tip_fr": "On ne dit jamais most of who ni many of them dans une relative : c'est whom et which après of."
+  },
+  "vocabulary": [
+    {
+      "word": "high-street",
+      "part_of_speech": "adj.",
+      "form_in_text": "high-street",
+      "definition_en": "typical of ordinary shops in a town centre",
+      "translation_fr": "grand public (commerces)",
+      "example_en": "High-street shops are struggling.",
+      "variant_us": "main-street",
+      "variant_uk": "high-street"
+    },
+    {
+      "word": "bargain",
+      "part_of_speech": "n.",
+      "form_in_text": "bargain",
+      "definition_en": "something cheaper than usual",
+      "translation_fr": "bonne affaire",
+      "example_en": "This coat was a bargain."
+    },
+    {
+      "word": "garment",
+      "part_of_speech": "n.",
+      "form_in_text": "garment",
+      "definition_en": "a piece of clothing",
+      "translation_fr": "vêtement",
+      "example_en": "The factory produces garments for export."
+    },
+    {
+      "word": "wage",
+      "part_of_speech": "n.",
+      "form_in_text": "wages",
+      "definition_en": "money paid for work, usually weekly",
+      "translation_fr": "salaire",
+      "example_en": "Wages are very low in this sector."
+    },
+    {
+      "word": "cotton",
+      "part_of_speech": "n.",
+      "form_in_text": "cotton",
+      "definition_en": "a soft natural material from a plant",
+      "translation_fr": "coton",
+      "example_en": "This shirt is 100% cotton."
+    },
+    {
+      "word": "contaminate",
+      "part_of_speech": "v.",
+      "form_in_text": "contaminated",
+      "definition_en": "to make something dirty or poisonous",
+      "translation_fr": "contaminer",
+      "example_en": "The river was contaminated."
+    },
+    {
+      "word": "landfill",
+      "part_of_speech": "n.",
+      "form_in_text": "landfill",
+      "definition_en": "a place where rubbish is buried",
+      "translation_fr": "décharge",
+      "example_en": "Most plastic ends up in landfill."
+    },
+    {
+      "word": "a handful of",
+      "part_of_speech": "expr.",
+      "form_in_text": "a handful of",
+      "definition_en": "a small number of",
+      "translation_fr": "une poignée de",
+      "example_en": "Only a handful of people came."
+    },
+    {
+      "word": "dump",
+      "part_of_speech": "v.",
+      "form_in_text": "dumped",
+      "definition_en": "to get rid of something in a careless way",
+      "translation_fr": "déverser, jeter",
+      "example_en": "Waste was dumped in the river."
+    },
+    {
+      "word": "provoke",
+      "part_of_speech": "v.",
+      "form_in_text": "provoked",
+      "definition_en": "to cause a reaction",
+      "translation_fr": "provoquer",
+      "example_en": "His comment provoked anger."
+    },
+    {
+      "word": "supply chain",
+      "part_of_speech": "n.",
+      "form_in_text": "supply chains",
+      "definition_en": "the stages from production to sale",
+      "translation_fr": "chaîne d'approvisionnement",
+      "example_en": "The pandemic disrupted supply chains."
+    },
+    {
+      "word": "activist",
+      "part_of_speech": "n.",
+      "form_in_text": "activists",
+      "definition_en": "a person who campaigns for change",
+      "translation_fr": "militant",
+      "example_en": "Activists protested outside the shop."
+    },
+    {
+      "word": "vow",
+      "part_of_speech": "v.",
+      "form_in_text": "vowed",
+      "definition_en": "to promise seriously",
+      "translation_fr": "jurer, faire le serment",
+      "example_en": "He vowed never to return."
+    },
+    {
+      "word": "ethical",
+      "part_of_speech": "adj.",
+      "form_in_text": "ethical",
+      "definition_en": "morally right",
+      "translation_fr": "éthique",
+      "example_en": "She only buys ethical products."
+    },
+    {
+      "word": "dilemma",
+      "part_of_speech": "n.",
+      "form_in_text": "dilemma",
+      "definition_en": "a difficult choice between two options",
+      "translation_fr": "dilemme",
+      "example_en": "I'm facing a real dilemma."
+    }
+  ],
+  "speaking_prompts": [
+    "Where do most of your clothes come from?",
+    "Describe a group of people or things using most of whom, some of which.",
+    "Describe a documentary that changed the way you think.",
+    "Is fast fashion the consumer's fault or the brands' fault? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "A T-shirt that costs five euros in a high-street shop seems like a bargain."
+    },
+    {
+      "index": 2,
+      "text": "Yet, as the journalist Amara Diallo discovered while researching her latest documentary, someone, somewhere, is paying the real price."
+    },
+    {
+      "index": 3,
+      "text": "Diallo travelled to a garment factory in Bangladesh, where workers, most of whom are young women, sew for up to twelve hours a day for wages that barely cover their rent."
+    },
+    {
+      "index": 4,
+      "text": "She then visited a cotton farm where pesticides had contaminated the local water supply."
+    },
+    {
+      "index": 5,
+      "text": "Finally, she filmed a landfill in Ghana, where mountains of second-hand clothes from Europe, many of which had been worn only a handful of times, are dumped every week."
+    },
+    {
+      "index": 6,
+      "text": "The documentary, which was released last spring, provoked a wave of reactions."
+    },
+    {
+      "index": 7,
+      "text": "Several brands announced plans to improve conditions in their supply chains, although activists remain sceptical about promises that are rarely checked."
+    },
+    {
+      "index": 8,
+      "text": "Some viewers vowed to stop buying fast fashion altogether, while others admitted that ethical clothes are simply too expensive for them."
+    },
+    {
+      "index": 9,
+      "text": "Diallo understands this dilemma."
+    },
+    {
+      "index": 10,
+      "text": "'I'm not asking people to feel guilty,' she explains."
+    },
+    {
+      "index": 11,
+      "text": "'I'm asking them to buy less, to buy second-hand, and to ask questions."
+    },
+    {
+      "index": 12,
+      "text": "The cheapest clothes in the shop are never cheap for everyone.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

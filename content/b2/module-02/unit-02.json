@@ -1,0 +1,233 @@
+{
+  "level": "B2",
+  "module": 2,
+  "module_title_fr": "Travail et carrière",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m02-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The side hustle",
+  "theme_fr": "Mener un projet en parallèle",
+  "passage": {
+    "title": "The side hustle",
+    "text": "During the day, Kwame works as an accountant for an insurance company. In the evenings and at weekends, he runs a small online business selling handmade leather wallets. It started almost by accident. During the pandemic, he took up leatherwork as a hobby, posted a few photos online, and was flooded with orders from strangers. What started as a way to relax has become a serious side hustle, earning him almost a third of his salary. Juggling both jobs is not easy. He gets up at five to answer customer emails before his commute, and he spends most Saturdays in his garage workshop. His partner occasionally complains that she hardly sees him. Kwame admits that he sometimes feels burnt out, but he is reluctant to give up either job. 'The accountancy pays the mortgage,' he explains, 'but the wallets keep me sane. Whatever happens at the office, I know I'll come home and make something beautiful.' His long-term goal is to turn his side hustle into a full-time business, but only once it is financially secure. 'I'm not going to quit a stable job on a whim,' he says. 'Whoever told you to follow your passion probably had savings.'",
+    "word_count": 199
+  },
+  "grammar": {
+    "title_fr": "Whatever, whoever, wherever",
+    "explanation_fr": "Les mots en -ever signifient « n'importe quel(le)… » ou « quoi que, qui que, où que ». Ils introduisent une proposition et insistent sur le fait que ce détail ne change rien.",
+    "examples_en": [
+      "Whatever happens at the office, I know I'll come home and make something beautiful.",
+      "Whoever told you to follow your passion probably had savings.",
+      "He can work wherever he has his tools."
+    ],
+    "tip_fr": "On peut les utiliser seuls à l'oral, avec un ton un peu désinvolte : 'Tea or coffee?' 'Whatever.'"
+  },
+  "vocabulary": [
+    {
+      "word": "insurance",
+      "part_of_speech": "n.",
+      "form_in_text": "insurance",
+      "definition_en": "an agreement to pay money if something bad happens",
+      "translation_fr": "assurance",
+      "example_en": "Do you have travel insurance?"
+    },
+    {
+      "word": "by accident",
+      "part_of_speech": "expr.",
+      "form_in_text": "by accident",
+      "definition_en": "without planning it",
+      "translation_fr": "par hasard",
+      "example_en": "I found this café by accident."
+    },
+    {
+      "word": "pandemic",
+      "part_of_speech": "n.",
+      "form_in_text": "pandemic",
+      "definition_en": "a disease that spreads across many countries",
+      "translation_fr": "pandémie",
+      "example_en": "Many people worked from home during the pandemic."
+    },
+    {
+      "word": "take up",
+      "part_of_speech": "v.",
+      "form_in_text": "took up",
+      "definition_en": "to start a new hobby",
+      "translation_fr": "se mettre à",
+      "example_en": "She took up yoga last year."
+    },
+    {
+      "word": "be flooded with",
+      "part_of_speech": "expr.",
+      "form_in_text": "was flooded with",
+      "definition_en": "to receive a very large number of something",
+      "translation_fr": "être submergé de",
+      "example_en": "We were flooded with applications."
+    },
+    {
+      "word": "side hustle",
+      "part_of_speech": "n.",
+      "form_in_text": "side hustle",
+      "definition_en": "a job you do in addition to your main job",
+      "translation_fr": "activité complémentaire",
+      "example_en": "Her side hustle is selling cakes online."
+    },
+    {
+      "word": "juggle",
+      "part_of_speech": "v.",
+      "form_in_text": "Juggling",
+      "definition_en": "to manage several activities at the same time",
+      "translation_fr": "jongler avec",
+      "example_en": "She juggles work and family."
+    },
+    {
+      "word": "commute",
+      "part_of_speech": "n.",
+      "form_in_text": "commute",
+      "definition_en": "the regular journey to and from work",
+      "translation_fr": "trajet domicile-travail",
+      "example_en": "My commute takes an hour."
+    },
+    {
+      "word": "occasionally",
+      "part_of_speech": "adv.",
+      "form_in_text": "occasionally",
+      "definition_en": "sometimes, not often",
+      "translation_fr": "de temps en temps",
+      "example_en": "We occasionally go out for dinner."
+    },
+    {
+      "word": "burnt out",
+      "part_of_speech": "adj.",
+      "form_in_text": "burnt out",
+      "definition_en": "extremely tired because of too much work",
+      "translation_fr": "épuisé, en burn-out",
+      "example_en": "Many nurses feel burnt out.",
+      "variant_us": "burned out",
+      "variant_uk": "burnt out"
+    },
+    {
+      "word": "reluctant",
+      "part_of_speech": "adj.",
+      "form_in_text": "reluctant",
+      "definition_en": "not wanting to do something",
+      "translation_fr": "réticent",
+      "example_en": "He was reluctant to leave."
+    },
+    {
+      "word": "keep someone sane",
+      "part_of_speech": "expr.",
+      "form_in_text": "keep me sane",
+      "definition_en": "to stop someone from becoming stressed or crazy",
+      "translation_fr": "garder la tête hors de l'eau, préserver sa santé mentale",
+      "example_en": "Running keeps me sane."
+    },
+    {
+      "word": "long-term",
+      "part_of_speech": "adj.",
+      "form_in_text": "long-term",
+      "definition_en": "lasting or planned for a long time",
+      "translation_fr": "à long terme",
+      "example_en": "What are your long-term goals?"
+    },
+    {
+      "word": "financially",
+      "part_of_speech": "adv.",
+      "form_in_text": "financially",
+      "definition_en": "relating to money",
+      "translation_fr": "financièrement",
+      "example_en": "Are you financially independent?"
+    },
+    {
+      "word": "on a whim",
+      "part_of_speech": "expr.",
+      "form_in_text": "on a whim",
+      "definition_en": "suddenly, without careful thought",
+      "translation_fr": "sur un coup de tête",
+      "example_en": "We booked the trip on a whim."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you have a side project or a hobby that could become a job?",
+    "Complete: Whatever happens this year… / Wherever I live… / Whoever…",
+    "Describe a person who turned a hobby into a job.",
+    "Should people follow their passion or choose a safe job? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "During the day, Kwame works as an accountant for an insurance company."
+    },
+    {
+      "index": 2,
+      "text": "In the evenings and at weekends, he runs a small online business selling handmade leather wallets."
+    },
+    {
+      "index": 3,
+      "text": "It started almost by accident."
+    },
+    {
+      "index": 4,
+      "text": "During the pandemic, he took up leatherwork as a hobby, posted a few photos online, and was flooded with orders from strangers."
+    },
+    {
+      "index": 5,
+      "text": "What started as a way to relax has become a serious side hustle, earning him almost a third of his salary."
+    },
+    {
+      "index": 6,
+      "text": "Juggling both jobs is not easy."
+    },
+    {
+      "index": 7,
+      "text": "He gets up at five to answer customer emails before his commute, and he spends most Saturdays in his garage workshop."
+    },
+    {
+      "index": 8,
+      "text": "His partner occasionally complains that she hardly sees him."
+    },
+    {
+      "index": 9,
+      "text": "Kwame admits that he sometimes feels burnt out, but he is reluctant to give up either job."
+    },
+    {
+      "index": 10,
+      "text": "'The accountancy pays the mortgage,' he explains, 'but the wallets keep me sane."
+    },
+    {
+      "index": 11,
+      "text": "Whatever happens at the office, I know I'll come home and make something beautiful.'"
+    },
+    {
+      "index": 12,
+      "text": "His long-term goal is to turn his side hustle into a full-time business, but only once it is financially secure."
+    },
+    {
+      "index": 13,
+      "text": "'I'm not going to quit a stable job on a whim,' he says."
+    },
+    {
+      "index": 14,
+      "text": "'Whoever told you to follow your passion probably had savings.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

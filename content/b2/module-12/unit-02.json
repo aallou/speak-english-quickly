@@ -1,0 +1,231 @@
+{
+  "level": "B2",
+  "module": 12,
+  "module_title_fr": "Rencontres et cultures",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m12-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Culture shock",
+  "theme_fr": "Vivre un choc culturel",
+  "passage": {
+    "title": "Culture shock",
+    "text": "When Kenji moved from Osaka to Madrid to study architecture, he expected to miss Japanese food. What he hadn't anticipated was how disorienting everyday life would feel. No matter how hard he tried, he couldn't get used to dinner at ten in the evening. People stood much closer to him than he was used to, and they kissed him on both cheeks when they were introduced, which left him frozen with embarrassment. In class, students interrupted the professor to argue, something that would have been unthinkable at his university in Japan. For the first few months, Kenji felt exhausted and lonely, and he spent most evenings video-calling his family. Psychologists describe this phase as culture shock, and it is often followed by a period of adjustment. Slowly, Kenji began to adapt. A Spanish classmate took him under her wing, explaining unwritten rules and inviting him to long family lunches. He started to appreciate the spontaneity and warmth that had initially overwhelmed him. Whatever people say about Spanish punctuality, he says, they always make time for each other. Two years later, he is fluent in Spanish and has decided to stay. 'Going home for the summer was strange,' he admits. 'I'd become the one who stands too close.'",
+    "word_count": 207
+  },
+  "grammar": {
+    "title_fr": "No matter + mot interrogatif",
+    "explanation_fr": "No matter how / what / where / who / when signifie « peu importe comment / quoi / où / qui / quand ». Comme les mots en -ever, l'expression indique que la situation ne change pas le résultat.",
+    "examples_en": [
+      "No matter how hard he tried, he couldn't get used to dinner at ten.",
+      "Whatever people say about punctuality, they always make time.",
+      "No matter where he goes, he feels at home now."
+    ],
+    "tip_fr": "No matter how + adjectif ou adverbe équivaut à however : No matter how tired = however tired."
+  },
+  "vocabulary": [
+    {
+      "word": "anticipate",
+      "part_of_speech": "v.",
+      "form_in_text": "anticipated",
+      "definition_en": "to expect something before it happens",
+      "translation_fr": "anticiper, prévoir",
+      "example_en": "We didn't anticipate so many guests."
+    },
+    {
+      "word": "disorienting",
+      "part_of_speech": "adj.",
+      "form_in_text": "disorienting",
+      "definition_en": "making you confused about where you are",
+      "translation_fr": "déroutant",
+      "example_en": "The first days in a new city can be disorienting."
+    },
+    {
+      "word": "no matter",
+      "part_of_speech": "expr.",
+      "form_in_text": "No matter",
+      "definition_en": "regardless of",
+      "translation_fr": "peu importe",
+      "example_en": "No matter what happens, call me."
+    },
+    {
+      "word": "cheek",
+      "part_of_speech": "n.",
+      "form_in_text": "cheeks",
+      "definition_en": "the soft part of the face below the eyes",
+      "translation_fr": "joue",
+      "example_en": "She kissed him on the cheek."
+    },
+    {
+      "word": "frozen",
+      "part_of_speech": "adj.",
+      "form_in_text": "frozen",
+      "definition_en": "unable to move because of shock",
+      "translation_fr": "figé, paralysé",
+      "example_en": "He stood frozen in fear."
+    },
+    {
+      "word": "unthinkable",
+      "part_of_speech": "adj.",
+      "form_in_text": "unthinkable",
+      "definition_en": "impossible to imagine",
+      "translation_fr": "impensable",
+      "example_en": "A few years ago, this was unthinkable."
+    },
+    {
+      "word": "phase",
+      "part_of_speech": "n.",
+      "form_in_text": "phase",
+      "definition_en": "a stage in a process",
+      "translation_fr": "phase, étape",
+      "example_en": "It's just a phase."
+    },
+    {
+      "word": "culture shock",
+      "part_of_speech": "n.",
+      "form_in_text": "culture shock",
+      "definition_en": "confusion felt when living in a new culture",
+      "translation_fr": "choc culturel",
+      "example_en": "I experienced culture shock in Japan."
+    },
+    {
+      "word": "adjustment",
+      "part_of_speech": "n.",
+      "form_in_text": "adjustment",
+      "definition_en": "a small change to adapt",
+      "translation_fr": "adaptation, ajustement",
+      "example_en": "Moving abroad requires some adjustment."
+    },
+    {
+      "word": "take someone under your wing",
+      "part_of_speech": "expr.",
+      "form_in_text": "took him under her wing",
+      "definition_en": "to help and protect someone",
+      "translation_fr": "prendre sous son aile",
+      "example_en": "My colleague took me under her wing."
+    },
+    {
+      "word": "appreciate",
+      "part_of_speech": "v.",
+      "form_in_text": "appreciate",
+      "definition_en": "to recognise the value of something",
+      "translation_fr": "apprécier",
+      "example_en": "I appreciate your honesty."
+    },
+    {
+      "word": "spontaneity",
+      "part_of_speech": "n.",
+      "form_in_text": "spontaneity",
+      "definition_en": "acting naturally without planning",
+      "translation_fr": "spontanéité",
+      "example_en": "I love the spontaneity of children."
+    },
+    {
+      "word": "warmth",
+      "part_of_speech": "n.",
+      "form_in_text": "warmth",
+      "definition_en": "friendliness and kindness",
+      "translation_fr": "chaleur (humaine)",
+      "example_en": "We were touched by their warmth."
+    },
+    {
+      "word": "punctuality",
+      "part_of_speech": "n.",
+      "form_in_text": "punctuality",
+      "definition_en": "the habit of being on time",
+      "translation_fr": "ponctualité",
+      "example_en": "Punctuality is important in business."
+    },
+    {
+      "word": "fluent",
+      "part_of_speech": "adj.",
+      "form_in_text": "fluent",
+      "definition_en": "able to speak a language easily",
+      "translation_fr": "courant, qui parle couramment",
+      "example_en": "She's fluent in four languages."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever experienced culture shock?",
+    "Complete: No matter how…, I always… / Whatever happens,…",
+    "Describe an unwritten rule in your culture that surprises foreigners.",
+    "Is it possible to fully adapt to another culture? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Kenji moved from Osaka to Madrid to study architecture, he expected to miss Japanese food."
+    },
+    {
+      "index": 2,
+      "text": "What he hadn't anticipated was how disorienting everyday life would feel."
+    },
+    {
+      "index": 3,
+      "text": "No matter how hard he tried, he couldn't get used to dinner at ten in the evening."
+    },
+    {
+      "index": 4,
+      "text": "People stood much closer to him than he was used to, and they kissed him on both cheeks when they were introduced, which left him frozen with embarrassment."
+    },
+    {
+      "index": 5,
+      "text": "In class, students interrupted the professor to argue, something that would have been unthinkable at his university in Japan."
+    },
+    {
+      "index": 6,
+      "text": "For the first few months, Kenji felt exhausted and lonely, and he spent most evenings video-calling his family."
+    },
+    {
+      "index": 7,
+      "text": "Psychologists describe this phase as culture shock, and it is often followed by a period of adjustment."
+    },
+    {
+      "index": 8,
+      "text": "Slowly, Kenji began to adapt."
+    },
+    {
+      "index": 9,
+      "text": "A Spanish classmate took him under her wing, explaining unwritten rules and inviting him to long family lunches."
+    },
+    {
+      "index": 10,
+      "text": "He started to appreciate the spontaneity and warmth that had initially overwhelmed him."
+    },
+    {
+      "index": 11,
+      "text": "Whatever people say about Spanish punctuality, he says, they always make time for each other."
+    },
+    {
+      "index": 12,
+      "text": "Two years later, he is fluent in Spanish and has decided to stay."
+    },
+    {
+      "index": 13,
+      "text": "'Going home for the summer was strange,' he admits."
+    },
+    {
+      "index": 14,
+      "text": "'I'd become the one who stands too close.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

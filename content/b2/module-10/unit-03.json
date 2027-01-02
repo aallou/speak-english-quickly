@@ -1,0 +1,215 @@
+{
+  "level": "B2",
+  "module": 10,
+  "module_title_fr": "Planète et climat",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m10-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "The repair revolution",
+  "theme_fr": "Lutter contre l'obsolescence",
+  "passage": {
+    "title": "The repair revolution",
+    "text": "For years, Maria had replaced her phone every two years, not because it was broken, but because the battery died or a software update made it painfully slow. She assumed this was simply how technology worked. Then she discovered the concept of planned obsolescence, the accusation that some manufacturers deliberately design products with a limited lifespan to encourage consumers to buy new ones. While companies deny doing this intentionally, evidence of products that are difficult or impossible to repair is widespread: batteries glued in place, screws that require special tools, and spare parts that are unavailable or absurdly expensive. In response, a 'right to repair' movement has grown across Europe and the United States. The European Union has recently introduced rules requiring manufacturers to make spare parts available for several years and to design certain devices so that batteries can be replaced easily. France has gone further, obliging sellers to display a repairability score on electronic products. Maria now uses a phone that was designed to be repaired, and she replaced its battery herself last month in ten minutes. 'It feels like a small act of resistance,' she says. 'The greenest phone is the one you already own.'",
+    "word_count": 198
+  },
+  "grammar": {
+    "title_fr": "Les noms suivis d'une préposition",
+    "explanation_fr": "Certains noms sont suivis d'une préposition fixe : evidence of, demand for, reason for, accusation of, increase in, access to, solution to. Comme après un adjectif, un verbe qui suit la préposition prend la forme -ing.",
+    "examples_en": [
+      "Evidence of products that are difficult to repair is widespread.",
+      "The concept of planned obsolescence.",
+      "The right to repair."
+    ],
+    "tip_fr": "Attention : on dit a solution to a problem, jamais a solution of."
+  },
+  "vocabulary": [
+    {
+      "word": "painfully",
+      "part_of_speech": "adv.",
+      "form_in_text": "painfully",
+      "definition_en": "extremely, in an unpleasant way",
+      "translation_fr": "péniblement",
+      "example_en": "The internet is painfully slow."
+    },
+    {
+      "word": "planned obsolescence",
+      "part_of_speech": "n.",
+      "form_in_text": "planned obsolescence",
+      "definition_en": "making products that stop working after a short time",
+      "translation_fr": "obsolescence programmée",
+      "example_en": "Planned obsolescence is illegal in France."
+    },
+    {
+      "word": "accusation",
+      "part_of_speech": "n.",
+      "form_in_text": "accusation",
+      "definition_en": "a statement that someone has done something wrong",
+      "translation_fr": "accusation",
+      "example_en": "He denied the accusation."
+    },
+    {
+      "word": "manufacturer",
+      "part_of_speech": "n.",
+      "form_in_text": "manufacturers",
+      "definition_en": "a company that makes products",
+      "translation_fr": "fabricant",
+      "example_en": "The manufacturer recalled the cars."
+    },
+    {
+      "word": "lifespan",
+      "part_of_speech": "n.",
+      "form_in_text": "lifespan",
+      "definition_en": "the length of time something lasts",
+      "translation_fr": "durée de vie",
+      "example_en": "The average lifespan of a phone is three years."
+    },
+    {
+      "word": "intentionally",
+      "part_of_speech": "adv.",
+      "form_in_text": "intentionally",
+      "definition_en": "on purpose",
+      "translation_fr": "intentionnellement",
+      "example_en": "He didn't break it intentionally."
+    },
+    {
+      "word": "evidence",
+      "part_of_speech": "n.",
+      "form_in_text": "evidence",
+      "definition_en": "facts that prove something",
+      "translation_fr": "preuves",
+      "example_en": "There's no evidence that he was there."
+    },
+    {
+      "word": "widespread",
+      "part_of_speech": "adj.",
+      "form_in_text": "widespread",
+      "definition_en": "existing in many places",
+      "translation_fr": "répandu",
+      "example_en": "The problem is widespread."
+    },
+    {
+      "word": "glue",
+      "part_of_speech": "v.",
+      "form_in_text": "glued",
+      "definition_en": "to stick with glue",
+      "translation_fr": "coller",
+      "example_en": "The battery is glued inside."
+    },
+    {
+      "word": "spare part",
+      "part_of_speech": "n.",
+      "form_in_text": "spare parts",
+      "definition_en": "a piece that replaces a broken part",
+      "translation_fr": "pièce détachée",
+      "example_en": "It's hard to find spare parts for old cars."
+    },
+    {
+      "word": "absurdly",
+      "part_of_speech": "adv.",
+      "form_in_text": "absurdly",
+      "definition_en": "ridiculously",
+      "translation_fr": "absurdement",
+      "example_en": "The tickets were absurdly expensive."
+    },
+    {
+      "word": "oblige",
+      "part_of_speech": "v.",
+      "form_in_text": "obliging",
+      "definition_en": "to force someone by law",
+      "translation_fr": "obliger",
+      "example_en": "The law obliges shops to display prices."
+    },
+    {
+      "word": "display",
+      "part_of_speech": "v.",
+      "form_in_text": "display",
+      "definition_en": "to show something publicly",
+      "translation_fr": "afficher",
+      "example_en": "Shops must display their prices."
+    },
+    {
+      "word": "score",
+      "part_of_speech": "n.",
+      "form_in_text": "score",
+      "definition_en": "a number that shows quality or results",
+      "translation_fr": "note, indice",
+      "example_en": "The product has a high score."
+    },
+    {
+      "word": "resistance",
+      "part_of_speech": "n.",
+      "form_in_text": "resistance",
+      "definition_en": "refusal to accept something",
+      "translation_fr": "résistance",
+      "example_en": "There was resistance to the new rules."
+    }
+  ],
+  "speaking_prompts": [
+    "How long do you usually keep your phone or computer?",
+    "Use five nouns with prepositions (reason for, increase in, solution to…) to talk about the environment.",
+    "Describe an object you have repaired or tried to repair.",
+    "Should all products be designed to be repaired? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "For years, Maria had replaced her phone every two years, not because it was broken, but because the battery died or a software update made it painfully slow."
+    },
+    {
+      "index": 2,
+      "text": "She assumed this was simply how technology worked."
+    },
+    {
+      "index": 3,
+      "text": "Then she discovered the concept of planned obsolescence, the accusation that some manufacturers deliberately design products with a limited lifespan to encourage consumers to buy new ones."
+    },
+    {
+      "index": 4,
+      "text": "While companies deny doing this intentionally, evidence of products that are difficult or impossible to repair is widespread: batteries glued in place, screws that require special tools, and spare parts that are unavailable or absurdly expensive."
+    },
+    {
+      "index": 5,
+      "text": "In response, a 'right to repair' movement has grown across Europe and the United States."
+    },
+    {
+      "index": 6,
+      "text": "The European Union has recently introduced rules requiring manufacturers to make spare parts available for several years and to design certain devices so that batteries can be replaced easily."
+    },
+    {
+      "index": 7,
+      "text": "France has gone further, obliging sellers to display a repairability score on electronic products."
+    },
+    {
+      "index": 8,
+      "text": "Maria now uses a phone that was designed to be repaired, and she replaced its battery herself last month in ten minutes."
+    },
+    {
+      "index": 9,
+      "text": "'It feels like a small act of resistance,' she says."
+    },
+    {
+      "index": 10,
+      "text": "'The greenest phone is the one you already own.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

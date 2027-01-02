@@ -1,0 +1,229 @@
+{
+  "level": "B2",
+  "module": 4,
+  "module_title_fr": "Aventures",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m04-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "Lost in the desert",
+  "theme_fr": "Survivre à une situation extrême",
+  "passage": {
+    "title": "Lost in the desert",
+    "text": "Having spent months planning their trip, Lena and Marcus thought they were ready for anything. They had studied maps of the Namib desert, packed extra water and hired a reliable four-wheel drive. On the third day, however, a sandstorm struck without warning. Unable to see more than a few metres, Marcus drove off the track and the car got stuck in deep sand. Their phones had no signal. Remembering the advice of a local guide, they stayed with the vehicle rather than trying to walk for help. Realising that the heat would be their biggest enemy, they rationed their water strictly and rested in the shade of the car during the day. At night, temperatures dropped sharply, and they huddled together under a blanket. On the second morning, Lena spotted a cloud of dust on the horizon. Waving a bright orange jacket, she ran onto a small hill until the driver of a supply truck noticed her. Exhausted and sunburnt, they were taken to the nearest village. 'If we had left the car, we probably wouldn't be alive today,' Marcus says. Having survived the experience, they still travel, but they now carry a satellite phone everywhere they go.",
+    "word_count": 198
+  },
+  "grammar": {
+    "title_fr": "Les propositions participiales",
+    "explanation_fr": "On peut raccourcir une phrase en remplaçant un sujet + verbe par un participe. Le participe présent (-ing) exprime une action simultanée ou une cause. Having + participe passé exprime une action terminée avant l'action principale. Le sujet doit être le même dans les deux parties.",
+    "examples_en": [
+      "Having spent months planning their trip, they thought they were ready.",
+      "Remembering the advice of a local guide, they stayed with the vehicle.",
+      "Realising that the heat would be their biggest enemy, they rationed their water."
+    ],
+    "tip_fr": "Attention au « participe flottant » : Walking home, the rain started est faux, car ce n'est pas la pluie qui marche."
+  },
+  "vocabulary": [
+    {
+      "word": "desert",
+      "part_of_speech": "n.",
+      "form_in_text": "desert",
+      "definition_en": "a large dry area with very little rain",
+      "translation_fr": "désert",
+      "example_en": "The Sahara is the largest hot desert."
+    },
+    {
+      "word": "reliable",
+      "part_of_speech": "adj.",
+      "form_in_text": "reliable",
+      "definition_en": "that you can trust to work well",
+      "translation_fr": "fiable",
+      "example_en": "I need a reliable car."
+    },
+    {
+      "word": "four-wheel drive",
+      "part_of_speech": "n.",
+      "form_in_text": "four-wheel drive",
+      "definition_en": "a vehicle with power to all four wheels",
+      "translation_fr": "quatre-quatre",
+      "example_en": "You need a four-wheel drive in the mountains."
+    },
+    {
+      "word": "sandstorm",
+      "part_of_speech": "n.",
+      "form_in_text": "sandstorm",
+      "definition_en": "a strong wind carrying clouds of sand",
+      "translation_fr": "tempête de sable",
+      "example_en": "The sandstorm lasted hours."
+    },
+    {
+      "word": "strike",
+      "part_of_speech": "v.",
+      "form_in_text": "struck",
+      "definition_en": "(of a disaster) to happen suddenly",
+      "translation_fr": "frapper, survenir",
+      "example_en": "The storm struck at midnight."
+    },
+    {
+      "word": "track",
+      "part_of_speech": "n.",
+      "form_in_text": "track",
+      "definition_en": "a rough path or road",
+      "translation_fr": "piste",
+      "example_en": "Follow the track to the lake."
+    },
+    {
+      "word": "get stuck",
+      "part_of_speech": "v.",
+      "form_in_text": "got stuck",
+      "definition_en": "to be unable to move",
+      "translation_fr": "s'enliser, rester coincé",
+      "example_en": "We got stuck in traffic."
+    },
+    {
+      "word": "signal",
+      "part_of_speech": "n.",
+      "form_in_text": "signal",
+      "definition_en": "the connection a phone needs to work",
+      "translation_fr": "réseau, signal",
+      "example_en": "There's no signal in the mountains."
+    },
+    {
+      "word": "ration",
+      "part_of_speech": "v.",
+      "form_in_text": "rationed",
+      "definition_en": "to limit the amount of something used",
+      "translation_fr": "rationner",
+      "example_en": "They rationed the food."
+    },
+    {
+      "word": "shade",
+      "part_of_speech": "n.",
+      "form_in_text": "shade",
+      "definition_en": "an area protected from the sun",
+      "translation_fr": "ombre",
+      "example_en": "Let's sit in the shade."
+    },
+    {
+      "word": "sharply",
+      "part_of_speech": "adv.",
+      "form_in_text": "sharply",
+      "definition_en": "suddenly and by a large amount",
+      "translation_fr": "brusquement, fortement",
+      "example_en": "Prices rose sharply."
+    },
+    {
+      "word": "huddle",
+      "part_of_speech": "v.",
+      "form_in_text": "huddled",
+      "definition_en": "to stay close together for warmth or safety",
+      "translation_fr": "se blottir",
+      "example_en": "The children huddled around the fire."
+    },
+    {
+      "word": "spot",
+      "part_of_speech": "v.",
+      "form_in_text": "spotted",
+      "definition_en": "to notice something that is hard to see",
+      "translation_fr": "repérer",
+      "example_en": "I spotted a deer in the forest."
+    },
+    {
+      "word": "horizon",
+      "part_of_speech": "n.",
+      "form_in_text": "horizon",
+      "definition_en": "the line where the earth and sky seem to meet",
+      "translation_fr": "horizon",
+      "example_en": "The sun disappeared below the horizon."
+    },
+    {
+      "word": "sunburnt",
+      "part_of_speech": "adj.",
+      "form_in_text": "sunburnt",
+      "definition_en": "with skin made red by the sun",
+      "translation_fr": "brûlé par le soleil",
+      "example_en": "He came back from the beach sunburnt.",
+      "variant_us": "sunburned",
+      "variant_uk": "sunburnt"
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever been in a dangerous situation while travelling?",
+    "Tell me about a trip, using participle clauses: Having arrived… / Feeling tired…",
+    "Describe the most extreme landscape you have seen.",
+    "Is adventure travel worth the risk? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Having spent months planning their trip, Lena and Marcus thought they were ready for anything."
+    },
+    {
+      "index": 2,
+      "text": "They had studied maps of the Namib desert, packed extra water and hired a reliable four-wheel drive."
+    },
+    {
+      "index": 3,
+      "text": "On the third day, however, a sandstorm struck without warning."
+    },
+    {
+      "index": 4,
+      "text": "Unable to see more than a few metres, Marcus drove off the track and the car got stuck in deep sand."
+    },
+    {
+      "index": 5,
+      "text": "Their phones had no signal."
+    },
+    {
+      "index": 6,
+      "text": "Remembering the advice of a local guide, they stayed with the vehicle rather than trying to walk for help."
+    },
+    {
+      "index": 7,
+      "text": "Realising that the heat would be their biggest enemy, they rationed their water strictly and rested in the shade of the car during the day."
+    },
+    {
+      "index": 8,
+      "text": "At night, temperatures dropped sharply, and they huddled together under a blanket."
+    },
+    {
+      "index": 9,
+      "text": "On the second morning, Lena spotted a cloud of dust on the horizon."
+    },
+    {
+      "index": 10,
+      "text": "Waving a bright orange jacket, she ran onto a small hill until the driver of a supply truck noticed her."
+    },
+    {
+      "index": 11,
+      "text": "Exhausted and sunburnt, they were taken to the nearest village."
+    },
+    {
+      "index": 12,
+      "text": "'If we had left the car, we probably wouldn't be alive today,' Marcus says."
+    },
+    {
+      "index": 13,
+      "text": "Having survived the experience, they still travel, but they now carry a satellite phone everywhere they go."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

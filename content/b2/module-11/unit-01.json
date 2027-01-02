@@ -1,0 +1,239 @@
+{
+  "level": "B2",
+  "module": 11,
+  "module_title_fr": "Apprendre autrement",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m11-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The school without grades",
+  "theme_fr": "Évaluer sans notes",
+  "passage": {
+    "title": "The school without grades",
+    "text": "At a secondary school in Helsinki, students never receive numerical grades before the age of fourteen. Instead, teachers write detailed comments on what each student has done well and what they need to work on. Students are also supposed to assess their own work and set personal goals every term. When the system was introduced, some parents accused the school of lowering standards. They worried that without grades, children would lose motivation and that they themselves would have no way of knowing how their children were doing. The head teacher, Mr Virtanen, congratulated the parents on their concern but invited them to observe lessons for a week. What they saw surprised many of them. Students who had previously been anxious about tests were asking more questions and taking more risks. Mistakes were treated as part of learning rather than as failures. Research on assessment suggests that grades can sometimes discourage weaker students and encourage stronger ones to compete rather than collaborate. However, critics point out that universities and employers still rely on grades, and students will eventually have to face them. Mr Virtanen doesn't deny this. 'We're not against evaluation,' he says. 'We're against reducing a child to a number. Children aren't allowed to fail here; they're encouraged to.'",
+    "word_count": 209
+  },
+  "grammar": {
+    "title_fr": "Verbes introducteurs avec préposition",
+    "explanation_fr": "Certains verbes introducteurs sont suivis d'un complément et d'une préposition fixe, puis d'un nom ou d'un verbe en -ing : accuse someone of, blame someone for, congratulate someone on, thank someone for, warn someone about. Be supposed to exprime ce qui est prévu ou attendu ; be allowed to, ce qui est permis.",
+    "examples_en": [
+      "Some parents accused the school of lowering standards.",
+      "The head teacher congratulated the parents on their concern.",
+      "Students are supposed to assess their own work."
+    ],
+    "tip_fr": "On dit he accused me of lying, jamais he accused me to lie."
+  },
+  "vocabulary": [
+    {
+      "word": "secondary school",
+      "part_of_speech": "n.",
+      "form_in_text": "secondary school",
+      "definition_en": "a school for children aged about 11 to 18",
+      "translation_fr": "collège, lycée",
+      "example_en": "She teaches at a secondary school.",
+      "variant_us": "high school",
+      "variant_uk": "secondary school"
+    },
+    {
+      "word": "grade",
+      "part_of_speech": "n.",
+      "form_in_text": "grades",
+      "definition_en": "a mark given for school work",
+      "translation_fr": "note",
+      "example_en": "She always gets good grades."
+    },
+    {
+      "word": "numerical",
+      "part_of_speech": "adj.",
+      "form_in_text": "numerical",
+      "definition_en": "expressed in numbers",
+      "translation_fr": "numérique, chiffré",
+      "example_en": "The results are given in numerical form."
+    },
+    {
+      "word": "be supposed to",
+      "part_of_speech": "expr.",
+      "form_in_text": "supposed to",
+      "definition_en": "to be expected to do something",
+      "translation_fr": "être censé",
+      "example_en": "You're supposed to wear a uniform."
+    },
+    {
+      "word": "assess",
+      "part_of_speech": "v.",
+      "form_in_text": "assess",
+      "definition_en": "to judge the quality of something",
+      "translation_fr": "évaluer",
+      "example_en": "Teachers assess students every term."
+    },
+    {
+      "word": "term",
+      "part_of_speech": "n.",
+      "form_in_text": "term",
+      "definition_en": "one of the periods of the school year",
+      "translation_fr": "trimestre",
+      "example_en": "The summer term starts in April."
+    },
+    {
+      "word": "accuse",
+      "part_of_speech": "v.",
+      "form_in_text": "accused",
+      "definition_en": "to say someone has done something wrong",
+      "translation_fr": "accuser",
+      "example_en": "She accused him of lying."
+    },
+    {
+      "word": "standards",
+      "part_of_speech": "n.",
+      "form_in_text": "standards",
+      "definition_en": "a level of quality",
+      "translation_fr": "niveau, exigences",
+      "example_en": "The hotel has high standards."
+    },
+    {
+      "word": "head teacher",
+      "part_of_speech": "n.",
+      "form_in_text": "head teacher",
+      "definition_en": "the person in charge of a school",
+      "translation_fr": "directeur d'école",
+      "example_en": "The head teacher spoke to the parents.",
+      "variant_us": "principal",
+      "variant_uk": "head teacher"
+    },
+    {
+      "word": "congratulate",
+      "part_of_speech": "v.",
+      "form_in_text": "congratulated",
+      "definition_en": "to praise someone for an achievement",
+      "translation_fr": "féliciter",
+      "example_en": "I congratulated her on her new job."
+    },
+    {
+      "word": "observe",
+      "part_of_speech": "v.",
+      "form_in_text": "observe",
+      "definition_en": "to watch carefully",
+      "translation_fr": "observer",
+      "example_en": "Scientists observe animal behaviour."
+    },
+    {
+      "word": "assessment",
+      "part_of_speech": "n.",
+      "form_in_text": "assessment",
+      "definition_en": "the process of judging work or ability",
+      "translation_fr": "évaluation",
+      "example_en": "Continuous assessment replaced exams."
+    },
+    {
+      "word": "collaborate",
+      "part_of_speech": "v.",
+      "form_in_text": "collaborate",
+      "definition_en": "to work together",
+      "translation_fr": "collaborer",
+      "example_en": "The two teams collaborated on the project."
+    },
+    {
+      "word": "rely on",
+      "part_of_speech": "v.",
+      "form_in_text": "rely on",
+      "definition_en": "to depend on",
+      "translation_fr": "dépendre de, compter sur",
+      "example_en": "I rely on my phone for everything."
+    },
+    {
+      "word": "be allowed to",
+      "part_of_speech": "expr.",
+      "form_in_text": "allowed to",
+      "definition_en": "to have permission",
+      "translation_fr": "avoir le droit de",
+      "example_en": "You're not allowed to smoke here."
+    }
+  ],
+  "speaking_prompts": [
+    "Did you get grades at school? How did they make you feel?",
+    "Report three things someone accused, thanked or congratulated you on.",
+    "Describe the best teacher you had.",
+    "Should schools stop giving grades? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "At a secondary school in Helsinki, students never receive numerical grades before the age of fourteen."
+    },
+    {
+      "index": 2,
+      "text": "Instead, teachers write detailed comments on what each student has done well and what they need to work on."
+    },
+    {
+      "index": 3,
+      "text": "Students are also supposed to assess their own work and set personal goals every term."
+    },
+    {
+      "index": 4,
+      "text": "When the system was introduced, some parents accused the school of lowering standards."
+    },
+    {
+      "index": 5,
+      "text": "They worried that without grades, children would lose motivation and that they themselves would have no way of knowing how their children were doing."
+    },
+    {
+      "index": 6,
+      "text": "The head teacher, Mr Virtanen, congratulated the parents on their concern but invited them to observe lessons for a week."
+    },
+    {
+      "index": 7,
+      "text": "What they saw surprised many of them."
+    },
+    {
+      "index": 8,
+      "text": "Students who had previously been anxious about tests were asking more questions and taking more risks."
+    },
+    {
+      "index": 9,
+      "text": "Mistakes were treated as part of learning rather than as failures."
+    },
+    {
+      "index": 10,
+      "text": "Research on assessment suggests that grades can sometimes discourage weaker students and encourage stronger ones to compete rather than collaborate."
+    },
+    {
+      "index": 11,
+      "text": "However, critics point out that universities and employers still rely on grades, and students will eventually have to face them."
+    },
+    {
+      "index": 12,
+      "text": "Mr Virtanen doesn't deny this."
+    },
+    {
+      "index": 13,
+      "text": "'We're not against evaluation,' he says."
+    },
+    {
+      "index": 14,
+      "text": "'We're against reducing a child to a number."
+    },
+    {
+      "index": 15,
+      "text": "Children aren't allowed to fail here; they're encouraged to.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

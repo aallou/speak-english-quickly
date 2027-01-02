@@ -1,0 +1,211 @@
+{
+  "level": "B2",
+  "module": 6,
+  "module_title_fr": "Santé et science",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m06-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "A lesson in health",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "A lesson in health",
+    "text": "Last winter, my grandmother, who suffers from chronic heart problems, was taken to hospital after a fall. The hospital, overwhelmed by a flu outbreak, had patients waiting in corridors. Her doctor, to whom we are very grateful, referred her to a specialist. Tests revealed that she had been given the wrong pills for months, and the side effects had caused her dizziness. An inquiry found that her records should have been checked more carefully, and that the mistake could have been prevented. Patients affected by the same error received letters of apology. Meanwhile, my grandmother made a remarkable recovery. She was prescribed a new treatment, and a nurse gave her plenty of reassurance. She now takes her pills as part of a morning ritual with herbal tea. 'Half of it is the medicine,' she jokes, 'and half is the placebo effect.' The experience taught our family how delicate the balance is between trusting doctors and asking questions, and we now always bring a list of her medicines to every appointment.",
+    "word_count": 170
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "chronic",
+      "from_unit": 2
+    },
+    {
+      "word": "overwhelmed",
+      "from_unit": 3
+    },
+    {
+      "word": "outbreak",
+      "from_unit": 3
+    },
+    {
+      "word": "corridor",
+      "from_unit": 3
+    },
+    {
+      "word": "grateful",
+      "from_unit": 1
+    },
+    {
+      "word": "refer",
+      "from_unit": 1
+    },
+    {
+      "word": "reveal",
+      "from_unit": 1
+    },
+    {
+      "word": "pill",
+      "from_unit": 2
+    },
+    {
+      "word": "side effect",
+      "from_unit": 2
+    },
+    {
+      "word": "inquiry",
+      "from_unit": 3
+    },
+    {
+      "word": "could have been",
+      "from_unit": 3
+    },
+    {
+      "word": "prevent",
+      "from_unit": 3
+    },
+    {
+      "word": "remarkable",
+      "from_unit": 1
+    },
+    {
+      "word": "prescribe",
+      "from_unit": 1
+    },
+    {
+      "word": "reassurance",
+      "from_unit": 2
+    },
+    {
+      "word": "ritual",
+      "from_unit": 2
+    },
+    {
+      "word": "herbal tea",
+      "from_unit": 1
+    },
+    {
+      "word": "placebo effect",
+      "from_unit": 2
+    },
+    {
+      "word": "delicate",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Relatives avec préposition",
+      "items": [
+        {
+          "sentence": "The doctor, ___ whom we are grateful, was kind.",
+          "answer": "to"
+        },
+        {
+          "sentence": "It's a condition ___ which breathing stops.",
+          "answer": "in"
+        }
+      ]
+    },
+    {
+      "point": "Relatives réduites",
+      "items": [
+        {
+          "sentence": "Patients who were affected by the error received letters. → Patients ___ by the error received letters.",
+          "answer": "affected"
+        },
+        {
+          "sentence": "People who suffer from insomnia → People ___ from insomnia",
+          "answer": "suffering"
+        }
+      ]
+    },
+    {
+      "point": "Modaux au passé passif",
+      "items": [
+        {
+          "sentence": "The records ___ have been checked. (il aurait fallu)",
+          "answer": "should"
+        },
+        {
+          "sentence": "The mistake could have ___ prevented.",
+          "answer": "been"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about an experience with the health system. Use at least four words from this module.",
+    "Describe a mistake that could have been avoided, using passive past modals.",
+    "Describe a health habit you would like to adopt.",
+    "Should we trust science or our own experience more? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last winter, my grandmother, who suffers from chronic heart problems, was taken to hospital after a fall."
+    },
+    {
+      "index": 2,
+      "text": "The hospital, overwhelmed by a flu outbreak, had patients waiting in corridors."
+    },
+    {
+      "index": 3,
+      "text": "Her doctor, to whom we are very grateful, referred her to a specialist."
+    },
+    {
+      "index": 4,
+      "text": "Tests revealed that she had been given the wrong pills for months, and the side effects had caused her dizziness."
+    },
+    {
+      "index": 5,
+      "text": "An inquiry found that her records should have been checked more carefully, and that the mistake could have been prevented."
+    },
+    {
+      "index": 6,
+      "text": "Patients affected by the same error received letters of apology."
+    },
+    {
+      "index": 7,
+      "text": "Meanwhile, my grandmother made a remarkable recovery."
+    },
+    {
+      "index": 8,
+      "text": "She was prescribed a new treatment, and a nurse gave her plenty of reassurance."
+    },
+    {
+      "index": 9,
+      "text": "She now takes her pills as part of a morning ritual with herbal tea."
+    },
+    {
+      "index": 10,
+      "text": "'Half of it is the medicine,' she jokes, 'and half is the placebo effect.'"
+    },
+    {
+      "index": 11,
+      "text": "The experience taught our family how delicate the balance is between trusting doctors and asking questions, and we now always bring a list of her medicines to every appointment."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

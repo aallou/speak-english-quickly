@@ -1,0 +1,231 @@
+{
+  "level": "B2",
+  "module": 8,
+  "module_title_fr": "Vie numérique",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m08-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Deepfake",
+  "theme_fr": "Se méfier des images",
+  "passage": {
+    "title": "Deepfake",
+    "text": "Last autumn, a video of a well-known politician appeared online in which she seemed to admit accepting bribes. Within hours, it had been viewed millions of times and shared by several news websites. There was only one problem: it was entirely fake. The video had been created using artificial intelligence, which can now generate realistic footage of real people saying things they have never said. Experts call these videos 'deepfakes'. By the time the politician's team had proved that the video was fabricated, the damage was done. Many people who saw the original clip never saw the correction. Will deepfakes make it impossible to trust what we see? Some researchers think so. Others believe not, arguing that detection tools are improving rapidly and that the public will become more sceptical. Social networks have promised to label manipulated content, though critics doubt they will do so consistently. Meanwhile, journalists are being trained to verify footage before publishing it, checking details such as shadows, reflections and the movement of lips. 'We used to say that seeing is believing,' says a fact-checker at a major newspaper. 'Now we have to say that seeing is just the beginning of the investigation.'",
+    "word_count": 197
+  },
+  "grammar": {
+    "title_fr": "L'ellipse et la substitution : so, not, do so",
+    "explanation_fr": "Pour éviter de répéter une proposition entière, on utilise so après think, hope, believe, expect, suppose (I think so), et not pour la forme négative (I hope not, I believe not). Do so remplace un verbe et son complément déjà mentionnés.",
+    "examples_en": [
+      "Some researchers think so.",
+      "Others believe not.",
+      "Critics doubt they will do so consistently."
+    ],
+    "tip_fr": "Avec think, la négation courante est I don't think so ; I think not est plus formel."
+  },
+  "vocabulary": [
+    {
+      "word": "politician",
+      "part_of_speech": "n.",
+      "form_in_text": "politician",
+      "definition_en": "a person who works in politics",
+      "translation_fr": "homme ou femme politique",
+      "example_en": "The politician gave a speech."
+    },
+    {
+      "word": "bribe",
+      "part_of_speech": "n.",
+      "form_in_text": "bribes",
+      "definition_en": "money given to someone to do something dishonest",
+      "translation_fr": "pot-de-vin",
+      "example_en": "He was accused of accepting bribes."
+    },
+    {
+      "word": "entirely",
+      "part_of_speech": "adv.",
+      "form_in_text": "entirely",
+      "definition_en": "completely",
+      "translation_fr": "entièrement",
+      "example_en": "I entirely agree with you."
+    },
+    {
+      "word": "artificial intelligence",
+      "part_of_speech": "n.",
+      "form_in_text": "artificial intelligence",
+      "definition_en": "computer systems that can perform tasks like humans",
+      "translation_fr": "intelligence artificielle",
+      "example_en": "Artificial intelligence is changing medicine."
+    },
+    {
+      "word": "generate",
+      "part_of_speech": "v.",
+      "form_in_text": "generate",
+      "definition_en": "to produce or create",
+      "translation_fr": "générer",
+      "example_en": "The software generates images."
+    },
+    {
+      "word": "footage",
+      "part_of_speech": "n.",
+      "form_in_text": "footage",
+      "definition_en": "film of an event",
+      "translation_fr": "séquence, images filmées",
+      "example_en": "The police examined the footage."
+    },
+    {
+      "word": "fabricated",
+      "part_of_speech": "adj.",
+      "form_in_text": "fabricated",
+      "definition_en": "invented in order to deceive",
+      "translation_fr": "fabriqué de toutes pièces",
+      "example_en": "The story was completely fabricated."
+    },
+    {
+      "word": "damage",
+      "part_of_speech": "n.",
+      "form_in_text": "damage",
+      "definition_en": "harm",
+      "translation_fr": "dégâts, préjudice",
+      "example_en": "The storm caused a lot of damage."
+    },
+    {
+      "word": "clip",
+      "part_of_speech": "n.",
+      "form_in_text": "clip",
+      "definition_en": "a short part of a film or video",
+      "translation_fr": "extrait, clip",
+      "example_en": "Did you see the clip on the news?"
+    },
+    {
+      "word": "detection",
+      "part_of_speech": "n.",
+      "form_in_text": "detection",
+      "definition_en": "the act of discovering something",
+      "translation_fr": "détection",
+      "example_en": "Early detection saves lives."
+    },
+    {
+      "word": "rapidly",
+      "part_of_speech": "adv.",
+      "form_in_text": "rapidly",
+      "definition_en": "very quickly",
+      "translation_fr": "rapidement",
+      "example_en": "The city is growing rapidly."
+    },
+    {
+      "word": "manipulate",
+      "part_of_speech": "v.",
+      "form_in_text": "manipulated",
+      "definition_en": "to change something dishonestly",
+      "translation_fr": "manipuler, truquer",
+      "example_en": "The photo had been manipulated."
+    },
+    {
+      "word": "consistently",
+      "part_of_speech": "adv.",
+      "form_in_text": "consistently",
+      "definition_en": "always in the same way",
+      "translation_fr": "de façon constante",
+      "example_en": "She consistently gets good results."
+    },
+    {
+      "word": "verify",
+      "part_of_speech": "v.",
+      "form_in_text": "verify",
+      "definition_en": "to check that something is true",
+      "translation_fr": "vérifier",
+      "example_en": "We need to verify your identity."
+    },
+    {
+      "word": "investigation",
+      "part_of_speech": "n.",
+      "form_in_text": "investigation",
+      "definition_en": "a careful search for the truth",
+      "translation_fr": "enquête",
+      "example_en": "The police opened an investigation."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever seen a fake image or video that looked real?",
+    "Answer these questions with so or not: Will it rain tomorrow? Are robots dangerous? Is AI useful?",
+    "Describe how you check if information is true.",
+    "Should deepfakes be made illegal? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last autumn, a video of a well-known politician appeared online in which she seemed to admit accepting bribes."
+    },
+    {
+      "index": 2,
+      "text": "Within hours, it had been viewed millions of times and shared by several news websites."
+    },
+    {
+      "index": 3,
+      "text": "There was only one problem: it was entirely fake."
+    },
+    {
+      "index": 4,
+      "text": "The video had been created using artificial intelligence, which can now generate realistic footage of real people saying things they have never said."
+    },
+    {
+      "index": 5,
+      "text": "Experts call these videos 'deepfakes'."
+    },
+    {
+      "index": 6,
+      "text": "By the time the politician's team had proved that the video was fabricated, the damage was done."
+    },
+    {
+      "index": 7,
+      "text": "Many people who saw the original clip never saw the correction."
+    },
+    {
+      "index": 8,
+      "text": "Will deepfakes make it impossible to trust what we see?"
+    },
+    {
+      "index": 9,
+      "text": "Some researchers think so."
+    },
+    {
+      "index": 10,
+      "text": "Others believe not, arguing that detection tools are improving rapidly and that the public will become more sceptical."
+    },
+    {
+      "index": 11,
+      "text": "Social networks have promised to label manipulated content, though critics doubt they will do so consistently."
+    },
+    {
+      "index": 12,
+      "text": "Meanwhile, journalists are being trained to verify footage before publishing it, checking details such as shadows, reflections and the movement of lips."
+    },
+    {
+      "index": 13,
+      "text": "'We used to say that seeing is believing,' says a fact-checker at a major newspaper."
+    },
+    {
+      "index": 14,
+      "text": "'Now we have to say that seeing is just the beginning of the investigation.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

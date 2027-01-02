@@ -1,0 +1,227 @@
+{
+  "level": "B2",
+  "module": 4,
+  "module_title_fr": "Aventures",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m04-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "The adventure of a lifetime",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "The adventure of a lifetime",
+    "text": "Having dreamed of it for years, my uncle Pablo finally set off on an expedition across the Atacama desert last spring. He had turned down a similar opportunity in his twenties, and he was determined not to miss out again. Travelling with a small group and a reliable guide, he crossed some absolutely breathtaking landscapes. On the fifth day, a sandstorm struck, and their vehicle got stuck on the track. With no phone signal, they rationed their water and waited in the shade. Realising that panic was their worst enemy, Pablo told jokes until everyone was laughing. At dawn, a shepherd spotted their lights on the horizon and guided them to safety. Pablo came home sunburnt and completely exhausted, but happier than I had ever seen him. 'If I had gone when I was young, I wouldn't appreciate it so much now,' he says thoughtfully. He is now raising money for a charity that helps young people go on expeditions. 'Opportunities don't always come back,' he says. 'Take them in moderation, but take them.'",
+    "word_count": 174
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "expedition",
+      "from_unit": 2
+    },
+    {
+      "word": "desert",
+      "from_unit": 1
+    },
+    {
+      "word": "turn down",
+      "from_unit": 2
+    },
+    {
+      "word": "opportunity",
+      "from_unit": 2
+    },
+    {
+      "word": "reliable",
+      "from_unit": 1
+    },
+    {
+      "word": "absolutely",
+      "from_unit": 3
+    },
+    {
+      "word": "sandstorm",
+      "from_unit": 1
+    },
+    {
+      "word": "strike",
+      "from_unit": 1
+    },
+    {
+      "word": "get stuck",
+      "from_unit": 1
+    },
+    {
+      "word": "track",
+      "from_unit": 1
+    },
+    {
+      "word": "signal",
+      "from_unit": 1
+    },
+    {
+      "word": "ration",
+      "from_unit": 1
+    },
+    {
+      "word": "shade",
+      "from_unit": 1
+    },
+    {
+      "word": "dawn",
+      "from_unit": 3
+    },
+    {
+      "word": "spot",
+      "from_unit": 1
+    },
+    {
+      "word": "horizon",
+      "from_unit": 1
+    },
+    {
+      "word": "sunburnt",
+      "from_unit": 1
+    },
+    {
+      "word": "completely",
+      "from_unit": 3
+    },
+    {
+      "word": "thoughtfully",
+      "from_unit": 2
+    },
+    {
+      "word": "raise money",
+      "from_unit": 3
+    },
+    {
+      "word": "charity",
+      "from_unit": 3
+    },
+    {
+      "word": "in moderation",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Les propositions participiales",
+      "items": [
+        {
+          "sentence": "After he had dreamed of it for years, he set off. → ___ dreamed of it for years, he set off.",
+          "answer": "Having"
+        },
+        {
+          "sentence": "Because he realised panic was dangerous, he told jokes. → ___ that panic was dangerous, he told jokes.",
+          "answer": "Realising"
+        }
+      ]
+    },
+    {
+      "point": "Les conditionnels mixtes",
+      "items": [
+        {
+          "sentence": "If he had gone young, he ___ (not appreciate) it now.",
+          "answer": "wouldn't appreciate"
+        },
+        {
+          "sentence": "If I ___ (be) braver, I would have gone with him.",
+          "answer": "were"
+        }
+      ]
+    },
+    {
+      "point": "Adverbes de degré",
+      "items": [
+        {
+          "sentence": "The landscape was ___ breathtaking. (absolument)",
+          "answer": "absolutely"
+        },
+        {
+          "sentence": "He was ___ tired. (un peu)",
+          "answer": "slightly"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about an adventure you or someone you know has had. Use at least four words from this module.",
+    "What would your life be like now if you had taken a different path at eighteen?",
+    "Describe the most beautiful landscape you have ever seen.",
+    "Is it better to take risks or to play it safe? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Having dreamed of it for years, my uncle Pablo finally set off on an expedition across the Atacama desert last spring."
+    },
+    {
+      "index": 2,
+      "text": "He had turned down a similar opportunity in his twenties, and he was determined not to miss out again."
+    },
+    {
+      "index": 3,
+      "text": "Travelling with a small group and a reliable guide, he crossed some absolutely breathtaking landscapes."
+    },
+    {
+      "index": 4,
+      "text": "On the fifth day, a sandstorm struck, and their vehicle got stuck on the track."
+    },
+    {
+      "index": 5,
+      "text": "With no phone signal, they rationed their water and waited in the shade."
+    },
+    {
+      "index": 6,
+      "text": "Realising that panic was their worst enemy, Pablo told jokes until everyone was laughing."
+    },
+    {
+      "index": 7,
+      "text": "At dawn, a shepherd spotted their lights on the horizon and guided them to safety."
+    },
+    {
+      "index": 8,
+      "text": "Pablo came home sunburnt and completely exhausted, but happier than I had ever seen him."
+    },
+    {
+      "index": 9,
+      "text": "'If I had gone when I was young, I wouldn't appreciate it so much now,' he says thoughtfully."
+    },
+    {
+      "index": 10,
+      "text": "He is now raising money for a charity that helps young people go on expeditions."
+    },
+    {
+      "index": 11,
+      "text": "'Opportunities don't always come back,' he says."
+    },
+    {
+      "index": 12,
+      "text": "'Take them in moderation, but take them.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

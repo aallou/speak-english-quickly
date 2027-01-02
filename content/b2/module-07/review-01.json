@@ -1,0 +1,215 @@
+{
+  "level": "B2",
+  "module": 7,
+  "module_title_fr": "Arts et créativité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m07-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Art in unexpected places",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Art in unexpected places",
+    "text": "Last year, a mural appeared overnight on a derelict warehouse near my flat. It showed an old man playing the violin to a flock of pigeons, and it looked as if it had always been there. Opinions were divided. Some neighbours found it stunning, whereas others called it vandalism, however skilful. The owner demanded that it be removed, but within a week the story had broken in the national press and visitor numbers had tripled. The council eventually commissioned the artist, who is believed to be a retired teacher, to paint two more walls. The curator of our local museum even suggested that a photo of the mural be put on display inside. What fascinates me is how quickly people's feelings changed. Regardless of whether it is legal, the mural does make the street feel alive, and neglected corners of the neighbourhood are now full of visitors. I used to think art belonged in galleries in the first place. Now I think it belongs wherever people can see it.",
+    "word_count": 169
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "mural",
+      "from_unit": 3
+    },
+    {
+      "word": "overnight",
+      "from_unit": 3
+    },
+    {
+      "word": "derelict",
+      "from_unit": 3
+    },
+    {
+      "word": "warehouse",
+      "from_unit": 3
+    },
+    {
+      "word": "flock",
+      "from_unit": 3
+    },
+    {
+      "word": "as if",
+      "from_unit": 1
+    },
+    {
+      "word": "stunning",
+      "from_unit": 3
+    },
+    {
+      "word": "vandalism",
+      "from_unit": 3
+    },
+    {
+      "word": "skilful",
+      "from_unit": 3
+    },
+    {
+      "word": "demand",
+      "from_unit": 2
+    },
+    {
+      "word": "break",
+      "from_unit": 1
+    },
+    {
+      "word": "triple",
+      "from_unit": 1
+    },
+    {
+      "word": "commission",
+      "from_unit": 3
+    },
+    {
+      "word": "be believed to",
+      "from_unit": 1
+    },
+    {
+      "word": "curator",
+      "from_unit": 1
+    },
+    {
+      "word": "suggest",
+      "from_unit": 2
+    },
+    {
+      "word": "on display",
+      "from_unit": 1
+    },
+    {
+      "word": "regardless of",
+      "from_unit": 3
+    },
+    {
+      "word": "neglect",
+      "from_unit": 3
+    },
+    {
+      "word": "in the first place",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "As if et infinitif passé",
+      "items": [
+        {
+          "sentence": "It looked as if it ___ (always be) there.",
+          "answer": "had always been"
+        },
+        {
+          "sentence": "The artist is believed ___ (paint) it at night.",
+          "answer": "to have painted"
+        }
+      ]
+    },
+    {
+      "point": "Subjonctif après suggest",
+      "items": [
+        {
+          "sentence": "The owner demanded that it ___ removed.",
+          "answer": "be"
+        },
+        {
+          "sentence": "She suggested he ___ (take) a break.",
+          "answer": "take"
+        }
+      ]
+    },
+    {
+      "point": "Concession",
+      "items": [
+        {
+          "sentence": "___ of whether it is legal, it is beautiful.",
+          "answer": "Regardless"
+        },
+        {
+          "sentence": "It was vandalism, ___ skilful. (aussi habile soit-il)",
+          "answer": "however"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a piece of art that surprised you. Use at least four words from this module.",
+    "Describe a place that looks as if it belonged to another century.",
+    "Describe your favourite artist, writer or musician.",
+    "Should public money be spent on art? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last year, a mural appeared overnight on a derelict warehouse near my flat."
+    },
+    {
+      "index": 2,
+      "text": "It showed an old man playing the violin to a flock of pigeons, and it looked as if it had always been there."
+    },
+    {
+      "index": 3,
+      "text": "Opinions were divided."
+    },
+    {
+      "index": 4,
+      "text": "Some neighbours found it stunning, whereas others called it vandalism, however skilful."
+    },
+    {
+      "index": 5,
+      "text": "The owner demanded that it be removed, but within a week the story had broken in the national press and visitor numbers had tripled."
+    },
+    {
+      "index": 6,
+      "text": "The council eventually commissioned the artist, who is believed to be a retired teacher, to paint two more walls."
+    },
+    {
+      "index": 7,
+      "text": "The curator of our local museum even suggested that a photo of the mural be put on display inside."
+    },
+    {
+      "index": 8,
+      "text": "What fascinates me is how quickly people's feelings changed."
+    },
+    {
+      "index": 9,
+      "text": "Regardless of whether it is legal, the mural does make the street feel alive, and neglected corners of the neighbourhood are now full of visitors."
+    },
+    {
+      "index": 10,
+      "text": "I used to think art belonged in galleries in the first place."
+    },
+    {
+      "index": 11,
+      "text": "Now I think it belongs wherever people can see it."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

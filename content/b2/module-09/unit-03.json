@@ -1,0 +1,219 @@
+{
+  "level": "B2",
+  "module": 9,
+  "module_title_fr": "La ville de demain",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m09-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Vertical farms",
+  "theme_fr": "Nourrir les villes",
+  "passage": {
+    "title": "Vertical farms",
+    "text": "In a former car factory on the outskirts of Detroit, lettuce, basil and strawberries grow in stacked trays that reach almost to the ceiling. There is no soil and no sunlight. Instead, the plants are fed by a nutrient-rich mist and lit by purple LED lamps, and their growth is monitored by sensors around the clock. This vertical farm, one of the largest in the United States, produces as much food as a conventional farm thirty times its size, using ninety-five percent less water. Supporters see vertical farming as a solution to some of the greatest challenges facing cities: population growth, climate change and the long, polluting supply chains that bring food from distant countries. Since the farms are close to consumers, vegetables can be harvested in the morning and sold in the afternoon. However, the industry has faced serious setbacks. The energy needed to power the lights is enormous, and several high-profile start-ups have gone bankrupt after rising electricity prices wiped out their profits. Critics also point out that only certain crops, mostly leafy greens and herbs, are commercially viable. 'Vertical farms won't replace traditional agriculture,' admits the Detroit farm's founder. 'But in a world where we're running out of land and water, they can be part of the answer.'",
+    "word_count": 211
+  },
+  "grammar": {
+    "title_fr": "Les adjectifs composés avec nom",
+    "explanation_fr": "On peut former des adjectifs composés très denses avec un nom + un adjectif ou un participe : nutrient-rich (riche en nutriments), energy-hungry, high-profile, record-breaking, long-lasting. Ils permettent de condenser une idée et sont fréquents dans les articles.",
+    "examples_en": [
+      "The plants are fed by a nutrient-rich mist.",
+      "Several high-profile start-ups have gone bankrupt.",
+      "The energy-hungry lights are expensive."
+    ],
+    "tip_fr": "Ces adjectifs se placent devant le nom avec un trait d'union, mais après le verbe be, on les écrit souvent sans : the mist is rich in nutrients."
+  },
+  "vocabulary": [
+    {
+      "word": "outskirts",
+      "part_of_speech": "n.",
+      "form_in_text": "outskirts",
+      "definition_en": "the outer areas of a town",
+      "translation_fr": "périphérie",
+      "example_en": "They live on the outskirts of Madrid."
+    },
+    {
+      "word": "lettuce",
+      "part_of_speech": "n.",
+      "form_in_text": "lettuce",
+      "definition_en": "a green leafy vegetable used in salads",
+      "translation_fr": "laitue",
+      "example_en": "Wash the lettuce carefully."
+    },
+    {
+      "word": "stack",
+      "part_of_speech": "v.",
+      "form_in_text": "stacked",
+      "definition_en": "to put things on top of each other",
+      "translation_fr": "empiler",
+      "example_en": "The chairs were stacked in the corner."
+    },
+    {
+      "word": "tray",
+      "part_of_speech": "n.",
+      "form_in_text": "trays",
+      "definition_en": "a flat container with low edges",
+      "translation_fr": "plateau, bac",
+      "example_en": "Put the seeds in trays."
+    },
+    {
+      "word": "nutrient",
+      "part_of_speech": "n.",
+      "form_in_text": "nutrient-rich",
+      "definition_en": "a substance that plants or animals need to grow",
+      "translation_fr": "nutriment",
+      "example_en": "Vegetables are full of nutrients."
+    },
+    {
+      "word": "monitor",
+      "part_of_speech": "v.",
+      "form_in_text": "monitored",
+      "definition_en": "to watch and check over time",
+      "translation_fr": "surveiller",
+      "example_en": "The nurse monitored his heart rate."
+    },
+    {
+      "word": "around the clock",
+      "part_of_speech": "expr.",
+      "form_in_text": "around the clock",
+      "definition_en": "all day and all night",
+      "translation_fr": "24 heures sur 24",
+      "example_en": "The shop is open around the clock."
+    },
+    {
+      "word": "conventional",
+      "part_of_speech": "adj.",
+      "form_in_text": "conventional",
+      "definition_en": "traditional, usual",
+      "translation_fr": "classique, conventionnel",
+      "example_en": "Conventional farming uses pesticides."
+    },
+    {
+      "word": "consumer",
+      "part_of_speech": "n.",
+      "form_in_text": "consumers",
+      "definition_en": "a person who buys goods",
+      "translation_fr": "consommateur",
+      "example_en": "Consumers want cheaper products."
+    },
+    {
+      "word": "harvest",
+      "part_of_speech": "v.",
+      "form_in_text": "harvested",
+      "definition_en": "to collect crops",
+      "translation_fr": "récolter",
+      "example_en": "The grapes are harvested in September."
+    },
+    {
+      "word": "high-profile",
+      "part_of_speech": "adj.",
+      "form_in_text": "high-profile",
+      "definition_en": "attracting a lot of public attention",
+      "translation_fr": "très médiatisé",
+      "example_en": "It was a high-profile case."
+    },
+    {
+      "word": "start-up",
+      "part_of_speech": "n.",
+      "form_in_text": "start-ups",
+      "definition_en": "a new small company",
+      "translation_fr": "start-up, jeune entreprise",
+      "example_en": "She works for a tech start-up."
+    },
+    {
+      "word": "wipe out",
+      "part_of_speech": "v.",
+      "form_in_text": "wiped out",
+      "definition_en": "to destroy completely",
+      "translation_fr": "anéantir, effacer",
+      "example_en": "The flood wiped out the crops."
+    },
+    {
+      "word": "crop",
+      "part_of_speech": "n.",
+      "form_in_text": "crops",
+      "definition_en": "plants grown for food",
+      "translation_fr": "culture, récolte",
+      "example_en": "Rice is the main crop here."
+    },
+    {
+      "word": "viable",
+      "part_of_speech": "adj.",
+      "form_in_text": "viable",
+      "definition_en": "able to work successfully",
+      "translation_fr": "viable",
+      "example_en": "The plan isn't financially viable."
+    }
+  ],
+  "speaking_prompts": [
+    "Where does your food come from? Do you know?",
+    "Create three compound adjectives (like energy-hungry or record-breaking) and use them in sentences.",
+    "Describe a farm or a garden you have visited.",
+    "Will high-tech farms feed the cities of the future? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "In a former car factory on the outskirts of Detroit, lettuce, basil and strawberries grow in stacked trays that reach almost to the ceiling."
+    },
+    {
+      "index": 2,
+      "text": "There is no soil and no sunlight."
+    },
+    {
+      "index": 3,
+      "text": "Instead, the plants are fed by a nutrient-rich mist and lit by purple LED lamps, and their growth is monitored by sensors around the clock."
+    },
+    {
+      "index": 4,
+      "text": "This vertical farm, one of the largest in the United States, produces as much food as a conventional farm thirty times its size, using ninety-five percent less water."
+    },
+    {
+      "index": 5,
+      "text": "Supporters see vertical farming as a solution to some of the greatest challenges facing cities: population growth, climate change and the long, polluting supply chains that bring food from distant countries."
+    },
+    {
+      "index": 6,
+      "text": "Since the farms are close to consumers, vegetables can be harvested in the morning and sold in the afternoon."
+    },
+    {
+      "index": 7,
+      "text": "However, the industry has faced serious setbacks."
+    },
+    {
+      "index": 8,
+      "text": "The energy needed to power the lights is enormous, and several high-profile start-ups have gone bankrupt after rising electricity prices wiped out their profits."
+    },
+    {
+      "index": 9,
+      "text": "Critics also point out that only certain crops, mostly leafy greens and herbs, are commercially viable."
+    },
+    {
+      "index": 10,
+      "text": "'Vertical farms won't replace traditional agriculture,' admits the Detroit farm's founder."
+    },
+    {
+      "index": 11,
+      "text": "'But in a world where we're running out of land and water, they can be part of the answer.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

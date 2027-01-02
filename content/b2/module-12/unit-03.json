@@ -1,0 +1,237 @@
+{
+  "level": "B2",
+  "module": 12,
+  "module_title_fr": "Rencontres et cultures",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m12-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "The language exchange",
+  "theme_fr": "Apprendre l'un de l'autre",
+  "passage": {
+    "title": "The language exchange",
+    "text": "Every Thursday evening, a bar in the centre of Lyon turns into a language exchange. Around fifty people gather to practise languages: French students wanting to improve their English, Brazilian engineers learning French, and retired teachers brushing up on their German. The rules are simple. You sit with a partner and spend half an hour in each language. Lucía, a Spanish nurse who moved to Lyon last year, had been struggling to make friends. Her colleagues were polite but busy, and she found that her shyness got worse when she had to speak French. A colleague talked her into coming along one evening. She almost turned back at the door. That night, she met Julien, a shy history student who wanted to practise Spanish before a year in Seville. They got on immediately, laughing at each other's mistakes. Over the following months, they met every week, and she also picked up a lot of slang that no textbook would ever teach her. Organisers say that the exchanges work because they remove the pressure of the classroom. Everyone is a learner and a teacher at the same time, and nobody is judged for making mistakes. Lucía is now fluent enough to give presentations at work. 'I came to learn a language,' she says, 'and I found a community.'",
+    "word_count": 217
+  },
+  "grammar": {
+    "title_fr": "Les phrasal verbs du quotidien",
+    "explanation_fr": "Les phrasal verbs sont très fréquents à l'oral. Certains ont un sens figuré qu'il faut apprendre : brush up on (rafraîchir ses connaissances), talk someone into (convaincre), turn back (faire demi-tour), get on (bien s'entendre), pick up (apprendre sans effort). Ils sont souvent plus naturels que leurs équivalents latins.",
+    "examples_en": [
+      "Retired teachers are brushing up on their German.",
+      "A colleague talked her into coming along.",
+      "She picked up a lot of slang."
+    ],
+    "tip_fr": "Pick up a plusieurs sens : ramasser, aller chercher quelqu'un, apprendre sur le tas. Le contexte décide."
+  },
+  "vocabulary": [
+    {
+      "word": "language exchange",
+      "part_of_speech": "n.",
+      "form_in_text": "language exchange",
+      "definition_en": "a meeting where people teach each other languages",
+      "translation_fr": "échange linguistique",
+      "example_en": "I met my best friend at a language exchange."
+    },
+    {
+      "word": "gather",
+      "part_of_speech": "v.",
+      "form_in_text": "gather",
+      "definition_en": "to come together in a group",
+      "translation_fr": "se rassembler",
+      "example_en": "People gathered in the square."
+    },
+    {
+      "word": "brush up on",
+      "part_of_speech": "v.",
+      "form_in_text": "brushing up on",
+      "definition_en": "to improve a skill you had before",
+      "translation_fr": "se remettre à niveau en",
+      "example_en": "I need to brush up on my Spanish."
+    },
+    {
+      "word": "partner",
+      "part_of_speech": "n.",
+      "form_in_text": "partner",
+      "definition_en": "a person you do an activity with",
+      "translation_fr": "partenaire",
+      "example_en": "Work with a partner."
+    },
+    {
+      "word": "make friends",
+      "part_of_speech": "expr.",
+      "form_in_text": "make friends",
+      "definition_en": "to start friendships",
+      "translation_fr": "se faire des amis",
+      "example_en": "It's easy to make friends at university."
+    },
+    {
+      "word": "shyness",
+      "part_of_speech": "n.",
+      "form_in_text": "shyness",
+      "definition_en": "the quality of being nervous with other people",
+      "translation_fr": "timidité",
+      "example_en": "She overcame her shyness."
+    },
+    {
+      "word": "talk into",
+      "part_of_speech": "v.",
+      "form_in_text": "talked her into",
+      "definition_en": "to persuade someone to do something",
+      "translation_fr": "convaincre de",
+      "example_en": "He talked me into buying a new car."
+    },
+    {
+      "word": "come along",
+      "part_of_speech": "v.",
+      "form_in_text": "coming along",
+      "definition_en": "to go somewhere with someone",
+      "translation_fr": "venir aussi, accompagner",
+      "example_en": "You can come along if you want."
+    },
+    {
+      "word": "turn back",
+      "part_of_speech": "v.",
+      "form_in_text": "turned back",
+      "definition_en": "to return the way you came",
+      "translation_fr": "faire demi-tour",
+      "example_en": "We turned back because of the storm."
+    },
+    {
+      "word": "get on",
+      "part_of_speech": "v.",
+      "form_in_text": "got on",
+      "definition_en": "to have a good relationship",
+      "translation_fr": "bien s'entendre",
+      "example_en": "My brother and I get on well."
+    },
+    {
+      "word": "pick up",
+      "part_of_speech": "v.",
+      "form_in_text": "picked up",
+      "definition_en": "to learn something without trying hard",
+      "translation_fr": "apprendre sur le tas",
+      "example_en": "I picked up some Italian on holiday."
+    },
+    {
+      "word": "slang",
+      "part_of_speech": "n.",
+      "form_in_text": "slang",
+      "definition_en": "very informal words",
+      "translation_fr": "argot",
+      "example_en": "Teenagers use a lot of slang."
+    },
+    {
+      "word": "textbook",
+      "part_of_speech": "n.",
+      "form_in_text": "textbook",
+      "definition_en": "a book used for studying",
+      "translation_fr": "manuel",
+      "example_en": "Open your textbooks at page ten."
+    },
+    {
+      "word": "organiser",
+      "part_of_speech": "n.",
+      "form_in_text": "Organisers",
+      "definition_en": "a person who arranges an event",
+      "translation_fr": "organisateur",
+      "example_en": "The organisers thanked the volunteers.",
+      "variant_us": "organizer",
+      "variant_uk": "organiser"
+    },
+    {
+      "word": "judge",
+      "part_of_speech": "v.",
+      "form_in_text": "judged",
+      "definition_en": "to form an opinion, often critical",
+      "translation_fr": "juger",
+      "example_en": "Don't judge people by their appearance."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever been to a language exchange or met someone to practise a language?",
+    "Tell me about a time someone talked you into doing something.",
+    "Describe the best way you have found to practise English.",
+    "Is it better to learn a language in class or by meeting people? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Every Thursday evening, a bar in the centre of Lyon turns into a language exchange."
+    },
+    {
+      "index": 2,
+      "text": "Around fifty people gather to practise languages: French students wanting to improve their English, Brazilian engineers learning French, and retired teachers brushing up on their German."
+    },
+    {
+      "index": 3,
+      "text": "The rules are simple."
+    },
+    {
+      "index": 4,
+      "text": "You sit with a partner and spend half an hour in each language."
+    },
+    {
+      "index": 5,
+      "text": "Lucía, a Spanish nurse who moved to Lyon last year, had been struggling to make friends."
+    },
+    {
+      "index": 6,
+      "text": "Her colleagues were polite but busy, and she found that her shyness got worse when she had to speak French."
+    },
+    {
+      "index": 7,
+      "text": "A colleague talked her into coming along one evening."
+    },
+    {
+      "index": 8,
+      "text": "She almost turned back at the door."
+    },
+    {
+      "index": 9,
+      "text": "That night, she met Julien, a shy history student who wanted to practise Spanish before a year in Seville."
+    },
+    {
+      "index": 10,
+      "text": "They got on immediately, laughing at each other's mistakes."
+    },
+    {
+      "index": 11,
+      "text": "Over the following months, they met every week, and she also picked up a lot of slang that no textbook would ever teach her."
+    },
+    {
+      "index": 12,
+      "text": "Organisers say that the exchanges work because they remove the pressure of the classroom."
+    },
+    {
+      "index": 13,
+      "text": "Everyone is a learner and a teacher at the same time, and nobody is judged for making mistakes."
+    },
+    {
+      "index": 14,
+      "text": "Lucía is now fluent enough to give presentations at work."
+    },
+    {
+      "index": 15,
+      "text": "'I came to learn a language,' she says, 'and I found a community.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

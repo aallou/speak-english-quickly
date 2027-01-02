@@ -1,0 +1,211 @@
+{
+  "level": "B2",
+  "module": 10,
+  "module_title_fr": "Planète et climat",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m10-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Small changes, big difference",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Small changes, big difference",
+    "text": "My neighbour Ingrid has become something of a local hero. Three years ago, after reading about flight shame, she decided to travel exclusively by train unless there was an emergency. She also joined the right-to-repair movement, and she now runs a monthly workshop where people learn to replace batteries and find spare parts. 'There's plenty of evidence of planned obsolescence,' she says, 'but manufacturers won't change unless consumers demand it.' Last spring, she persuaded the council to turn an abandoned field into a small rewilding project. Provided that it is left alone, she argued, wildlife will return. Critics called it messy and worried about weeds, but within a year, rare species of butterflies had been spotted, and a pond is currently being dug for frogs. Suppose everyone made changes like these, would it solve the climate crisis? Probably not on its own, Ingrid admits. Emissions from industry and government policy matter far more. 'But keeping things in perspective doesn't mean doing nothing,' she says. 'Every small change influences the people around you.'",
+    "word_count": 172
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "flight shame",
+      "from_unit": 2
+    },
+    {
+      "word": "exclusively",
+      "from_unit": 2
+    },
+    {
+      "word": "unless",
+      "from_unit": 1
+    },
+    {
+      "word": "emergency",
+      "from_unit": 2
+    },
+    {
+      "word": "spare part",
+      "from_unit": 3
+    },
+    {
+      "word": "evidence",
+      "from_unit": 3
+    },
+    {
+      "word": "planned obsolescence",
+      "from_unit": 3
+    },
+    {
+      "word": "manufacturer",
+      "from_unit": 3
+    },
+    {
+      "word": "rewilding",
+      "from_unit": 1
+    },
+    {
+      "word": "provided that",
+      "from_unit": 1
+    },
+    {
+      "word": "wildlife",
+      "from_unit": 1
+    },
+    {
+      "word": "weed",
+      "from_unit": 1
+    },
+    {
+      "word": "species",
+      "from_unit": 1
+    },
+    {
+      "word": "suppose",
+      "from_unit": 1
+    },
+    {
+      "word": "emission",
+      "from_unit": 2
+    },
+    {
+      "word": "policy",
+      "from_unit": 2
+    },
+    {
+      "word": "in perspective",
+      "from_unit": 2
+    },
+    {
+      "word": "influence",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Conditions sans if",
+      "items": [
+        {
+          "sentence": "You can join ___ that you bring a tool. (à condition que)",
+          "answer": "provided"
+        },
+        {
+          "sentence": "___ everyone did the same, what would happen? (imaginons que)",
+          "answer": "Suppose"
+        }
+      ]
+    },
+    {
+      "point": "Passif continu",
+      "items": [
+        {
+          "sentence": "A pond ___ currently ___ (dig).",
+          "answer": "is / being dug"
+        },
+        {
+          "sentence": "Night trains ___ (cancel) ten years ago. (en cours)",
+          "answer": "were being cancelled"
+        }
+      ]
+    },
+    {
+      "point": "Nom + préposition",
+      "items": [
+        {
+          "sentence": "There's evidence ___ planned obsolescence.",
+          "answer": "of"
+        },
+        {
+          "sentence": "We need a solution ___ this problem.",
+          "answer": "to"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about someone who is making a difference for the environment. Use at least four words from this module.",
+    "What would happen provided that everyone stopped flying for a year?",
+    "Describe an environmental project in your region.",
+    "Are individual actions useful against climate change? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "My neighbour Ingrid has become something of a local hero."
+    },
+    {
+      "index": 2,
+      "text": "Three years ago, after reading about flight shame, she decided to travel exclusively by train unless there was an emergency."
+    },
+    {
+      "index": 3,
+      "text": "She also joined the right-to-repair movement, and she now runs a monthly workshop where people learn to replace batteries and find spare parts."
+    },
+    {
+      "index": 4,
+      "text": "'There's plenty of evidence of planned obsolescence,' she says, 'but manufacturers won't change unless consumers demand it.'"
+    },
+    {
+      "index": 5,
+      "text": "Last spring, she persuaded the council to turn an abandoned field into a small rewilding project."
+    },
+    {
+      "index": 6,
+      "text": "Provided that it is left alone, she argued, wildlife will return."
+    },
+    {
+      "index": 7,
+      "text": "Critics called it messy and worried about weeds, but within a year, rare species of butterflies had been spotted, and a pond is currently being dug for frogs."
+    },
+    {
+      "index": 8,
+      "text": "Suppose everyone made changes like these, would it solve the climate crisis?"
+    },
+    {
+      "index": 9,
+      "text": "Probably not on its own, Ingrid admits."
+    },
+    {
+      "index": 10,
+      "text": "Emissions from industry and government policy matter far more."
+    },
+    {
+      "index": 11,
+      "text": "'But keeping things in perspective doesn't mean doing nothing,' she says."
+    },
+    {
+      "index": 12,
+      "text": "'Every small change influences the people around you.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

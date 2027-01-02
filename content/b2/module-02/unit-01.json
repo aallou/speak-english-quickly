@@ -1,0 +1,231 @@
+{
+  "level": "B2",
+  "module": 2,
+  "module_title_fr": "Travail et carrière",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m02-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The four-day week",
+  "theme_fr": "Repenser le temps de travail",
+  "passage": {
+    "title": "The four-day week",
+    "text": "Next month, the software company where Elif works will have been testing a four-day week for a whole year. When the idea was first announced, many employees were sceptical. Would they really be able to do five days' work in four? Would clients complain? The managers set clear rules: meetings were limited to thirty minutes, emails after six in the evening were discouraged, and every team had to measure its productivity carefully. The results have been striking. By the end of the trial, the company will have recorded its most profitable year ever, and sick days have fallen by almost half. Elif spends her Fridays volunteering at an animal shelter and taking pottery classes. 'I used to spend my weekends recovering from the week,' she explains. 'Now I actually have a life.' Not everyone is convinced, though. Some colleagues admit that the four longer days feel more intense, and the customer service team has struggled to cover the phones. The board is due to decide next month whether to make the arrangement permanent. If the vote goes well, by this time next year Elif will have been working four days a week for two years, and she has no intention of going back.",
+    "word_count": 203
+  },
+  "grammar": {
+    "title_fr": "Futur antérieur simple et continu",
+    "explanation_fr": "Le future perfect (will have + participe passé) indique qu'une action sera terminée avant un moment futur. Le future perfect continuous (will have been + -ing) insiste sur la durée d'une action jusqu'à ce moment. Be due to + base verbale exprime un événement officiellement prévu.",
+    "examples_en": [
+      "By the end of the trial, the company will have recorded its most profitable year.",
+      "Next month, the company will have been testing a four-day week for a whole year.",
+      "The board is due to decide next month."
+    ],
+    "tip_fr": "Repère : by + moment futur appelle très souvent le future perfect."
+  },
+  "vocabulary": [
+    {
+      "word": "software",
+      "part_of_speech": "n.",
+      "form_in_text": "software",
+      "definition_en": "programs used by a computer",
+      "translation_fr": "logiciel",
+      "example_en": "She designs software for banks."
+    },
+    {
+      "word": "announce",
+      "part_of_speech": "v.",
+      "form_in_text": "announced",
+      "definition_en": "to say something officially and publicly",
+      "translation_fr": "annoncer",
+      "example_en": "They announced the results yesterday."
+    },
+    {
+      "word": "employee",
+      "part_of_speech": "n.",
+      "form_in_text": "employees",
+      "definition_en": "a person who works for a company",
+      "translation_fr": "salarié, employé",
+      "example_en": "The company has fifty employees."
+    },
+    {
+      "word": "discourage",
+      "part_of_speech": "v.",
+      "form_in_text": "discouraged",
+      "definition_en": "to try to stop people from doing something",
+      "translation_fr": "décourager, déconseiller",
+      "example_en": "Smoking is discouraged here."
+    },
+    {
+      "word": "productivity",
+      "part_of_speech": "n.",
+      "form_in_text": "productivity",
+      "definition_en": "how much work is done in a given time",
+      "translation_fr": "productivité",
+      "example_en": "New tools improved our productivity."
+    },
+    {
+      "word": "striking",
+      "part_of_speech": "adj.",
+      "form_in_text": "striking",
+      "definition_en": "very noticeable and impressive",
+      "translation_fr": "frappant",
+      "example_en": "There's a striking difference between them."
+    },
+    {
+      "word": "trial",
+      "part_of_speech": "n.",
+      "form_in_text": "trial",
+      "definition_en": "a test over a period of time",
+      "translation_fr": "période d'essai, test",
+      "example_en": "The trial lasted six months."
+    },
+    {
+      "word": "profitable",
+      "part_of_speech": "adj.",
+      "form_in_text": "profitable",
+      "definition_en": "making money",
+      "translation_fr": "rentable",
+      "example_en": "It's a very profitable business."
+    },
+    {
+      "word": "sick day",
+      "part_of_speech": "n.",
+      "form_in_text": "sick days",
+      "definition_en": "a day off work because you are ill",
+      "translation_fr": "jour d'arrêt maladie",
+      "example_en": "I took two sick days last month."
+    },
+    {
+      "word": "shelter",
+      "part_of_speech": "n.",
+      "form_in_text": "shelter",
+      "definition_en": "a place that protects people or animals",
+      "translation_fr": "refuge",
+      "example_en": "We adopted a dog from a shelter."
+    },
+    {
+      "word": "pottery",
+      "part_of_speech": "n.",
+      "form_in_text": "pottery",
+      "definition_en": "the art of making objects from clay",
+      "translation_fr": "poterie",
+      "example_en": "She makes bowls in her pottery class."
+    },
+    {
+      "word": "intense",
+      "part_of_speech": "adj.",
+      "form_in_text": "intense",
+      "definition_en": "very strong or concentrated",
+      "translation_fr": "intense",
+      "example_en": "It was an intense week."
+    },
+    {
+      "word": "struggle",
+      "part_of_speech": "v.",
+      "form_in_text": "struggled",
+      "definition_en": "to find something very difficult",
+      "translation_fr": "avoir du mal",
+      "example_en": "He struggled to find a job."
+    },
+    {
+      "word": "board",
+      "part_of_speech": "n.",
+      "form_in_text": "board",
+      "definition_en": "the group of people who control a company",
+      "translation_fr": "conseil d'administration",
+      "example_en": "The board approved the plan."
+    },
+    {
+      "word": "be due to",
+      "part_of_speech": "expr.",
+      "form_in_text": "is due to",
+      "definition_en": "to be expected or planned to happen",
+      "translation_fr": "être prévu pour, devoir",
+      "example_en": "The train is due to arrive at six."
+    }
+  ],
+  "speaking_prompts": [
+    "Would you like to work four days a week? Why?",
+    "What will you have done by the end of this year? How long will you have been studying English?",
+    "Describe a typical working week in your country.",
+    "Should the four-day week become the norm? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Next month, the software company where Elif works will have been testing a four-day week for a whole year."
+    },
+    {
+      "index": 2,
+      "text": "When the idea was first announced, many employees were sceptical."
+    },
+    {
+      "index": 3,
+      "text": "Would they really be able to do five days' work in four?"
+    },
+    {
+      "index": 4,
+      "text": "Would clients complain?"
+    },
+    {
+      "index": 5,
+      "text": "The managers set clear rules: meetings were limited to thirty minutes, emails after six in the evening were discouraged, and every team had to measure its productivity carefully."
+    },
+    {
+      "index": 6,
+      "text": "The results have been striking."
+    },
+    {
+      "index": 7,
+      "text": "By the end of the trial, the company will have recorded its most profitable year ever, and sick days have fallen by almost half."
+    },
+    {
+      "index": 8,
+      "text": "Elif spends her Fridays volunteering at an animal shelter and taking pottery classes."
+    },
+    {
+      "index": 9,
+      "text": "'I used to spend my weekends recovering from the week,' she explains."
+    },
+    {
+      "index": 10,
+      "text": "'Now I actually have a life.'"
+    },
+    {
+      "index": 11,
+      "text": "Not everyone is convinced, though."
+    },
+    {
+      "index": 12,
+      "text": "Some colleagues admit that the four longer days feel more intense, and the customer service team has struggled to cover the phones."
+    },
+    {
+      "index": 13,
+      "text": "The board is due to decide next month whether to make the arrangement permanent."
+    },
+    {
+      "index": 14,
+      "text": "If the vote goes well, by this time next year Elif will have been working four days a week for two years, and she has no intention of going back."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

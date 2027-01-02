@@ -1,0 +1,235 @@
+{
+  "level": "B2",
+  "module": 11,
+  "module_title_fr": "Apprendre autrement",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m11-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Learning a language at seventy",
+  "theme_fr": "Apprendre à tout âge",
+  "passage": {
+    "title": "Learning a language at seventy",
+    "text": "When Margaret retired at sixty-eight, her grandchildren gave her an unusual present: a subscription to a Spanish course. Her son had married a woman from Colombia, and Margaret was frustrated that she couldn't speak to her daughter-in-law's family. Many of her friends told her she was too old to learn a new language. It is often claimed that our brains lose their ability to absorb languages after childhood. Research, however, paints a more nuanced picture. While children tend to acquire better pronunciation, adults often learn grammar and vocabulary faster because they can use strategies, make connections and draw on a lifetime of knowledge. What matters most is regular practice and motivation. Margaret had plenty of both. She studied for thirty minutes every morning, watched Colombian soap operas with subtitles and joined a conversation group at the local library. She made countless mistakes and was occasionally embarrassed, but she refused to give up, and she soon realised she needn't have worried about her age. Two years later, she travelled to Bogotá for her grandson's baptism and gave a short speech in Spanish. Her daughter-in-law's grandmother cried. 'I didn't need to be perfect,' Margaret says. 'I needed to be understood. And it turned out that learning something new at seventy made me feel younger than I had in years.'",
+    "word_count": 217
+  },
+  "grammar": {
+    "title_fr": "Need : didn't need to ou needn't have",
+    "explanation_fr": "Didn't need to + base verbale indique que quelque chose n'était pas nécessaire (et souvent qu'on ne l'a pas fait). Needn't have + participe passé indique qu'on a fait quelque chose d'inutile. Need to s'utilise comme un verbe ordinaire, mais need peut aussi fonctionner comme un modal à la forme négative.",
+    "examples_en": [
+      "I didn't need to be perfect.",
+      "I needed to be understood.",
+      "She needn't have worried about her age."
+    ],
+    "tip_fr": "Comparez : I didn't need to study (je n'ai pas eu besoin, je ne l'ai pas fait) et I needn't have studied (j'ai étudié pour rien)."
+  },
+  "vocabulary": [
+    {
+      "word": "retire",
+      "part_of_speech": "v.",
+      "form_in_text": "retired",
+      "definition_en": "to stop working because of age",
+      "translation_fr": "prendre sa retraite",
+      "example_en": "He retired at sixty-two."
+    },
+    {
+      "word": "subscription",
+      "part_of_speech": "n.",
+      "form_in_text": "subscription",
+      "definition_en": "a payment for a regular service",
+      "translation_fr": "abonnement",
+      "example_en": "I have a subscription to a newspaper."
+    },
+    {
+      "word": "daughter-in-law",
+      "part_of_speech": "n.",
+      "form_in_text": "daughter-in-law",
+      "definition_en": "the wife of your son",
+      "translation_fr": "belle-fille",
+      "example_en": "My daughter-in-law is a teacher."
+    },
+    {
+      "word": "absorb",
+      "part_of_speech": "v.",
+      "form_in_text": "absorb",
+      "definition_en": "to take in information",
+      "translation_fr": "assimiler",
+      "example_en": "Children absorb languages easily."
+    },
+    {
+      "word": "nuanced",
+      "part_of_speech": "adj.",
+      "form_in_text": "nuanced",
+      "definition_en": "showing small differences",
+      "translation_fr": "nuancé",
+      "example_en": "She gave a nuanced answer."
+    },
+    {
+      "word": "acquire",
+      "part_of_speech": "v.",
+      "form_in_text": "acquire",
+      "definition_en": "to gain knowledge or a skill",
+      "translation_fr": "acquérir",
+      "example_en": "He acquired a good accent."
+    },
+    {
+      "word": "pronunciation",
+      "part_of_speech": "n.",
+      "form_in_text": "pronunciation",
+      "definition_en": "the way a word is said",
+      "translation_fr": "prononciation",
+      "example_en": "Her pronunciation is excellent."
+    },
+    {
+      "word": "strategy",
+      "part_of_speech": "n.",
+      "form_in_text": "strategies",
+      "definition_en": "a plan to achieve a goal",
+      "translation_fr": "stratégie",
+      "example_en": "We need a new strategy."
+    },
+    {
+      "word": "draw on",
+      "part_of_speech": "v.",
+      "form_in_text": "draw on",
+      "definition_en": "to use experience or knowledge",
+      "translation_fr": "puiser dans",
+      "example_en": "She drew on her experience as a teacher."
+    },
+    {
+      "word": "soap opera",
+      "part_of_speech": "n.",
+      "form_in_text": "soap operas",
+      "definition_en": "a TV series about the daily lives of characters",
+      "translation_fr": "feuilleton",
+      "example_en": "My mother watches soap operas."
+    },
+    {
+      "word": "subtitles",
+      "part_of_speech": "n.",
+      "form_in_text": "subtitles",
+      "definition_en": "words on the screen translating what is said",
+      "translation_fr": "sous-titres",
+      "example_en": "I watch films with subtitles."
+    },
+    {
+      "word": "countless",
+      "part_of_speech": "adj.",
+      "form_in_text": "countless",
+      "definition_en": "very many",
+      "translation_fr": "innombrable",
+      "example_en": "I've told you countless times."
+    },
+    {
+      "word": "baptism",
+      "part_of_speech": "n.",
+      "form_in_text": "baptism",
+      "definition_en": "a Christian ceremony for a baby",
+      "translation_fr": "baptême",
+      "example_en": "The baptism is on Sunday."
+    },
+    {
+      "word": "speech",
+      "part_of_speech": "n.",
+      "form_in_text": "speech",
+      "definition_en": "a formal talk to an audience",
+      "translation_fr": "discours",
+      "example_en": "He gave a speech at the wedding."
+    },
+    {
+      "word": "needn't have",
+      "part_of_speech": "expr.",
+      "form_in_text": "needn't have",
+      "definition_en": "it wasn't necessary (but it was done)",
+      "translation_fr": "ce n'était pas la peine de",
+      "example_en": "You needn't have bought a gift."
+    }
+  ],
+  "speaking_prompts": [
+    "Is it harder to learn languages as an adult? What is your experience?",
+    "Tell me something you didn't need to do this week and something you needn't have done.",
+    "Describe how you learn English outside lessons.",
+    "Is there an age limit for learning? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Margaret retired at sixty-eight, her grandchildren gave her an unusual present: a subscription to a Spanish course."
+    },
+    {
+      "index": 2,
+      "text": "Her son had married a woman from Colombia, and Margaret was frustrated that she couldn't speak to her daughter-in-law's family."
+    },
+    {
+      "index": 3,
+      "text": "Many of her friends told her she was too old to learn a new language."
+    },
+    {
+      "index": 4,
+      "text": "It is often claimed that our brains lose their ability to absorb languages after childhood."
+    },
+    {
+      "index": 5,
+      "text": "Research, however, paints a more nuanced picture."
+    },
+    {
+      "index": 6,
+      "text": "While children tend to acquire better pronunciation, adults often learn grammar and vocabulary faster because they can use strategies, make connections and draw on a lifetime of knowledge."
+    },
+    {
+      "index": 7,
+      "text": "What matters most is regular practice and motivation."
+    },
+    {
+      "index": 8,
+      "text": "Margaret had plenty of both."
+    },
+    {
+      "index": 9,
+      "text": "She studied for thirty minutes every morning, watched Colombian soap operas with subtitles and joined a conversation group at the local library."
+    },
+    {
+      "index": 10,
+      "text": "She made countless mistakes and was occasionally embarrassed, but she refused to give up, and she soon realised she needn't have worried about her age."
+    },
+    {
+      "index": 11,
+      "text": "Two years later, she travelled to Bogotá for her grandson's baptism and gave a short speech in Spanish."
+    },
+    {
+      "index": 12,
+      "text": "Her daughter-in-law's grandmother cried."
+    },
+    {
+      "index": 13,
+      "text": "'I didn't need to be perfect,' Margaret says."
+    },
+    {
+      "index": 14,
+      "text": "'I needed to be understood."
+    },
+    {
+      "index": 15,
+      "text": "And it turned out that learning something new at seventy made me feel younger than I had in years.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

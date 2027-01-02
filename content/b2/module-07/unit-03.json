@@ -1,0 +1,223 @@
+{
+  "level": "B2",
+  "module": 7,
+  "module_title_fr": "Arts et créativité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b2-m07-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Street art or vandalism?",
+  "theme_fr": "Débattre de l'art dans la ville",
+  "passage": {
+    "title": "Street art or vandalism?",
+    "text": "When a huge mural of a girl releasing a flock of birds appeared overnight on the wall of a derelict warehouse in Bristol, opinions were sharply divided. Some residents described it as a stunning gift to the neighbourhood, while others saw it as vandalism, however skilful. The building's owner initially wanted it painted over. Within a week, however, thousands of visitors had come to photograph it, and local cafés reported a noticeable increase in customers. The debate raises an old question: who decides what counts as art in public spaces? Supporters argue that street art democratises culture, bringing beauty to areas that are often neglected by galleries and institutions. Critics counter that painting someone else's property without permission is a crime, regardless of talent, and that celebrating some artists while prosecuting others is hypocritical. Some cities have tried to find a middle ground, commissioning official murals or creating legal walls where anyone can paint. The Bristol council eventually bought the warehouse and turned it into a community arts centre, with the mural preserved under protective glass. The artist has never been identified. 'I do think it's beautiful,' says one neighbour, 'but I'd feel differently if it were on my house.'",
+    "word_count": 200
+  },
+  "grammar": {
+    "title_fr": "Regardless of, in spite of, however",
+    "explanation_fr": "Regardless of + nom ou -ing veut dire « quel que soit, sans tenir compte de ». However + adjectif veut dire « aussi… que ». In spite of et despite signifient « malgré ». Ces expressions de concession sont utiles pour nuancer une opinion.",
+    "examples_en": [
+      "It is a crime, regardless of talent.",
+      "Others saw it as vandalism, however skilful.",
+      "In spite of the controversy, thousands came to see it."
+    ],
+    "tip_fr": "Regardless peut s'utiliser seul en fin de phrase : It was raining, but we went out regardless."
+  },
+  "vocabulary": [
+    {
+      "word": "mural",
+      "part_of_speech": "n.",
+      "form_in_text": "mural",
+      "definition_en": "a large painting on a wall",
+      "translation_fr": "fresque murale",
+      "example_en": "The school has a colourful mural."
+    },
+    {
+      "word": "flock",
+      "part_of_speech": "n.",
+      "form_in_text": "flock",
+      "definition_en": "a group of birds or sheep",
+      "translation_fr": "volée, troupeau",
+      "example_en": "A flock of birds flew over the lake."
+    },
+    {
+      "word": "overnight",
+      "part_of_speech": "adv.",
+      "form_in_text": "overnight",
+      "definition_en": "during the night, or very suddenly",
+      "translation_fr": "du jour au lendemain, pendant la nuit",
+      "example_en": "She became famous overnight."
+    },
+    {
+      "word": "derelict",
+      "part_of_speech": "adj.",
+      "form_in_text": "derelict",
+      "definition_en": "empty and in bad condition",
+      "translation_fr": "abandonné, délabré",
+      "example_en": "They renovated a derelict factory."
+    },
+    {
+      "word": "warehouse",
+      "part_of_speech": "n.",
+      "form_in_text": "warehouse",
+      "definition_en": "a large building for storing goods",
+      "translation_fr": "entrepôt",
+      "example_en": "The goods are stored in a warehouse."
+    },
+    {
+      "word": "stunning",
+      "part_of_speech": "adj.",
+      "form_in_text": "stunning",
+      "definition_en": "extremely beautiful",
+      "translation_fr": "magnifique",
+      "example_en": "The view is stunning."
+    },
+    {
+      "word": "vandalism",
+      "part_of_speech": "n.",
+      "form_in_text": "vandalism",
+      "definition_en": "deliberate damage to property",
+      "translation_fr": "vandalisme",
+      "example_en": "The bus shelter was damaged by vandalism."
+    },
+    {
+      "word": "skilful",
+      "part_of_speech": "adj.",
+      "form_in_text": "skilful",
+      "definition_en": "having great ability",
+      "translation_fr": "habile",
+      "example_en": "He's a skilful player.",
+      "variant_us": "skillful",
+      "variant_uk": "skilful"
+    },
+    {
+      "word": "democratise",
+      "part_of_speech": "v.",
+      "form_in_text": "democratises",
+      "definition_en": "to make something accessible to everyone",
+      "translation_fr": "démocratiser",
+      "example_en": "The internet has democratised publishing.",
+      "variant_us": "democratize",
+      "variant_uk": "democratise"
+    },
+    {
+      "word": "neglect",
+      "part_of_speech": "v.",
+      "form_in_text": "neglected",
+      "definition_en": "to not give enough care or attention",
+      "translation_fr": "négliger",
+      "example_en": "The garden was neglected for years."
+    },
+    {
+      "word": "counter",
+      "part_of_speech": "v.",
+      "form_in_text": "counter",
+      "definition_en": "to reply with an opposing argument",
+      "translation_fr": "rétorquer",
+      "example_en": "He countered that the plan was too expensive."
+    },
+    {
+      "word": "regardless of",
+      "part_of_speech": "prep.",
+      "form_in_text": "regardless of",
+      "definition_en": "without being affected by",
+      "translation_fr": "quel que soit, indépendamment de",
+      "example_en": "Everyone is welcome, regardless of age."
+    },
+    {
+      "word": "prosecute",
+      "part_of_speech": "v.",
+      "form_in_text": "prosecuting",
+      "definition_en": "to take legal action against someone",
+      "translation_fr": "poursuivre en justice",
+      "example_en": "Trespassers will be prosecuted."
+    },
+    {
+      "word": "hypocritical",
+      "part_of_speech": "adj.",
+      "form_in_text": "hypocritical",
+      "definition_en": "saying one thing and doing another",
+      "translation_fr": "hypocrite",
+      "example_en": "It's hypocritical to criticise others for that."
+    },
+    {
+      "word": "commission",
+      "part_of_speech": "v.",
+      "form_in_text": "commissioning",
+      "definition_en": "to officially ask an artist to create something",
+      "translation_fr": "commander (une œuvre)",
+      "example_en": "The city commissioned a statue."
+    }
+  ],
+  "speaking_prompts": [
+    "Is there street art in your town? What do you think of it?",
+    "Give your opinion on a controversial topic, using regardless of, however and in spite of.",
+    "Describe a public artwork you like or dislike.",
+    "Is graffiti art or vandalism? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When a huge mural of a girl releasing a flock of birds appeared overnight on the wall of a derelict warehouse in Bristol, opinions were sharply divided."
+    },
+    {
+      "index": 2,
+      "text": "Some residents described it as a stunning gift to the neighbourhood, while others saw it as vandalism, however skilful."
+    },
+    {
+      "index": 3,
+      "text": "The building's owner initially wanted it painted over."
+    },
+    {
+      "index": 4,
+      "text": "Within a week, however, thousands of visitors had come to photograph it, and local cafés reported a noticeable increase in customers."
+    },
+    {
+      "index": 5,
+      "text": "The debate raises an old question: who decides what counts as art in public spaces?"
+    },
+    {
+      "index": 6,
+      "text": "Supporters argue that street art democratises culture, bringing beauty to areas that are often neglected by galleries and institutions."
+    },
+    {
+      "index": 7,
+      "text": "Critics counter that painting someone else's property without permission is a crime, regardless of talent, and that celebrating some artists while prosecuting others is hypocritical."
+    },
+    {
+      "index": 8,
+      "text": "Some cities have tried to find a middle ground, commissioning official murals or creating legal walls where anyone can paint."
+    },
+    {
+      "index": 9,
+      "text": "The Bristol council eventually bought the warehouse and turned it into a community arts centre, with the mural preserved under protective glass."
+    },
+    {
+      "index": 10,
+      "text": "The artist has never been identified."
+    },
+    {
+      "index": 11,
+      "text": "'I do think it's beautiful,' says one neighbour, 'but I'd feel differently if it were on my house.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}
