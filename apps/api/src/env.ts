@@ -16,6 +16,8 @@ const envSchema = z
     SMTP_USER: z.string().optional(),
     SMTP_PASSWORD: z.string().optional(),
     MAIL_FROM: z.string().default('SpeakLoop <bonjour@speakloop.local>'),
+    /** Suivi des erreurs (Sentry, région UE). Vide : désactivé. */
+    SENTRY_DSN: z.string().url().optional(),
     /** Cookie « Secure » (HTTPS seulement). Vrai par défaut en production. */
     COOKIE_SECURE: z
       .enum(['true', 'false'])

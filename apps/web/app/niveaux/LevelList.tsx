@@ -18,7 +18,19 @@ export function LevelList() {
   }, []);
 
   if (error) return <p className="error">{error}</p>;
-  if (!levels) return <p className="muted">…</p>;
+  if (!levels)
+    // Squelette à la taille des cartes : évite que la page « saute » à l'arrivée des niveaux.
+    return (
+      <div className="stack" aria-busy="true">
+        <h1>{t(locale, 'catalog.title')}</h1>
+        <p className="muted">{t(locale, 'catalog.intro')}</p>
+        <ul className="level-grid" aria-hidden="true">
+          {Array.from({ length: 6 }, (_, i) => (
+            <li key={i} className="card level-card skeleton" />
+          ))}
+        </ul>
+      </div>
+    );
 
   const hasRecommendation = levels.some((l) => l.recommended);
   return (

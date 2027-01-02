@@ -1,0 +1,70 @@
+# Déploiement sur Scaleway (Serverless Containers), lancé À LA MAIN depuis l'onglet Actions.
+# Pas encore utilisé : il faut d'abord créer les ressources et les secrets (docs/deploiement.md).
+# Les variables de l'API (AUTH_SECRET, SMTP_*, S3_*…) sont saisies dans la console Scaleway, pas ici.
+name: Déploiement
+
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: Environnement cible
+        type: choice
+        options: [staging, production]
+        default: staging
+
+concurrency: deploy-${{ inputs.environment }}
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    # Environnement GitHub : ses secrets sont propres à staging ou production,
+    # et « production » peut exiger une approbation (réglage du dépôt).
+    environment: ${{ inputs.environment }}
+    env:
+      REGISTRY: ${{ secrets.SCW_REGISTRY }} # ex. rg.fr-par.scw.cloud/speakloop
+      TAG: ${{ github.sha }}
+      SCW_ACCESS_KEY: ${{ secrets.SCW_ACCESS_KEY }}
+      SCW_SECRET_KEY: ${{ secrets.SCW_SECRET_KEY }}
+      SCW_DEFAULT_PROJECT_ID: ${{ secrets.SCW_PROJECT_ID }}
+      SCW_DEFAULT_REGION: fr-par
+    steps:
+      - uses: actions/checkout@v4
+      - uses: docker/login-action@v3
+        with:
+          registry: ${{ secrets.SCW_REGISTRY }}
+          username: nologin
+          password: ${{ secrets.SCW_SECRET_KEY }}
+
+      - name: Image de l'API
+        run: |
+          docker build -f infra/docker/api.Dockerfile -t "$REGISTRY/api:$TAG" .
+          docker push "$REGISTRY/api:$TAG"
+      - name: Image du site web
+        run: |
+          docker build -f infra/docker/web.Dockerfile \
+            --build-arg NEXT_PUBLIC_API_URL=${{ vars.PUBLIC_API_URL }} \
+            --build-arg NEXT_PUBLIC_SITE_URL=${{ vars.PUBLIC_SITE_URL }} \
+            -t "$REGISTRY/web:$TAG" .
+          docker push "$REGISTRY/web:$TAG"
+
+      # Migrations AVANT la nouvelle version de l'API (elles doivent rester compatibles avec l'ancienne).
+      - name: Migrations de la base
+        run: |
+          docker build -f infra/docker/api.Dockerfile --target migrate -t speakloop-migrate .
+          docker run --rm -e DATABASE_URL="${{ secrets.DATABASE_URL }}" speakloop-migrate
+
+      - name: Installer la CLI Scaleway
+        run: curl -fsSL https://raw.githubusercontent.com/scaleway/scaleway-cli/master/scripts/get.sh | sh
+
+      - name: Mettre à jour les conteneurs
+        run: |
+          scw container container update "${{ secrets.SCW_API_CONTAINER_ID }}" image="$REGISTRY/api:$TAG"
+          scw container container update "${{ secrets.SCW_WEB_CONTAINER_ID }}" image="$REGISTRY/web:$TAG"
+          scw container container redeploy "${{ secrets.SCW_API_CONTAINER_ID }}"
+          scw container container redeploy "${{ secrets.SCW_WEB_CONTAINER_ID }}"
+
+      - name: Vérification
+        run: |
+          sleep 30
+          curl -fsS "${{ vars.PUBLIC_API_URL }}/health"
+          curl -fsS -o /dev/null "${{ vars.PUBLIC_SITE_URL }}/"

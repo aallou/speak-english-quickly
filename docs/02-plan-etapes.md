@@ -68,7 +68,7 @@ Démo : créer une unité de bout en bout sans toucher au code. (4 à 5 jours)
 Accueil, méthode, niveaux, mentions légales, confidentialité, CGU ; FR + EN ; référencement.
 Démo : site public complet. (2 jours)
 
-**Étape 16. Qualité et mise en production**
+**Étape 16. Qualité et mise en production** (préparée le 02/01/2027 : tests de bout en bout, accessibilité, performances, images Docker, workflow de déploiement, guide `docs/deploiement.md` ; mise en ligne en attente des comptes Scaleway, du domaine et de Sentry)
 Tests de bout en bout (Playwright) du parcours principal, accessibilité, performances, Sentry, sauvegardes, envoi d'email authentifié (SPF/DKIM/DMARC), déploiement chez l'hébergeur retenu (ADR 0001), nom de domaine.
 Démo : application en ligne. (2 à 3 jours)
 

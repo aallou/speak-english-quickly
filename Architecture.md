@@ -154,6 +154,13 @@ Les tests d'intégration de la base (`*.db.test.ts`) ne tournent que si `DATABAS
 
 Environnements prévus : **local** (Docker), **préproduction** (mêmes services, taille minimale) et **production**. Les migrations sont appliquées par `prisma migrate deploy` avant le démarrage de la nouvelle version de l'API.
 
+**Images Docker** (`infra/docker/`, construites depuis la racine) :
+
+- `api.Dockerfile` : bundle tsup + dépendances de production (`pnpm deploy --prod`), sans la CLI Prisma (≈ 480 Mo). La cible `migrate` contient la CLI et applique les migrations.
+- `web.Dockerfile` : sortie `standalone` de Next (≈ 320 Mo). `NEXT_PUBLIC_API_URL` et `NEXT_PUBLIC_SITE_URL` sont passées en `--build-arg`.
+
+Ressources à créer, variables, secrets, DNS de l'email, sauvegardes : voir [docs/deploiement.md](docs/deploiement.md).
+
 ## 6. Données
 
 Le modèle complet est dans [`packages/db/prisma/schema.prisma`](packages/db/prisma/schema.prisma). Il suit le §7 du cahier. Le choix de Prisma 7 est expliqué dans l'[ADR 0003](docs/adr/0003-acces-donnees.md).
@@ -318,8 +325,13 @@ Un code à 6 chiffres est envoyé par email à chaque connexion (règle R-06b : 
 ## 11. Qualité, CI et déploiement
 
 - **CI GitHub Actions** (à chaque PR et sur `main`) : format, lint, typecheck, tests (avec un service PostgreSQL 17 et les migrations appliquées), build.
+- **Tests de bout en bout** (`apps/e2e`, Playwright, job `e2e` de la CI) : site public, parcours invité (3 écoutes, shadowing, création du compte, reprise de la progression), code d'activation, test de positionnement, back-office. Chaque scénario tourne sur ordinateur et sur mobile (Pixel 7). Les emails de connexion arrivent dans Mailpit, où les tests lisent le code. Le contenu est une copie de `content/` avec des audios provisoires (`scripts/audio/placeholder_audio.py`).
+- **Accessibilité** : chaque page clé passe axe-core (WCAG 2.1 AA) ; le test échoue sur toute violation grave. Conséquence : les boutons principaux utilisent le terracotta foncé `#A9583C` (blanc sur `#D97757` = 3,1:1, insuffisant), les pastilles « réussite » la sauge foncée.
+- **Performances** (mobile émulé, processeur ÷4, réseau 1,6 Mb/s, 02/01/2027) : LCP 360 à 390 ms et CLS 0 sur l'accueil, les niveaux, une unité et la connexion. La liste des niveaux affiche un squelette pendant le chargement pour éviter le décalage de mise en page.
+- **Lancer localement** : stack locale démarrée, puis `pnpm build` et `DATABASE_URL=… pnpm --filter @speakloop/e2e e2e` (Mailpit requis sur les ports 1025 et 8025).
 - **Branches** : une branche par étape du plan, fusionnée dans `main` après validation.
-- **Déploiement** (prévu) : la CI construit les images Docker du web et de l'API, les pousse dans le Container Registry, applique les migrations, puis met à jour les conteneurs.
+- **Déploiement** : workflow manuel `.github/workflows/deploy.yml` (préproduction ou production) : images poussées dans le Container Registry, migrations, mise à jour des conteneurs, vérification. Pas encore lancé : les ressources Scaleway restent à créer.
+- **Erreurs** : Sentry côté API si `SENTRY_DSN` est défini.
 
 ## 12. Sécurité et données personnelles
 
