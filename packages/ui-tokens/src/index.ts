@@ -3,6 +3,7 @@ export const colors = {
   petrol: '#193B45',
   terracotta: '#D97757',
   terracottaDark: '#A9583C',
+  terracottaDarker: '#8C4530',
   sage: '#789B83',
   sageDark: '#52705C',
   champagne: '#F3DFA2',
