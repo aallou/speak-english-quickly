@@ -1,15 +1,37 @@
-/** Palette validée le 01/01/2027 (cahier des besoins, §14.2). */
+/**
+ * Palette « Modern Learning » (02/01/2027). Les variantes « Dark » gardent la teinte mais
+ * assombrie juste assez pour que le texte atteigne le contraste WCAG AA (4,5:1).
+ */
 export const colors = {
-  petrol: '#193B45',
-  terracotta: '#D97757',
-  terracottaDark: '#A9583C',
-  terracottaDarker: '#8C4530',
-  sage: '#789B83',
-  sageDark: '#52705C',
-  champagne: '#F3DFA2',
-  beige: '#F7F4EE',
-  muted: '#4D6470',
+  /** Primary : navigation, titres, texte principal. */
+  navy: '#263B5A',
+  /** Action : accents (contours, pastilles, focus). */
+  coral: '#F4775B',
+  /** Action : fond des boutons (blanc sur #F4775B = 2,8:1, insuffisant). */
+  coralDark: '#B25642',
+  coralDarker: '#994A39',
+  /** Success : barres de progression, réussite. */
+  mint: '#45B88A',
+  /** Success pour du texte ou un fond sous texte blanc. */
+  mintDark: '#2D795B',
+  mintLight: '#E6F6EF',
+  /** Reading : mot en cours de lecture, focus. */
+  yellow: '#FFE69A',
+  yellowLight: '#FFF6DA',
+  /** Fond général. */
+  background: '#FFFDF8',
+  /** Cartes, panneaux, fenêtres. */
   white: '#FFFFFF',
+  /** Texte secondaire (#788495 assombri : 3,7:1 → 4,7:1 sur les fonds clairs). */
+  slate: '#636D7B',
+  /** Séparateurs, contours. */
+  border: '#E8EBF0',
+  /** Fond secondaire dans une carte (pastilles, lignes, encadrés). */
+  surfaceAlt: '#F3F5F8',
+  /** Fond des éléments désactivés. */
+  disabled: '#F1F3F6',
+  /** Erreurs (#DC6464 assombri pour le texte). */
+  error: '#BD5555',
 } as const;
 
 export const fonts = {

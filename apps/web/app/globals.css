@@ -4,8 +4,8 @@
 body {
   margin: 0;
   font-family: Inter, system-ui, sans-serif;
-  background: var(--color-beige);
-  color: var(--color-petrol);
+  background: var(--color-background);
+  color: var(--color-navy);
 }
 h1,
 h2 {
@@ -21,6 +21,7 @@ h2 {
 }
 .card {
   background: var(--color-white);
+  border: 1px solid var(--color-border);
   border-radius: 20px;
   padding: 20px;
 }
@@ -32,11 +33,11 @@ h2 {
   font-size: 14px;
 }
 .badge.ok {
-  background: var(--color-sage-dark);
+  background: var(--color-mint-dark);
   color: var(--color-white);
 }
 .badge.down {
-  background: var(--color-terracotta-dark);
+  background: var(--color-coral-dark);
   color: var(--color-white);
 }
 .levels {
@@ -57,7 +58,7 @@ h2 {
   display: block;
 }
 .muted {
-  color: var(--color-muted);
+  color: var(--color-slate);
 }
 
 .container.narrow {
@@ -96,9 +97,9 @@ input {
   font-size: 17px;
   padding: 13px 14px;
   border-radius: 12px;
-  border: 1.5px solid var(--color-petrol);
+  border: 1.5px solid var(--color-navy);
   background: var(--color-white);
-  color: var(--color-petrol);
+  color: var(--color-navy);
 }
 input.code {
   font-size: 28px;
@@ -126,31 +127,31 @@ button:disabled {
   cursor: default;
 }
 .primary {
-  /* Terracotta foncé : le blanc sur #D97757 ne fait que 3,1:1 (WCAG AA exige 4,5:1). */
-  background: var(--color-terracotta-dark);
+  /* Corail foncé : le blanc sur #F4775B ne fait que 2,8:1 (WCAG AA exige 4,5:1). */
+  background: var(--color-coral-dark);
   color: var(--color-white);
 }
 .primary:hover:not(:disabled) {
-  background: var(--color-terracotta-darker);
+  background: var(--color-coral-darker);
 }
 .secondary {
   background: transparent;
-  color: var(--color-petrol);
-  border: 1.5px solid var(--color-petrol);
+  color: var(--color-navy);
+  border: 1.5px solid var(--color-navy);
 }
 .danger {
-  background: var(--color-terracotta-dark);
+  background: var(--color-coral-dark);
   color: var(--color-white);
 }
 button.link {
   background: none;
   padding: 4px 0;
-  color: var(--color-terracotta-dark);
+  color: var(--color-coral-dark);
   font-weight: 600;
   text-decoration: underline;
 }
 .danger-text {
-  color: var(--color-terracotta-dark);
+  color: var(--color-coral-dark);
 }
 .choice {
   display: flex;
@@ -158,18 +159,18 @@ button.link {
   gap: 14px;
   text-align: left;
   background: var(--color-white);
-  color: var(--color-petrol);
-  border: 2px solid #e6e0d4;
+  color: var(--color-navy);
+  border: 2px solid var(--color-border);
   font-weight: 400;
 }
 .choice.selected {
-  border-color: var(--color-terracotta);
+  border-color: var(--color-coral);
 }
 .tag {
   width: 44px;
   height: 44px;
   border-radius: 12px;
-  background: var(--color-petrol);
+  background: var(--color-navy);
   color: var(--color-white);
   display: flex;
   align-items: center;
@@ -179,7 +180,7 @@ button.link {
 .segmented {
   display: flex;
   gap: 4px;
-  background: var(--color-beige);
+  background: var(--color-surface-alt);
   border-radius: 12px;
   padding: 4px;
 }
@@ -187,19 +188,19 @@ button.link {
   padding: 8px 14px;
   font-size: 14px;
   background: transparent;
-  color: var(--color-petrol);
+  color: var(--color-navy);
 }
 .segmented button[aria-pressed='true'] {
-  background: var(--color-petrol);
+  background: var(--color-navy);
   color: var(--color-white);
 }
 .error {
-  color: var(--color-terracotta-dark);
+  color: var(--color-error);
   font-weight: 600;
   margin: 0;
 }
 .ok {
-  color: var(--color-sage-dark);
+  color: var(--color-mint-dark);
   font-weight: 600;
   margin: 0;
 }
@@ -207,11 +208,11 @@ button.link {
   font-size: 13px;
 }
 a {
-  color: var(--color-terracotta-dark);
+  color: var(--color-coral-dark);
 }
 .pill {
-  background: var(--color-champagne);
-  color: var(--color-petrol);
+  background: var(--color-yellow);
+  color: var(--color-navy);
   font-weight: 600;
   font-size: 13px;
   padding: 6px 12px;
@@ -219,13 +220,13 @@ a {
 }
 .progress {
   height: 8px;
-  background: #e6e0d4;
+  background: var(--color-border);
   border-radius: 99px;
   overflow: hidden;
 }
 .progress div {
   height: 100%;
-  background: var(--color-sage);
+  background: var(--color-mint);
 }
 .question {
   font-size: 20px;
@@ -243,7 +244,7 @@ a {
 .skills li {
   display: flex;
   justify-content: space-between;
-  background: var(--color-beige);
+  background: var(--color-surface-alt);
   border-radius: 12px;
   padding: 12px 14px;
 }
@@ -253,12 +254,12 @@ a {
   font-weight: 600;
   padding: 4px 10px;
   border-radius: 999px;
-  background: var(--color-beige);
-  color: var(--color-petrol);
+  background: var(--color-surface-alt);
+  color: var(--color-navy);
 }
 .chip-ok {
-  background: #e3ece5;
-  color: #3f6650;
+  background: var(--color-mint-light);
+  color: var(--color-mint-dark);
 }
 .level-grid {
   list-style: none;
@@ -278,7 +279,7 @@ a {
   opacity: 0.6;
 }
 .level-card.recommended {
-  border-color: var(--color-terracotta);
+  border-color: var(--color-coral);
 }
 .level-code {
   font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
@@ -291,7 +292,7 @@ a {
 }
 .disabled {
   /* Niveau pas encore disponible : texte grisé, sans opacité (contraste ≥ 4,5:1) ni cadre. */
-  color: var(--color-muted);
+  color: var(--color-slate);
 }
 .module-title {
   margin: 2px 0 0;
@@ -311,7 +312,7 @@ a {
   gap: 12px;
   padding: 12px;
   border-radius: 14px;
-  background: var(--color-beige);
+  background: var(--color-surface-alt);
 }
 .unit .grow {
   flex: 1;
@@ -321,12 +322,12 @@ a {
   gap: 2px;
 }
 .unit.next {
-  outline: 2px solid var(--color-terracotta);
+  outline: 2px solid var(--color-coral);
   background: var(--color-white);
 }
 .unit.locked {
   /* Unité verrouillée : texte atténué, sans opacité (contraste ≥ 4,5:1). */
-  color: var(--color-muted);
+  color: var(--color-slate);
 }
 .unit-icon {
   width: 34px;
@@ -340,11 +341,11 @@ a {
   font-weight: 700;
 }
 .unit-icon.s-completed {
-  background: var(--color-sage);
+  background: var(--color-mint);
   color: var(--color-white);
 }
 .unit-icon.s-in_progress {
-  background: var(--color-champagne);
+  background: var(--color-yellow);
 }
 .unit-side {
   flex: 0 0 auto;
@@ -376,13 +377,13 @@ a {
   border-radius: 999px;
   padding: 8px 14px;
   background: var(--color-white);
-  color: var(--color-petrol);
+  color: var(--color-navy);
   font: inherit;
   font-weight: 600;
   cursor: pointer;
 }
 .step.active {
-  background: var(--color-petrol);
+  background: var(--color-navy);
   color: var(--color-white);
 }
 .step:disabled {
@@ -398,7 +399,7 @@ a {
   font-size: 18px;
 }
 .seek {
-  accent-color: var(--color-terracotta);
+  accent-color: var(--color-coral);
 }
 .time {
   font-variant-numeric: tabular-nums;
@@ -412,10 +413,10 @@ a {
   width: 14px;
   height: 14px;
   border-radius: 50%;
-  background: #e6e0d4;
+  background: var(--color-border);
 }
 .dots span.on {
-  background: var(--color-sage);
+  background: var(--color-mint);
 }
 .sentence {
   font-size: 22px;
@@ -424,13 +425,13 @@ a {
   margin: 0;
   padding: 16px;
   border-radius: 14px;
-  background: var(--color-beige);
+  background: var(--color-background);
 }
 .sentence.listening {
-  outline: 2px solid var(--color-sage);
+  outline: 2px solid var(--color-mint);
 }
 .sentence.repeating {
-  outline: 2px solid var(--color-terracotta);
+  outline: 2px solid var(--color-coral);
 }
 .pill.repeat {
   align-self: flex-start;
@@ -451,11 +452,11 @@ a {
   padding: 1px 0;
 }
 .passage .w:hover {
-  background: #efe9dc;
+  background: var(--color-yellow-light);
 }
 .passage .w.now {
-  background: var(--color-champagne);
-  box-shadow: 0 0 0 2px var(--color-champagne);
+  background: var(--color-yellow);
+  box-shadow: 0 0 0 2px var(--color-yellow);
 }
 .link {
   align-self: flex-start;
@@ -501,7 +502,7 @@ a {
   gap: 4px;
   padding: 14px;
   border-radius: 14px;
-  background: var(--color-beige);
+  background: var(--color-surface-alt);
 }
 .small-btn {
   width: 40px;
@@ -515,18 +516,18 @@ a {
   width: 24px;
   height: 24px;
   border-radius: 6px;
-  border: 2px solid var(--color-sage);
+  border: 2px solid var(--color-mint);
   background: var(--color-white);
   cursor: pointer;
   padding: 0;
 }
 .mark.on {
-  background: var(--color-sage);
+  background: var(--color-mint);
 }
 .grammar {
   padding: 14px;
   border-radius: 14px;
-  background: #fbf6e6;
+  background: var(--color-yellow-light);
 }
 .grammar h2 {
   margin: 0;
@@ -538,12 +539,12 @@ a {
 .recap {
   padding: 8px 12px;
   border-radius: 10px;
-  background: var(--color-beige);
+  background: var(--color-surface-alt);
 }
 .prompts > li {
   padding: 14px;
   border-radius: 14px;
-  background: var(--color-beige);
+  background: var(--color-surface-alt);
 }
 .recordings audio {
   height: 36px;
@@ -574,7 +575,7 @@ a {
   font-size: 13px;
 }
 .sheet-vocab td {
-  border-top: 1px solid #e6e0d4;
+  border-top: 1px solid var(--color-border);
   padding: 6px 8px 6px 0;
   vertical-align: top;
 }
@@ -620,23 +621,23 @@ a {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: var(--color-beige);
+  background: var(--color-surface-alt);
   font-size: 13px;
   font-weight: 600;
-  color: var(--color-muted);
+  color: var(--color-slate);
 }
 .week .day.on {
-  background: var(--color-sage);
+  background: var(--color-mint-dark);
   color: var(--color-white);
 }
 .week .day.today {
-  outline: 2px solid var(--color-terracotta);
+  outline: 2px solid var(--color-coral);
 }
 .continue {
   display: flex;
   flex-direction: column;
   gap: 6px;
-  border: 2px solid var(--color-terracotta);
+  border: 2px solid var(--color-coral);
 }
 .continue-title {
   font-size: 22px;
@@ -665,13 +666,13 @@ a {
 .admin-table td,
 .admin-table th {
   padding: 8px 6px;
-  border-top: 1px solid var(--color-beige);
+  border-top: 1px solid var(--color-background);
   text-align: left;
   vertical-align: top;
 }
 .admin-table th {
   font-size: 13px;
-  color: var(--color-muted);
+  color: var(--color-slate);
   font-weight: 600;
 }
 .admin-table td.grow {
@@ -681,14 +682,14 @@ a {
   white-space: nowrap;
 }
 .pill-ok {
-  background: var(--color-sage-dark);
+  background: var(--color-mint-dark);
   color: var(--color-white);
 }
 .link-button {
   background: none;
   border: none;
   padding: 0;
-  color: var(--color-terracotta-dark);
+  color: var(--color-coral-dark);
   text-decoration: underline;
   cursor: pointer;
   font: inherit;
@@ -698,10 +699,10 @@ a {
 .admin select {
   font: inherit;
   padding: 8px 10px;
-  border: 1.5px solid var(--color-beige);
+  border: 1.5px solid var(--color-background);
   border-radius: 8px;
   background: var(--color-white);
-  color: var(--color-petrol);
+  color: var(--color-navy);
   width: 100%;
   box-sizing: border-box;
 }
@@ -730,7 +731,7 @@ a {
 .issues {
   margin: 0;
   padding-left: 20px;
-  color: var(--color-terracotta-dark);
+  color: var(--color-coral-dark);
 }
 .admin-tabs {
   display: flex;
@@ -740,20 +741,20 @@ a {
 .admin-tabs button {
   padding: 6px 12px;
   border-radius: 999px;
-  border: 1.5px solid var(--color-petrol);
+  border: 1.5px solid var(--color-navy);
   background: var(--color-white);
-  color: var(--color-petrol);
+  color: var(--color-navy);
   cursor: pointer;
   font: inherit;
 }
 .admin-tabs button[aria-pressed='true'] {
-  background: var(--color-petrol);
+  background: var(--color-navy);
   color: var(--color-white);
 }
 .sticky-actions {
   position: sticky;
   bottom: 0;
-  background: var(--color-beige);
+  background: var(--color-background);
   padding: 12px 0;
   display: flex;
   flex-wrap: wrap;
@@ -781,7 +782,7 @@ a {
 .site-logo {
   font-weight: 800;
   font-size: 22px;
-  color: var(--color-petrol);
+  color: var(--color-navy);
   text-decoration: none;
 }
 .site-header nav {
@@ -800,7 +801,7 @@ a {
   width: 28px;
   height: 28px;
   border-radius: 50%;
-  background: var(--color-petrol);
+  background: var(--color-navy);
   color: var(--color-white);
   display: inline-flex;
   align-items: center;
@@ -809,12 +810,12 @@ a {
   font-weight: 700;
 }
 .site-header .site-logout {
-  color: var(--color-petrol);
+  color: var(--color-navy);
   font-weight: 500;
   font-size: inherit;
 }
 .site-header nav a {
-  color: var(--color-petrol);
+  color: var(--color-navy);
   text-decoration: none;
   font-weight: 500;
 }
@@ -854,7 +855,7 @@ a {
   width: 32px;
   height: 32px;
   border-radius: 50%;
-  background: var(--color-terracotta);
+  background: var(--color-coral);
   color: var(--color-white);
   display: flex;
   align-items: center;
@@ -871,7 +872,7 @@ a {
   max-width: 1040px;
   margin: 48px auto 0;
   padding: 24px;
-  border-top: 1px solid var(--color-champagne);
+  border-top: 1px solid var(--color-yellow);
   display: flex;
   flex-wrap: wrap;
   gap: 12px 32px;
@@ -879,7 +880,7 @@ a {
   align-items: flex-start;
 }
 .site-footer a {
-  color: var(--color-petrol);
+  color: var(--color-navy);
 }
 .home-levels {
   list-style: none;
@@ -910,7 +911,7 @@ a {
 .modal-backdrop {
   position: fixed;
   inset: 0;
-  background: rgb(25 59 69 / 55%);
+  background: rgb(38 59 90 / 55%);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -958,7 +959,7 @@ a {
   min-height: 100vh;
 }
 .app-side {
-  background: var(--color-petrol);
+  background: var(--color-navy);
   color: var(--color-white);
   padding: 20px 14px;
   position: sticky;
@@ -1006,7 +1007,7 @@ a {
 }
 .app-nav a[aria-current='page'] {
   background: var(--color-white);
-  color: var(--color-petrol);
+  color: var(--color-navy);
   font-weight: 700;
 }
 .app-icon {
@@ -1029,8 +1030,8 @@ a {
   min-width: 0;
 }
 .app-user .site-avatar {
-  background: var(--color-champagne);
-  color: var(--color-petrol);
+  background: var(--color-yellow);
+  color: var(--color-navy);
   flex: none;
 }
 .app-user-name {
@@ -1093,21 +1094,21 @@ a {
 .level-locked,
 .module-locked {
   /* Module non activé : fond grisé, textes atténués (sans opacité, pour garder le contraste). */
-  background: #ebe7df;
-  color: var(--color-muted);
+  background: var(--color-disabled);
+  color: var(--color-slate);
 }
 .module-locked .module-title,
 .module-locked .unit-link,
 .module-locked b {
-  color: var(--color-muted);
+  color: var(--color-slate);
 }
 .module-locked .chip {
   background: var(--color-white);
-  color: var(--color-muted);
+  color: var(--color-slate);
 }
 .level-locked .level-code,
 .level-locked b {
-  color: var(--color-muted);
+  color: var(--color-slate);
 }
 .app-side .app-back {
   color: var(--color-white);
