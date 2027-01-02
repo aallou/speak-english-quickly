@@ -518,7 +518,7 @@ Les livres, textes et audios de readtospeakbooks.com appartiennent à leur auteu
 | 7 | Connexion | **Sans mot de passe** : code envoyé par email à chaque connexion (01/01/2027) |
 | 8 | Test de positionnement | **MVP** (01/01/2027) |
 | 9 | Livres | **Aucun livre vendu** : l'application est le produit (01/01/2027) |
-| 10 | Palette de couleurs | Bleu pétrole, terracotta, sauge, champagne, beige (01/01/2027), §14.2 |
+| 10 | Palette de couleurs | Style « Doux et chaleureux » : prune, framboise, rose, vert d'eau, jaune miel (02/01/2027, remplace la palette du 01/01/2027), §14.2 |
 | 11 | Hébergeur | **Scaleway (Paris)**, ADR 0001 accepté (01/01/2027) |
 | 12 | Vérification du vocabulaire | Grille manuelle au MVP, vérification automatique en **V2** avec l'IA (01/01/2027) |
 | 13 | Volume par niveau | Environ **70 heures guidées par niveau CECRL** (§15), 12 modules par demi-niveau |
@@ -549,22 +549,26 @@ Les livres, textes et audios de readtospeakbooks.com appartiennent à leur auteu
 Avant le lancement : vérifier la disponibilité du nom de domaine (.com / .app / .fr), des noms sur les stores et l'absence de marque déposée (INPI, EUIPO).
 
 ### 14.2 Identité visuelle (pour SpeakLoop)
-- **Logo** : une bulle de parole bleu pétrole dont le contour forme une boucle, avec une petite onde sonore terracotta à l'intérieur.
+Style **« Doux et chaleureux »**, choisi le 02/01/2027 parmi quatre directions (minimal éditorial, ludique, pro, doux) appliquées à l'application.
+- **Logo** : une bulle de parole prune dont le contour forme une boucle, avec une petite onde sonore framboise à l'intérieur.
 - **Couleurs** :
   | Rôle | Couleur | Code |
   |---|---|---|
-  | Principale (texte, en-têtes) | Bleu pétrole | `#193B45` |
-  | Action (boutons, enregistrement) | Terracotta | `#D97757` |
-  | Réussite (progression, mots maîtrisés) | Sauge | `#789B83` |
-  | Surlignage du mot lu | Champagne | `#F3DFA2` |
-  | Fond | Beige naturel | `#F7F4EE` |
+  | Texte principal, titres | Prune profond | `#3A2A3B` |
+  | Action (boutons, liens, enregistrement) | Framboise | `#B3395F` |
+  | Accent doux (contours, menu actif) | Rose | `#E889A6`, fond `#FBE3EA` |
+  | Réussite (progression, mots maîtrisés) | Vert d'eau | `#7CC4A4`, texte `#2A6F50` |
+  | Surlignage du mot lu | Jaune miel | `#FFE3A3` |
+  | Fond | Rosé très pâle | `#FBF5F2` |
+  | Cartes, menu latéral | Blanc | `#FFFFFF` |
+  | Texte secondaire | Prune grisé | `#6B5A69` |
+  | Erreurs | Rouge brique | `#B84A4A` |
 
-  **Accessibilité (contraste WCAG AA)** : le bleu pétrole sur beige (10,9:1) et sur champagne (9,1:1) est excellent. Le blanc sur terracotta (3,1:1) et le blanc sur sauge (3,1:1) ne conviennent qu'aux textes en gros caractères ou en gras et aux icônes. Pour les petits textes, on ajoute deux variantes foncées : terracotta foncé `#A9583C` (5,1:1 avec du blanc) et sauge foncé `#52705C` (5,0:1 sur le beige).
-- **Typographies** : *Plus Jakarta Sans* pour les titres, *Inter* pour le texte (libres de droits, hébergées par nos soins).
+  **Accessibilité (contraste WCAG AA)** : tous les textes atteignent au moins 4,5:1 (blanc sur framboise 5,9:1, prune sur fond 12:1, texte secondaire 5,8:1). Le rose et le vert d'eau clairs ne servent qu'aux contours, fonds et barres, jamais au texte. Vérifié par axe-core sur chaque page clé.
+- **Typographies** : *Fraunces* pour les titres, *DM Sans* pour le texte (libres de droits, hébergées par nos soins via Fontsource).
+- **Formes** : cartes blanches sans bordure, très arrondies (24 px), ombre douce rosée ; boutons arrondis (16 px) ; menu latéral blanc.
 - **Ton** : encourageant et direct, phrases courtes, aucune culpabilisation (« On reprend ? » plutôt que « Vous avez raté 3 jours »).
 - **Style** : interface aérée, grands boutons utilisables au pouce, le texte à lire est toujours l'élément le plus visible.
-
-Ces choix seront précisés dans les maquettes (étape 2).
 
 ---
 

@@ -117,6 +117,12 @@ importers:
 
   apps/web:
     dependencies:
+      '@fontsource-variable/dm-sans':
+        specifier: 6.0.2
+        version: 6.0.2
+      '@fontsource-variable/fraunces':
+        specifier: 6.0.4
+        version: 6.0.4
       '@speakloop/api-client':
         specifier: workspace:*
         version: link:../../packages/api-client
@@ -637,6 +643,12 @@ packages:
 
   '@fastify/rate-limit@11.3.1':
     resolution: {integrity: sha512-sn9/oDqwG910h3oHApKMCRSPEP7Md4AUpsR5oAUNR/RNjAUyLPMb6qwYu7CAEP8OxEPfz/3937M3glw0jwbY3g==}
+
+  '@fontsource-variable/dm-sans@6.0.2':
+    resolution: {integrity: sha512-YUmSt85eXsQp4d9QtHAVQcXWaPfL9YSSTeF2P1wIcBJZ6XbcczKXuif+/r8tW7IFpk7hgtbugrqCRNv5160fFA==}
+
+  '@fontsource-variable/fraunces@6.0.4':
+    resolution: {integrity: sha512-YAXmzADLTtBhfIVKGy8MeFPE6JQZvgGEaPaqIS2Uz45jp5eEAiv5MtGXUK0g4uIPHjfr7NrvexeSrL2VIESVWg==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -3342,6 +3354,10 @@ snapshots:
       fastify-plugin: 6.0.1
       ip-address: 10.7.8
       toad-cache: 3.7.4
+
+  '@fontsource-variable/dm-sans@6.0.2': {}
+
+  '@fontsource-variable/fraunces@6.0.4': {}
 
   '@humanfs/core@0.19.2':
     dependencies:

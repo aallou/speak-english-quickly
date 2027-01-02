@@ -25,10 +25,10 @@ const TEXTS = {
 
 export function loginCodeEmail(code: string, locale: Locale) {
   const t = TEXTS[locale];
-  const html = `<div style="font-family:Inter,Arial,sans-serif;color:#263B5A;background:#FFFDF8;padding:24px">
+  const html = `<div style="font-family:'DM Sans',Arial,sans-serif;color:#3A2A3B;background:#FBF5F2;padding:24px">
 <p style="font-size:16px">${t.lead}</p>
 <p style="font-size:32px;font-weight:800;letter-spacing:6px;margin:8px 0">${code}</p>
-<p style="font-size:14px;color:#636D7B">${t.note}</p>
+<p style="font-size:14px;color:#6B5A69">${t.note}</p>
 <p style="font-size:14px;font-weight:700">SpeakLoop</p></div>`;
   return { subject: t.subject(code), text: t.body(code), html };
 }
