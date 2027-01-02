@@ -1,0 +1,233 @@
+{
+  "level": "B1",
+  "module": 2,
+  "module_title_fr": "Au travail",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m02-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The interview",
+  "theme_fr": "Préparer un entretien d'embauche",
+  "passage": {
+    "title": "The interview",
+    "text": "Next Monday, Leila is going to have her first job interview in English. The company is looking for a project assistant, and she really wants the position. She has already prepared her answers to the usual questions, but she is still nervous. Her brother offers to help. 'I'll play the manager,' he says. 'Sit down and tell me about yourself.' At first, Leila speaks too fast and forgets her examples. So they practise again and again. After every answer, her brother gives her feedback: slow down, smile and give concrete details. By Sunday evening, she feels much more confident. She has chosen her clothes and checked the route to the office. 'I'm going to leave early,' she decides, 'in case the bus is late.' Whatever happens, she knows she has done her best. And if they don't hire her, she'll apply somewhere else.",
+    "word_count": 147
+  },
+  "grammar": {
+    "title_fr": "Will ou be going to",
+    "explanation_fr": "Be going to exprime un projet déjà décidé. Will exprime une décision prise au moment où l'on parle, une offre ou une promesse.",
+    "examples_en": [
+      "Leila is going to have her first job interview next Monday.",
+      "'I'll play the manager,' he says.",
+      "I'm going to leave early in case the bus is late."
+    ],
+    "tip_fr": "Quand vous proposez votre aide à l'instant, dites « I'll help you », pas « I'm going to help you »."
+  },
+  "vocabulary": [
+    {
+      "word": "job interview",
+      "part_of_speech": "n.",
+      "form_in_text": "job interview",
+      "definition_en": "a formal meeting to decide if someone gets a job",
+      "translation_fr": "entretien d'embauche",
+      "example_en": "I have a job interview tomorrow at ten."
+    },
+    {
+      "word": "look for",
+      "part_of_speech": "v.",
+      "form_in_text": "looking for",
+      "definition_en": "to try to find someone or something",
+      "translation_fr": "chercher",
+      "example_en": "I'm looking for my keys."
+    },
+    {
+      "word": "position",
+      "part_of_speech": "n.",
+      "form_in_text": "position",
+      "definition_en": "a job in a company",
+      "translation_fr": "poste",
+      "example_en": "She applied for a position in marketing."
+    },
+    {
+      "word": "prepare",
+      "part_of_speech": "v.",
+      "form_in_text": "prepared",
+      "definition_en": "to get ready for something",
+      "translation_fr": "préparer",
+      "example_en": "Did you prepare for the meeting?"
+    },
+    {
+      "word": "nervous",
+      "part_of_speech": "adj.",
+      "form_in_text": "nervous",
+      "definition_en": "worried and a little afraid",
+      "translation_fr": "nerveux, stressé",
+      "example_en": "I always feel nervous before an exam."
+    },
+    {
+      "word": "offer",
+      "part_of_speech": "v.",
+      "form_in_text": "offers",
+      "definition_en": "to say you are ready to do something for someone",
+      "translation_fr": "proposer",
+      "example_en": "He offered to carry my bag."
+    },
+    {
+      "word": "practise",
+      "part_of_speech": "v.",
+      "form_in_text": "practise",
+      "definition_en": "to do something many times to get better",
+      "translation_fr": "s'entraîner",
+      "example_en": "I practise the piano every evening.",
+      "variant_us": "practice",
+      "variant_uk": "practise"
+    },
+    {
+      "word": "feedback",
+      "part_of_speech": "n.",
+      "form_in_text": "feedback",
+      "definition_en": "comments about how well someone did something",
+      "translation_fr": "retour, avis",
+      "example_en": "Thanks for your feedback on my presentation."
+    },
+    {
+      "word": "slow down",
+      "part_of_speech": "v.",
+      "form_in_text": "slow down",
+      "definition_en": "to go or speak less fast",
+      "translation_fr": "ralentir",
+      "example_en": "Please slow down, I can't follow you."
+    },
+    {
+      "word": "concrete",
+      "part_of_speech": "adj.",
+      "form_in_text": "concrete",
+      "definition_en": "real and precise, not general",
+      "translation_fr": "concret",
+      "example_en": "Can you give me a concrete example?"
+    },
+    {
+      "word": "confident",
+      "part_of_speech": "adj.",
+      "form_in_text": "confident",
+      "definition_en": "sure of your own abilities",
+      "translation_fr": "sûr de soi",
+      "example_en": "She sounds very confident on the phone."
+    },
+    {
+      "word": "route",
+      "part_of_speech": "n.",
+      "form_in_text": "route",
+      "definition_en": "the way you go from one place to another",
+      "translation_fr": "itinéraire, trajet",
+      "example_en": "What's the fastest route to the airport?"
+    },
+    {
+      "word": "in case",
+      "part_of_speech": "conj.",
+      "form_in_text": "in case",
+      "definition_en": "because something might happen",
+      "translation_fr": "au cas où",
+      "example_en": "Take an umbrella in case it rains."
+    },
+    {
+      "word": "hire",
+      "part_of_speech": "v.",
+      "form_in_text": "hire",
+      "definition_en": "to give someone a job",
+      "translation_fr": "embaucher",
+      "example_en": "The restaurant is hiring new staff."
+    },
+    {
+      "word": "apply",
+      "part_of_speech": "v.",
+      "form_in_text": "apply",
+      "definition_en": "to ask formally for a job or a place",
+      "translation_fr": "postuler",
+      "example_en": "He applied for three jobs last week."
+    }
+  ],
+  "speaking_prompts": [
+    "Tell us about an interview or an exam that made you nervous.",
+    "What are you going to do next weekend? And what will you do if it rains?",
+    "Describe the perfect job for you.",
+    "Is it better to prepare your answers in advance or to improvise? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Next Monday, Leila is going to have her first job interview in English."
+    },
+    {
+      "index": 2,
+      "text": "The company is looking for a project assistant, and she really wants the position."
+    },
+    {
+      "index": 3,
+      "text": "She has already prepared her answers to the usual questions, but she is still nervous."
+    },
+    {
+      "index": 4,
+      "text": "Her brother offers to help."
+    },
+    {
+      "index": 5,
+      "text": "'I'll play the manager,' he says."
+    },
+    {
+      "index": 6,
+      "text": "'Sit down and tell me about yourself.'"
+    },
+    {
+      "index": 7,
+      "text": "At first, Leila speaks too fast and forgets her examples."
+    },
+    {
+      "index": 8,
+      "text": "So they practise again and again."
+    },
+    {
+      "index": 9,
+      "text": "After every answer, her brother gives her feedback: slow down, smile and give concrete details."
+    },
+    {
+      "index": 10,
+      "text": "By Sunday evening, she feels much more confident."
+    },
+    {
+      "index": 11,
+      "text": "She has chosen her clothes and checked the route to the office."
+    },
+    {
+      "index": 12,
+      "text": "'I'm going to leave early,' she decides, 'in case the bus is late.'"
+    },
+    {
+      "index": 13,
+      "text": "Whatever happens, she knows she has done her best."
+    },
+    {
+      "index": 14,
+      "text": "And if they don't hire her, she'll apply somewhere else."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

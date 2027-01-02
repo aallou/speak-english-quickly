@@ -1,9 +1,12 @@
 import { AccountPanel } from './AccountPanel';
+import { AppFrame } from '../_app/AppFrame';
 
 export default function AccountPage() {
   return (
-    <main className="container narrow">
-      <AccountPanel />
-    </main>
+    <AppFrame>
+      <main className="container narrow">
+        <AccountPanel />
+      </main>
+    </AppFrame>
   );
 }

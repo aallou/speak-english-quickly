@@ -307,6 +307,8 @@ Les textes sont dans `_site/texts.ts` (et `HomePage.tsx` pour l'accueil). Les in
 
 **Référencement.** Chaque page publique a un titre, une description, une adresse canonique et ses équivalents dans l'autre langue (`hreflang`, `_site/metadata.ts`), plus Open Graph. `sitemap.xml` liste les pages publiques dans les deux langues et `/niveaux` ; `robots.txt` exclut les espaces privés (`/admin`, `/compte`, `/tableau-de-bord`…). Les adresses absolues viennent de `NEXT_PUBLIC_SITE_URL`.
 
+**Navigation.** Les pages de l'application (tableau de bord, niveaux, unités, compte, activation, test, connexion) passent par `_app/AppFrame.tsx`. Connecté : menu latéral à gauche (replié derrière un bouton « Menu » sous 900 px) avec Mon parcours, Reprendre (l'unité en cours), Mon niveau (niveau de l'unité en cours, sinon du test, sinon le dernier travaillé), Tous les niveaux, Test de positionnement, Activer un code, Mon compte, Back-office (admins), langue et déconnexion. Visiteur : l'en-tête du site public, qui affiche aussi Mon parcours, Mon compte et Se déconnecter quand une session existe. Fin d'unité : fenêtre de félicitations, puis retour automatique à la page du niveau après 4 secondes.
+
 **Cookies.** Seulement le cookie de session et celui de langue, tous deux nécessaires au service : pas de bandeau de consentement (expliqué dans la politique de confidentialité).
 
 ## 9. Connexion sans mot de passe

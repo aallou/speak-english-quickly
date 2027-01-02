@@ -98,7 +98,9 @@ export async function HomePage({ locale }: { locale: Locale }) {
               <Link className="button secondary" href="/positionnement">
                 {x.test}
               </Link>
-              <Link href="/activer">{x.code}</Link>
+              <Link className="button secondary" href="/activer">
+                {x.code}
+              </Link>
             </div>
           </div>
         </section>
@@ -149,7 +151,7 @@ export async function HomePage({ locale }: { locale: Locale }) {
               ))}
             </ul>
           )}
-          <div>
+          <div className="home-cta">
             <Link className="button primary" href="/niveaux">
               {x.seeLevels}
             </Link>

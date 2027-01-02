@@ -157,6 +157,11 @@ export const fr = {
   'unit.delete': 'Supprimer',
   'unit.complete': "Terminer l'unité",
   'unit.completed': 'Unité terminée 🎉',
+  'unit.congratsTitle': 'Félicitations !',
+  'unit.congratsText':
+    'Vous avez terminé « {title} ». Encore un pas vers un anglais parlé avec aisance.',
+  'unit.congratsNext': 'Retour aux unités du niveau {level}…',
+  'unit.congratsGo': 'Continuer',
   'unit.missing': 'Pour terminer : {steps}.',
   'unit.missing.listen': '3 écoutes',
   'unit.missing.shadow': 'le shadowing',

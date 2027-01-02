@@ -1,0 +1,199 @@
+{
+  "level": "B1",
+  "module": 3,
+  "module_title_fr": "En voyage",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m03-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "On the road",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "On the road",
+    "text": "Last autumn, Sofia spent two weeks travelling around Scotland on her own. On her first day, she was looking for the right platform when her train left without her. Instead of panicking, she asked a station worker, who explained that her ticket was still valid for the next one. In the Highlands, she went hiking on a narrow trail which offered amazing views. One afternoon, a storm arrived, and she waited in a tiny hut until the rain stopped. There were a few misunderstandings too: in a pub, she ordered a local speciality by mistake and didn't enjoy it at all! But everyone she met was kind and helpful. Each evening, she wrote down her memories in a notebook. 'If you travel with an open mind, you'll have a real adventure,' she says. It was the best journey of her life.",
+    "word_count": 142
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "travel",
+      "from_unit": 1
+    },
+    {
+      "word": "platform",
+      "from_unit": 1
+    },
+    {
+      "word": "valid",
+      "from_unit": 1
+    },
+    {
+      "word": "narrow",
+      "from_unit": 1
+    },
+    {
+      "word": "tiny",
+      "from_unit": 1
+    },
+    {
+      "word": "memory",
+      "from_unit": 1
+    },
+    {
+      "word": "few",
+      "from_unit": 2
+    },
+    {
+      "word": "misunderstanding",
+      "from_unit": 2
+    },
+    {
+      "word": "order",
+      "from_unit": 2
+    },
+    {
+      "word": "by mistake",
+      "from_unit": 2
+    },
+    {
+      "word": "go hiking",
+      "from_unit": 3
+    },
+    {
+      "word": "trail",
+      "from_unit": 3
+    },
+    {
+      "word": "view",
+      "from_unit": 3
+    },
+    {
+      "word": "storm",
+      "from_unit": 3
+    },
+    {
+      "word": "hut",
+      "from_unit": 3
+    },
+    {
+      "word": "journey",
+      "from_unit": 3
+    },
+    {
+      "word": "adventure",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Prétérit continu et prétérit simple",
+      "items": [
+        {
+          "sentence": "She ___ (look) for the platform when her train left.",
+          "answer": "was looking"
+        },
+        {
+          "sentence": "While she was waiting in the hut, the rain ___ (stop).",
+          "answer": "stopped"
+        }
+      ]
+    },
+    {
+      "point": "If + présent, will",
+      "items": [
+        {
+          "sentence": "If you ___ (travel) with an open mind, you'll have a real adventure.",
+          "answer": "travel"
+        },
+        {
+          "sentence": "If it rains tomorrow, we ___ (stay) in the hut.",
+          "answer": "'ll stay"
+        }
+      ]
+    },
+    {
+      "point": "Who, which, that, where",
+      "items": [
+        {
+          "sentence": "She asked a worker ___ explained everything.",
+          "answer": "who"
+        },
+        {
+          "sentence": "This is the hut ___ she waited for hours.",
+          "answer": "where"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell the story of a trip where something went wrong. Use at least three words from this module.",
+    "What will you do if your flight is cancelled on your next holiday?",
+    "Describe a place which surprised you during a trip.",
+    "Is it better to travel alone or with friends? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last autumn, Sofia spent two weeks travelling around Scotland on her own."
+    },
+    {
+      "index": 2,
+      "text": "On her first day, she was looking for the right platform when her train left without her."
+    },
+    {
+      "index": 3,
+      "text": "Instead of panicking, she asked a station worker, who explained that her ticket was still valid for the next one."
+    },
+    {
+      "index": 4,
+      "text": "In the Highlands, she went hiking on a narrow trail which offered amazing views."
+    },
+    {
+      "index": 5,
+      "text": "One afternoon, a storm arrived, and she waited in a tiny hut until the rain stopped."
+    },
+    {
+      "index": 6,
+      "text": "There were a few misunderstandings too: in a pub, she ordered a local speciality by mistake and didn't enjoy it at all!"
+    },
+    {
+      "index": 7,
+      "text": "But everyone she met was kind and helpful."
+    },
+    {
+      "index": 8,
+      "text": "Each evening, she wrote down her memories in a notebook."
+    },
+    {
+      "index": 9,
+      "text": "'If you travel with an open mind, you'll have a real adventure,' she says."
+    },
+    {
+      "index": 10,
+      "text": "It was the best journey of her life."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

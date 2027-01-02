@@ -9,6 +9,7 @@ import {
   type UnitStep,
 } from '@speakloop/core';
 import { t, type MessageKey } from '@speakloop/i18n';
+import { useRouter } from 'next/navigation';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import { browserApi, errorMessage } from '../../lib/api';
 import { setGuestMarks } from '../../lib/guest';
@@ -303,10 +304,22 @@ export function SpeakStep({
     await onChanged();
   }
 
+  const router = useRouter();
+  const [congrats, setCongrats] = useState(false);
+  const levelPath = `/niveaux/${encodeURIComponent(unit.level)}`;
+
+  // Après « Terminer l'unité » : félicitations quelques secondes, puis les unités du niveau.
+  useEffect(() => {
+    if (!congrats) return;
+    const id = setTimeout(() => router.push(levelPath), 4000);
+    return () => clearTimeout(id);
+  }, [congrats, levelPath, router]);
+
   async function complete() {
     setError(null);
     try {
       await browserApi.units.complete(unit.slug);
+      setCongrats(true);
       await onChanged();
     } catch (err) {
       setError(errorMessage(err, locale));
@@ -372,6 +385,32 @@ export function SpeakStep({
           </div>
         ))}
       {error && <p className="error">{error}</p>}
+      {congrats && (
+        <div className="modal-backdrop">
+          <div
+            className="modal card stack"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="congrats-title"
+            data-testid="congrats"
+          >
+            <div className="modal-emoji" aria-hidden="true">
+              🎉
+            </div>
+            <h2 id="congrats-title">{t(locale, 'unit.congratsTitle')}</h2>
+            <p>{t(locale, 'unit.congratsText', { title: unit.title })}</p>
+            <p className="muted small">{t(locale, 'unit.congratsNext', { level: unit.level })}</p>
+            <button
+              type="button"
+              className="primary"
+              autoFocus
+              onClick={() => router.push(levelPath)}
+            >
+              {t(locale, 'unit.congratsGo')}
+            </button>
+          </div>
+        </div>
+      )}
     </>
   );
 }

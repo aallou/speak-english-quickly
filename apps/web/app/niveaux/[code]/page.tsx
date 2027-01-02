@@ -1,5 +1,5 @@
 import { SiteFooter } from '../../_site/SiteFooter';
-import { SiteHeader } from '../../_site/SiteHeader';
+import { AppFrame } from '../../_app/AppFrame';
 import { getLocale } from '../../lib/locale-server';
 import { LevelView } from './LevelView';
 
@@ -18,12 +18,10 @@ export default async function LevelPage({ params }: { params: Promise<{ code: st
   const { code } = await params;
   const locale = await getLocale();
   return (
-    <>
-      <SiteHeader />
+    <AppFrame footer={<SiteFooter locale={locale} />}>
       <main className="container">
         <LevelView code={decodeURIComponent(code)} />
       </main>
-      <SiteFooter locale={locale} />
-    </>
+    </AppFrame>
   );
 }

@@ -1,0 +1,223 @@
+{
+  "level": "B1",
+  "module": 3,
+  "module_title_fr": "En voyage",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m03-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "A night in the mountains",
+  "theme_fr": "Vivre une aventure imprévue",
+  "passage": {
+    "title": "A night in the mountains",
+    "text": "Every year, Lucas and his sister Emma go hiking together. This time, they chose a trail which crosses the mountains between two villages. The man who rented them their equipment warned them about the weather: 'Storms can arrive very quickly up there.' The first day was perfect, with blue skies and amazing views. But on the second afternoon, dark clouds appeared, and it started to rain heavily. They couldn't see the path anymore. Luckily, Emma remembered a hut that was marked on their map. They found it just before night. Inside, they met an old shepherd who shared his soup and told them stories about the region. The storm lasted all night, but they were warm and dry. In the morning, the sun came back, and they continued their journey. 'That hut,' Lucas says, 'is the place where our best adventure began.'",
+    "word_count": 145
+  },
+  "grammar": {
+    "title_fr": "Les pronoms relatifs who, which, that, where",
+    "explanation_fr": "Ils relient deux idées en précisant de qui ou de quoi on parle : who pour une personne, which pour une chose, that pour les deux, where pour un lieu.",
+    "examples_en": [
+      "The man who rented them their equipment warned them about the weather.",
+      "They chose a trail which crosses the mountains.",
+      "That hut is the place where our best adventure began."
+    ],
+    "tip_fr": "Ne répétez pas le sujet après who ou which : « the man who he rented » est faux."
+  },
+  "vocabulary": [
+    {
+      "word": "go hiking",
+      "part_of_speech": "v.",
+      "form_in_text": "go hiking",
+      "definition_en": "to go for long walks in the countryside",
+      "translation_fr": "faire de la randonnée",
+      "example_en": "We go hiking every Sunday."
+    },
+    {
+      "word": "trail",
+      "part_of_speech": "n.",
+      "form_in_text": "trail",
+      "definition_en": "a path through the countryside or mountains",
+      "translation_fr": "sentier",
+      "example_en": "The trail goes along the river."
+    },
+    {
+      "word": "rent",
+      "part_of_speech": "v.",
+      "form_in_text": "rented",
+      "definition_en": "to pay money to use something for a time",
+      "translation_fr": "louer",
+      "example_en": "We rented a car for the weekend."
+    },
+    {
+      "word": "equipment",
+      "part_of_speech": "n.",
+      "form_in_text": "equipment",
+      "definition_en": "the things you need for an activity",
+      "translation_fr": "équipement, matériel",
+      "example_en": "Skiing equipment is expensive."
+    },
+    {
+      "word": "warn",
+      "part_of_speech": "v.",
+      "form_in_text": "warned",
+      "definition_en": "to tell someone about a possible danger",
+      "translation_fr": "avertir, prévenir",
+      "example_en": "They warned us about the strong wind."
+    },
+    {
+      "word": "storm",
+      "part_of_speech": "n.",
+      "form_in_text": "Storms",
+      "definition_en": "very bad weather with strong wind and rain",
+      "translation_fr": "tempête, orage",
+      "example_en": "The storm broke several trees."
+    },
+    {
+      "word": "view",
+      "part_of_speech": "n.",
+      "form_in_text": "views",
+      "definition_en": "what you can see from a place",
+      "translation_fr": "vue",
+      "example_en": "The room has a view of the lake."
+    },
+    {
+      "word": "heavily",
+      "part_of_speech": "adv.",
+      "form_in_text": "heavily",
+      "definition_en": "a lot, with great force",
+      "translation_fr": "fort, abondamment",
+      "example_en": "It snowed heavily all night."
+    },
+    {
+      "word": "path",
+      "part_of_speech": "n.",
+      "form_in_text": "path",
+      "definition_en": "a narrow way for walking",
+      "translation_fr": "chemin",
+      "example_en": "Follow the path to the beach."
+    },
+    {
+      "word": "luckily",
+      "part_of_speech": "adv.",
+      "form_in_text": "Luckily",
+      "definition_en": "fortunately, by good luck",
+      "translation_fr": "heureusement",
+      "example_en": "Luckily, nobody was hurt."
+    },
+    {
+      "word": "hut",
+      "part_of_speech": "n.",
+      "form_in_text": "hut",
+      "definition_en": "a small simple building, often made of wood",
+      "translation_fr": "cabane, refuge",
+      "example_en": "We slept in a mountain hut."
+    },
+    {
+      "word": "mark",
+      "part_of_speech": "v.",
+      "form_in_text": "marked",
+      "definition_en": "to show a place with a sign or symbol",
+      "translation_fr": "indiquer, signaler",
+      "example_en": "The campsite is marked on the map."
+    },
+    {
+      "word": "last",
+      "part_of_speech": "v.",
+      "form_in_text": "lasted",
+      "definition_en": "to continue for a period of time",
+      "translation_fr": "durer",
+      "example_en": "The film lasted three hours."
+    },
+    {
+      "word": "journey",
+      "part_of_speech": "n.",
+      "form_in_text": "journey",
+      "definition_en": "travelling from one place to another",
+      "translation_fr": "trajet, voyage",
+      "example_en": "The journey to the coast takes two hours."
+    },
+    {
+      "word": "adventure",
+      "part_of_speech": "n.",
+      "form_in_text": "adventure",
+      "definition_en": "an exciting and unusual experience",
+      "translation_fr": "aventure",
+      "example_en": "Our trip to the desert was a real adventure."
+    }
+  ],
+  "speaking_prompts": [
+    "Tell us about an adventure you had outdoors.",
+    "Describe a person who helped you when you were in trouble.",
+    "Describe a place where you feel completely relaxed.",
+    "Are adventure holidays better than relaxing holidays? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Every year, Lucas and his sister Emma go hiking together."
+    },
+    {
+      "index": 2,
+      "text": "This time, they chose a trail which crosses the mountains between two villages."
+    },
+    {
+      "index": 3,
+      "text": "The man who rented them their equipment warned them about the weather: 'Storms can arrive very quickly up there.'"
+    },
+    {
+      "index": 4,
+      "text": "The first day was perfect, with blue skies and amazing views."
+    },
+    {
+      "index": 5,
+      "text": "But on the second afternoon, dark clouds appeared, and it started to rain heavily."
+    },
+    {
+      "index": 6,
+      "text": "They couldn't see the path anymore."
+    },
+    {
+      "index": 7,
+      "text": "Luckily, Emma remembered a hut that was marked on their map."
+    },
+    {
+      "index": 8,
+      "text": "They found it just before night."
+    },
+    {
+      "index": 9,
+      "text": "Inside, they met an old shepherd who shared his soup and told them stories about the region."
+    },
+    {
+      "index": 10,
+      "text": "The storm lasted all night, but they were warm and dry."
+    },
+    {
+      "index": 11,
+      "text": "In the morning, the sun came back, and they continued their journey."
+    },
+    {
+      "index": 12,
+      "text": "'That hut,' Lucas says, 'is the place where our best adventure began.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

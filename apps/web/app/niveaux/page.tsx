@@ -1,6 +1,6 @@
 import type { Metadata } from 'next';
 import { SiteFooter } from '../_site/SiteFooter';
-import { SiteHeader } from '../_site/SiteHeader';
+import { AppFrame } from '../_app/AppFrame';
 import { getLocale } from '../lib/locale-server';
 import { LevelList } from './LevelList';
 
@@ -17,12 +17,10 @@ export async function generateMetadata(): Promise<Metadata> {
 export default async function LevelsPage() {
   const locale = await getLocale();
   return (
-    <>
-      <SiteHeader />
+    <AppFrame footer={<SiteFooter locale={locale} />}>
       <main className="container">
         <LevelList />
       </main>
-      <SiteFooter locale={locale} />
-    </>
+    </AppFrame>
   );
 }

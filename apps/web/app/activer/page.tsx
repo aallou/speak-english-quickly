@@ -1,4 +1,5 @@
 import { ActivateForm } from './ActivateForm';
+import { AppFrame } from '../_app/AppFrame';
 
 export default async function ActivatePage({
   searchParams,
@@ -7,8 +8,10 @@ export default async function ActivatePage({
 }) {
   const { niveau } = await searchParams;
   return (
-    <main className="container narrow">
-      <ActivateForm level={niveau ?? null} />
-    </main>
+    <AppFrame>
+      <main className="container narrow">
+        <ActivateForm level={niveau ?? null} />
+      </main>
+    </AppFrame>
   );
 }
