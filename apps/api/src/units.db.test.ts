@@ -36,8 +36,10 @@ describe.skipIf(!process.env.DATABASE_URL)('page unité (base réelle)', () => {
   beforeAll(async () => {
     db = createDb();
     // Contenu avec un audio provisoire (bips horodatés), généré dans un dossier temporaire.
+    // Seul B1 module 1 sert ici : importer tous les niveaux dépasserait le délai du hook.
     tmp = mkdtempSync(join(tmpdir(), 'speakloop-content-'));
-    cpSync(join(REPO, 'content'), tmp, { recursive: true });
+    cpSync(join(REPO, 'content/b1/module-01'), join(tmp, 'b1/module-01'), { recursive: true });
+    cpSync(join(REPO, 'content/placement'), join(tmp, 'placement'), { recursive: true });
     execFileSync('python3', [join(REPO, 'scripts/audio/placeholder_audio.py'), tmp, 'unit-01']);
     await importContent(db, tmp, { storage });
     app = await buildApp(
