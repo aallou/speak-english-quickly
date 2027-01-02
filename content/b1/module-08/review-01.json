@@ -1,0 +1,211 @@
+{
+  "level": "B1",
+  "module": 8,
+  "module_title_fr": "Nature et environnement",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m08-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "The green festival",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "The green festival",
+    "text": "Last summer, our community organised a green festival in the old car park, which the neighbours had turned into a garden. The weather forecast had warned us about a storm, so we were a little anxious. Luckily, the sky stayed blue. There were stands where you could swap seeds and tools, and children picked strawberries and learnt about insects. Everything was served in reusable cups and jars, because we had decided to avoid single-use plastic. Nobody could get a drink unless they had a cup, so we lent bottles at the entrance. As soon as the music started, people began to dance. In the evening, everybody helped to clean up, and at the end the bins were almost empty. It wasn't perfect, but it showed that if people work together, they can change a neighbourhood. I didn't expect to enjoy it so much.",
+    "word_count": 143
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "community",
+      "from_unit": 1
+    },
+    {
+      "word": "car park",
+      "from_unit": 1
+    },
+    {
+      "word": "turn into",
+      "from_unit": 1
+    },
+    {
+      "word": "weather forecast",
+      "from_unit": 3
+    },
+    {
+      "word": "warn",
+      "from_unit": 3
+    },
+    {
+      "word": "storm",
+      "from_unit": 3
+    },
+    {
+      "word": "seed",
+      "from_unit": 1
+    },
+    {
+      "word": "tool",
+      "from_unit": 1
+    },
+    {
+      "word": "pick",
+      "from_unit": 1
+    },
+    {
+      "word": "insect",
+      "from_unit": 1
+    },
+    {
+      "word": "reusable",
+      "from_unit": 2
+    },
+    {
+      "word": "jar",
+      "from_unit": 2
+    },
+    {
+      "word": "single-use",
+      "from_unit": 2
+    },
+    {
+      "word": "unless",
+      "from_unit": 2
+    },
+    {
+      "word": "as soon as",
+      "from_unit": 2
+    },
+    {
+      "word": "clean up",
+      "from_unit": 3
+    },
+    {
+      "word": "bin",
+      "from_unit": 2
+    },
+    {
+      "word": "empty",
+      "from_unit": 1
+    },
+    {
+      "word": "perfect",
+      "from_unit": 2
+    },
+    {
+      "word": "expect",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Le conditionnel zéro",
+      "items": [
+        {
+          "sentence": "If you ___ (water) plants every day, they grow well.",
+          "answer": "water"
+        },
+        {
+          "sentence": "If it doesn't rain, the soil ___ (become) dry.",
+          "answer": "becomes"
+        }
+      ]
+    },
+    {
+      "point": "Unless et as soon as",
+      "items": [
+        {
+          "sentence": "We'll start ___ it rains. (sauf si)",
+          "answer": "unless"
+        },
+        {
+          "sentence": "I'll call you as soon as I ___ (arrive).",
+          "answer": "arrive"
+        }
+      ]
+    },
+    {
+      "point": "Le past perfect",
+      "items": [
+        {
+          "sentence": "The forecast ___ (warn) us about a storm.",
+          "answer": "had warned"
+        },
+        {
+          "sentence": "The neighbours ___ (turn) the car park into a garden.",
+          "answer": "had turned"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about an event in your town that was good for the environment. Use at least three words from this module.",
+    "What happens if people don't recycle? Give general truths.",
+    "Describe a natural place that you love.",
+    "What is the most important thing we can do for the planet? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last summer, our community organised a green festival in the old car park, which the neighbours had turned into a garden."
+    },
+    {
+      "index": 2,
+      "text": "The weather forecast had warned us about a storm, so we were a little anxious."
+    },
+    {
+      "index": 3,
+      "text": "Luckily, the sky stayed blue."
+    },
+    {
+      "index": 4,
+      "text": "There were stands where you could swap seeds and tools, and children picked strawberries and learnt about insects."
+    },
+    {
+      "index": 5,
+      "text": "Everything was served in reusable cups and jars, because we had decided to avoid single-use plastic."
+    },
+    {
+      "index": 6,
+      "text": "Nobody could get a drink unless they had a cup, so we lent bottles at the entrance."
+    },
+    {
+      "index": 7,
+      "text": "As soon as the music started, people began to dance."
+    },
+    {
+      "index": 8,
+      "text": "In the evening, everybody helped to clean up, and at the end the bins were almost empty."
+    },
+    {
+      "index": 9,
+      "text": "It wasn't perfect, but it showed that if people work together, they can change a neighbourhood."
+    },
+    {
+      "index": 10,
+      "text": "I didn't expect to enjoy it so much."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

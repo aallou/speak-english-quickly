@@ -1,0 +1,227 @@
+{
+  "level": "B1",
+  "module": 6,
+  "module_title_fr": "Amis et relations",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m06-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Old friends, new home",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Old friends, new home",
+    "text": "Last year, my friend Lina and I decided to move in together. We had been close at school, but we lost touch for a while when she moved abroad. When she came back, she suggested sharing a flat. The first weeks were not easy. We had to sort out our things, put together furniture and work out who would do the housework. One evening, we had a silly argument about the washing-up, and we shouted at each other. I blamed myself afterwards, so the next morning I apologised and offered to cook dinner. She hugged me, and we laughed in silence at how stupid we had been. Now we take turns to clean, and we always listen to each other. If I lived by myself, I would definitely miss our long conversations. We promised ourselves that we would never lose touch again.",
+    "word_count": 142
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "move in together",
+      "from_unit": 2
+    },
+    {
+      "word": "close",
+      "from_unit": 3
+    },
+    {
+      "word": "lose touch",
+      "from_unit": 1
+    },
+    {
+      "word": "move",
+      "from_unit": 1
+    },
+    {
+      "word": "suggest",
+      "from_unit": 1
+    },
+    {
+      "word": "share",
+      "from_unit": 2
+    },
+    {
+      "word": "sort out",
+      "from_unit": 2
+    },
+    {
+      "word": "put together",
+      "from_unit": 2
+    },
+    {
+      "word": "work out",
+      "from_unit": 2
+    },
+    {
+      "word": "housework",
+      "from_unit": 2
+    },
+    {
+      "word": "argument",
+      "from_unit": 3
+    },
+    {
+      "word": "washing-up",
+      "from_unit": 2
+    },
+    {
+      "word": "shout",
+      "from_unit": 3
+    },
+    {
+      "word": "each other",
+      "from_unit": 3
+    },
+    {
+      "word": "blame",
+      "from_unit": 3
+    },
+    {
+      "word": "apologise",
+      "from_unit": 3
+    },
+    {
+      "word": "offer",
+      "from_unit": 3
+    },
+    {
+      "word": "hug",
+      "from_unit": 3
+    },
+    {
+      "word": "in silence",
+      "from_unit": 3
+    },
+    {
+      "word": "take turns",
+      "from_unit": 2
+    },
+    {
+      "word": "listen to",
+      "from_unit": 3
+    },
+    {
+      "word": "definitely",
+      "from_unit": 1
+    },
+    {
+      "word": "promise",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Le conditionnel",
+      "items": [
+        {
+          "sentence": "If I ___ (live) alone, I would miss her.",
+          "answer": "lived"
+        },
+        {
+          "sentence": "If we had more space, we ___ (buy) a sofa.",
+          "answer": "would buy"
+        }
+      ]
+    },
+    {
+      "point": "Les verbes à particule",
+      "items": [
+        {
+          "sentence": "The wardrobe was broken, so we took ___ apart. (le pronom)",
+          "answer": "it"
+        },
+        {
+          "sentence": "We worked ___ a plan for the housework.",
+          "answer": "out"
+        }
+      ]
+    },
+    {
+      "point": "Pronoms réfléchis et each other",
+      "items": [
+        {
+          "sentence": "I blamed ___ for the argument.",
+          "answer": "myself"
+        },
+        {
+          "sentence": "Lina and I listen to ___ .",
+          "answer": "each other"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell the story of a friendship that changed over time. Use at least three words from this module.",
+    "If you could share a flat with anyone, who would you choose and why?",
+    "Describe how you and your family organise the housework.",
+    "What makes a friendship last? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last year, my friend Lina and I decided to move in together."
+    },
+    {
+      "index": 2,
+      "text": "We had been close at school, but we lost touch for a while when she moved abroad."
+    },
+    {
+      "index": 3,
+      "text": "When she came back, she suggested sharing a flat."
+    },
+    {
+      "index": 4,
+      "text": "The first weeks were not easy."
+    },
+    {
+      "index": 5,
+      "text": "We had to sort out our things, put together furniture and work out who would do the housework."
+    },
+    {
+      "index": 6,
+      "text": "One evening, we had a silly argument about the washing-up, and we shouted at each other."
+    },
+    {
+      "index": 7,
+      "text": "I blamed myself afterwards, so the next morning I apologised and offered to cook dinner."
+    },
+    {
+      "index": 8,
+      "text": "She hugged me, and we laughed in silence at how stupid we had been."
+    },
+    {
+      "index": 9,
+      "text": "Now we take turns to clean, and we always listen to each other."
+    },
+    {
+      "index": 10,
+      "text": "If I lived by myself, I would definitely miss our long conversations."
+    },
+    {
+      "index": 11,
+      "text": "We promised ourselves that we would never lose touch again."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

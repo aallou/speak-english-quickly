@@ -1,0 +1,235 @@
+{
+  "level": "B1",
+  "module": 12,
+  "module_title_fr": "Projets et avenir",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m12-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "If only",
+  "theme_fr": "Regrets et souhaits",
+  "passage": {
+    "title": "If only",
+    "text": "Tariq loves his job as a nurse, but lately he has been feeling tired and frustrated. He works night shifts, and he rarely sees his friends. 'I wish I had more free time,' he tells his colleague during a break. 'And I wish I lived closer to the hospital. The bus takes an hour.' His colleague listens and asks what he would change if he could. Tariq thinks for a moment. He wishes he spoke Spanish, because many patients come from South America. He wishes he could play football again, like when he was a student. 'If only the days were longer,' he sighs. His colleague laughs and suggests starting with something small. So the next week, Tariq downloads a language app and joins a Sunday football team. He still works nights, but he feels less stuck. 'Wishing is easy,' he says. 'Acting is better.'",
+    "word_count": 145
+  },
+  "grammar": {
+    "title_fr": "Wish + prétérit",
+    "explanation_fr": "Pour exprimer un souhait sur une situation présente qui n'est pas réelle, on utilise I wish + prétérit : le prétérit marque ici l'irréel, comme dans le second conditional. If only a le même sens, mais plus fort. Pour une capacité, on utilise I wish I could.",
+    "examples_en": [
+      "I wish I had more free time.",
+      "He wishes he spoke Spanish.",
+      "If only the days were longer."
+    ],
+    "tip_fr": "Avec be, on dit souvent I wish I were…, mais I wish I was… est courant à l'oral."
+  },
+  "vocabulary": [
+    {
+      "word": "nurse",
+      "part_of_speech": "n.",
+      "form_in_text": "nurse",
+      "definition_en": "a person who cares for sick people in a hospital",
+      "translation_fr": "infirmier",
+      "example_en": "The nurse took my temperature."
+    },
+    {
+      "word": "lately",
+      "part_of_speech": "adv.",
+      "form_in_text": "lately",
+      "definition_en": "recently",
+      "translation_fr": "ces derniers temps",
+      "example_en": "Have you seen Tom lately?"
+    },
+    {
+      "word": "night shift",
+      "part_of_speech": "n.",
+      "form_in_text": "night shifts",
+      "definition_en": "a period of work during the night",
+      "translation_fr": "garde de nuit, poste de nuit",
+      "example_en": "She works night shifts at the factory."
+    },
+    {
+      "word": "rarely",
+      "part_of_speech": "adv.",
+      "form_in_text": "rarely",
+      "definition_en": "not often",
+      "translation_fr": "rarement",
+      "example_en": "I rarely eat meat."
+    },
+    {
+      "word": "wish",
+      "part_of_speech": "v.",
+      "form_in_text": "wish",
+      "definition_en": "to want something that is not real or not possible now",
+      "translation_fr": "souhaiter, regretter de ne pas",
+      "example_en": "I wish I could fly."
+    },
+    {
+      "word": "free time",
+      "part_of_speech": "n.",
+      "form_in_text": "free time",
+      "definition_en": "time when you are not working",
+      "translation_fr": "temps libre",
+      "example_en": "What do you do in your free time?"
+    },
+    {
+      "word": "colleague",
+      "part_of_speech": "n.",
+      "form_in_text": "colleague",
+      "definition_en": "a person you work with",
+      "translation_fr": "collègue",
+      "example_en": "My colleagues are very kind."
+    },
+    {
+      "word": "hospital",
+      "part_of_speech": "n.",
+      "form_in_text": "hospital",
+      "definition_en": "a place where sick people are treated",
+      "translation_fr": "hôpital",
+      "example_en": "She was in hospital for a week."
+    },
+    {
+      "word": "patient",
+      "part_of_speech": "n.",
+      "form_in_text": "patients",
+      "definition_en": "a person who receives medical care",
+      "translation_fr": "patient",
+      "example_en": "The doctor sees twenty patients a day."
+    },
+    {
+      "word": "if only",
+      "part_of_speech": "expr.",
+      "form_in_text": "If only",
+      "definition_en": "used to express a strong wish",
+      "translation_fr": "si seulement",
+      "example_en": "If only I had a car!"
+    },
+    {
+      "word": "sigh",
+      "part_of_speech": "v.",
+      "form_in_text": "sighs",
+      "definition_en": "to breathe out loudly because you are tired or sad",
+      "translation_fr": "soupirer",
+      "example_en": "She sighed and closed the book."
+    },
+    {
+      "word": "suggest",
+      "part_of_speech": "v.",
+      "form_in_text": "suggests",
+      "definition_en": "to propose an idea",
+      "translation_fr": "suggérer",
+      "example_en": "He suggested a walk."
+    },
+    {
+      "word": "download",
+      "part_of_speech": "v.",
+      "form_in_text": "downloads",
+      "definition_en": "to copy a file or app from the internet",
+      "translation_fr": "télécharger",
+      "example_en": "I downloaded a new game."
+    },
+    {
+      "word": "stuck",
+      "part_of_speech": "adj.",
+      "form_in_text": "stuck",
+      "definition_en": "unable to move or change a situation",
+      "translation_fr": "coincé, bloqué",
+      "example_en": "I feel stuck in this job."
+    },
+    {
+      "word": "act",
+      "part_of_speech": "v.",
+      "form_in_text": "Acting",
+      "definition_en": "to do something, to take action",
+      "translation_fr": "agir",
+      "example_en": "We need to act now."
+    }
+  ],
+  "speaking_prompts": [
+    "Is there something in your life you would like to change?",
+    "Tell me three things you wish were different in your life right now.",
+    "Describe a job that you find difficult.",
+    "Is it better to accept your life or try to change it? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Tariq loves his job as a nurse, but lately he has been feeling tired and frustrated."
+    },
+    {
+      "index": 2,
+      "text": "He works night shifts, and he rarely sees his friends."
+    },
+    {
+      "index": 3,
+      "text": "'I wish I had more free time,' he tells his colleague during a break."
+    },
+    {
+      "index": 4,
+      "text": "'And I wish I lived closer to the hospital."
+    },
+    {
+      "index": 5,
+      "text": "The bus takes an hour.'"
+    },
+    {
+      "index": 6,
+      "text": "His colleague listens and asks what he would change if he could."
+    },
+    {
+      "index": 7,
+      "text": "Tariq thinks for a moment."
+    },
+    {
+      "index": 8,
+      "text": "He wishes he spoke Spanish, because many patients come from South America."
+    },
+    {
+      "index": 9,
+      "text": "He wishes he could play football again, like when he was a student."
+    },
+    {
+      "index": 10,
+      "text": "'If only the days were longer,' he sighs."
+    },
+    {
+      "index": 11,
+      "text": "His colleague laughs and suggests starting with something small."
+    },
+    {
+      "index": 12,
+      "text": "So the next week, Tariq downloads a language app and joins a Sunday football team."
+    },
+    {
+      "index": 13,
+      "text": "He still works nights, but he feels less stuck."
+    },
+    {
+      "index": 14,
+      "text": "'Wishing is easy,' he says."
+    },
+    {
+      "index": 15,
+      "text": "'Acting is better.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

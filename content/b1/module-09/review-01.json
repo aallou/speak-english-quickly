@@ -1,0 +1,239 @@
+{
+  "level": "B1",
+  "module": 9,
+  "module_title_fr": "Culture et loisirs",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m09-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "A night of music",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "A night of music",
+    "text": "Last Saturday, my book club did something different: we bought tickets for a small jazz festival in a field near the river. We had been discussing a novel about a musician, and Paul, our oldest member, suggested it. 'I love jazz,' he said. 'So do I,' I replied. It had been raining, so the ground was covered in mud, but nobody cared. We were surrounded by a friendly crowd. The first band was about to start when a young woman stepped onto the stage with a second-hand guitar. She played beautifully, although she looked nervous at first. By the end, the whole crowd was singing along and clapping. We queued for hot soup and talked until midnight. 'I can't play an instrument,' Mia said. 'Neither can I!' laughed Paul. 'But we can finally dance.'",
+    "word_count": 134
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "book club",
+      "from_unit": 2
+    },
+    {
+      "word": "ticket",
+      "from_unit": 1
+    },
+    {
+      "word": "festival",
+      "from_unit": 1
+    },
+    {
+      "word": "field",
+      "from_unit": 1
+    },
+    {
+      "word": "discuss",
+      "from_unit": 2
+    },
+    {
+      "word": "novel",
+      "from_unit": 2
+    },
+    {
+      "word": "member",
+      "from_unit": 2
+    },
+    {
+      "word": "covered in",
+      "from_unit": 1
+    },
+    {
+      "word": "mud",
+      "from_unit": 1
+    },
+    {
+      "word": "care",
+      "from_unit": 1
+    },
+    {
+      "word": "surrounded by",
+      "from_unit": 1
+    },
+    {
+      "word": "friendly",
+      "from_unit": 2
+    },
+    {
+      "word": "crowd",
+      "from_unit": 1
+    },
+    {
+      "word": "band",
+      "from_unit": 1
+    },
+    {
+      "word": "be about to",
+      "from_unit": 1
+    },
+    {
+      "word": "stage",
+      "from_unit": 1
+    },
+    {
+      "word": "second-hand",
+      "from_unit": 3
+    },
+    {
+      "word": "beautifully",
+      "from_unit": 3
+    },
+    {
+      "word": "although",
+      "from_unit": 3
+    },
+    {
+      "word": "sing along",
+      "from_unit": 3
+    },
+    {
+      "word": "clap",
+      "from_unit": 3
+    },
+    {
+      "word": "queue",
+      "from_unit": 1
+    },
+    {
+      "word": "instrument",
+      "from_unit": 3
+    },
+    {
+      "word": "finally",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Le present perfect continu",
+      "items": [
+        {
+          "sentence": "It ___ (rain) all afternoon.",
+          "answer": "has been raining"
+        },
+        {
+          "sentence": "How long ___ you ___ (wait)?",
+          "answer": "have / been waiting"
+        }
+      ]
+    },
+    {
+      "point": "So do I, neither do I",
+      "items": [
+        {
+          "sentence": "'I love jazz.' '___ do I.'",
+          "answer": "So"
+        },
+        {
+          "sentence": "'I can't play the piano.' '___ can I.'",
+          "answer": "Neither"
+        }
+      ]
+    },
+    {
+      "point": "Can, could, be able to",
+      "items": [
+        {
+          "sentence": "As a child, I ___ play the guitar. (capacité passée)",
+          "answer": "could"
+        },
+        {
+          "sentence": "Yesterday, she ___ to play the whole song.",
+          "answer": "was able"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a cultural event you enjoyed. Use at least three words from this module.",
+    "Tell me three things you have been doing this year, and three things you can or can't do.",
+    "Describe a talented musician, writer or artist.",
+    "Should governments pay for culture and festivals? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last Saturday, my book club did something different: we bought tickets for a small jazz festival in a field near the river."
+    },
+    {
+      "index": 2,
+      "text": "We had been discussing a novel about a musician, and Paul, our oldest member, suggested it."
+    },
+    {
+      "index": 3,
+      "text": "'I love jazz,' he said."
+    },
+    {
+      "index": 4,
+      "text": "'So do I,' I replied."
+    },
+    {
+      "index": 5,
+      "text": "It had been raining, so the ground was covered in mud, but nobody cared."
+    },
+    {
+      "index": 6,
+      "text": "We were surrounded by a friendly crowd."
+    },
+    {
+      "index": 7,
+      "text": "The first band was about to start when a young woman stepped onto the stage with a second-hand guitar."
+    },
+    {
+      "index": 8,
+      "text": "She played beautifully, although she looked nervous at first."
+    },
+    {
+      "index": 9,
+      "text": "By the end, the whole crowd was singing along and clapping."
+    },
+    {
+      "index": 10,
+      "text": "We queued for hot soup and talked until midnight."
+    },
+    {
+      "index": 11,
+      "text": "'I can't play an instrument,' Mia said."
+    },
+    {
+      "index": 12,
+      "text": "'Neither can I!' laughed Paul."
+    },
+    {
+      "index": 13,
+      "text": "'But we can finally dance.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

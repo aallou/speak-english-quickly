@@ -1,0 +1,213 @@
+{
+  "level": "B1",
+  "module": 10,
+  "module_title_fr": "La vie en ville",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m10-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Market day",
+  "theme_fr": "Se déplacer dans un marché animé",
+  "passage": {
+    "title": "Market day",
+    "text": "Every Saturday morning, Aisha takes her little brother to the big market by the river. They walk across the old bridge, past the church and along the water until they see the colourful tents. The market is always crowded. They squeeze through the crowd, go round a fruit stall piled with oranges and climb up the stone steps to the flower section. Aisha buys tulips for their grandmother, while her brother stares at the fish on the ice. Then they go into a covered hall where people sell cheese and spices. Aisha loses her brother for a minute and panics, but she finds him behind a stall, tasting olives with the seller. They come out of the hall, walk down to the river and sit on a bench to share a warm pancake. 'Next week,' her brother says, 'I want to explore the other side.'",
+    "word_count": 145
+  },
+  "grammar": {
+    "title_fr": "Les prépositions de mouvement",
+    "explanation_fr": "Elles indiquent comment on se déplace : across (d'un côté à l'autre), along (le long de), past (devant, en passant), through (à travers), round ou around (autour), up et down (vers le haut, vers le bas), into et out of (entrer dans, sortir de).",
+    "examples_en": [
+      "They walk across the old bridge, past the church and along the water.",
+      "They squeeze through the crowd.",
+      "They come out of the hall and walk down to the river."
+    ],
+    "tip_fr": "Distinguez in (position) et into (mouvement) : the cat is in the box, the cat jumped into the box."
+  },
+  "vocabulary": [
+    {
+      "word": "across",
+      "part_of_speech": "prep.",
+      "form_in_text": "across",
+      "definition_en": "from one side to the other",
+      "translation_fr": "à travers, de l'autre côté",
+      "example_en": "We swam across the lake."
+    },
+    {
+      "word": "bridge",
+      "part_of_speech": "n.",
+      "form_in_text": "bridge",
+      "definition_en": "a structure over a river or road",
+      "translation_fr": "pont",
+      "example_en": "The bridge was built in 1890."
+    },
+    {
+      "word": "past",
+      "part_of_speech": "prep.",
+      "form_in_text": "past",
+      "definition_en": "going near and then beyond something",
+      "translation_fr": "devant (en passant)",
+      "example_en": "Walk past the bank and turn left."
+    },
+    {
+      "word": "along",
+      "part_of_speech": "prep.",
+      "form_in_text": "along",
+      "definition_en": "following the length of something",
+      "translation_fr": "le long de",
+      "example_en": "We cycled along the canal."
+    },
+    {
+      "word": "colourful",
+      "part_of_speech": "adj.",
+      "form_in_text": "colourful",
+      "definition_en": "with many bright colours",
+      "translation_fr": "coloré",
+      "example_en": "She wears colourful clothes.",
+      "variant_us": "colorful",
+      "variant_uk": "colourful"
+    },
+    {
+      "word": "crowded",
+      "part_of_speech": "adj.",
+      "form_in_text": "crowded",
+      "definition_en": "full of people",
+      "translation_fr": "bondé",
+      "example_en": "The train was very crowded."
+    },
+    {
+      "word": "squeeze",
+      "part_of_speech": "v.",
+      "form_in_text": "squeeze",
+      "definition_en": "to move through a small space with difficulty",
+      "translation_fr": "se faufiler",
+      "example_en": "We squeezed into the back of the car."
+    },
+    {
+      "word": "stall",
+      "part_of_speech": "n.",
+      "form_in_text": "stall",
+      "definition_en": "a table or small shop in a market",
+      "translation_fr": "étal, stand",
+      "example_en": "She has a vegetable stall at the market."
+    },
+    {
+      "word": "pile",
+      "part_of_speech": "v.",
+      "form_in_text": "piled",
+      "definition_en": "to put many things on top of each other",
+      "translation_fr": "empiler",
+      "example_en": "Books were piled on the floor."
+    },
+    {
+      "word": "steps",
+      "part_of_speech": "n.",
+      "form_in_text": "steps",
+      "definition_en": "a set of stairs outside",
+      "translation_fr": "marches",
+      "example_en": "Be careful on the steps, they're wet."
+    },
+    {
+      "word": "stare at",
+      "part_of_speech": "v.",
+      "form_in_text": "stares at",
+      "definition_en": "to look at something for a long time",
+      "translation_fr": "fixer du regard",
+      "example_en": "Why are you staring at me?"
+    },
+    {
+      "word": "spice",
+      "part_of_speech": "n.",
+      "form_in_text": "spices",
+      "definition_en": "a powder or seed used to flavour food",
+      "translation_fr": "épice",
+      "example_en": "This dish has a lot of spices."
+    },
+    {
+      "word": "taste",
+      "part_of_speech": "v.",
+      "form_in_text": "tasting",
+      "definition_en": "to try a small amount of food",
+      "translation_fr": "goûter",
+      "example_en": "Would you like to taste the wine?"
+    },
+    {
+      "word": "bench",
+      "part_of_speech": "n.",
+      "form_in_text": "bench",
+      "definition_en": "a long seat for several people",
+      "translation_fr": "banc",
+      "example_en": "We sat on a bench in the park."
+    },
+    {
+      "word": "pancake",
+      "part_of_speech": "n.",
+      "form_in_text": "pancake",
+      "definition_en": "a thin flat cake cooked in a pan",
+      "translation_fr": "crêpe",
+      "example_en": "We eat pancakes on Sundays."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you like going to markets? Tell me about one you know.",
+    "Explain the way from your home to a shop, using across, past, along and through.",
+    "Describe a busy place in your town.",
+    "Are markets better than supermarkets? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Every Saturday morning, Aisha takes her little brother to the big market by the river."
+    },
+    {
+      "index": 2,
+      "text": "They walk across the old bridge, past the church and along the water until they see the colourful tents."
+    },
+    {
+      "index": 3,
+      "text": "The market is always crowded."
+    },
+    {
+      "index": 4,
+      "text": "They squeeze through the crowd, go round a fruit stall piled with oranges and climb up the stone steps to the flower section."
+    },
+    {
+      "index": 5,
+      "text": "Aisha buys tulips for their grandmother, while her brother stares at the fish on the ice."
+    },
+    {
+      "index": 6,
+      "text": "Then they go into a covered hall where people sell cheese and spices."
+    },
+    {
+      "index": 7,
+      "text": "Aisha loses her brother for a minute and panics, but she finds him behind a stall, tasting olives with the seller."
+    },
+    {
+      "index": 8,
+      "text": "They come out of the hall, walk down to the river and sit on a bench to share a warm pancake."
+    },
+    {
+      "index": 9,
+      "text": "'Next week,' her brother says, 'I want to explore the other side.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

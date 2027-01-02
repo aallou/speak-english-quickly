@@ -1,0 +1,229 @@
+{
+  "level": "B1",
+  "module": 11,
+  "module_title_fr": "Études et formation",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m11-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The driving test",
+  "theme_fr": "Passer un examen",
+  "passage": {
+    "title": "The driving test",
+    "text": "Yesterday, Lina took her driving test for the second time. The first time, six months ago, she had failed because she was too nervous. This time, she felt more prepared. Her instructor told her that she was ready and that she only needed to stay calm. The examiner was a serious man with a clipboard. He said that they would drive through the town centre first. At a roundabout, Lina hesitated, and she thought she had made a mistake. But the examiner said that it was fine and that she had checked her mirrors correctly. After forty minutes, they parked in front of the test centre. He looked at his notes for a long time. Then he smiled and told her that she had passed. Lina screamed with joy. Her mother said that she would lend her the car that very evening.",
+    "word_count": 142
+  },
+  "grammar": {
+    "title_fr": "Le discours indirect",
+    "explanation_fr": "Pour rapporter les paroles de quelqu'un au passé (he said that…, she told me that…), on recule souvent les temps d'un cran : le présent devient prétérit, le prétérit ou le present perfect deviennent past perfect, will devient would. Les pronoms changent aussi selon qui parle.",
+    "examples_en": [
+      "Her instructor told her that she was ready.",
+      "He said that they would drive through the town centre first.",
+      "He told her that she had passed."
+    ],
+    "tip_fr": "Say n'a pas de complément de personne (he said that…) ; tell en a toujours un (he told me that…)."
+  },
+  "vocabulary": [
+    {
+      "word": "driving test",
+      "part_of_speech": "n.",
+      "form_in_text": "driving test",
+      "definition_en": "an exam you pass to get a licence to drive",
+      "translation_fr": "examen du permis de conduire",
+      "example_en": "I passed my driving test at eighteen."
+    },
+    {
+      "word": "fail",
+      "part_of_speech": "v.",
+      "form_in_text": "failed",
+      "definition_en": "to not pass an exam",
+      "translation_fr": "échouer, rater",
+      "example_en": "He failed his maths exam."
+    },
+    {
+      "word": "prepared",
+      "part_of_speech": "adj.",
+      "form_in_text": "prepared",
+      "definition_en": "ready for something",
+      "translation_fr": "préparé",
+      "example_en": "I don't feel prepared for the meeting."
+    },
+    {
+      "word": "instructor",
+      "part_of_speech": "n.",
+      "form_in_text": "instructor",
+      "definition_en": "a person who teaches a practical skill",
+      "translation_fr": "moniteur",
+      "example_en": "My ski instructor was very patient."
+    },
+    {
+      "word": "ready",
+      "part_of_speech": "adj.",
+      "form_in_text": "ready",
+      "definition_en": "prepared to do something",
+      "translation_fr": "prêt",
+      "example_en": "Are you ready to go?"
+    },
+    {
+      "word": "examiner",
+      "part_of_speech": "n.",
+      "form_in_text": "examiner",
+      "definition_en": "a person who tests you in an exam",
+      "translation_fr": "examinateur",
+      "example_en": "The examiner asked me three questions."
+    },
+    {
+      "word": "serious",
+      "part_of_speech": "adj.",
+      "form_in_text": "serious",
+      "definition_en": "not smiling, not joking",
+      "translation_fr": "sérieux",
+      "example_en": "He looked very serious."
+    },
+    {
+      "word": "roundabout",
+      "part_of_speech": "n.",
+      "form_in_text": "roundabout",
+      "definition_en": "a circular place where roads meet",
+      "translation_fr": "rond-point",
+      "example_en": "Turn right at the roundabout.",
+      "variant_us": "traffic circle",
+      "variant_uk": "roundabout"
+    },
+    {
+      "word": "mirror",
+      "part_of_speech": "n.",
+      "form_in_text": "mirrors",
+      "definition_en": "glass in which you can see yourself or what is behind",
+      "translation_fr": "rétroviseur, miroir",
+      "example_en": "Check your mirrors before you turn."
+    },
+    {
+      "word": "correctly",
+      "part_of_speech": "adv.",
+      "form_in_text": "correctly",
+      "definition_en": "in the right way",
+      "translation_fr": "correctement",
+      "example_en": "Did I pronounce your name correctly?"
+    },
+    {
+      "word": "park",
+      "part_of_speech": "v.",
+      "form_in_text": "parked",
+      "definition_en": "to stop and leave a car somewhere",
+      "translation_fr": "se garer",
+      "example_en": "Where did you park the car?"
+    },
+    {
+      "word": "pass",
+      "part_of_speech": "v.",
+      "form_in_text": "passed",
+      "definition_en": "to succeed in an exam",
+      "translation_fr": "réussir (un examen)",
+      "example_en": "She passed all her exams."
+    },
+    {
+      "word": "scream",
+      "part_of_speech": "v.",
+      "form_in_text": "screamed",
+      "definition_en": "to shout loudly because of fear or joy",
+      "translation_fr": "crier, hurler",
+      "example_en": "The children screamed with excitement."
+    },
+    {
+      "word": "joy",
+      "part_of_speech": "n.",
+      "form_in_text": "joy",
+      "definition_en": "a feeling of great happiness",
+      "translation_fr": "joie",
+      "example_en": "Their faces were full of joy."
+    },
+    {
+      "word": "lend",
+      "part_of_speech": "v.",
+      "form_in_text": "lend",
+      "definition_en": "to give something to someone for a short time",
+      "translation_fr": "prêter",
+      "example_en": "Can you lend me your pen?"
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about an exam you passed or failed.",
+    "Report something your teacher or boss told you recently: he said that… / she told me that…",
+    "Describe the best teacher you have ever had.",
+    "Are exams a good way to measure what people know? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Yesterday, Lina took her driving test for the second time."
+    },
+    {
+      "index": 2,
+      "text": "The first time, six months ago, she had failed because she was too nervous."
+    },
+    {
+      "index": 3,
+      "text": "This time, she felt more prepared."
+    },
+    {
+      "index": 4,
+      "text": "Her instructor told her that she was ready and that she only needed to stay calm."
+    },
+    {
+      "index": 5,
+      "text": "The examiner was a serious man with a clipboard."
+    },
+    {
+      "index": 6,
+      "text": "He said that they would drive through the town centre first."
+    },
+    {
+      "index": 7,
+      "text": "At a roundabout, Lina hesitated, and she thought she had made a mistake."
+    },
+    {
+      "index": 8,
+      "text": "But the examiner said that it was fine and that she had checked her mirrors correctly."
+    },
+    {
+      "index": 9,
+      "text": "After forty minutes, they parked in front of the test centre."
+    },
+    {
+      "index": 10,
+      "text": "He looked at his notes for a long time."
+    },
+    {
+      "index": 11,
+      "text": "Then he smiled and told her that she had passed."
+    },
+    {
+      "index": 12,
+      "text": "Lina screamed with joy."
+    },
+    {
+      "index": 13,
+      "text": "Her mother said that she would lend her the car that very evening."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

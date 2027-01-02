@@ -1,0 +1,227 @@
+{
+  "level": "B1",
+  "module": 10,
+  "module_title_fr": "La vie en ville",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m10-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The new neighbourhood",
+  "theme_fr": "Découvrir son quartier",
+  "passage": {
+    "title": "The new neighbourhood",
+    "text": "Chloe has just moved to a lively neighbourhood on the other side of the city. On her first Saturday, she goes out to explore. The streets are narrow and full of small shops, and there's a bakery on the corner that smells wonderful. 'You're new here, aren't you?' asks the baker with a smile. Chloe explains that she has just arrived. 'It's a nice area, isn't it?' she says. The baker agrees and recommends a park nearby, a cheap noodle bar and a second-hand bookshop. 'You haven't tried our cinnamon rolls yet, have you?' he adds, and gives her one for free. Chloe spends the afternoon walking around, and she discovers a small square where old men play chess under the trees. By the evening, she feels at home. 'It's funny, isn't it?' she writes to her mother. 'One day here, and I already have a favourite café.'",
+    "word_count": 148
+  },
+  "grammar": {
+    "title_fr": "Les question tags",
+    "explanation_fr": "Un question tag est une petite question à la fin d'une phrase, pour demander une confirmation ou inviter l'autre à répondre (« n'est-ce pas ? »). On reprend l'auxiliaire de la phrase : si la phrase est affirmative, le tag est négatif, et inversement.",
+    "examples_en": [
+      "You're new here, aren't you?",
+      "It's a nice area, isn't it?",
+      "You haven't tried our cinnamon rolls yet, have you?"
+    ],
+    "tip_fr": "Sans auxiliaire dans la phrase, on utilise do, does ou did : you live here, don't you? Attention : I'm late, aren't I ?"
+  },
+  "vocabulary": [
+    {
+      "word": "neighbourhood",
+      "part_of_speech": "n.",
+      "form_in_text": "neighbourhood",
+      "definition_en": "an area of a town where people live",
+      "translation_fr": "quartier",
+      "example_en": "It's a quiet neighbourhood.",
+      "variant_us": "neighborhood",
+      "variant_uk": "neighbourhood"
+    },
+    {
+      "word": "explore",
+      "part_of_speech": "v.",
+      "form_in_text": "explore",
+      "definition_en": "to travel around a place to learn about it",
+      "translation_fr": "explorer",
+      "example_en": "Let's explore the old town."
+    },
+    {
+      "word": "narrow",
+      "part_of_speech": "adj.",
+      "form_in_text": "narrow",
+      "definition_en": "not wide",
+      "translation_fr": "étroit",
+      "example_en": "The streets are very narrow."
+    },
+    {
+      "word": "corner",
+      "part_of_speech": "n.",
+      "form_in_text": "corner",
+      "definition_en": "the place where two streets meet",
+      "translation_fr": "coin",
+      "example_en": "There's a café on the corner."
+    },
+    {
+      "word": "smell",
+      "part_of_speech": "v.",
+      "form_in_text": "smells",
+      "definition_en": "to have a particular smell",
+      "translation_fr": "sentir",
+      "example_en": "This soup smells delicious."
+    },
+    {
+      "word": "area",
+      "part_of_speech": "n.",
+      "form_in_text": "area",
+      "definition_en": "a part of a town or country",
+      "translation_fr": "quartier, zone",
+      "example_en": "Do you know a good restaurant in this area?"
+    },
+    {
+      "word": "recommend",
+      "part_of_speech": "v.",
+      "form_in_text": "recommends",
+      "definition_en": "to say that something is good",
+      "translation_fr": "recommander",
+      "example_en": "Can you recommend a good book?"
+    },
+    {
+      "word": "nearby",
+      "part_of_speech": "adv.",
+      "form_in_text": "nearby",
+      "definition_en": "not far away",
+      "translation_fr": "à proximité",
+      "example_en": "There's a supermarket nearby."
+    },
+    {
+      "word": "noodles",
+      "part_of_speech": "n.",
+      "form_in_text": "noodle",
+      "definition_en": "long thin pieces of pasta, often in Asian food",
+      "translation_fr": "nouilles",
+      "example_en": "I had noodles for lunch."
+    },
+    {
+      "word": "for free",
+      "part_of_speech": "expr.",
+      "form_in_text": "for free",
+      "definition_en": "without paying",
+      "translation_fr": "gratuitement",
+      "example_en": "Children can visit the museum for free."
+    },
+    {
+      "word": "walk around",
+      "part_of_speech": "v.",
+      "form_in_text": "walking around",
+      "definition_en": "to walk in a place without a fixed direction",
+      "translation_fr": "se promener",
+      "example_en": "We spent the day walking around the city."
+    },
+    {
+      "word": "discover",
+      "part_of_speech": "v.",
+      "form_in_text": "discovers",
+      "definition_en": "to find something for the first time",
+      "translation_fr": "découvrir",
+      "example_en": "I discovered a great shop yesterday."
+    },
+    {
+      "word": "square",
+      "part_of_speech": "n.",
+      "form_in_text": "square",
+      "definition_en": "an open area in a town, with buildings around it",
+      "translation_fr": "place",
+      "example_en": "The market is in the main square."
+    },
+    {
+      "word": "feel at home",
+      "part_of_speech": "expr.",
+      "form_in_text": "feels at home",
+      "definition_en": "to feel comfortable and relaxed in a place",
+      "translation_fr": "se sentir chez soi",
+      "example_en": "I felt at home in Lisbon immediately."
+    },
+    {
+      "word": "favourite",
+      "part_of_speech": "adj.",
+      "form_in_text": "favourite",
+      "definition_en": "the one you like best",
+      "translation_fr": "préféré",
+      "example_en": "What's your favourite film?",
+      "variant_us": "favorite",
+      "variant_uk": "favourite"
+    }
+  ],
+  "speaking_prompts": [
+    "What do you like about your neighbourhood?",
+    "Ask me three questions with question tags about my town.",
+    "Describe your favourite street or square.",
+    "Is it better to live in the centre of a city or outside? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Chloe has just moved to a lively neighbourhood on the other side of the city."
+    },
+    {
+      "index": 2,
+      "text": "On her first Saturday, she goes out to explore."
+    },
+    {
+      "index": 3,
+      "text": "The streets are narrow and full of small shops, and there's a bakery on the corner that smells wonderful."
+    },
+    {
+      "index": 4,
+      "text": "'You're new here, aren't you?' asks the baker with a smile."
+    },
+    {
+      "index": 5,
+      "text": "Chloe explains that she has just arrived."
+    },
+    {
+      "index": 6,
+      "text": "'It's a nice area, isn't it?' she says."
+    },
+    {
+      "index": 7,
+      "text": "The baker agrees and recommends a park nearby, a cheap noodle bar and a second-hand bookshop."
+    },
+    {
+      "index": 8,
+      "text": "'You haven't tried our cinnamon rolls yet, have you?' he adds, and gives her one for free."
+    },
+    {
+      "index": 9,
+      "text": "Chloe spends the afternoon walking around, and she discovers a small square where old men play chess under the trees."
+    },
+    {
+      "index": 10,
+      "text": "By the evening, she feels at home."
+    },
+    {
+      "index": 11,
+      "text": "'It's funny, isn't it?' she writes to her mother."
+    },
+    {
+      "index": 12,
+      "text": "'One day here, and I already have a favourite café.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

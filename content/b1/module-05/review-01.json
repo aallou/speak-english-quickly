@@ -1,0 +1,207 @@
+{
+  "level": "B1",
+  "module": 5,
+  "module_title_fr": "Argent et achats",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m05-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "The second-hand market",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "The second-hand market",
+    "text": "Every Sunday, a second-hand market is held in the square near my flat. Last weekend, I went shopping there with only a few euros to spare. I wanted a new lamp, but the ones in the shops were too expensive. I compared prices at several stands and found a beautiful lamp on special offer. It was older than the shop models, but it was good enough for me, and it was made by hand. The seller told me that it belonged to her grandmother and that it would last for years. Some things at the market are repaired and sold again, instead of being thrown away. I also bought a leather bag that cost half as much as a new one. I didn't spend much, and I was proud of my bargains. In the end, I think the market is the best deal in town.",
+    "word_count": 145
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "go shopping",
+      "from_unit": 1
+    },
+    {
+      "word": "to spare",
+      "from_unit": 2
+    },
+    {
+      "word": "expensive",
+      "from_unit": 1
+    },
+    {
+      "word": "compare",
+      "from_unit": 1
+    },
+    {
+      "word": "on special offer",
+      "from_unit": 1
+    },
+    {
+      "word": "good enough",
+      "from_unit": 1
+    },
+    {
+      "word": "by hand",
+      "from_unit": 3
+    },
+    {
+      "word": "belong to",
+      "from_unit": 3
+    },
+    {
+      "word": "last",
+      "from_unit": 3
+    },
+    {
+      "word": "repair",
+      "from_unit": 3
+    },
+    {
+      "word": "sell",
+      "from_unit": 2
+    },
+    {
+      "word": "throw away",
+      "from_unit": 3
+    },
+    {
+      "word": "leather",
+      "from_unit": 3
+    },
+    {
+      "word": "cost",
+      "from_unit": 1
+    },
+    {
+      "word": "spend",
+      "from_unit": 1
+    },
+    {
+      "word": "proud",
+      "from_unit": 3
+    },
+    {
+      "word": "bargain",
+      "from_unit": 1
+    },
+    {
+      "word": "in the end",
+      "from_unit": 1
+    },
+    {
+      "word": "deal",
+      "from_unit": 1
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Comparatifs et superlatifs",
+      "items": [
+        {
+          "sentence": "This lamp is ___ (old) than the shop models.",
+          "answer": "older"
+        },
+        {
+          "sentence": "It's the ___ (good) market in town.",
+          "answer": "best"
+        }
+      ]
+    },
+    {
+      "point": "Quantifieurs",
+      "items": [
+        {
+          "sentence": "I only had a ___ euros.",
+          "answer": "few"
+        },
+        {
+          "sentence": "I didn't spend ___ money.",
+          "answer": "much"
+        }
+      ]
+    },
+    {
+      "point": "Le passif au présent",
+      "items": [
+        {
+          "sentence": "The market ___ (hold) every Sunday.",
+          "answer": "is held"
+        },
+        {
+          "sentence": "Some things ___ (repair) and sold again.",
+          "answer": "are repaired"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about something you bought second-hand. Use at least three words from this module.",
+    "Compare shopping in a market and shopping online.",
+    "Explain how something you use every day is made.",
+    "Do people waste too much money today? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Every Sunday, a second-hand market is held in the square near my flat."
+    },
+    {
+      "index": 2,
+      "text": "Last weekend, I went shopping there with only a few euros to spare."
+    },
+    {
+      "index": 3,
+      "text": "I wanted a new lamp, but the ones in the shops were too expensive."
+    },
+    {
+      "index": 4,
+      "text": "I compared prices at several stands and found a beautiful lamp on special offer."
+    },
+    {
+      "index": 5,
+      "text": "It was older than the shop models, but it was good enough for me, and it was made by hand."
+    },
+    {
+      "index": 6,
+      "text": "The seller told me that it belonged to her grandmother and that it would last for years."
+    },
+    {
+      "index": 7,
+      "text": "Some things at the market are repaired and sold again, instead of being thrown away."
+    },
+    {
+      "index": 8,
+      "text": "I also bought a leather bag that cost half as much as a new one."
+    },
+    {
+      "index": 9,
+      "text": "I didn't spend much, and I was proud of my bargains."
+    },
+    {
+      "index": 10,
+      "text": "In the end, I think the market is the best deal in town."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

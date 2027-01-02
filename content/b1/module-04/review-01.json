@@ -1,0 +1,223 @@
+{
+  "level": "B1",
+  "module": 4,
+  "module_title_fr": "Santé et bien-être",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m04-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "A healthier year",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "A healthier year",
+    "text": "Since January, Emma has tried to take better care of herself. She used to skip breakfast and stay in front of screens until midnight, but she decided to change. At first, she kept checking her phone out of habit, and the new rules felt like a challenge. Then she joined a walking group in her town. The first walks left her out of breath, and her legs ached, but she didn't give up. Little by little, she built up her strength. She has also cut down on sugar, and she hardly ever drinks coffee in the evening now. She has noticed that she feels calmer and less nervous at work. She admits that she misses lazy Sundays on the sofa, but she enjoys walking with her new friends. 'I don't have to be perfect,' she says. 'I just have to keep going.'",
+    "word_count": 142
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "take care of",
+      "from_unit": 1
+    },
+    {
+      "word": "skip",
+      "from_unit": 1
+    },
+    {
+      "word": "screen",
+      "from_unit": 2
+    },
+    {
+      "word": "keep doing",
+      "from_unit": 2
+    },
+    {
+      "word": "out of habit",
+      "from_unit": 2
+    },
+    {
+      "word": "rule",
+      "from_unit": 1
+    },
+    {
+      "word": "challenge",
+      "from_unit": 3
+    },
+    {
+      "word": "join",
+      "from_unit": 1
+    },
+    {
+      "word": "out of breath",
+      "from_unit": 1
+    },
+    {
+      "word": "ache",
+      "from_unit": 1
+    },
+    {
+      "word": "give up",
+      "from_unit": 1
+    },
+    {
+      "word": "little by little",
+      "from_unit": 3
+    },
+    {
+      "word": "build up",
+      "from_unit": 1
+    },
+    {
+      "word": "strength",
+      "from_unit": 1
+    },
+    {
+      "word": "cut down on",
+      "from_unit": 1
+    },
+    {
+      "word": "hardly ever",
+      "from_unit": 1
+    },
+    {
+      "word": "notice",
+      "from_unit": 2
+    },
+    {
+      "word": "calm",
+      "from_unit": 2
+    },
+    {
+      "word": "nervous",
+      "from_unit": 2
+    },
+    {
+      "word": "admit",
+      "from_unit": 2
+    },
+    {
+      "word": "miss",
+      "from_unit": 2
+    },
+    {
+      "word": "enjoy",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Have to, must, don't have to",
+      "items": [
+        {
+          "sentence": "You ___ drink more water, it's very important. (obligation forte)",
+          "answer": "must"
+        },
+        {
+          "sentence": "You ___ come with me, it's your choice.",
+          "answer": "don't have to"
+        }
+      ]
+    },
+    {
+      "point": "Verbe + -ing ou verbe + to",
+      "items": [
+        {
+          "sentence": "She decided ___ (walk) every day.",
+          "answer": "to walk"
+        },
+        {
+          "sentence": "She enjoys ___ (walk) with her friends.",
+          "answer": "walking"
+        }
+      ]
+    },
+    {
+      "point": "Present perfect avec for et since",
+      "items": [
+        {
+          "sentence": "She ___ (be) in the group since March.",
+          "answer": "has been"
+        },
+        {
+          "sentence": "She has felt better ___ three months.",
+          "answer": "for"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell the story of a time you changed a bad habit. Use at least three words from this module.",
+    "What do you have to do to stay healthy, and what don't you have to do?",
+    "Describe a person who takes good care of their health.",
+    "Is it easier to change habits alone or with friends? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Since January, Emma has tried to take better care of herself."
+    },
+    {
+      "index": 2,
+      "text": "She used to skip breakfast and stay in front of screens until midnight, but she decided to change."
+    },
+    {
+      "index": 3,
+      "text": "At first, she kept checking her phone out of habit, and the new rules felt like a challenge."
+    },
+    {
+      "index": 4,
+      "text": "Then she joined a walking group in her town."
+    },
+    {
+      "index": 5,
+      "text": "The first walks left her out of breath, and her legs ached, but she didn't give up."
+    },
+    {
+      "index": 6,
+      "text": "Little by little, she built up her strength."
+    },
+    {
+      "index": 7,
+      "text": "She has also cut down on sugar, and she hardly ever drinks coffee in the evening now."
+    },
+    {
+      "index": 8,
+      "text": "She has noticed that she feels calmer and less nervous at work."
+    },
+    {
+      "index": 9,
+      "text": "She admits that she misses lazy Sundays on the sofa, but she enjoys walking with her new friends."
+    },
+    {
+      "index": 10,
+      "text": "'I don't have to be perfect,' she says."
+    },
+    {
+      "index": 11,
+      "text": "'I just have to keep going.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

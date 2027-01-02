@@ -1,0 +1,247 @@
+{
+  "level": "B1",
+  "module": 10,
+  "module_title_fr": "La vie en ville",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m10-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "A Saturday in town",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "A Saturday in town",
+    "text": "My cousin Leo came to visit last weekend, so I offered to show him my new neighbourhood. We walked across the bridge, past the old church and along the river to the Saturday market. It was so crowded that we had to squeeze through the people. Leo stared at the colourful stalls and tasted everything, from spices to olives. 'You love this area, don't you?' he asked. 'It's my favourite place in the city,' I answered. Later, a tourist stopped us and asked whether we knew where the museum was. I pointed at the square and wrote down the directions for her. After lunch, we walked around the narrow streets and discovered a tiny bookshop. The owner recommended a café nearby, where we sat on a bench outside with a pancake. 'I could feel at home here,' Leo said. 'You could, couldn't you?' I laughed.",
+    "word_count": 145
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "neighbourhood",
+      "from_unit": 1
+    },
+    {
+      "word": "across",
+      "from_unit": 3
+    },
+    {
+      "word": "bridge",
+      "from_unit": 3
+    },
+    {
+      "word": "past",
+      "from_unit": 3
+    },
+    {
+      "word": "along",
+      "from_unit": 3
+    },
+    {
+      "word": "crowded",
+      "from_unit": 3
+    },
+    {
+      "word": "squeeze",
+      "from_unit": 3
+    },
+    {
+      "word": "stare at",
+      "from_unit": 3
+    },
+    {
+      "word": "colourful",
+      "from_unit": 3
+    },
+    {
+      "word": "stall",
+      "from_unit": 3
+    },
+    {
+      "word": "taste",
+      "from_unit": 3
+    },
+    {
+      "word": "spice",
+      "from_unit": 3
+    },
+    {
+      "word": "area",
+      "from_unit": 1
+    },
+    {
+      "word": "favourite",
+      "from_unit": 1
+    },
+    {
+      "word": "whether",
+      "from_unit": 2
+    },
+    {
+      "word": "point at",
+      "from_unit": 2
+    },
+    {
+      "word": "square",
+      "from_unit": 1
+    },
+    {
+      "word": "write down",
+      "from_unit": 2
+    },
+    {
+      "word": "walk around",
+      "from_unit": 1
+    },
+    {
+      "word": "narrow",
+      "from_unit": 1
+    },
+    {
+      "word": "discover",
+      "from_unit": 1
+    },
+    {
+      "word": "recommend",
+      "from_unit": 1
+    },
+    {
+      "word": "nearby",
+      "from_unit": 1
+    },
+    {
+      "word": "bench",
+      "from_unit": 3
+    },
+    {
+      "word": "pancake",
+      "from_unit": 3
+    },
+    {
+      "word": "feel at home",
+      "from_unit": 1
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Les question tags",
+      "items": [
+        {
+          "sentence": "You love this area, ___ you?",
+          "answer": "don't"
+        },
+        {
+          "sentence": "It isn't far, ___ it?",
+          "answer": "is"
+        }
+      ]
+    },
+    {
+      "point": "Les questions indirectes",
+      "items": [
+        {
+          "sentence": "Could you tell me where the museum ___ ?",
+          "answer": "is"
+        },
+        {
+          "sentence": "Do you know ___ the shop is open? (question fermée)",
+          "answer": "if"
+        }
+      ]
+    },
+    {
+      "point": "Les prépositions de mouvement",
+      "items": [
+        {
+          "sentence": "We walked ___ the bridge to the other side.",
+          "answer": "across"
+        },
+        {
+          "sentence": "We went ___ the church without stopping.",
+          "answer": "past"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a day you showed someone your town. Use at least three words from this module.",
+    "Ask me two polite questions and two questions with tags.",
+    "Describe the way from your home to the city centre.",
+    "What makes a neighbourhood a good place to live? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "My cousin Leo came to visit last weekend, so I offered to show him my new neighbourhood."
+    },
+    {
+      "index": 2,
+      "text": "We walked across the bridge, past the old church and along the river to the Saturday market."
+    },
+    {
+      "index": 3,
+      "text": "It was so crowded that we had to squeeze through the people."
+    },
+    {
+      "index": 4,
+      "text": "Leo stared at the colourful stalls and tasted everything, from spices to olives."
+    },
+    {
+      "index": 5,
+      "text": "'You love this area, don't you?' he asked."
+    },
+    {
+      "index": 6,
+      "text": "'It's my favourite place in the city,' I answered."
+    },
+    {
+      "index": 7,
+      "text": "Later, a tourist stopped us and asked whether we knew where the museum was."
+    },
+    {
+      "index": 8,
+      "text": "I pointed at the square and wrote down the directions for her."
+    },
+    {
+      "index": 9,
+      "text": "After lunch, we walked around the narrow streets and discovered a tiny bookshop."
+    },
+    {
+      "index": 10,
+      "text": "The owner recommended a café nearby, where we sat on a bench outside with a pancake."
+    },
+    {
+      "index": 11,
+      "text": "'I could feel at home here,' Leo said."
+    },
+    {
+      "index": 12,
+      "text": "'You could, couldn't you?'"
+    },
+    {
+      "index": 13,
+      "text": "I laughed."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

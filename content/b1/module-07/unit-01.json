@@ -1,0 +1,221 @@
+{
+  "level": "B1",
+  "module": 7,
+  "module_title_fr": "Technologie au quotidien",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m07-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The broken phone",
+  "theme_fr": "Faire réparer un appareil",
+  "passage": {
+    "title": "The broken phone",
+    "text": "Last Tuesday, Omar dropped his phone on the pavement, and the screen was completely smashed. He panicked, because all his photos and contacts were stored on it. He took it to a small repair shop near the station. The phone was examined by a young technician, who explained that the screen could be replaced the same day. While he was waiting, Omar realised that he hadn't made a backup for months. Luckily, nothing was lost. The old screen was removed, a new one was fitted, and the phone was returned to him in perfect condition two hours later. The repair wasn't cheap, but it was much cheaper than a new phone. That evening, Omar bought a strong case and set up automatic backups. 'Now my photos are saved every night,' he says. 'I learnt my lesson the hard way.'",
+    "word_count": 139
+  },
+  "grammar": {
+    "title_fr": "Le passif au prétérit",
+    "explanation_fr": "Le passif au passé se forme avec was ou were + participe passé. On l'utilise quand l'action compte plus que la personne qui la fait, ou quand on ne sait pas qui l'a faite. Avec by, on peut préciser l'auteur de l'action.",
+    "examples_en": [
+      "The screen was completely smashed.",
+      "The phone was examined by a young technician.",
+      "The old screen was removed and a new one was fitted."
+    ],
+    "tip_fr": "Pour raconter une réparation ou un incident, le passif évite de répéter they, they, they."
+  },
+  "vocabulary": [
+    {
+      "word": "drop",
+      "part_of_speech": "v.",
+      "form_in_text": "dropped",
+      "definition_en": "to let something fall by accident",
+      "translation_fr": "faire tomber",
+      "example_en": "Be careful, don't drop the glasses."
+    },
+    {
+      "word": "pavement",
+      "part_of_speech": "n.",
+      "form_in_text": "pavement",
+      "definition_en": "the path for people at the side of a street",
+      "translation_fr": "trottoir",
+      "example_en": "Walk on the pavement, not in the road.",
+      "variant_us": "sidewalk",
+      "variant_uk": "pavement"
+    },
+    {
+      "word": "smash",
+      "part_of_speech": "v.",
+      "form_in_text": "smashed",
+      "definition_en": "to break into many pieces",
+      "translation_fr": "briser, fracasser",
+      "example_en": "The window was smashed by a ball."
+    },
+    {
+      "word": "panic",
+      "part_of_speech": "v.",
+      "form_in_text": "panicked",
+      "definition_en": "to suddenly feel very afraid and unable to think",
+      "translation_fr": "paniquer",
+      "example_en": "Don't panic, we have time."
+    },
+    {
+      "word": "store",
+      "part_of_speech": "v.",
+      "form_in_text": "stored",
+      "definition_en": "to keep something somewhere for later",
+      "translation_fr": "stocker, enregistrer",
+      "example_en": "Your files are stored online."
+    },
+    {
+      "word": "examine",
+      "part_of_speech": "v.",
+      "form_in_text": "examined",
+      "definition_en": "to look at something carefully",
+      "translation_fr": "examiner",
+      "example_en": "The doctor examined my knee."
+    },
+    {
+      "word": "technician",
+      "part_of_speech": "n.",
+      "form_in_text": "technician",
+      "definition_en": "a person who repairs machines or equipment",
+      "translation_fr": "technicien",
+      "example_en": "A technician is coming to fix the internet."
+    },
+    {
+      "word": "replace",
+      "part_of_speech": "v.",
+      "form_in_text": "replaced",
+      "definition_en": "to put a new thing in place of an old one",
+      "translation_fr": "remplacer",
+      "example_en": "We need to replace the batteries."
+    },
+    {
+      "word": "backup",
+      "part_of_speech": "n.",
+      "form_in_text": "backup",
+      "definition_en": "a copy of your files in case of a problem",
+      "translation_fr": "sauvegarde",
+      "example_en": "Always keep a backup of your work."
+    },
+    {
+      "word": "luckily",
+      "part_of_speech": "adv.",
+      "form_in_text": "luckily",
+      "definition_en": "fortunately",
+      "translation_fr": "heureusement",
+      "example_en": "Luckily, it didn't rain."
+    },
+    {
+      "word": "remove",
+      "part_of_speech": "v.",
+      "form_in_text": "removed",
+      "definition_en": "to take something away",
+      "translation_fr": "enlever, retirer",
+      "example_en": "Please remove your shoes."
+    },
+    {
+      "word": "condition",
+      "part_of_speech": "n.",
+      "form_in_text": "condition",
+      "definition_en": "the state something is in",
+      "translation_fr": "état",
+      "example_en": "The car is in good condition."
+    },
+    {
+      "word": "case",
+      "part_of_speech": "n.",
+      "form_in_text": "case",
+      "definition_en": "a cover that protects an object",
+      "translation_fr": "coque, étui",
+      "example_en": "I need a new case for my glasses."
+    },
+    {
+      "word": "set up",
+      "part_of_speech": "v.",
+      "form_in_text": "set up",
+      "definition_en": "to prepare something so it works",
+      "translation_fr": "configurer, installer",
+      "example_en": "Can you help me set up my new computer?"
+    },
+    {
+      "word": "the hard way",
+      "part_of_speech": "expr.",
+      "form_in_text": "the hard way",
+      "definition_en": "by having a bad experience",
+      "translation_fr": "à ses dépens",
+      "example_en": "She learnt the hard way that trains can be late."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever broken or lost a phone? What happened?",
+    "Tell me about something that was repaired for you. Use the passive.",
+    "Describe the devices you use every day.",
+    "Do we depend too much on our phones? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last Tuesday, Omar dropped his phone on the pavement, and the screen was completely smashed."
+    },
+    {
+      "index": 2,
+      "text": "He panicked, because all his photos and contacts were stored on it."
+    },
+    {
+      "index": 3,
+      "text": "He took it to a small repair shop near the station."
+    },
+    {
+      "index": 4,
+      "text": "The phone was examined by a young technician, who explained that the screen could be replaced the same day."
+    },
+    {
+      "index": 5,
+      "text": "While he was waiting, Omar realised that he hadn't made a backup for months."
+    },
+    {
+      "index": 6,
+      "text": "Luckily, nothing was lost."
+    },
+    {
+      "index": 7,
+      "text": "The old screen was removed, a new one was fitted, and the phone was returned to him in perfect condition two hours later."
+    },
+    {
+      "index": 8,
+      "text": "The repair wasn't cheap, but it was much cheaper than a new phone."
+    },
+    {
+      "index": 9,
+      "text": "That evening, Omar bought a strong case and set up automatic backups."
+    },
+    {
+      "index": 10,
+      "text": "'Now my photos are saved every night,' he says."
+    },
+    {
+      "index": 11,
+      "text": "'I learnt my lesson the hard way.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

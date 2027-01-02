@@ -1,0 +1,221 @@
+{
+  "level": "B1",
+  "module": 5,
+  "module_title_fr": "Argent et achats",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m05-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Saving for a dream",
+  "theme_fr": "Économiser pour un projet",
+  "passage": {
+    "title": "Saving for a dream",
+    "text": "Marco has always wanted to visit Japan, but the trip is expensive. Last year, he decided to start saving. He opened a separate bank account and put a little money in it every month. At first, he had only a few euros to spare, because his rent took most of his salary. So he looked carefully at his spending. He realised that he wasted a lot of money on takeaway food and subscriptions he never used. He cancelled three of them and started cooking at home. He also sold a few things he didn't need, like an old guitar and some books. There wasn't much money at the beginning, but it grew month after month. Now he has enough for the plane ticket and a lot of savings for the hotels. 'It takes a little patience,' he says, 'but every euro counts.'",
+    "word_count": 142
+  },
+  "grammar": {
+    "title_fr": "Quantifieurs : a few, a little, much, many, a lot of",
+    "explanation_fr": "A few et many s'utilisent avec les noms dénombrables au pluriel (a few euros, many books). A little et much avec les indénombrables (a little money, much time). A lot of fonctionne avec les deux. Much et many s'emploient surtout dans les phrases négatives et les questions.",
+    "examples_en": [
+      "He put a little money in it every month.",
+      "He had only a few euros to spare.",
+      "There wasn't much money at the beginning."
+    ],
+    "tip_fr": "Sans a, few et little ont un sens négatif : few people came veut dire « peu de gens, pas assez »."
+  },
+  "vocabulary": [
+    {
+      "word": "save",
+      "part_of_speech": "v.",
+      "form_in_text": "saving",
+      "definition_en": "to keep money so you can use it later",
+      "translation_fr": "économiser, mettre de côté",
+      "example_en": "I'm saving for a new bike."
+    },
+    {
+      "word": "bank account",
+      "part_of_speech": "n.",
+      "form_in_text": "bank account",
+      "definition_en": "an arrangement to keep your money in a bank",
+      "translation_fr": "compte bancaire",
+      "example_en": "You need a bank account to get paid."
+    },
+    {
+      "word": "to spare",
+      "part_of_speech": "expr.",
+      "form_in_text": "to spare",
+      "definition_en": "left over, not needed",
+      "translation_fr": "en trop, de disponible",
+      "example_en": "Do you have a few minutes to spare?"
+    },
+    {
+      "word": "rent",
+      "part_of_speech": "n.",
+      "form_in_text": "rent",
+      "definition_en": "money you pay every month to live in a place",
+      "translation_fr": "loyer",
+      "example_en": "The rent is very high in this area."
+    },
+    {
+      "word": "salary",
+      "part_of_speech": "n.",
+      "form_in_text": "salary",
+      "definition_en": "money you receive every month for your job",
+      "translation_fr": "salaire",
+      "example_en": "She earns a good salary."
+    },
+    {
+      "word": "carefully",
+      "part_of_speech": "adv.",
+      "form_in_text": "carefully",
+      "definition_en": "with a lot of attention",
+      "translation_fr": "attentivement, avec soin",
+      "example_en": "Read the contract carefully."
+    },
+    {
+      "word": "spending",
+      "part_of_speech": "n.",
+      "form_in_text": "spending",
+      "definition_en": "the money that you spend",
+      "translation_fr": "dépenses",
+      "example_en": "We need to reduce our spending."
+    },
+    {
+      "word": "waste",
+      "part_of_speech": "v.",
+      "form_in_text": "wasted",
+      "definition_en": "to use something badly or without reason",
+      "translation_fr": "gaspiller",
+      "example_en": "Don't waste water."
+    },
+    {
+      "word": "takeaway",
+      "part_of_speech": "n.",
+      "form_in_text": "takeaway",
+      "definition_en": "a meal you buy and eat at home",
+      "translation_fr": "plat à emporter",
+      "example_en": "Let's get a takeaway tonight.",
+      "variant_us": "takeout",
+      "variant_uk": "takeaway"
+    },
+    {
+      "word": "subscription",
+      "part_of_speech": "n.",
+      "form_in_text": "subscriptions",
+      "definition_en": "money paid regularly for a service",
+      "translation_fr": "abonnement",
+      "example_en": "I have a subscription to a music app."
+    },
+    {
+      "word": "cancel",
+      "part_of_speech": "v.",
+      "form_in_text": "cancelled",
+      "definition_en": "to stop something that was planned or paid for",
+      "translation_fr": "annuler, résilier",
+      "example_en": "They cancelled the meeting."
+    },
+    {
+      "word": "sell",
+      "part_of_speech": "v.",
+      "form_in_text": "sold",
+      "definition_en": "to give something in exchange for money",
+      "translation_fr": "vendre",
+      "example_en": "He sold his car last week."
+    },
+    {
+      "word": "grow",
+      "part_of_speech": "v.",
+      "form_in_text": "grew",
+      "definition_en": "to become bigger",
+      "translation_fr": "grandir, augmenter",
+      "example_en": "The company grew very quickly."
+    },
+    {
+      "word": "savings",
+      "part_of_speech": "n.",
+      "form_in_text": "savings",
+      "definition_en": "money that you have saved",
+      "translation_fr": "économies",
+      "example_en": "She used her savings to buy a flat."
+    },
+    {
+      "word": "count",
+      "part_of_speech": "v.",
+      "form_in_text": "counts",
+      "definition_en": "to be important",
+      "translation_fr": "compter",
+      "example_en": "Every vote counts."
+    }
+  ],
+  "speaking_prompts": [
+    "Are you saving for something at the moment? What is it?",
+    "How much time and how many hobbies do you have? Use much, many, a few or a little.",
+    "Describe the way you manage your money every month.",
+    "Is it better to spend money on experiences or on things? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Marco has always wanted to visit Japan, but the trip is expensive."
+    },
+    {
+      "index": 2,
+      "text": "Last year, he decided to start saving."
+    },
+    {
+      "index": 3,
+      "text": "He opened a separate bank account and put a little money in it every month."
+    },
+    {
+      "index": 4,
+      "text": "At first, he had only a few euros to spare, because his rent took most of his salary."
+    },
+    {
+      "index": 5,
+      "text": "So he looked carefully at his spending."
+    },
+    {
+      "index": 6,
+      "text": "He realised that he wasted a lot of money on takeaway food and subscriptions he never used."
+    },
+    {
+      "index": 7,
+      "text": "He cancelled three of them and started cooking at home."
+    },
+    {
+      "index": 8,
+      "text": "He also sold a few things he didn't need, like an old guitar and some books."
+    },
+    {
+      "index": 9,
+      "text": "There wasn't much money at the beginning, but it grew month after month."
+    },
+    {
+      "index": 10,
+      "text": "Now he has enough for the plane ticket and a lot of savings for the hotels."
+    },
+    {
+      "index": 11,
+      "text": "'It takes a little patience,' he says, 'but every euro counts.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

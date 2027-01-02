@@ -1,0 +1,233 @@
+{
+  "level": "B1",
+  "module": 10,
+  "module_title_fr": "La vie en ville",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m10-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Asking the way",
+  "theme_fr": "Demander son chemin poliment",
+  "passage": {
+    "title": "Asking the way",
+    "text": "Kenji is visiting a big European city for the first time, and his phone battery is dead. He needs to find his hotel before dark. He stops a woman at a bus stop. 'Excuse me, could you tell me where the Grand Hotel is?' he asks. She isn't sure, but she points at a man selling newspapers. 'Sorry to bother you,' Kenji says. 'Do you know if there's a metro station near here?' The man nods and explains that he should take line two and get off at the fourth stop. Kenji writes everything down on a piece of paper. On the train, he asks a student whether this is the right direction. She checks the map and confirms that it is. When he finally arrives, the receptionist asks him how his journey was. 'Long,' Kenji says, laughing. 'But I've never met so many helpful people.'",
+    "word_count": 146
+  },
+  "grammar": {
+    "title_fr": "Les questions indirectes",
+    "explanation_fr": "Pour poser une question plus poliment, on commence par une formule (could you tell me, do you know, I wonder). Dans la suite de la phrase, l'ordre des mots redevient celui d'une affirmation : sujet + verbe, sans do ni inversion. Pour une question fermée, on ajoute if ou whether.",
+    "examples_en": [
+      "Could you tell me where the Grand Hotel is?",
+      "Do you know if there's a metro station near here?",
+      "He asks a student whether this is the right direction."
+    ],
+    "tip_fr": "On dit Do you know where the station is?, jamais Do you know where is the station?"
+  },
+  "vocabulary": [
+    {
+      "word": "battery",
+      "part_of_speech": "n.",
+      "form_in_text": "battery",
+      "definition_en": "the part that gives power to a phone",
+      "translation_fr": "batterie",
+      "example_en": "My battery is almost empty."
+    },
+    {
+      "word": "dead",
+      "part_of_speech": "adj.",
+      "form_in_text": "dead",
+      "definition_en": "(of a battery) with no power left",
+      "translation_fr": "à plat",
+      "example_en": "My phone is dead, can I use yours?"
+    },
+    {
+      "word": "before dark",
+      "part_of_speech": "expr.",
+      "form_in_text": "before dark",
+      "definition_en": "before the night begins",
+      "translation_fr": "avant la nuit",
+      "example_en": "We must be home before dark."
+    },
+    {
+      "word": "bus stop",
+      "part_of_speech": "n.",
+      "form_in_text": "bus stop",
+      "definition_en": "the place where a bus stops for passengers",
+      "translation_fr": "arrêt de bus",
+      "example_en": "I'll meet you at the bus stop."
+    },
+    {
+      "word": "point at",
+      "part_of_speech": "v.",
+      "form_in_text": "points at",
+      "definition_en": "to show something with your finger",
+      "translation_fr": "montrer du doigt",
+      "example_en": "It's rude to point at people."
+    },
+    {
+      "word": "bother",
+      "part_of_speech": "v.",
+      "form_in_text": "bother",
+      "definition_en": "to interrupt or annoy someone",
+      "translation_fr": "déranger",
+      "example_en": "Sorry to bother you, but where is the exit?"
+    },
+    {
+      "word": "metro",
+      "part_of_speech": "n.",
+      "form_in_text": "metro",
+      "definition_en": "an underground train system in a city",
+      "translation_fr": "métro",
+      "example_en": "The metro is the fastest way to get there.",
+      "variant_us": "subway",
+      "variant_uk": "underground"
+    },
+    {
+      "word": "nod",
+      "part_of_speech": "v.",
+      "form_in_text": "nods",
+      "definition_en": "to move your head up and down to say yes",
+      "translation_fr": "hocher la tête",
+      "example_en": "She nodded and smiled."
+    },
+    {
+      "word": "get off",
+      "part_of_speech": "v.",
+      "form_in_text": "get off",
+      "definition_en": "to leave a bus or train",
+      "translation_fr": "descendre (d'un transport)",
+      "example_en": "Get off at the next stop."
+    },
+    {
+      "word": "write down",
+      "part_of_speech": "v.",
+      "form_in_text": "writes everything down",
+      "definition_en": "to write something on paper so you remember it",
+      "translation_fr": "noter",
+      "example_en": "Write down my number."
+    },
+    {
+      "word": "whether",
+      "part_of_speech": "conj.",
+      "form_in_text": "whether",
+      "definition_en": "if (used with two possibilities)",
+      "translation_fr": "si",
+      "example_en": "I don't know whether he's coming."
+    },
+    {
+      "word": "direction",
+      "part_of_speech": "n.",
+      "form_in_text": "direction",
+      "definition_en": "the way you go to reach a place",
+      "translation_fr": "direction",
+      "example_en": "Is this the right direction for the beach?"
+    },
+    {
+      "word": "confirm",
+      "part_of_speech": "v.",
+      "form_in_text": "confirms",
+      "definition_en": "to say that something is true",
+      "translation_fr": "confirmer",
+      "example_en": "Can you confirm the time of the meeting?"
+    },
+    {
+      "word": "receptionist",
+      "part_of_speech": "n.",
+      "form_in_text": "receptionist",
+      "definition_en": "a person who welcomes visitors at a hotel or office",
+      "translation_fr": "réceptionniste",
+      "example_en": "Ask the receptionist for a map."
+    },
+    {
+      "word": "journey",
+      "part_of_speech": "n.",
+      "form_in_text": "journey",
+      "definition_en": "the act of travelling from one place to another",
+      "translation_fr": "trajet, voyage",
+      "example_en": "The journey took five hours."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever been lost in a foreign city? What did you do?",
+    "Ask me three polite questions about my town, starting with Could you tell me or Do you know.",
+    "Describe how to get from your home to your favourite café.",
+    "Are people in cities friendly to strangers? Give examples."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Kenji is visiting a big European city for the first time, and his phone battery is dead."
+    },
+    {
+      "index": 2,
+      "text": "He needs to find his hotel before dark."
+    },
+    {
+      "index": 3,
+      "text": "He stops a woman at a bus stop."
+    },
+    {
+      "index": 4,
+      "text": "'Excuse me, could you tell me where the Grand Hotel is?' he asks."
+    },
+    {
+      "index": 5,
+      "text": "She isn't sure, but she points at a man selling newspapers."
+    },
+    {
+      "index": 6,
+      "text": "'Sorry to bother you,' Kenji says."
+    },
+    {
+      "index": 7,
+      "text": "'Do you know if there's a metro station near here?'"
+    },
+    {
+      "index": 8,
+      "text": "The man nods and explains that he should take line two and get off at the fourth stop."
+    },
+    {
+      "index": 9,
+      "text": "Kenji writes everything down on a piece of paper."
+    },
+    {
+      "index": 10,
+      "text": "On the train, he asks a student whether this is the right direction."
+    },
+    {
+      "index": 11,
+      "text": "She checks the map and confirms that it is."
+    },
+    {
+      "index": 12,
+      "text": "When he finally arrives, the receptionist asks him how his journey was."
+    },
+    {
+      "index": 13,
+      "text": "'Long,' Kenji says, laughing."
+    },
+    {
+      "index": 14,
+      "text": "'But I've never met so many helpful people.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

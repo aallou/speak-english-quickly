@@ -1,0 +1,219 @@
+{
+  "level": "B1",
+  "module": 5,
+  "module_title_fr": "Argent et achats",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m05-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "A bargain?",
+  "theme_fr": "Comparer avant d'acheter",
+  "passage": {
+    "title": "A bargain?",
+    "text": "When Leila's old laptop finally stopped working, she went shopping for a new one. In the first shop, the salesman showed her the most expensive model. 'It's faster and lighter than all the others,' he said. It was beautiful, but it cost twice as much as she wanted to spend. In the second shop, she found a cheaper laptop on special offer. It wasn't as fast as the first one, but it was good enough for her needs. Before paying, she compared prices online and read some reviews. She discovered that the same laptop was even cheaper on a website, with free delivery. However, the shop offered a two-year guarantee, and the staff were friendly and helpful. In the end, she bought it in the shop. 'It wasn't a real bargain,' she explains, 'but it was the best deal for me.'",
+    "word_count": 141
+  },
+  "grammar": {
+    "title_fr": "Comparatifs et superlatifs",
+    "explanation_fr": "Pour comparer deux choses, on ajoute -er aux adjectifs courts (faster, cheaper) et on met more devant les longs (more expensive), suivis de than. Le superlatif se forme avec the + -est ou the most. Pour dire « aussi… que », on utilise as + adjectif + as ; « pas aussi… que » se dit not as… as.",
+    "examples_en": [
+      "It's faster and lighter than all the others.",
+      "He showed her the most expensive model.",
+      "It wasn't as fast as the first one."
+    ],
+    "tip_fr": "Irréguliers à connaître : good, better, the best ; bad, worse, the worst ; far, further, the furthest."
+  },
+  "vocabulary": [
+    {
+      "word": "bargain",
+      "part_of_speech": "n.",
+      "form_in_text": "bargain",
+      "definition_en": "something bought for less than its usual price",
+      "translation_fr": "bonne affaire",
+      "example_en": "These shoes were a real bargain."
+    },
+    {
+      "word": "go shopping",
+      "part_of_speech": "v.",
+      "form_in_text": "went shopping",
+      "definition_en": "to go to shops to buy things",
+      "translation_fr": "faire les magasins",
+      "example_en": "We went shopping for clothes on Saturday."
+    },
+    {
+      "word": "expensive",
+      "part_of_speech": "adj.",
+      "form_in_text": "expensive",
+      "definition_en": "costing a lot of money",
+      "translation_fr": "cher",
+      "example_en": "London is an expensive city."
+    },
+    {
+      "word": "cost",
+      "part_of_speech": "v.",
+      "form_in_text": "cost",
+      "definition_en": "to have a price",
+      "translation_fr": "coûter",
+      "example_en": "How much does this bag cost?"
+    },
+    {
+      "word": "twice as much",
+      "part_of_speech": "expr.",
+      "form_in_text": "twice as much",
+      "definition_en": "two times the amount",
+      "translation_fr": "deux fois plus",
+      "example_en": "The train costs twice as much as the bus."
+    },
+    {
+      "word": "spend",
+      "part_of_speech": "v.",
+      "form_in_text": "spend",
+      "definition_en": "to use money to buy things",
+      "translation_fr": "dépenser",
+      "example_en": "I don't want to spend more than fifty euros."
+    },
+    {
+      "word": "cheap",
+      "part_of_speech": "adj.",
+      "form_in_text": "cheaper",
+      "definition_en": "not costing much money",
+      "translation_fr": "bon marché, pas cher",
+      "example_en": "Fruit is cheaper at the market."
+    },
+    {
+      "word": "on special offer",
+      "part_of_speech": "expr.",
+      "form_in_text": "on special offer",
+      "definition_en": "sold at a lower price for a short time",
+      "translation_fr": "en promotion",
+      "example_en": "Coffee is on special offer this week."
+    },
+    {
+      "word": "good enough",
+      "part_of_speech": "expr.",
+      "form_in_text": "good enough",
+      "definition_en": "of an acceptable quality",
+      "translation_fr": "assez bien, suffisant",
+      "example_en": "My old phone is good enough for me."
+    },
+    {
+      "word": "compare",
+      "part_of_speech": "v.",
+      "form_in_text": "compared",
+      "definition_en": "to look at things to see the differences",
+      "translation_fr": "comparer",
+      "example_en": "Always compare prices before you buy."
+    },
+    {
+      "word": "review",
+      "part_of_speech": "n.",
+      "form_in_text": "reviews",
+      "definition_en": "an opinion written by a customer",
+      "translation_fr": "avis (client)",
+      "example_en": "The hotel has excellent reviews."
+    },
+    {
+      "word": "delivery",
+      "part_of_speech": "n.",
+      "form_in_text": "delivery",
+      "definition_en": "the act of bringing goods to a place",
+      "translation_fr": "livraison",
+      "example_en": "Delivery takes three days."
+    },
+    {
+      "word": "guarantee",
+      "part_of_speech": "n.",
+      "form_in_text": "guarantee",
+      "definition_en": "a promise to repair or replace a product",
+      "translation_fr": "garantie",
+      "example_en": "The fridge has a five-year guarantee."
+    },
+    {
+      "word": "in the end",
+      "part_of_speech": "adv.",
+      "form_in_text": "in the end",
+      "definition_en": "finally, after some time",
+      "translation_fr": "finalement",
+      "example_en": "In the end, we stayed at home."
+    },
+    {
+      "word": "deal",
+      "part_of_speech": "n.",
+      "form_in_text": "deal",
+      "definition_en": "an agreement or a price for something",
+      "translation_fr": "affaire, marché",
+      "example_en": "I got a good deal on my car."
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about the best bargain you have ever found.",
+    "Compare two shops or websites where you buy things. Which is better, and why?",
+    "Describe something expensive that you would like to buy.",
+    "Is it better to buy in a shop or online? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Leila's old laptop finally stopped working, she went shopping for a new one."
+    },
+    {
+      "index": 2,
+      "text": "In the first shop, the salesman showed her the most expensive model."
+    },
+    {
+      "index": 3,
+      "text": "'It's faster and lighter than all the others,' he said."
+    },
+    {
+      "index": 4,
+      "text": "It was beautiful, but it cost twice as much as she wanted to spend."
+    },
+    {
+      "index": 5,
+      "text": "In the second shop, she found a cheaper laptop on special offer."
+    },
+    {
+      "index": 6,
+      "text": "It wasn't as fast as the first one, but it was good enough for her needs."
+    },
+    {
+      "index": 7,
+      "text": "Before paying, she compared prices online and read some reviews."
+    },
+    {
+      "index": 8,
+      "text": "She discovered that the same laptop was even cheaper on a website, with free delivery."
+    },
+    {
+      "index": 9,
+      "text": "However, the shop offered a two-year guarantee, and the staff were friendly and helpful."
+    },
+    {
+      "index": 10,
+      "text": "In the end, she bought it in the shop."
+    },
+    {
+      "index": 11,
+      "text": "'It wasn't a real bargain,' she explains, 'but it was the best deal for me.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

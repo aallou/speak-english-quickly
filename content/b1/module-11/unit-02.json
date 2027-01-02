@@ -1,0 +1,223 @@
+{
+  "level": "B1",
+  "module": 11,
+  "module_title_fr": "Études et formation",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m11-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "A good teacher",
+  "theme_fr": "Se souvenir d'un enseignant marquant",
+  "passage": {
+    "title": "A good teacher",
+    "text": "When Victor was fifteen, he hated school and almost dropped out. Then a new history teacher arrived, Mrs Carter. She didn't make her students learn dates by heart. Instead, she let them choose a topic and research it in small groups. She made them present their work to the class, which terrified Victor at first. She also allowed them to ask difficult questions, even about her own opinions. Once, she let Victor interview his grandfather about his life as a young miner, and the whole class listened in silence. For the first time, Victor felt that his ideas mattered. He started reading history books for pleasure and, years later, he became a teacher himself. 'She never made me feel stupid,' he says. 'She let me make mistakes. That's what I try to do for my own students now.'",
+    "word_count": 138
+  },
+  "grammar": {
+    "title_fr": "Make, let et allow",
+    "explanation_fr": "Make + personne + base verbale veut dire « obliger quelqu'un à faire ». Let + personne + base verbale veut dire « laisser, permettre ». Allow a le même sens que let, mais se construit avec to : allow someone to do something.",
+    "examples_en": [
+      "She didn't make her students learn dates by heart.",
+      "She let them choose a topic.",
+      "She also allowed them to ask difficult questions."
+    ],
+    "tip_fr": "Pas de to après make et let : she let me go, jamais she let me to go."
+  },
+  "vocabulary": [
+    {
+      "word": "drop out",
+      "part_of_speech": "v.",
+      "form_in_text": "dropped out",
+      "definition_en": "to leave school or a course before the end",
+      "translation_fr": "abandonner (ses études)",
+      "example_en": "He dropped out of university after a year."
+    },
+    {
+      "word": "by heart",
+      "part_of_speech": "expr.",
+      "form_in_text": "by heart",
+      "definition_en": "from memory",
+      "translation_fr": "par cœur",
+      "example_en": "I learnt the poem by heart."
+    },
+    {
+      "word": "instead",
+      "part_of_speech": "adv.",
+      "form_in_text": "instead",
+      "definition_en": "as a replacement",
+      "translation_fr": "à la place",
+      "example_en": "There was no tea, so I had coffee instead."
+    },
+    {
+      "word": "topic",
+      "part_of_speech": "n.",
+      "form_in_text": "topic",
+      "definition_en": "a subject you talk or write about",
+      "translation_fr": "sujet, thème",
+      "example_en": "The topic of the debate is climate."
+    },
+    {
+      "word": "research",
+      "part_of_speech": "v.",
+      "form_in_text": "research",
+      "definition_en": "to study a subject to find new information",
+      "translation_fr": "faire des recherches",
+      "example_en": "She's researching the history of the town."
+    },
+    {
+      "word": "present",
+      "part_of_speech": "v.",
+      "form_in_text": "present",
+      "definition_en": "to show or explain something to a group",
+      "translation_fr": "présenter",
+      "example_en": "I have to present my project on Monday."
+    },
+    {
+      "word": "terrify",
+      "part_of_speech": "v.",
+      "form_in_text": "terrified",
+      "definition_en": "to make someone very afraid",
+      "translation_fr": "terrifier",
+      "example_en": "Spiders terrify me."
+    },
+    {
+      "word": "allow",
+      "part_of_speech": "v.",
+      "form_in_text": "allowed",
+      "definition_en": "to give permission",
+      "translation_fr": "permettre, autoriser",
+      "example_en": "Dogs are not allowed in the shop."
+    },
+    {
+      "word": "opinion",
+      "part_of_speech": "n.",
+      "form_in_text": "opinions",
+      "definition_en": "what you think about something",
+      "translation_fr": "opinion, avis",
+      "example_en": "What's your opinion about the new law?"
+    },
+    {
+      "word": "interview",
+      "part_of_speech": "v.",
+      "form_in_text": "interview",
+      "definition_en": "to ask someone questions about their life or work",
+      "translation_fr": "interviewer",
+      "example_en": "The journalist interviewed the mayor."
+    },
+    {
+      "word": "miner",
+      "part_of_speech": "n.",
+      "form_in_text": "miner",
+      "definition_en": "a person who works underground to get coal or metal",
+      "translation_fr": "mineur",
+      "example_en": "My grandfather was a miner."
+    },
+    {
+      "word": "matter",
+      "part_of_speech": "v.",
+      "form_in_text": "mattered",
+      "definition_en": "to be important",
+      "translation_fr": "compter, avoir de l'importance",
+      "example_en": "Your opinion matters to me."
+    },
+    {
+      "word": "for pleasure",
+      "part_of_speech": "expr.",
+      "form_in_text": "for pleasure",
+      "definition_en": "because you enjoy it",
+      "translation_fr": "pour le plaisir",
+      "example_en": "I read for pleasure on holiday."
+    },
+    {
+      "word": "become",
+      "part_of_speech": "v.",
+      "form_in_text": "became",
+      "definition_en": "to start to be",
+      "translation_fr": "devenir",
+      "example_en": "She became a doctor in 2015."
+    },
+    {
+      "word": "stupid",
+      "part_of_speech": "adj.",
+      "form_in_text": "stupid",
+      "definition_en": "not intelligent",
+      "translation_fr": "bête, stupide",
+      "example_en": "It was a stupid mistake."
+    }
+  ],
+  "speaking_prompts": [
+    "Who was your favourite teacher, and why?",
+    "What did your parents make you do as a child, and what did they let you do?",
+    "Describe your school when you were a teenager.",
+    "Should students choose what they learn? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Victor was fifteen, he hated school and almost dropped out."
+    },
+    {
+      "index": 2,
+      "text": "Then a new history teacher arrived, Mrs Carter."
+    },
+    {
+      "index": 3,
+      "text": "She didn't make her students learn dates by heart."
+    },
+    {
+      "index": 4,
+      "text": "Instead, she let them choose a topic and research it in small groups."
+    },
+    {
+      "index": 5,
+      "text": "She made them present their work to the class, which terrified Victor at first."
+    },
+    {
+      "index": 6,
+      "text": "She also allowed them to ask difficult questions, even about her own opinions."
+    },
+    {
+      "index": 7,
+      "text": "Once, she let Victor interview his grandfather about his life as a young miner, and the whole class listened in silence."
+    },
+    {
+      "index": 8,
+      "text": "For the first time, Victor felt that his ideas mattered."
+    },
+    {
+      "index": 9,
+      "text": "He started reading history books for pleasure and, years later, he became a teacher himself."
+    },
+    {
+      "index": 10,
+      "text": "'She never made me feel stupid,' he says."
+    },
+    {
+      "index": 11,
+      "text": "'She let me make mistakes."
+    },
+    {
+      "index": 12,
+      "text": "That's what I try to do for my own students now.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

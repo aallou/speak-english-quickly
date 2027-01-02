@@ -1,0 +1,225 @@
+{
+  "level": "B1",
+  "module": 12,
+  "module_title_fr": "Projets et avenir",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m12-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "Ten years from now",
+  "theme_fr": "Imaginer sa vie future",
+  "passage": {
+    "title": "Ten years from now",
+    "text": "For a school project, Noah had to write a letter to himself, to be opened in ten years. He sat at his desk and tried to imagine his future. 'This time in ten years, I will be living in a big city,' he wrote. 'I'll probably be working as an engineer, designing bridges or trains. I won't be spending my evenings playing video games, I hope!' He thought about his family too. His little sister would be at university, and his parents would be enjoying their retirement. He wondered whether he would still be friends with Max, his best friend since primary school. Then he added a few promises: to travel to South America, to learn to cook properly and to call his grandmother every week. He sealed the envelope and gave it to his teacher. 'I'll be twenty-six when I read this,' he thought. 'That's so old!'",
+    "word_count": 148
+  },
+  "grammar": {
+    "title_fr": "Le futur continu",
+    "explanation_fr": "Le futur continu (will be + -ing) décrit une action qui sera en cours à un moment précis du futur. On l'utilise souvent avec this time next year, in ten years, at eight o'clock tomorrow.",
+    "examples_en": [
+      "This time in ten years, I will be living in a big city.",
+      "I'll probably be working as an engineer.",
+      "I won't be spending my evenings playing video games."
+    ],
+    "tip_fr": "Comparez : at eight, I'll have dinner (je commencerai à huit heures) et at eight, I'll be having dinner (je serai en train de dîner)."
+  },
+  "vocabulary": [
+    {
+      "word": "project",
+      "part_of_speech": "n.",
+      "form_in_text": "project",
+      "definition_en": "a piece of work that you plan and do over time",
+      "translation_fr": "projet, exposé",
+      "example_en": "We're doing a project about the Romans."
+    },
+    {
+      "word": "imagine",
+      "part_of_speech": "v.",
+      "form_in_text": "imagine",
+      "definition_en": "to form a picture in your mind",
+      "translation_fr": "imaginer",
+      "example_en": "Imagine you are on a beach."
+    },
+    {
+      "word": "future",
+      "part_of_speech": "n.",
+      "form_in_text": "future",
+      "definition_en": "the time that will come",
+      "translation_fr": "avenir",
+      "example_en": "Nobody knows the future."
+    },
+    {
+      "word": "probably",
+      "part_of_speech": "adv.",
+      "form_in_text": "probably",
+      "definition_en": "very likely",
+      "translation_fr": "probablement",
+      "example_en": "It will probably rain tomorrow."
+    },
+    {
+      "word": "engineer",
+      "part_of_speech": "n.",
+      "form_in_text": "engineer",
+      "definition_en": "a person who designs machines, bridges or roads",
+      "translation_fr": "ingénieur",
+      "example_en": "My sister is an engineer."
+    },
+    {
+      "word": "hope",
+      "part_of_speech": "v.",
+      "form_in_text": "hope",
+      "definition_en": "to want something to happen",
+      "translation_fr": "espérer",
+      "example_en": "I hope you feel better soon."
+    },
+    {
+      "word": "university",
+      "part_of_speech": "n.",
+      "form_in_text": "university",
+      "definition_en": "a place where people study after school",
+      "translation_fr": "université",
+      "example_en": "She studies law at university."
+    },
+    {
+      "word": "retirement",
+      "part_of_speech": "n.",
+      "form_in_text": "retirement",
+      "definition_en": "the time after you stop working because of age",
+      "translation_fr": "retraite",
+      "example_en": "He plays golf in his retirement."
+    },
+    {
+      "word": "still",
+      "part_of_speech": "adv.",
+      "form_in_text": "still",
+      "definition_en": "continuing until now or then",
+      "translation_fr": "toujours, encore",
+      "example_en": "Do you still live in Paris?"
+    },
+    {
+      "word": "primary school",
+      "part_of_speech": "n.",
+      "form_in_text": "primary school",
+      "definition_en": "a school for children aged five to eleven",
+      "translation_fr": "école primaire",
+      "example_en": "I walked to primary school every day.",
+      "variant_us": "elementary school",
+      "variant_uk": "primary school"
+    },
+    {
+      "word": "add",
+      "part_of_speech": "v.",
+      "form_in_text": "added",
+      "definition_en": "to put something more",
+      "translation_fr": "ajouter",
+      "example_en": "Add some salt to the soup."
+    },
+    {
+      "word": "travel",
+      "part_of_speech": "v.",
+      "form_in_text": "travel",
+      "definition_en": "to go to other places or countries",
+      "translation_fr": "voyager",
+      "example_en": "I'd love to travel around Asia."
+    },
+    {
+      "word": "call",
+      "part_of_speech": "v.",
+      "form_in_text": "call",
+      "definition_en": "to telephone someone",
+      "translation_fr": "appeler",
+      "example_en": "I'll call you tonight."
+    },
+    {
+      "word": "seal",
+      "part_of_speech": "v.",
+      "form_in_text": "sealed",
+      "definition_en": "to close something so it cannot be opened easily",
+      "translation_fr": "fermer, cacheter",
+      "example_en": "She sealed the letter and posted it."
+    },
+    {
+      "word": "envelope",
+      "part_of_speech": "n.",
+      "form_in_text": "envelope",
+      "definition_en": "a paper cover for a letter",
+      "translation_fr": "enveloppe",
+      "example_en": "Write the address on the envelope."
+    }
+  ],
+  "speaking_prompts": [
+    "What were your dreams when you were a teenager?",
+    "What will you be doing this time next year? And in ten years?",
+    "Describe your life in ten years.",
+    "Is it useful to make long-term plans? Why or why not?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "For a school project, Noah had to write a letter to himself, to be opened in ten years."
+    },
+    {
+      "index": 2,
+      "text": "He sat at his desk and tried to imagine his future."
+    },
+    {
+      "index": 3,
+      "text": "'This time in ten years, I will be living in a big city,' he wrote."
+    },
+    {
+      "index": 4,
+      "text": "'I'll probably be working as an engineer, designing bridges or trains."
+    },
+    {
+      "index": 5,
+      "text": "I won't be spending my evenings playing video games, I hope!'"
+    },
+    {
+      "index": 6,
+      "text": "He thought about his family too."
+    },
+    {
+      "index": 7,
+      "text": "His little sister would be at university, and his parents would be enjoying their retirement."
+    },
+    {
+      "index": 8,
+      "text": "He wondered whether he would still be friends with Max, his best friend since primary school."
+    },
+    {
+      "index": 9,
+      "text": "Then he added a few promises: to travel to South America, to learn to cook properly and to call his grandmother every week."
+    },
+    {
+      "index": 10,
+      "text": "He sealed the envelope and gave it to his teacher."
+    },
+    {
+      "index": 11,
+      "text": "'I'll be twenty-six when I read this,' he thought."
+    },
+    {
+      "index": 12,
+      "text": "'That's so old!'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}
