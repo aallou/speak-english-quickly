@@ -1,0 +1,219 @@
+{
+  "level": "B1+",
+  "module": 8,
+  "module_title_fr": "Communiquer",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m08-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "The international team",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "The international team",
+    "text": "Last year, I joined an international team at work, and communication was our biggest challenge. On my first day, my manager asked me whether I had worked with Brazilians before. I admitted that I hadn't. She told me to be patient and reminded me that every culture has unwritten rules. In our first meeting, a Dutch colleague said my proposal was 'wrong', and I nearly cried. Later, he offered to explain: for him, being direct was a sign of respect. We had completely misunderstood each other. So I suggested organising a monthly lunch where we could talk openly about these differences. At the first lunch, our Brazilian colleague confessed that our long silences made her nervous. Our manager, for her part, wanted to know why nobody ever disagreed with her. We ended up laughing for two hours. Now we refuse to judge each other too quickly.",
+    "word_count": 146
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "communication",
+      "from_unit": 3
+    },
+    {
+      "word": "want to know",
+      "from_unit": 1
+    },
+    {
+      "word": "admit",
+      "from_unit": 3
+    },
+    {
+      "word": "tell",
+      "from_unit": 2
+    },
+    {
+      "word": "remind",
+      "from_unit": 2
+    },
+    {
+      "word": "unwritten rule",
+      "from_unit": 3
+    },
+    {
+      "word": "proposal",
+      "from_unit": 3
+    },
+    {
+      "word": "cry",
+      "from_unit": 3
+    },
+    {
+      "word": "offer",
+      "from_unit": 3
+    },
+    {
+      "word": "respect",
+      "from_unit": 3
+    },
+    {
+      "word": "misunderstand",
+      "from_unit": 3
+    },
+    {
+      "word": "suggest",
+      "from_unit": 3
+    },
+    {
+      "word": "openly",
+      "from_unit": 3
+    },
+    {
+      "word": "confess",
+      "from_unit": 3
+    },
+    {
+      "word": "for their part",
+      "from_unit": 3
+    },
+    {
+      "word": "disagree",
+      "from_unit": 1
+    },
+    {
+      "word": "end up",
+      "from_unit": 1
+    },
+    {
+      "word": "refuse",
+      "from_unit": 3
+    },
+    {
+      "word": "judge",
+      "from_unit": 3
+    },
+    {
+      "word": "silence",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Les questions rapportées",
+      "items": [
+        {
+          "sentence": "'Have you worked in Brazil?' → She asked me ___ I had worked in Brazil.",
+          "answer": "whether"
+        },
+        {
+          "sentence": "'Where do you live?' → He asked me where I ___ .",
+          "answer": "lived"
+        }
+      ]
+    },
+    {
+      "point": "Ordres et demandes",
+      "items": [
+        {
+          "sentence": "'Be patient.' → She told me ___ be patient.",
+          "answer": "to"
+        },
+        {
+          "sentence": "'Don't shout.' → He told us ___ shout.",
+          "answer": "not to"
+        }
+      ]
+    },
+    {
+      "point": "Verbes introducteurs",
+      "items": [
+        {
+          "sentence": "He suggested ___ (organise) a lunch.",
+          "answer": "organising"
+        },
+        {
+          "sentence": "He offered ___ (explain) his point.",
+          "answer": "to explain"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a time you worked with people from different backgrounds. Use at least three words from this module.",
+    "Report a conversation you had this week: questions, requests and suggestions.",
+    "Describe how people communicate in your family.",
+    "What is the most important quality for good communication? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last year, I joined an international team at work, and communication was our biggest challenge."
+    },
+    {
+      "index": 2,
+      "text": "On my first day, my manager asked me whether I had worked with Brazilians before."
+    },
+    {
+      "index": 3,
+      "text": "I admitted that I hadn't."
+    },
+    {
+      "index": 4,
+      "text": "She told me to be patient and reminded me that every culture has unwritten rules."
+    },
+    {
+      "index": 5,
+      "text": "In our first meeting, a Dutch colleague said my proposal was 'wrong', and I nearly cried."
+    },
+    {
+      "index": 6,
+      "text": "Later, he offered to explain: for him, being direct was a sign of respect."
+    },
+    {
+      "index": 7,
+      "text": "We had completely misunderstood each other."
+    },
+    {
+      "index": 8,
+      "text": "So I suggested organising a monthly lunch where we could talk openly about these differences."
+    },
+    {
+      "index": 9,
+      "text": "At the first lunch, our Brazilian colleague confessed that our long silences made her nervous."
+    },
+    {
+      "index": 10,
+      "text": "Our manager, for her part, wanted to know why nobody ever disagreed with her."
+    },
+    {
+      "index": 11,
+      "text": "We ended up laughing for two hours."
+    },
+    {
+      "index": 12,
+      "text": "Now we refuse to judge each other too quickly."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "level": "B1+",
+  "module": 8,
+  "module_title_fr": "Communiquer",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m08-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Messages from the boss",
+  "theme_fr": "Rapporter des consignes et des demandes",
+  "passage": {
+    "title": "Messages from the boss",
+    "text": "On Monday morning, Felix found a long voice message from his manager, Greta, who was on a business trip in Singapore. He played it twice and wrote everything down. Then his colleague Sam arrived and asked what Greta wanted. 'Quite a lot,' Felix sighed. 'She told us to finish the report by Wednesday. She asked me to call the printing company about the new brochures. She reminded you to book the meeting room for Thursday.' Sam groaned and asked if there was anything else. 'Yes, she told us not to send anything to the client before she checks it, and she asked us to water her plants.' They both laughed. On Wednesday, Greta called from the airport and wanted to know if everything was ready. Felix proudly said that it was. 'Even the plants?' she asked, and there was a long silence while Sam ran to her office with a glass of water.",
+    "word_count": 153
+  },
+  "grammar": {
+    "title_fr": "Le discours indirect : ordres et demandes",
+    "explanation_fr": "Pour rapporter un ordre, une consigne ou une demande, on utilise tell, ask, remind, advise + personne + to + base verbale. À la forme négative, on place not devant to.",
+    "examples_en": [
+      "She told us to finish the report by Wednesday.",
+      "She asked me to call the printing company.",
+      "She told us not to send anything to the client."
+    ],
+    "tip_fr": "On dit she told me not to go, jamais she told me to not go ni she said me to go."
+  },
+  "vocabulary": [
+    {
+      "word": "voice message",
+      "part_of_speech": "n.",
+      "form_in_text": "voice message",
+      "definition_en": "a spoken message left on a phone",
+      "translation_fr": "message vocal",
+      "example_en": "I left you a voice message."
+    },
+    {
+      "word": "business trip",
+      "part_of_speech": "n.",
+      "form_in_text": "business trip",
+      "definition_en": "a journey for work",
+      "translation_fr": "voyage d'affaires",
+      "example_en": "She's on a business trip to Tokyo."
+    },
+    {
+      "word": "play",
+      "part_of_speech": "v.",
+      "form_in_text": "played",
+      "definition_en": "to start a recording",
+      "translation_fr": "écouter, lire (un enregistrement)",
+      "example_en": "Play the song again."
+    },
+    {
+      "word": "quite a lot",
+      "part_of_speech": "expr.",
+      "form_in_text": "Quite a lot",
+      "definition_en": "a fairly large amount",
+      "translation_fr": "pas mal, beaucoup",
+      "example_en": "I've travelled quite a lot this year."
+    },
+    {
+      "word": "report",
+      "part_of_speech": "n.",
+      "form_in_text": "report",
+      "definition_en": "an official document about a subject",
+      "translation_fr": "rapport",
+      "example_en": "Have you read the report?"
+    },
+    {
+      "word": "printing company",
+      "part_of_speech": "n.",
+      "form_in_text": "printing company",
+      "definition_en": "a business that prints documents",
+      "translation_fr": "imprimerie",
+      "example_en": "The printing company delivered the posters."
+    },
+    {
+      "word": "brochure",
+      "part_of_speech": "n.",
+      "form_in_text": "brochures",
+      "definition_en": "a small booklet with information or adverts",
+      "translation_fr": "brochure",
+      "example_en": "Take a brochure about the museum."
+    },
+    {
+      "word": "remind",
+      "part_of_speech": "v.",
+      "form_in_text": "reminded",
+      "definition_en": "to tell someone to remember something",
+      "translation_fr": "rappeler",
+      "example_en": "She reminded me to lock the door."
+    },
+    {
+      "word": "meeting room",
+      "part_of_speech": "n.",
+      "form_in_text": "meeting room",
+      "definition_en": "a room for meetings",
+      "translation_fr": "salle de réunion",
+      "example_en": "The meeting room is on the second floor."
+    },
+    {
+      "word": "groan",
+      "part_of_speech": "v.",
+      "form_in_text": "groaned",
+      "definition_en": "to make a low sound of annoyance",
+      "translation_fr": "grogner",
+      "example_en": "Everyone groaned at the bad news."
+    },
+    {
+      "word": "client",
+      "part_of_speech": "n.",
+      "form_in_text": "client",
+      "definition_en": "a person or company that pays for a service",
+      "translation_fr": "client",
+      "example_en": "We have a meeting with a new client."
+    },
+    {
+      "word": "check",
+      "part_of_speech": "v.",
+      "form_in_text": "checks",
+      "definition_en": "to look at something to see if it is correct",
+      "translation_fr": "vérifier",
+      "example_en": "Check your answers."
+    },
+    {
+      "word": "proudly",
+      "part_of_speech": "adv.",
+      "form_in_text": "proudly",
+      "definition_en": "in a way that shows you are proud",
+      "translation_fr": "fièrement",
+      "example_en": "He proudly showed us his new car."
+    },
+    {
+      "word": "silence",
+      "part_of_speech": "n.",
+      "form_in_text": "silence",
+      "definition_en": "complete quiet",
+      "translation_fr": "silence",
+      "example_en": "There was a long silence."
+    },
+    {
+      "word": "ready",
+      "part_of_speech": "adj.",
+      "form_in_text": "ready",
+      "definition_en": "prepared",
+      "translation_fr": "prêt",
+      "example_en": "Dinner is ready."
+    }
+  ],
+  "speaking_prompts": [
+    "What instructions did your teachers or parents often give you?",
+    "Report three things your boss or a friend asked or told you to do recently.",
+    "Describe your ideal manager.",
+    "Is it better to give instructions by message or face to face? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "On Monday morning, Felix found a long voice message from his manager, Greta, who was on a business trip in Singapore."
+    },
+    {
+      "index": 2,
+      "text": "He played it twice and wrote everything down."
+    },
+    {
+      "index": 3,
+      "text": "Then his colleague Sam arrived and asked what Greta wanted."
+    },
+    {
+      "index": 4,
+      "text": "'Quite a lot,' Felix sighed."
+    },
+    {
+      "index": 5,
+      "text": "'She told us to finish the report by Wednesday."
+    },
+    {
+      "index": 6,
+      "text": "She asked me to call the printing company about the new brochures."
+    },
+    {
+      "index": 7,
+      "text": "She reminded you to book the meeting room for Thursday.'"
+    },
+    {
+      "index": 8,
+      "text": "Sam groaned and asked if there was anything else."
+    },
+    {
+      "index": 9,
+      "text": "'Yes, she told us not to send anything to the client before she checks it, and she asked us to water her plants.'"
+    },
+    {
+      "index": 10,
+      "text": "They both laughed."
+    },
+    {
+      "index": 11,
+      "text": "On Wednesday, Greta called from the airport and wanted to know if everything was ready."
+    },
+    {
+      "index": 12,
+      "text": "Felix proudly said that it was."
+    },
+    {
+      "index": 13,
+      "text": "'Even the plants?' she asked, and there was a long silence while Sam ran to her office with a glass of water."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

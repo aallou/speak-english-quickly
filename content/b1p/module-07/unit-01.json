@@ -1,0 +1,227 @@
+{
+  "level": "B1+",
+  "module": 7,
+  "module_title_fr": "Sport et dépassement de soi",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m07-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The marathon",
+  "theme_fr": "Se fixer un défi sportif",
+  "passage": {
+    "title": "The marathon",
+    "text": "Two years ago, Bilal couldn't run for more than ten minutes. Then his doctor told him to stop smoking and to try some exercise. He remembers buying his first pair of running shoes and feeling ridiculous. He tried running every morning, but his knees hurt, so he tried to run three times a week instead. It worked. Last April, he signed up for a marathon. During the race, at kilometre thirty, he stopped to drink some water and almost gave up. His legs were burning. Then he remembered to breathe slowly, as his coach had taught him, and he started again. He crossed the finish line after four hours and fifty minutes, in tears. His daughter was waiting with a sign that said 'Dad, you're a hero'. 'I'll never forget seeing that sign,' he says. 'I've stopped smoking for good, and I don't regret it for a second.'",
+    "word_count": 148
+  },
+  "grammar": {
+    "title_fr": "Stop, remember, try, forget + -ing ou to",
+    "explanation_fr": "Ces verbes changent de sens selon la construction. Stop + -ing : arrêter une activité ; stop + to : s'arrêter pour faire autre chose. Remember ou forget + -ing : se souvenir d'une action passée ; remember ou forget + to : penser ou oublier de faire quelque chose. Try + -ing : essayer pour voir ; try + to : faire un effort pour réussir.",
+    "examples_en": [
+      "He stopped to drink some water.",
+      "He remembers buying his first pair of running shoes.",
+      "He remembered to breathe slowly."
+    ],
+    "tip_fr": "I stopped smoking = j'ai arrêté de fumer ; I stopped to smoke = je me suis arrêté pour fumer."
+  },
+  "vocabulary": [
+    {
+      "word": "remember",
+      "part_of_speech": "v.",
+      "form_in_text": "remembers",
+      "definition_en": "to keep a memory of something",
+      "translation_fr": "se souvenir",
+      "example_en": "I remember my first day at school."
+    },
+    {
+      "word": "ridiculous",
+      "part_of_speech": "adj.",
+      "form_in_text": "ridiculous",
+      "definition_en": "silly, making people laugh",
+      "translation_fr": "ridicule",
+      "example_en": "I look ridiculous in this hat."
+    },
+    {
+      "word": "knee",
+      "part_of_speech": "n.",
+      "form_in_text": "knees",
+      "definition_en": "the joint in the middle of your leg",
+      "translation_fr": "genou",
+      "example_en": "I hurt my knee playing football."
+    },
+    {
+      "word": "instead",
+      "part_of_speech": "adv.",
+      "form_in_text": "instead",
+      "definition_en": "as a different choice",
+      "translation_fr": "à la place",
+      "example_en": "I didn't go by bus. I walked instead."
+    },
+    {
+      "word": "marathon",
+      "part_of_speech": "n.",
+      "form_in_text": "marathon",
+      "definition_en": "a running race of about 42 kilometres",
+      "translation_fr": "marathon",
+      "example_en": "She ran her first marathon in Paris."
+    },
+    {
+      "word": "race",
+      "part_of_speech": "n.",
+      "form_in_text": "race",
+      "definition_en": "a competition to see who is fastest",
+      "translation_fr": "course",
+      "example_en": "He won the race easily."
+    },
+    {
+      "word": "burn",
+      "part_of_speech": "v.",
+      "form_in_text": "burning",
+      "definition_en": "to feel very hot and painful",
+      "translation_fr": "brûler",
+      "example_en": "My eyes are burning."
+    },
+    {
+      "word": "breathe",
+      "part_of_speech": "v.",
+      "form_in_text": "breathe",
+      "definition_en": "to take air into your body",
+      "translation_fr": "respirer",
+      "example_en": "Breathe deeply and relax."
+    },
+    {
+      "word": "coach",
+      "part_of_speech": "n.",
+      "form_in_text": "coach",
+      "definition_en": "a person who trains athletes",
+      "translation_fr": "entraîneur",
+      "example_en": "Our coach is very strict."
+    },
+    {
+      "word": "finish line",
+      "part_of_speech": "n.",
+      "form_in_text": "finish line",
+      "definition_en": "the line at the end of a race",
+      "translation_fr": "ligne d'arrivée",
+      "example_en": "She crossed the finish line first."
+    },
+    {
+      "word": "in tears",
+      "part_of_speech": "expr.",
+      "form_in_text": "in tears",
+      "definition_en": "crying",
+      "translation_fr": "en larmes",
+      "example_en": "She left the room in tears."
+    },
+    {
+      "word": "sign",
+      "part_of_speech": "n.",
+      "form_in_text": "sign",
+      "definition_en": "a board with words on it",
+      "translation_fr": "pancarte, panneau",
+      "example_en": "The sign said 'No parking'."
+    },
+    {
+      "word": "hero",
+      "part_of_speech": "n.",
+      "form_in_text": "hero",
+      "definition_en": "a person admired for their courage",
+      "translation_fr": "héros",
+      "example_en": "My grandfather is my hero."
+    },
+    {
+      "word": "for good",
+      "part_of_speech": "expr.",
+      "form_in_text": "for good",
+      "definition_en": "permanently, forever",
+      "translation_fr": "pour de bon",
+      "example_en": "He left the country for good."
+    },
+    {
+      "word": "regret",
+      "part_of_speech": "v.",
+      "form_in_text": "regret",
+      "definition_en": "to feel sorry about something you did",
+      "translation_fr": "regretter",
+      "example_en": "I regret saying that."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever set yourself a sporting challenge?",
+    "Tell me something you remember doing as a child, and something you must remember to do this week.",
+    "Describe a sporting event you watched or took part in.",
+    "Is sport more about winning or about taking part? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Two years ago, Bilal couldn't run for more than ten minutes."
+    },
+    {
+      "index": 2,
+      "text": "Then his doctor told him to stop smoking and to try some exercise."
+    },
+    {
+      "index": 3,
+      "text": "He remembers buying his first pair of running shoes and feeling ridiculous."
+    },
+    {
+      "index": 4,
+      "text": "He tried running every morning, but his knees hurt, so he tried to run three times a week instead."
+    },
+    {
+      "index": 5,
+      "text": "It worked."
+    },
+    {
+      "index": 6,
+      "text": "Last April, he signed up for a marathon."
+    },
+    {
+      "index": 7,
+      "text": "During the race, at kilometre thirty, he stopped to drink some water and almost gave up."
+    },
+    {
+      "index": 8,
+      "text": "His legs were burning."
+    },
+    {
+      "index": 9,
+      "text": "Then he remembered to breathe slowly, as his coach had taught him, and he started again."
+    },
+    {
+      "index": 10,
+      "text": "He crossed the finish line after four hours and fifty minutes, in tears."
+    },
+    {
+      "index": 11,
+      "text": "His daughter was waiting with a sign that said 'Dad, you're a hero'."
+    },
+    {
+      "index": 12,
+      "text": "'I'll never forget seeing that sign,' he says."
+    },
+    {
+      "index": 13,
+      "text": "'I've stopped smoking for good, and I don't regret it for a second.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "level": "B1+",
+  "module": 3,
+  "module_title_fr": "Médias et information",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m03-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Fake news",
+  "theme_fr": "Vérifier une information",
+  "passage": {
+    "title": "Fake news",
+    "text": "Last month, a piece of fake news spread through Yusuf's family group chat. An uncle claimed that the town's water was dangerous to drink. He insisted that a friend who worked at the council had warned him. Within hours, Yusuf's grandmother had bought twenty bottles of water. Yusuf, who studies journalism, was suspicious. He searched for the original source and found nothing official. He contacted the water company, which denied the rumour and explained that regular tests had been carried out that week. He also discovered that the story had first appeared on a website famous for inventing news. When he shared the facts in the group, his uncle refused to believe him at first. Eventually, he admitted that he hadn't checked. 'I didn't mean to scare anyone,' he apologised. Yusuf's grandmother now asks him to confirm every piece of news. 'My grandson is my fact-checker,' she says proudly.",
+    "word_count": 149
+  },
+  "grammar": {
+    "title_fr": "Les verbes introducteurs",
+    "explanation_fr": "Pour rapporter des paroles avec précision, on utilise des verbes plus riches que say : claim (affirmer), insist (insister), deny (nier), admit (reconnaître), refuse (refuser), explain (expliquer). Leur construction varie : deny + -ing ou that, refuse + to, admit + -ing ou that.",
+    "examples_en": [
+      "An uncle claimed that the town's water was dangerous.",
+      "The company denied the rumour.",
+      "His uncle refused to believe him at first."
+    ],
+    "tip_fr": "On dit he denied stealing it ou he denied that he had stolen it, jamais he denied to steal it."
+  },
+  "vocabulary": [
+    {
+      "word": "fake news",
+      "part_of_speech": "n.",
+      "form_in_text": "Fake news",
+      "definition_en": "false stories presented as real news",
+      "translation_fr": "fausses informations",
+      "example_en": "Be careful with fake news on social media."
+    },
+    {
+      "word": "spread",
+      "part_of_speech": "v.",
+      "form_in_text": "spread",
+      "definition_en": "to move quickly to many people",
+      "translation_fr": "se répandre",
+      "example_en": "The news spread quickly."
+    },
+    {
+      "word": "group chat",
+      "part_of_speech": "n.",
+      "form_in_text": "group chat",
+      "definition_en": "a conversation online between several people",
+      "translation_fr": "discussion de groupe",
+      "example_en": "I muted the family group chat."
+    },
+    {
+      "word": "claim",
+      "part_of_speech": "v.",
+      "form_in_text": "claimed",
+      "definition_en": "to say something is true without proof",
+      "translation_fr": "affirmer, prétendre",
+      "example_en": "He claims he saw a ghost."
+    },
+    {
+      "word": "insist",
+      "part_of_speech": "v.",
+      "form_in_text": "insisted",
+      "definition_en": "to say firmly that something is true",
+      "translation_fr": "insister",
+      "example_en": "She insisted that she was right."
+    },
+    {
+      "word": "council",
+      "part_of_speech": "n.",
+      "form_in_text": "council",
+      "definition_en": "the group that governs a town",
+      "translation_fr": "mairie, conseil municipal",
+      "example_en": "The council is repairing the road."
+    },
+    {
+      "word": "suspicious",
+      "part_of_speech": "adj.",
+      "form_in_text": "suspicious",
+      "definition_en": "feeling that something is wrong",
+      "translation_fr": "méfiant, soupçonneux",
+      "example_en": "I was suspicious of the offer."
+    },
+    {
+      "word": "source",
+      "part_of_speech": "n.",
+      "form_in_text": "source",
+      "definition_en": "the place where information comes from",
+      "translation_fr": "source",
+      "example_en": "What's the source of this information?"
+    },
+    {
+      "word": "deny",
+      "part_of_speech": "v.",
+      "form_in_text": "denied",
+      "definition_en": "to say something is not true",
+      "translation_fr": "démentir, nier",
+      "example_en": "He denied the accusation."
+    },
+    {
+      "word": "rumour",
+      "part_of_speech": "n.",
+      "form_in_text": "rumour",
+      "definition_en": "a story that may not be true",
+      "translation_fr": "rumeur",
+      "example_en": "There's a rumour that the shop will close.",
+      "variant_us": "rumor",
+      "variant_uk": "rumour"
+    },
+    {
+      "word": "carry out",
+      "part_of_speech": "v.",
+      "form_in_text": "carried out",
+      "definition_en": "to do a task or test",
+      "translation_fr": "effectuer, réaliser",
+      "example_en": "They carried out a survey."
+    },
+    {
+      "word": "invent",
+      "part_of_speech": "v.",
+      "form_in_text": "inventing",
+      "definition_en": "to create a story that is not true",
+      "translation_fr": "inventer",
+      "example_en": "She invented an excuse."
+    },
+    {
+      "word": "refuse",
+      "part_of_speech": "v.",
+      "form_in_text": "refused",
+      "definition_en": "to say you will not do something",
+      "translation_fr": "refuser",
+      "example_en": "He refused to answer."
+    },
+    {
+      "word": "scare",
+      "part_of_speech": "v.",
+      "form_in_text": "scare",
+      "definition_en": "to make someone afraid",
+      "translation_fr": "faire peur",
+      "example_en": "The dog scared the children."
+    },
+    {
+      "word": "fact-checker",
+      "part_of_speech": "n.",
+      "form_in_text": "fact-checker",
+      "definition_en": "a person who checks whether information is true",
+      "translation_fr": "vérificateur de faits",
+      "example_en": "The magazine employs a fact-checker."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever believed a story that turned out to be false?",
+    "Report what someone claimed, denied or admitted recently.",
+    "Describe how you check if a piece of news is true.",
+    "Who is responsible for stopping fake news: the public, journalists or the platforms? Explain."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last month, a piece of fake news spread through Yusuf's family group chat."
+    },
+    {
+      "index": 2,
+      "text": "An uncle claimed that the town's water was dangerous to drink."
+    },
+    {
+      "index": 3,
+      "text": "He insisted that a friend who worked at the council had warned him."
+    },
+    {
+      "index": 4,
+      "text": "Within hours, Yusuf's grandmother had bought twenty bottles of water."
+    },
+    {
+      "index": 5,
+      "text": "Yusuf, who studies journalism, was suspicious."
+    },
+    {
+      "index": 6,
+      "text": "He searched for the original source and found nothing official."
+    },
+    {
+      "index": 7,
+      "text": "He contacted the water company, which denied the rumour and explained that regular tests had been carried out that week."
+    },
+    {
+      "index": 8,
+      "text": "He also discovered that the story had first appeared on a website famous for inventing news."
+    },
+    {
+      "index": 9,
+      "text": "When he shared the facts in the group, his uncle refused to believe him at first."
+    },
+    {
+      "index": 10,
+      "text": "Eventually, he admitted that he hadn't checked."
+    },
+    {
+      "index": 11,
+      "text": "'I didn't mean to scare anyone,' he apologised."
+    },
+    {
+      "index": 12,
+      "text": "Yusuf's grandmother now asks him to confirm every piece of news."
+    },
+    {
+      "index": 13,
+      "text": "'My grandson is my fact-checker,' she says proudly."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

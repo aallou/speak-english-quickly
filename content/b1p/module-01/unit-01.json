@@ -1,0 +1,229 @@
+{
+  "level": "B1+",
+  "module": 1,
+  "module_title_fr": "Qui suis-je ?",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m01-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "First impressions",
+  "theme_fr": "Se faire une opinion sur quelqu'un",
+  "passage": {
+    "title": "First impressions",
+    "text": "When Maya met her new flatmate, Jonas, she didn't like him at all. He seemed cold and arrogant, and he hardly smiled. 'I think he's a bit rude,' she told her sister on the phone. For the first week, they barely spoke. Then one evening, Maya came home soaked after a storm. Jonas was cooking in the kitchen, and the flat smelt of garlic and fresh bread. Without a word, he handed her a towel and a bowl of soup. As they ate, she discovered that he was extremely shy, not arrogant. He was studying music, he loved old films, and he was learning to cook because he missed his mother's recipes. Maya realised that she had judged him far too quickly. Now they are good friends. 'I'm thinking of writing a guide,' she jokes. 'How not to trust first impressions.'",
+    "word_count": 141
+  },
+  "grammar": {
+    "title_fr": "Verbes d'état et verbes d'action",
+    "explanation_fr": "Certains verbes décrivent un état (like, love, seem, know, believe, smell, think au sens d'« avoir une opinion ») et ne se mettent normalement pas à la forme en -ing. D'autres décrivent une action et peuvent se mettre au continu. Quelques verbes changent de sens : I think he's rude (opinion) / I'm thinking of writing a guide (réflexion en cours).",
+    "examples_en": [
+      "She didn't like him at all.",
+      "He seemed cold and arrogant.",
+      "I'm thinking of writing a guide."
+    ],
+    "tip_fr": "Même chose avec have : I have a car (possession, pas de -ing) mais I'm having dinner (action)."
+  },
+  "vocabulary": [
+    {
+      "word": "flatmate",
+      "part_of_speech": "n.",
+      "form_in_text": "flatmate",
+      "definition_en": "a person you share a flat with",
+      "translation_fr": "colocataire",
+      "example_en": "My flatmate is from Spain.",
+      "variant_us": "roommate",
+      "variant_uk": "flatmate"
+    },
+    {
+      "word": "not at all",
+      "part_of_speech": "expr.",
+      "form_in_text": "at all",
+      "definition_en": "in no way",
+      "translation_fr": "pas du tout",
+      "example_en": "I'm not tired at all."
+    },
+    {
+      "word": "seem",
+      "part_of_speech": "v.",
+      "form_in_text": "seemed",
+      "definition_en": "to appear to be",
+      "translation_fr": "sembler",
+      "example_en": "She seems happy today."
+    },
+    {
+      "word": "arrogant",
+      "part_of_speech": "adj.",
+      "form_in_text": "arrogant",
+      "definition_en": "thinking you are better than others",
+      "translation_fr": "arrogant",
+      "example_en": "He's clever but a little arrogant."
+    },
+    {
+      "word": "rude",
+      "part_of_speech": "adj.",
+      "form_in_text": "rude",
+      "definition_en": "not polite",
+      "translation_fr": "impoli, grossier",
+      "example_en": "It's rude to interrupt people."
+    },
+    {
+      "word": "soaked",
+      "part_of_speech": "adj.",
+      "form_in_text": "soaked",
+      "definition_en": "completely wet",
+      "translation_fr": "trempé",
+      "example_en": "I forgot my umbrella and got soaked."
+    },
+    {
+      "word": "garlic",
+      "part_of_speech": "n.",
+      "form_in_text": "garlic",
+      "definition_en": "a plant with a strong taste used in cooking",
+      "translation_fr": "ail",
+      "example_en": "Add two cloves of garlic."
+    },
+    {
+      "word": "hand",
+      "part_of_speech": "v.",
+      "form_in_text": "handed",
+      "definition_en": "to give something to someone with your hand",
+      "translation_fr": "tendre, passer",
+      "example_en": "Could you hand me the salt?"
+    },
+    {
+      "word": "towel",
+      "part_of_speech": "n.",
+      "form_in_text": "towel",
+      "definition_en": "a piece of cloth for drying yourself",
+      "translation_fr": "serviette",
+      "example_en": "Don't forget your beach towel."
+    },
+    {
+      "word": "extremely",
+      "part_of_speech": "adv.",
+      "form_in_text": "extremely",
+      "definition_en": "very, very much",
+      "translation_fr": "extrêmement",
+      "example_en": "The test was extremely difficult."
+    },
+    {
+      "word": "shy",
+      "part_of_speech": "adj.",
+      "form_in_text": "shy",
+      "definition_en": "nervous about meeting or talking to people",
+      "translation_fr": "timide",
+      "example_en": "He was a shy child."
+    },
+    {
+      "word": "recipe",
+      "part_of_speech": "n.",
+      "form_in_text": "recipes",
+      "definition_en": "instructions for cooking a dish",
+      "translation_fr": "recette",
+      "example_en": "This is my grandmother's recipe."
+    },
+    {
+      "word": "judge",
+      "part_of_speech": "v.",
+      "form_in_text": "judged",
+      "definition_en": "to form an opinion about someone",
+      "translation_fr": "juger",
+      "example_en": "Don't judge people by their clothes."
+    },
+    {
+      "word": "far too",
+      "part_of_speech": "expr.",
+      "form_in_text": "far too",
+      "definition_en": "much too",
+      "translation_fr": "beaucoup trop",
+      "example_en": "The music is far too loud."
+    },
+    {
+      "word": "first impression",
+      "part_of_speech": "n.",
+      "form_in_text": "first impressions",
+      "definition_en": "the opinion you form when you meet someone",
+      "translation_fr": "première impression",
+      "example_en": "She made a good first impression."
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a time your first impression of someone was wrong.",
+    "What do you think about your city? What are you thinking of doing this weekend?",
+    "Describe a person who seems shy but isn't.",
+    "Should we trust first impressions? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Maya met her new flatmate, Jonas, she didn't like him at all."
+    },
+    {
+      "index": 2,
+      "text": "He seemed cold and arrogant, and he hardly smiled."
+    },
+    {
+      "index": 3,
+      "text": "'I think he's a bit rude,' she told her sister on the phone."
+    },
+    {
+      "index": 4,
+      "text": "For the first week, they barely spoke."
+    },
+    {
+      "index": 5,
+      "text": "Then one evening, Maya came home soaked after a storm."
+    },
+    {
+      "index": 6,
+      "text": "Jonas was cooking in the kitchen, and the flat smelt of garlic and fresh bread."
+    },
+    {
+      "index": 7,
+      "text": "Without a word, he handed her a towel and a bowl of soup."
+    },
+    {
+      "index": 8,
+      "text": "As they ate, she discovered that he was extremely shy, not arrogant."
+    },
+    {
+      "index": 9,
+      "text": "He was studying music, he loved old films, and he was learning to cook because he missed his mother's recipes."
+    },
+    {
+      "index": 10,
+      "text": "Maya realised that she had judged him far too quickly."
+    },
+    {
+      "index": 11,
+      "text": "Now they are good friends."
+    },
+    {
+      "index": 12,
+      "text": "'I'm thinking of writing a guide,' she jokes."
+    },
+    {
+      "index": 13,
+      "text": "'How not to trust first impressions.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

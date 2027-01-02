@@ -1,0 +1,223 @@
+{
+  "level": "B1+",
+  "module": 4,
+  "module_title_fr": "Grands voyages",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m04-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "The road trip",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "The road trip",
+    "text": "When I was a student, my friends and I would spend every summer backpacking. One year, we booked a cheap car and crossed the border into Portugal. It was nearly dawn when we arrived at a lake surrounded by forests. We had been driving all night, and we were furious with each other because we had got lost twice. If we had checked the map, we would have arrived much earlier. But then the mist started to rise from the water, and an elderly fisherman waved at us from a wooden dock. He offered us coffee in his cabin and told us about a hidden beach nearby. We wandered there after breakfast and swam until sunset. I still have a photo of that morning, and I look at it whenever I feel stressed. If we hadn't got lost, we would never have found that place. Some memories are worth every mistake.",
+    "word_count": 151
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "would",
+      "from_unit": 2
+    },
+    {
+      "word": "backpack",
+      "from_unit": 3
+    },
+    {
+      "word": "book",
+      "from_unit": 1
+    },
+    {
+      "word": "cross",
+      "from_unit": 1
+    },
+    {
+      "word": "border",
+      "from_unit": 1
+    },
+    {
+      "word": "nearly",
+      "from_unit": 1
+    },
+    {
+      "word": "dawn",
+      "from_unit": 2
+    },
+    {
+      "word": "lake",
+      "from_unit": 2
+    },
+    {
+      "word": "forest",
+      "from_unit": 1
+    },
+    {
+      "word": "furious",
+      "from_unit": 3
+    },
+    {
+      "word": "rise",
+      "from_unit": 2
+    },
+    {
+      "word": "mist",
+      "from_unit": 2
+    },
+    {
+      "word": "elderly",
+      "from_unit": 1
+    },
+    {
+      "word": "fisherman",
+      "from_unit": 3
+    },
+    {
+      "word": "wooden",
+      "from_unit": 2
+    },
+    {
+      "word": "dock",
+      "from_unit": 2
+    },
+    {
+      "word": "cabin",
+      "from_unit": 2
+    },
+    {
+      "word": "hidden",
+      "from_unit": 3
+    },
+    {
+      "word": "wander",
+      "from_unit": 3
+    },
+    {
+      "word": "memory",
+      "from_unit": 2
+    },
+    {
+      "word": "grow up",
+      "from_unit": 1
+    },
+    {
+      "word": "already",
+      "from_unit": 1
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Les temps du récit",
+      "items": [
+        {
+          "sentence": "When we arrived, the fisherman ___ (sit) on the dock.",
+          "answer": "was sitting"
+        },
+        {
+          "sentence": "We were tired because we ___ (drive) all night.",
+          "answer": "had driven"
+        }
+      ]
+    },
+    {
+      "point": "Would et used to",
+      "items": [
+        {
+          "sentence": "As students, we ___ travel every summer. (action)",
+          "answer": "would"
+        },
+        {
+          "sentence": "I ___ have long hair. (état)",
+          "answer": "used to"
+        }
+      ]
+    },
+    {
+      "point": "Le troisième conditionnel",
+      "items": [
+        {
+          "sentence": "If we had checked the map, we ___ (arrive) earlier.",
+          "answer": "would have arrived"
+        },
+        {
+          "sentence": "If we ___ (not get) lost, we wouldn't have found the beach.",
+          "answer": "hadn't got"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell the story of a trip that didn't go as planned. Use at least three words from this module.",
+    "What did you use to do on holiday as a teenager?",
+    "Describe a place you discovered by chance.",
+    "Is it better to plan a trip carefully or to improvise? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When I was a student, my friends and I would spend every summer backpacking."
+    },
+    {
+      "index": 2,
+      "text": "One year, we booked a cheap car and crossed the border into Portugal."
+    },
+    {
+      "index": 3,
+      "text": "It was nearly dawn when we arrived at a lake surrounded by forests."
+    },
+    {
+      "index": 4,
+      "text": "We had been driving all night, and we were furious with each other because we had got lost twice."
+    },
+    {
+      "index": 5,
+      "text": "If we had checked the map, we would have arrived much earlier."
+    },
+    {
+      "index": 6,
+      "text": "But then the mist started to rise from the water, and an elderly fisherman waved at us from a wooden dock."
+    },
+    {
+      "index": 7,
+      "text": "He offered us coffee in his cabin and told us about a hidden beach nearby."
+    },
+    {
+      "index": 8,
+      "text": "We wandered there after breakfast and swam until sunset."
+    },
+    {
+      "index": 9,
+      "text": "I still have a photo of that morning, and I look at it whenever I feel stressed."
+    },
+    {
+      "index": 10,
+      "text": "If we hadn't got lost, we would never have found that place."
+    },
+    {
+      "index": 11,
+      "text": "Some memories are worth every mistake."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

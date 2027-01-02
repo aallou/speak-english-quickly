@@ -1,0 +1,237 @@
+{
+  "level": "B1+",
+  "module": 1,
+  "module_title_fr": "Qui suis-je ?",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m01-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "The lost suitcase",
+  "theme_fr": "Décrire un objet avec précision",
+  "passage": {
+    "title": "The lost suitcase",
+    "text": "After a long flight from Lima, Elena waited at the baggage belt for almost an hour, but her suitcase never appeared. Tired and worried, she went to the lost property desk. 'Can you describe it?' asked the officer. Elena closed her eyes. 'It's a large, old, square, brown leather suitcase,' she said. 'It has a small red ribbon on the handle.' The officer typed the details and frowned. 'We have a lot of brown suitcases,' he warned. Elena added that there was a beautiful handmade Peruvian blanket inside, a present for her mother. Two days later, the airline called. Her suitcase had travelled to Madrid by mistake. It arrived at her door that evening, a little scratched but complete. Her mother loved the blanket. Since then, Elena has tied a bright yellow scarf to her luggage. 'Now nobody can miss it,' she laughs.",
+    "word_count": 143
+  },
+  "grammar": {
+    "title_fr": "L'ordre des adjectifs",
+    "explanation_fr": "Quand plusieurs adjectifs précèdent un nom, ils suivent généralement cet ordre : opinion, taille, âge, forme, couleur, origine, matière, puis le nom. On évite d'en mettre plus de trois à l'oral.",
+    "examples_en": [
+      "A large, old, square, brown leather suitcase.",
+      "A beautiful handmade Peruvian blanket.",
+      "A bright yellow scarf."
+    ],
+    "tip_fr": "Moyen mnémotechnique : « OSASCOMP » (Opinion, Size, Age, Shape, Colour, Origin, Material, Purpose)."
+  },
+  "vocabulary": [
+    {
+      "word": "flight",
+      "part_of_speech": "n.",
+      "form_in_text": "flight",
+      "definition_en": "a journey by plane",
+      "translation_fr": "vol",
+      "example_en": "Our flight was delayed."
+    },
+    {
+      "word": "baggage belt",
+      "part_of_speech": "n.",
+      "form_in_text": "baggage belt",
+      "definition_en": "the moving belt where you collect bags at an airport",
+      "translation_fr": "tapis à bagages",
+      "example_en": "We waited at the baggage belt for ages."
+    },
+    {
+      "word": "suitcase",
+      "part_of_speech": "n.",
+      "form_in_text": "suitcase",
+      "definition_en": "a large bag with a handle for travelling",
+      "translation_fr": "valise",
+      "example_en": "My suitcase is too heavy."
+    },
+    {
+      "word": "appear",
+      "part_of_speech": "v.",
+      "form_in_text": "appeared",
+      "definition_en": "to start to be seen",
+      "translation_fr": "apparaître",
+      "example_en": "A cat appeared at the window."
+    },
+    {
+      "word": "lost property",
+      "part_of_speech": "n.",
+      "form_in_text": "lost property",
+      "definition_en": "a place where lost things are kept",
+      "translation_fr": "objets trouvés",
+      "example_en": "I found my umbrella at lost property.",
+      "variant_us": "lost and found",
+      "variant_uk": "lost property"
+    },
+    {
+      "word": "describe",
+      "part_of_speech": "v.",
+      "form_in_text": "describe",
+      "definition_en": "to say what something is like",
+      "translation_fr": "décrire",
+      "example_en": "Can you describe the man?"
+    },
+    {
+      "word": "square",
+      "part_of_speech": "adj.",
+      "form_in_text": "square",
+      "definition_en": "with four equal sides",
+      "translation_fr": "carré",
+      "example_en": "A square table fits four people."
+    },
+    {
+      "word": "ribbon",
+      "part_of_speech": "n.",
+      "form_in_text": "ribbon",
+      "definition_en": "a long narrow piece of cloth used for decoration",
+      "translation_fr": "ruban",
+      "example_en": "The gift had a blue ribbon."
+    },
+    {
+      "word": "handle",
+      "part_of_speech": "n.",
+      "form_in_text": "handle",
+      "definition_en": "the part you hold to carry or open something",
+      "translation_fr": "poignée",
+      "example_en": "The handle of my bag broke."
+    },
+    {
+      "word": "frown",
+      "part_of_speech": "v.",
+      "form_in_text": "frowned",
+      "definition_en": "to move your eyebrows together because you are worried or unhappy",
+      "translation_fr": "froncer les sourcils",
+      "example_en": "She frowned when she read the letter."
+    },
+    {
+      "word": "handmade",
+      "part_of_speech": "adj.",
+      "form_in_text": "handmade",
+      "definition_en": "made by hand",
+      "translation_fr": "fait main",
+      "example_en": "I bought a handmade bowl at the market."
+    },
+    {
+      "word": "blanket",
+      "part_of_speech": "n.",
+      "form_in_text": "blanket",
+      "definition_en": "a warm cover for a bed",
+      "translation_fr": "couverture",
+      "example_en": "It's cold, take another blanket."
+    },
+    {
+      "word": "by mistake",
+      "part_of_speech": "expr.",
+      "form_in_text": "by mistake",
+      "definition_en": "without wanting to",
+      "translation_fr": "par erreur",
+      "example_en": "I took your keys by mistake."
+    },
+    {
+      "word": "scratched",
+      "part_of_speech": "adj.",
+      "form_in_text": "scratched",
+      "definition_en": "with small marks or cuts on the surface",
+      "translation_fr": "rayé, éraflé",
+      "example_en": "My phone screen is scratched."
+    },
+    {
+      "word": "luggage",
+      "part_of_speech": "n.",
+      "form_in_text": "luggage",
+      "definition_en": "bags and suitcases for travelling",
+      "translation_fr": "bagages",
+      "example_en": "How much luggage do you have?"
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever lost your luggage or something important?",
+    "Describe an object you love using three adjectives in the right order.",
+    "Describe your favourite piece of clothing.",
+    "Is it better to travel with a lot of luggage or very little? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "After a long flight from Lima, Elena waited at the baggage belt for almost an hour, but her suitcase never appeared."
+    },
+    {
+      "index": 2,
+      "text": "Tired and worried, she went to the lost property desk."
+    },
+    {
+      "index": 3,
+      "text": "'Can you describe it?' asked the officer."
+    },
+    {
+      "index": 4,
+      "text": "Elena closed her eyes."
+    },
+    {
+      "index": 5,
+      "text": "'It's a large, old, square, brown leather suitcase,' she said."
+    },
+    {
+      "index": 6,
+      "text": "'It has a small red ribbon on the handle.'"
+    },
+    {
+      "index": 7,
+      "text": "The officer typed the details and frowned."
+    },
+    {
+      "index": 8,
+      "text": "'We have a lot of brown suitcases,' he warned."
+    },
+    {
+      "index": 9,
+      "text": "Elena added that there was a beautiful handmade Peruvian blanket inside, a present for her mother."
+    },
+    {
+      "index": 10,
+      "text": "Two days later, the airline called."
+    },
+    {
+      "index": 11,
+      "text": "Her suitcase had travelled to Madrid by mistake."
+    },
+    {
+      "index": 12,
+      "text": "It arrived at her door that evening, a little scratched but complete."
+    },
+    {
+      "index": 13,
+      "text": "Her mother loved the blanket."
+    },
+    {
+      "index": 14,
+      "text": "Since then, Elena has tied a bright yellow scarf to her luggage."
+    },
+    {
+      "index": 15,
+      "text": "'Now nobody can miss it,' she laughs."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

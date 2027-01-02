@@ -1,0 +1,215 @@
+{
+  "level": "B1+",
+  "module": 6,
+  "module_title_fr": "Sciences et découvertes",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m06-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The comet hunter",
+  "theme_fr": "Se passionner pour l'astronomie",
+  "passage": {
+    "title": "The comet hunter",
+    "text": "Margaret, who is seventy-two, has spent almost every clear night for forty years in her garden with a telescope. Her husband, who died ten years ago, gave it to her for their wedding anniversary. She lives in a small village in Scotland, where there is very little light pollution. Last March, she noticed a faint spot of light that wasn't on any of her star maps. She photographed it several nights in a row and sent the images to an observatory, whose scientists confirmed that it was a new comet. It has now been named after her. Margaret, who never went to university, is delighted but modest about it. 'Anyone can do what I do,' she says. 'You just need patience, warm socks and a flask of tea.' Her story has inspired hundreds of amateur astronomers, some of whom have written to thank her.",
+    "word_count": 144
+  },
+  "grammar": {
+    "title_fr": "Les relatives déterminatives et explicatives",
+    "explanation_fr": "Une relative explicative (non-defining) ajoute une information supplémentaire sur un nom déjà identifié : elle est entre virgules, et on ne peut pas utiliser that. Une relative déterminative (defining) est indispensable pour savoir de qui on parle : pas de virgules, et that est possible. Whose exprime la possession.",
+    "examples_en": [
+      "Margaret, who is seventy-two, has spent almost every clear night in her garden.",
+      "She lives in a small village in Scotland, where there is very little light pollution.",
+      "She sent the images to an observatory, whose scientists confirmed it."
+    ],
+    "tip_fr": "Test simple : si on peut enlever la relative sans rendre la phrase incompréhensible, elle est explicative et prend des virgules."
+  },
+  "vocabulary": [
+    {
+      "word": "comet",
+      "part_of_speech": "n.",
+      "form_in_text": "comet",
+      "definition_en": "an object in space with a bright tail",
+      "translation_fr": "comète",
+      "example_en": "A comet passed close to the Earth."
+    },
+    {
+      "word": "clear",
+      "part_of_speech": "adj.",
+      "form_in_text": "clear",
+      "definition_en": "without clouds",
+      "translation_fr": "dégagé, clair",
+      "example_en": "It's a clear night, we can see the stars."
+    },
+    {
+      "word": "telescope",
+      "part_of_speech": "n.",
+      "form_in_text": "telescope",
+      "definition_en": "an instrument that makes distant objects look closer",
+      "translation_fr": "télescope",
+      "example_en": "He watches the moon with a telescope."
+    },
+    {
+      "word": "light pollution",
+      "part_of_speech": "n.",
+      "form_in_text": "light pollution",
+      "definition_en": "too much artificial light at night",
+      "translation_fr": "pollution lumineuse",
+      "example_en": "Light pollution hides the stars in cities."
+    },
+    {
+      "word": "faint",
+      "part_of_speech": "adj.",
+      "form_in_text": "faint",
+      "definition_en": "not strong or clear",
+      "translation_fr": "faible, pâle",
+      "example_en": "I heard a faint noise."
+    },
+    {
+      "word": "spot",
+      "part_of_speech": "n.",
+      "form_in_text": "spot",
+      "definition_en": "a small round area",
+      "translation_fr": "point, tache",
+      "example_en": "There's a spot on your shirt."
+    },
+    {
+      "word": "in a row",
+      "part_of_speech": "expr.",
+      "form_in_text": "in a row",
+      "definition_en": "one after another without a break",
+      "translation_fr": "d'affilée",
+      "example_en": "It rained for five days in a row."
+    },
+    {
+      "word": "observatory",
+      "part_of_speech": "n.",
+      "form_in_text": "observatory",
+      "definition_en": "a building with telescopes to study the sky",
+      "translation_fr": "observatoire",
+      "example_en": "We visited an observatory at night."
+    },
+    {
+      "word": "scientist",
+      "part_of_speech": "n.",
+      "form_in_text": "scientists",
+      "definition_en": "a person who works in science",
+      "translation_fr": "scientifique",
+      "example_en": "The scientists published their results."
+    },
+    {
+      "word": "name after",
+      "part_of_speech": "v.",
+      "form_in_text": "named after",
+      "definition_en": "to give someone's name to something",
+      "translation_fr": "donner le nom de",
+      "example_en": "The street is named after a poet."
+    },
+    {
+      "word": "delighted",
+      "part_of_speech": "adj.",
+      "form_in_text": "delighted",
+      "definition_en": "very pleased",
+      "translation_fr": "ravi",
+      "example_en": "I was delighted with my present."
+    },
+    {
+      "word": "modest",
+      "part_of_speech": "adj.",
+      "form_in_text": "modest",
+      "definition_en": "not talking much about your own success",
+      "translation_fr": "modeste",
+      "example_en": "She's very modest about her talent."
+    },
+    {
+      "word": "flask",
+      "part_of_speech": "n.",
+      "form_in_text": "flask",
+      "definition_en": "a container that keeps drinks hot",
+      "translation_fr": "thermos, gourde",
+      "example_en": "Take a flask of coffee."
+    },
+    {
+      "word": "inspire",
+      "part_of_speech": "v.",
+      "form_in_text": "inspired",
+      "definition_en": "to give someone the desire to do something",
+      "translation_fr": "inspirer",
+      "example_en": "Her courage inspired me."
+    },
+    {
+      "word": "amateur",
+      "part_of_speech": "adj.",
+      "form_in_text": "amateur",
+      "definition_en": "doing something for pleasure, not as a job",
+      "translation_fr": "amateur",
+      "example_en": "He's an amateur photographer."
+    }
+  ],
+  "speaking_prompts": [
+    "Are you interested in space or astronomy? Why?",
+    "Describe a person you admire, using who, where and whose.",
+    "Describe the night sky where you live.",
+    "Should governments spend money on space exploration? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Margaret, who is seventy-two, has spent almost every clear night for forty years in her garden with a telescope."
+    },
+    {
+      "index": 2,
+      "text": "Her husband, who died ten years ago, gave it to her for their wedding anniversary."
+    },
+    {
+      "index": 3,
+      "text": "She lives in a small village in Scotland, where there is very little light pollution."
+    },
+    {
+      "index": 4,
+      "text": "Last March, she noticed a faint spot of light that wasn't on any of her star maps."
+    },
+    {
+      "index": 5,
+      "text": "She photographed it several nights in a row and sent the images to an observatory, whose scientists confirmed that it was a new comet."
+    },
+    {
+      "index": 6,
+      "text": "It has now been named after her."
+    },
+    {
+      "index": 7,
+      "text": "Margaret, who never went to university, is delighted but modest about it."
+    },
+    {
+      "index": 8,
+      "text": "'Anyone can do what I do,' she says."
+    },
+    {
+      "index": 9,
+      "text": "'You just need patience, warm socks and a flask of tea.'"
+    },
+    {
+      "index": 10,
+      "text": "Her story has inspired hundreds of amateur astronomers, some of whom have written to thank her."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

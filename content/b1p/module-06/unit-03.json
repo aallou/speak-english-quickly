@@ -1,0 +1,235 @@
+{
+  "level": "B1+",
+  "module": 6,
+  "module_title_fr": "Sciences et découvertes",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m06-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "It's time we listened",
+  "theme_fr": "Écouter les scientifiques",
+  "passage": {
+    "title": "It's time we listened",
+    "text": "Professor Okafor has been studying bees for twenty years. In her talk at a local school, she showed the students a map of the region. 'Thirty years ago, there were bees everywhere here,' she explained. 'Today, whole areas are silent.' She listed the causes: pesticides, the loss of wild flowers, and warmer winters that confuse the insects. Then she asked the students to imagine a supermarket without bees. Half of the fruit and vegetables disappeared from her slide: no apples, no strawberries, no almonds. The students gasped. 'It's time we took this seriously,' she said. 'It's high time governments protected wild land.' But she also gave them hope. Bees recover quickly when people plant flowers and stop using chemicals. After the talk, the students decided to turn a corner of the playground into a meadow. 'It's about time someone asked us,' said one girl. 'We're the ones who will live in that future.'",
+    "word_count": 153
+  },
+  "grammar": {
+    "title_fr": "It's time + prétérit",
+    "explanation_fr": "Pour dire qu'il est (grand) temps que quelque chose se fasse, on utilise it's time, it's high time ou it's about time + sujet + prétérit. Le prétérit n'indique pas le passé : il montre que l'action n'a pas encore eu lieu. Pour une idée générale, on peut aussi dire it's time to + base verbale.",
+    "examples_en": [
+      "It's time we took this seriously.",
+      "It's high time governments protected wild land.",
+      "It's about time someone asked us."
+    ],
+    "tip_fr": "High et about renforcent l'idée d'urgence ou d'impatience : it's high time you went to bed !"
+  },
+  "vocabulary": [
+    {
+      "word": "professor",
+      "part_of_speech": "n.",
+      "form_in_text": "Professor",
+      "definition_en": "a senior teacher at a university",
+      "translation_fr": "professeur (d'université)",
+      "example_en": "She's a professor of biology."
+    },
+    {
+      "word": "bee",
+      "part_of_speech": "n.",
+      "form_in_text": "bees",
+      "definition_en": "a flying insect that makes honey",
+      "translation_fr": "abeille",
+      "example_en": "Bees are important for flowers."
+    },
+    {
+      "word": "talk",
+      "part_of_speech": "n.",
+      "form_in_text": "talk",
+      "definition_en": "a speech to a group of people",
+      "translation_fr": "conférence, exposé",
+      "example_en": "He gave a talk about his travels."
+    },
+    {
+      "word": "silent",
+      "part_of_speech": "adj.",
+      "form_in_text": "silent",
+      "definition_en": "without any sound",
+      "translation_fr": "silencieux",
+      "example_en": "The forest was completely silent."
+    },
+    {
+      "word": "list",
+      "part_of_speech": "v.",
+      "form_in_text": "listed",
+      "definition_en": "to name things one after another",
+      "translation_fr": "énumérer",
+      "example_en": "She listed all the problems."
+    },
+    {
+      "word": "pesticide",
+      "part_of_speech": "n.",
+      "form_in_text": "pesticides",
+      "definition_en": "a chemical used to kill insects on plants",
+      "translation_fr": "pesticide",
+      "example_en": "Organic farmers don't use pesticides."
+    },
+    {
+      "word": "loss",
+      "part_of_speech": "n.",
+      "form_in_text": "loss",
+      "definition_en": "the fact of no longer having something",
+      "translation_fr": "perte",
+      "example_en": "The loss of forests is a serious problem."
+    },
+    {
+      "word": "confuse",
+      "part_of_speech": "v.",
+      "form_in_text": "confuse",
+      "definition_en": "to make someone unable to understand",
+      "translation_fr": "désorienter, embrouiller",
+      "example_en": "These instructions confuse me."
+    },
+    {
+      "word": "almond",
+      "part_of_speech": "n.",
+      "form_in_text": "almonds",
+      "definition_en": "a flat nut with a soft taste",
+      "translation_fr": "amande",
+      "example_en": "I put almonds in my salad."
+    },
+    {
+      "word": "gasp",
+      "part_of_speech": "v.",
+      "form_in_text": "gasped",
+      "definition_en": "to breathe in suddenly because of surprise",
+      "translation_fr": "avoir le souffle coupé",
+      "example_en": "The audience gasped."
+    },
+    {
+      "word": "take seriously",
+      "part_of_speech": "v.",
+      "form_in_text": "took this seriously",
+      "definition_en": "to treat something as important",
+      "translation_fr": "prendre au sérieux",
+      "example_en": "You should take your health seriously."
+    },
+    {
+      "word": "recover",
+      "part_of_speech": "v.",
+      "form_in_text": "recover",
+      "definition_en": "to become healthy or strong again",
+      "translation_fr": "se rétablir, se reconstituer",
+      "example_en": "The economy is starting to recover."
+    },
+    {
+      "word": "chemical",
+      "part_of_speech": "n.",
+      "form_in_text": "chemicals",
+      "definition_en": "a substance made by chemistry",
+      "translation_fr": "produit chimique",
+      "example_en": "Keep chemicals away from children."
+    },
+    {
+      "word": "playground",
+      "part_of_speech": "n.",
+      "form_in_text": "playground",
+      "definition_en": "an area where children play at school",
+      "translation_fr": "cour de récréation",
+      "example_en": "The kids are in the playground."
+    },
+    {
+      "word": "meadow",
+      "part_of_speech": "n.",
+      "form_in_text": "meadow",
+      "definition_en": "a field with grass and wild flowers",
+      "translation_fr": "prairie",
+      "example_en": "Cows were eating in the meadow."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you noticed changes in nature where you live?",
+    "Tell me three things it's high time your town or country did.",
+    "Describe a talk or a lesson that changed your mind about something.",
+    "Should young people have more say in decisions about the environment? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Professor Okafor has been studying bees for twenty years."
+    },
+    {
+      "index": 2,
+      "text": "In her talk at a local school, she showed the students a map of the region."
+    },
+    {
+      "index": 3,
+      "text": "'Thirty years ago, there were bees everywhere here,' she explained."
+    },
+    {
+      "index": 4,
+      "text": "'Today, whole areas are silent.'"
+    },
+    {
+      "index": 5,
+      "text": "She listed the causes: pesticides, the loss of wild flowers, and warmer winters that confuse the insects."
+    },
+    {
+      "index": 6,
+      "text": "Then she asked the students to imagine a supermarket without bees."
+    },
+    {
+      "index": 7,
+      "text": "Half of the fruit and vegetables disappeared from her slide: no apples, no strawberries, no almonds."
+    },
+    {
+      "index": 8,
+      "text": "The students gasped."
+    },
+    {
+      "index": 9,
+      "text": "'It's time we took this seriously,' she said."
+    },
+    {
+      "index": 10,
+      "text": "'It's high time governments protected wild land.'"
+    },
+    {
+      "index": 11,
+      "text": "But she also gave them hope."
+    },
+    {
+      "index": 12,
+      "text": "Bees recover quickly when people plant flowers and stop using chemicals."
+    },
+    {
+      "index": 13,
+      "text": "After the talk, the students decided to turn a corner of the playground into a meadow."
+    },
+    {
+      "index": 14,
+      "text": "'It's about time someone asked us,' said one girl."
+    },
+    {
+      "index": 15,
+      "text": "'We're the ones who will live in that future.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

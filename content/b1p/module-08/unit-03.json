@@ -1,0 +1,223 @@
+{
+  "level": "B1+",
+  "module": 8,
+  "module_title_fr": "Communiquer",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m08-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Lost in communication",
+  "theme_fr": "Éviter les malentendus",
+  "passage": {
+    "title": "Lost in communication",
+    "text": "When Kaito started working for a company in London, he kept making small communication mistakes. In one meeting, his manager said a proposal was 'quite interesting'. Kaito was delighted, until a colleague explained that in British English this often means 'not very interesting'. Another time, he offered to help a colleague who said she was 'fine', only to find her crying in the kitchen an hour later. His colleagues, for their part, misunderstood his silences. In Japan, a pause shows respect, but here people thought he had nothing to say. Kaito decided to talk about it openly. He suggested organising a lunch where everyone shared the unwritten rules of their culture. The Italian colleague admitted that she used her hands too much. The Scottish manager confessed that he never said what he really thought. 'We refused to judge each other,' Kaito says. 'Now, when someone says quite interesting, we all laugh.'",
+    "word_count": 151
+  },
+  "grammar": {
+    "title_fr": "Verbes introducteurs : offer, suggest, admit, refuse, confess",
+    "explanation_fr": "Ces verbes permettent de rapporter une intention plutôt que des mots exacts. Offer et refuse se construisent avec to + base verbale. Suggest, admit et confess se construisent avec -ing ou avec that + proposition.",
+    "examples_en": [
+      "He offered to help a colleague.",
+      "He suggested organising a lunch.",
+      "The Italian colleague admitted that she used her hands too much."
+    ],
+    "tip_fr": "Suggest ne s'utilise jamais avec to + verbe : on dit he suggested going ou he suggested that we go."
+  },
+  "vocabulary": [
+    {
+      "word": "communication",
+      "part_of_speech": "n.",
+      "form_in_text": "communication",
+      "definition_en": "the act of sharing information",
+      "translation_fr": "communication",
+      "example_en": "Good communication is essential."
+    },
+    {
+      "word": "proposal",
+      "part_of_speech": "n.",
+      "form_in_text": "proposal",
+      "definition_en": "a plan or idea that is suggested",
+      "translation_fr": "proposition",
+      "example_en": "They accepted our proposal."
+    },
+    {
+      "word": "quite",
+      "part_of_speech": "adv.",
+      "form_in_text": "quite",
+      "definition_en": "fairly, rather",
+      "translation_fr": "assez, plutôt",
+      "example_en": "The film was quite good."
+    },
+    {
+      "word": "offer",
+      "part_of_speech": "v.",
+      "form_in_text": "offered",
+      "definition_en": "to say you are willing to do something",
+      "translation_fr": "proposer",
+      "example_en": "He offered to drive me home."
+    },
+    {
+      "word": "cry",
+      "part_of_speech": "v.",
+      "form_in_text": "crying",
+      "definition_en": "to have tears falling from your eyes",
+      "translation_fr": "pleurer",
+      "example_en": "The baby is crying."
+    },
+    {
+      "word": "for their part",
+      "part_of_speech": "expr.",
+      "form_in_text": "for their part",
+      "definition_en": "as far as they are concerned",
+      "translation_fr": "de leur côté",
+      "example_en": "The neighbours, for their part, were happy."
+    },
+    {
+      "word": "misunderstand",
+      "part_of_speech": "v.",
+      "form_in_text": "misunderstood",
+      "definition_en": "to understand something wrongly",
+      "translation_fr": "mal comprendre",
+      "example_en": "Sorry, I misunderstood your question."
+    },
+    {
+      "word": "pause",
+      "part_of_speech": "n.",
+      "form_in_text": "pause",
+      "definition_en": "a short stop",
+      "translation_fr": "pause",
+      "example_en": "There was a pause before he answered."
+    },
+    {
+      "word": "respect",
+      "part_of_speech": "n.",
+      "form_in_text": "respect",
+      "definition_en": "a feeling of admiration and politeness",
+      "translation_fr": "respect",
+      "example_en": "Treat others with respect."
+    },
+    {
+      "word": "openly",
+      "part_of_speech": "adv.",
+      "form_in_text": "openly",
+      "definition_en": "honestly, without hiding anything",
+      "translation_fr": "ouvertement",
+      "example_en": "She spoke openly about her problems."
+    },
+    {
+      "word": "suggest",
+      "part_of_speech": "v.",
+      "form_in_text": "suggested",
+      "definition_en": "to propose an idea",
+      "translation_fr": "suggérer",
+      "example_en": "She suggested taking a taxi."
+    },
+    {
+      "word": "unwritten rule",
+      "part_of_speech": "n.",
+      "form_in_text": "unwritten rules",
+      "definition_en": "a rule everyone knows but nobody writes down",
+      "translation_fr": "règle tacite",
+      "example_en": "It's an unwritten rule that you bring a gift."
+    },
+    {
+      "word": "confess",
+      "part_of_speech": "v.",
+      "form_in_text": "confessed",
+      "definition_en": "to admit something, often embarrassing",
+      "translation_fr": "avouer",
+      "example_en": "He confessed that he had eaten the cake."
+    },
+    {
+      "word": "refuse",
+      "part_of_speech": "v.",
+      "form_in_text": "refused",
+      "definition_en": "to say you will not do something",
+      "translation_fr": "refuser",
+      "example_en": "She refused to answer."
+    },
+    {
+      "word": "judge",
+      "part_of_speech": "v.",
+      "form_in_text": "judge",
+      "definition_en": "to form a negative opinion about someone",
+      "translation_fr": "juger",
+      "example_en": "Try not to judge others."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever had a misunderstanding with someone from another culture?",
+    "Report what someone offered, suggested or refused to do recently.",
+    "Describe an unwritten rule in your country.",
+    "Is it possible to really understand another culture? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Kaito started working for a company in London, he kept making small communication mistakes."
+    },
+    {
+      "index": 2,
+      "text": "In one meeting, his manager said a proposal was 'quite interesting'."
+    },
+    {
+      "index": 3,
+      "text": "Kaito was delighted, until a colleague explained that in British English this often means 'not very interesting'."
+    },
+    {
+      "index": 4,
+      "text": "Another time, he offered to help a colleague who said she was 'fine', only to find her crying in the kitchen an hour later."
+    },
+    {
+      "index": 5,
+      "text": "His colleagues, for their part, misunderstood his silences."
+    },
+    {
+      "index": 6,
+      "text": "In Japan, a pause shows respect, but here people thought he had nothing to say."
+    },
+    {
+      "index": 7,
+      "text": "Kaito decided to talk about it openly."
+    },
+    {
+      "index": 8,
+      "text": "He suggested organising a lunch where everyone shared the unwritten rules of their culture."
+    },
+    {
+      "index": 9,
+      "text": "The Italian colleague admitted that she used her hands too much."
+    },
+    {
+      "index": 10,
+      "text": "The Scottish manager confessed that he never said what he really thought."
+    },
+    {
+      "index": 11,
+      "text": "'We refused to judge each other,' Kaito says."
+    },
+    {
+      "index": 12,
+      "text": "'Now, when someone says quite interesting, we all laugh.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

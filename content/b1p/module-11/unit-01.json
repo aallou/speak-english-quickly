@@ -1,0 +1,223 @@
+{
+  "level": "B1+",
+  "module": 11,
+  "module_title_fr": "Entraide et solidarité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m11-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The snowstorm",
+  "theme_fr": "S'organiser face à un imprévu",
+  "passage": {
+    "title": "The snowstorm",
+    "text": "Last February, a heavy snowstorm cut off Ben's village for four days. The roads were closed, and the electricity went off on the second night. Ben, who lives alone, realised that he had to take action. He didn't need to go far: his elderly neighbour, Mrs Price, had no heating and couldn't leave her house. He had to carry firewood to her door twice a day. Other villagers organised themselves quickly. The baker didn't have to open the shop, but he did, and he gave bread to anyone who needed it. The farmer had to clear the main street with his tractor at five in the morning. Ben had stocked up on food, but in the end he needn't have bought so much, because everyone shared. When the roads reopened, the village held a big party. 'We had to go through a storm,' Mrs Price said, 'to discover what good neighbours we have.'",
+    "word_count": 153
+  },
+  "grammar": {
+    "title_fr": "L'obligation au passé",
+    "explanation_fr": "Pour une obligation passée, on utilise had to. Pour dire que ce n'était pas nécessaire, on utilise didn't have to ou didn't need to (on ne l'a pas fait, ou on l'a fait sans obligation). Needn't have + participe passé indique qu'on a fait quelque chose d'inutile.",
+    "examples_en": [
+      "He had to carry firewood to her door twice a day.",
+      "The baker didn't have to open the shop, but he did.",
+      "He needn't have bought so much food."
+    ],
+    "tip_fr": "Comparez : I didn't need to cook (pas besoin, donc je n'ai pas cuisiné) et I needn't have cooked (j'ai cuisiné pour rien)."
+  },
+  "vocabulary": [
+    {
+      "word": "heavy",
+      "part_of_speech": "adj.",
+      "form_in_text": "heavy",
+      "definition_en": "large in amount or strength",
+      "translation_fr": "fort, abondant",
+      "example_en": "We had heavy rain all night."
+    },
+    {
+      "word": "snowstorm",
+      "part_of_speech": "n.",
+      "form_in_text": "snowstorm",
+      "definition_en": "a storm with strong wind and a lot of snow",
+      "translation_fr": "tempête de neige",
+      "example_en": "The snowstorm closed the airport."
+    },
+    {
+      "word": "cut off",
+      "part_of_speech": "v.",
+      "form_in_text": "cut off",
+      "definition_en": "to isolate a place",
+      "translation_fr": "isoler, couper",
+      "example_en": "The village was cut off by floods."
+    },
+    {
+      "word": "take action",
+      "part_of_speech": "expr.",
+      "form_in_text": "take action",
+      "definition_en": "to do something to solve a problem",
+      "translation_fr": "agir",
+      "example_en": "We must take action now."
+    },
+    {
+      "word": "firewood",
+      "part_of_speech": "n.",
+      "form_in_text": "firewood",
+      "definition_en": "wood used for burning in a fire",
+      "translation_fr": "bois de chauffage",
+      "example_en": "We need more firewood."
+    },
+    {
+      "word": "villager",
+      "part_of_speech": "n.",
+      "form_in_text": "villagers",
+      "definition_en": "a person who lives in a village",
+      "translation_fr": "villageois",
+      "example_en": "The villagers welcomed us."
+    },
+    {
+      "word": "organise",
+      "part_of_speech": "v.",
+      "form_in_text": "organised",
+      "definition_en": "to plan and arrange something",
+      "translation_fr": "(s')organiser",
+      "example_en": "She organised the whole event.",
+      "variant_us": "organize",
+      "variant_uk": "organise"
+    },
+    {
+      "word": "clear",
+      "part_of_speech": "v.",
+      "form_in_text": "clear",
+      "definition_en": "to remove things blocking a place",
+      "translation_fr": "dégager",
+      "example_en": "They cleared the snow from the road."
+    },
+    {
+      "word": "tractor",
+      "part_of_speech": "n.",
+      "form_in_text": "tractor",
+      "definition_en": "a powerful vehicle used on farms",
+      "translation_fr": "tracteur",
+      "example_en": "The farmer drove his tractor to the field."
+    },
+    {
+      "word": "stock up on",
+      "part_of_speech": "v.",
+      "form_in_text": "stocked up on",
+      "definition_en": "to buy a lot of something for later",
+      "translation_fr": "faire des provisions de",
+      "example_en": "We stocked up on water before the storm."
+    },
+    {
+      "word": "needn't have",
+      "part_of_speech": "expr.",
+      "form_in_text": "needn't have",
+      "definition_en": "it wasn't necessary (but you did it)",
+      "translation_fr": "ce n'était pas la peine de",
+      "example_en": "You needn't have brought a gift."
+    },
+    {
+      "word": "reopen",
+      "part_of_speech": "v.",
+      "form_in_text": "reopened",
+      "definition_en": "to open again",
+      "translation_fr": "rouvrir",
+      "example_en": "The museum reopened last week."
+    },
+    {
+      "word": "hold",
+      "part_of_speech": "v.",
+      "form_in_text": "held",
+      "definition_en": "to organise an event",
+      "translation_fr": "organiser, tenir",
+      "example_en": "They held a meeting on Monday."
+    },
+    {
+      "word": "go through",
+      "part_of_speech": "v.",
+      "form_in_text": "go through",
+      "definition_en": "to experience something difficult",
+      "translation_fr": "traverser, vivre",
+      "example_en": "She went through a difficult time."
+    },
+    {
+      "word": "neighbour",
+      "part_of_speech": "n.",
+      "form_in_text": "neighbours",
+      "definition_en": "a person who lives near you",
+      "translation_fr": "voisin",
+      "example_en": "Our neighbours are very kind.",
+      "variant_us": "neighbor",
+      "variant_uk": "neighbour"
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever been stuck at home because of the weather?",
+    "Tell me about something you had to do last year, and something you needn't have done.",
+    "Describe how your community helps people in difficulty.",
+    "Do people help each other more in villages than in cities? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last February, a heavy snowstorm cut off Ben's village for four days."
+    },
+    {
+      "index": 2,
+      "text": "The roads were closed, and the electricity went off on the second night."
+    },
+    {
+      "index": 3,
+      "text": "Ben, who lives alone, realised that he had to take action."
+    },
+    {
+      "index": 4,
+      "text": "He didn't need to go far: his elderly neighbour, Mrs Price, had no heating and couldn't leave her house."
+    },
+    {
+      "index": 5,
+      "text": "He had to carry firewood to her door twice a day."
+    },
+    {
+      "index": 6,
+      "text": "Other villagers organised themselves quickly."
+    },
+    {
+      "index": 7,
+      "text": "The baker didn't have to open the shop, but he did, and he gave bread to anyone who needed it."
+    },
+    {
+      "index": 8,
+      "text": "The farmer had to clear the main street with his tractor at five in the morning."
+    },
+    {
+      "index": 9,
+      "text": "Ben had stocked up on food, but in the end he needn't have bought so much, because everyone shared."
+    },
+    {
+      "index": 10,
+      "text": "When the roads reopened, the village held a big party."
+    },
+    {
+      "index": 11,
+      "text": "'We had to go through a storm,' Mrs Price said, 'to discover what good neighbours we have.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

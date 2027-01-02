@@ -1,0 +1,215 @@
+{
+  "level": "B1+",
+  "module": 11,
+  "module_title_fr": "Entraide et solidarité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m11-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "The food bank",
+  "theme_fr": "S'engager bénévolement",
+  "passage": {
+    "title": "The food bank",
+    "text": "Every Tuesday evening, Aliya volunteers at a food bank in her neighbourhood. She signed up two years ago after losing her job, when she had time on her hands and wanted to feel useful. She helps to sort out donations, pack boxes and welcome the families who come in. At first, she found it hard to look people in the eye, because she was afraid of making them feel ashamed. An older volunteer told her to smile, chat and treat everyone like a guest. Now she gets on with most of the regular visitors and knows their children's names. She has come up with a system to keep track of allergies and favourite foods. The food bank has had to cope with more demand this year, and Aliya worries that it will run out of supplies. 'I can't put up with seeing children hungry in a rich city,' she says. 'So I do what I can.'",
+    "word_count": 156
+  },
+  "grammar": {
+    "title_fr": "Les phrasal verbs à trois éléments",
+    "explanation_fr": "Certains phrasal verbs ont deux particules : un verbe + un adverbe + une préposition. Leur sens est souvent difficile à deviner, il faut les apprendre comme des mots nouveaux. Le complément se place toujours après la préposition.",
+    "examples_en": [
+      "Now she gets on with most of the regular visitors.",
+      "She has come up with a system.",
+      "I can't put up with seeing children hungry."
+    ],
+    "tip_fr": "Autres exemples utiles : look forward to (avoir hâte de), run out of (manquer de), keep up with (suivre le rythme de)."
+  },
+  "vocabulary": [
+    {
+      "word": "food bank",
+      "part_of_speech": "n.",
+      "form_in_text": "food bank",
+      "definition_en": "a place that gives free food to people in need",
+      "translation_fr": "banque alimentaire",
+      "example_en": "She gives food to the food bank every month."
+    },
+    {
+      "word": "volunteer",
+      "part_of_speech": "v.",
+      "form_in_text": "volunteers",
+      "definition_en": "to work without being paid",
+      "translation_fr": "faire du bénévolat",
+      "example_en": "He volunteers at the hospital."
+    },
+    {
+      "word": "time on your hands",
+      "part_of_speech": "expr.",
+      "form_in_text": "time on her hands",
+      "definition_en": "free time that you don't know how to use",
+      "translation_fr": "du temps libre",
+      "example_en": "Since he retired, he has time on his hands."
+    },
+    {
+      "word": "useful",
+      "part_of_speech": "adj.",
+      "form_in_text": "useful",
+      "definition_en": "helpful",
+      "translation_fr": "utile",
+      "example_en": "This map is very useful."
+    },
+    {
+      "word": "donation",
+      "part_of_speech": "n.",
+      "form_in_text": "donations",
+      "definition_en": "something given to help others",
+      "translation_fr": "don",
+      "example_en": "Thank you for your donation."
+    },
+    {
+      "word": "pack",
+      "part_of_speech": "v.",
+      "form_in_text": "pack",
+      "definition_en": "to put things into a box or bag",
+      "translation_fr": "emballer, préparer",
+      "example_en": "I need to pack my suitcase."
+    },
+    {
+      "word": "look someone in the eye",
+      "part_of_speech": "expr.",
+      "form_in_text": "look people in the eye",
+      "definition_en": "to look directly at someone",
+      "translation_fr": "regarder quelqu'un dans les yeux",
+      "example_en": "He couldn't look me in the eye."
+    },
+    {
+      "word": "ashamed",
+      "part_of_speech": "adj.",
+      "form_in_text": "ashamed",
+      "definition_en": "feeling bad about something",
+      "translation_fr": "honteux",
+      "example_en": "I felt ashamed of my behaviour."
+    },
+    {
+      "word": "get on with",
+      "part_of_speech": "v.",
+      "form_in_text": "gets on with",
+      "definition_en": "to have a good relationship with someone",
+      "translation_fr": "bien s'entendre avec",
+      "example_en": "I get on with my colleagues."
+    },
+    {
+      "word": "come up with",
+      "part_of_speech": "v.",
+      "form_in_text": "come up with",
+      "definition_en": "to think of an idea or plan",
+      "translation_fr": "trouver, imaginer",
+      "example_en": "She came up with a great idea."
+    },
+    {
+      "word": "keep track of",
+      "part_of_speech": "expr.",
+      "form_in_text": "keep track of",
+      "definition_en": "to follow and record information",
+      "translation_fr": "suivre, garder une trace de",
+      "example_en": "I use an app to keep track of my spending."
+    },
+    {
+      "word": "allergy",
+      "part_of_speech": "n.",
+      "form_in_text": "allergies",
+      "definition_en": "a bad reaction of the body to something",
+      "translation_fr": "allergie",
+      "example_en": "I have an allergy to nuts."
+    },
+    {
+      "word": "cope with",
+      "part_of_speech": "v.",
+      "form_in_text": "cope with",
+      "definition_en": "to deal successfully with a difficult situation",
+      "translation_fr": "faire face à",
+      "example_en": "She copes well with stress."
+    },
+    {
+      "word": "supplies",
+      "part_of_speech": "n.",
+      "form_in_text": "supplies",
+      "definition_en": "things that are needed, like food",
+      "translation_fr": "provisions, réserves",
+      "example_en": "We bought supplies for the camping trip."
+    },
+    {
+      "word": "put up with",
+      "part_of_speech": "v.",
+      "form_in_text": "put up with",
+      "definition_en": "to accept something unpleasant",
+      "translation_fr": "supporter, tolérer",
+      "example_en": "I can't put up with this noise."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever done volunteer work? What was it like?",
+    "Who do you get on with best? What can't you put up with?",
+    "Describe an organisation that helps people in your town.",
+    "Should governments or volunteers help people in need? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Every Tuesday evening, Aliya volunteers at a food bank in her neighbourhood."
+    },
+    {
+      "index": 2,
+      "text": "She signed up two years ago after losing her job, when she had time on her hands and wanted to feel useful."
+    },
+    {
+      "index": 3,
+      "text": "She helps to sort out donations, pack boxes and welcome the families who come in."
+    },
+    {
+      "index": 4,
+      "text": "At first, she found it hard to look people in the eye, because she was afraid of making them feel ashamed."
+    },
+    {
+      "index": 5,
+      "text": "An older volunteer told her to smile, chat and treat everyone like a guest."
+    },
+    {
+      "index": 6,
+      "text": "Now she gets on with most of the regular visitors and knows their children's names."
+    },
+    {
+      "index": 7,
+      "text": "She has come up with a system to keep track of allergies and favourite foods."
+    },
+    {
+      "index": 8,
+      "text": "The food bank has had to cope with more demand this year, and Aliya worries that it will run out of supplies."
+    },
+    {
+      "index": 9,
+      "text": "'I can't put up with seeing children hungry in a rich city,' she says."
+    },
+    {
+      "index": 10,
+      "text": "'So I do what I can.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

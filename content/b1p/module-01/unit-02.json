@@ -1,0 +1,239 @@
+{
+  "level": "B1+",
+  "module": 1,
+  "module_title_fr": "Qui suis-je ?",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m01-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The boring meeting",
+  "theme_fr": "Exprimer ses émotions avec précision",
+  "passage": {
+    "title": "The boring meeting",
+    "text": "Every Monday, Theo has a two-hour meeting with his team, and every Monday he feels bored. The slides are boring, the manager speaks slowly, and nobody asks questions. Last week, however, something surprising happened. A new colleague, Alice, interrupted the presentation. 'I'm confused,' she said politely. 'Why do we need this meeting at all?' Everyone was shocked. The manager looked embarrassed for a moment, then he laughed. 'That's a fascinating question,' he admitted. They spent the rest of the meeting discussing how to work better. In the end, they decided to replace the long meeting with a short, fifteen-minute call. Theo was amazed. For the first time in months, he left the room feeling excited about his job. 'It's amazing what one honest question can do,' he told Alice at lunch. She shrugged. 'I was just tired of wasting time.'",
+    "word_count": 140
+  },
+  "grammar": {
+    "title_fr": "Adjectifs en -ed et en -ing",
+    "explanation_fr": "Les adjectifs en -ed décrivent ce qu'une personne ressent (bored, confused, amazed). Les adjectifs en -ing décrivent la chose ou la personne qui provoque ce sentiment (boring, confusing, amazing).",
+    "examples_en": [
+      "Theo feels bored because the slides are boring.",
+      "'I'm confused,' she said.",
+      "That's a fascinating question."
+    ],
+    "tip_fr": "I'm boring veut dire « je suis ennuyeux », pas « je m'ennuie » : attention à ne pas vous vexer vous-même !"
+  },
+  "vocabulary": [
+    {
+      "word": "meeting",
+      "part_of_speech": "n.",
+      "form_in_text": "meeting",
+      "definition_en": "when people come together to discuss something",
+      "translation_fr": "réunion",
+      "example_en": "I have a meeting at ten."
+    },
+    {
+      "word": "bored",
+      "part_of_speech": "adj.",
+      "form_in_text": "bored",
+      "definition_en": "unhappy because nothing is interesting",
+      "translation_fr": "qui s'ennuie",
+      "example_en": "The children were bored during the trip."
+    },
+    {
+      "word": "slide",
+      "part_of_speech": "n.",
+      "form_in_text": "slides",
+      "definition_en": "one page of a presentation on a screen",
+      "translation_fr": "diapositive",
+      "example_en": "The presentation had forty slides."
+    },
+    {
+      "word": "surprising",
+      "part_of_speech": "adj.",
+      "form_in_text": "surprising",
+      "definition_en": "unexpected",
+      "translation_fr": "surprenant",
+      "example_en": "The results were surprising."
+    },
+    {
+      "word": "interrupt",
+      "part_of_speech": "v.",
+      "form_in_text": "interrupted",
+      "definition_en": "to stop someone while they are speaking",
+      "translation_fr": "interrompre",
+      "example_en": "Sorry to interrupt, but dinner is ready."
+    },
+    {
+      "word": "confused",
+      "part_of_speech": "adj.",
+      "form_in_text": "confused",
+      "definition_en": "unable to understand",
+      "translation_fr": "perdu, confus",
+      "example_en": "I'm confused by these instructions."
+    },
+    {
+      "word": "politely",
+      "part_of_speech": "adv.",
+      "form_in_text": "politely",
+      "definition_en": "in a polite way",
+      "translation_fr": "poliment",
+      "example_en": "He asked politely for the bill."
+    },
+    {
+      "word": "shocked",
+      "part_of_speech": "adj.",
+      "form_in_text": "shocked",
+      "definition_en": "very surprised and upset",
+      "translation_fr": "choqué",
+      "example_en": "We were shocked by the news."
+    },
+    {
+      "word": "embarrassed",
+      "part_of_speech": "adj.",
+      "form_in_text": "embarrassed",
+      "definition_en": "feeling uncomfortable because of something you did",
+      "translation_fr": "gêné",
+      "example_en": "I was embarrassed when I fell."
+    },
+    {
+      "word": "fascinating",
+      "part_of_speech": "adj.",
+      "form_in_text": "fascinating",
+      "definition_en": "extremely interesting",
+      "translation_fr": "fascinant",
+      "example_en": "It was a fascinating documentary."
+    },
+    {
+      "word": "amazed",
+      "part_of_speech": "adj.",
+      "form_in_text": "amazed",
+      "definition_en": "very surprised",
+      "translation_fr": "stupéfait, émerveillé",
+      "example_en": "I was amazed by the view."
+    },
+    {
+      "word": "excited",
+      "part_of_speech": "adj.",
+      "form_in_text": "excited",
+      "definition_en": "happy and full of energy about something",
+      "translation_fr": "enthousiaste, impatient",
+      "example_en": "The kids are excited about Christmas."
+    },
+    {
+      "word": "honest",
+      "part_of_speech": "adj.",
+      "form_in_text": "honest",
+      "definition_en": "telling the truth",
+      "translation_fr": "honnête",
+      "example_en": "Thank you for your honest answer."
+    },
+    {
+      "word": "shrug",
+      "part_of_speech": "v.",
+      "form_in_text": "shrugged",
+      "definition_en": "to lift your shoulders to show you don't know or care",
+      "translation_fr": "hausser les épaules",
+      "example_en": "He just shrugged and walked away."
+    },
+    {
+      "word": "be tired of",
+      "part_of_speech": "expr.",
+      "form_in_text": "was just tired of",
+      "definition_en": "to be annoyed by something that continues",
+      "translation_fr": "en avoir assez de",
+      "example_en": "I'm tired of waiting."
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a boring or an exciting day at work or school.",
+    "What makes you feel bored, confused or excited? Use -ed and -ing adjectives.",
+    "Describe the most fascinating person you have met.",
+    "Are meetings a waste of time? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Every Monday, Theo has a two-hour meeting with his team, and every Monday he feels bored."
+    },
+    {
+      "index": 2,
+      "text": "The slides are boring, the manager speaks slowly, and nobody asks questions."
+    },
+    {
+      "index": 3,
+      "text": "Last week, however, something surprising happened."
+    },
+    {
+      "index": 4,
+      "text": "A new colleague, Alice, interrupted the presentation."
+    },
+    {
+      "index": 5,
+      "text": "'I'm confused,' she said politely."
+    },
+    {
+      "index": 6,
+      "text": "'Why do we need this meeting at all?'"
+    },
+    {
+      "index": 7,
+      "text": "Everyone was shocked."
+    },
+    {
+      "index": 8,
+      "text": "The manager looked embarrassed for a moment, then he laughed."
+    },
+    {
+      "index": 9,
+      "text": "'That's a fascinating question,' he admitted."
+    },
+    {
+      "index": 10,
+      "text": "They spent the rest of the meeting discussing how to work better."
+    },
+    {
+      "index": 11,
+      "text": "In the end, they decided to replace the long meeting with a short, fifteen-minute call."
+    },
+    {
+      "index": 12,
+      "text": "Theo was amazed."
+    },
+    {
+      "index": 13,
+      "text": "For the first time in months, he left the room feeling excited about his job."
+    },
+    {
+      "index": 14,
+      "text": "'It's amazing what one honest question can do,' he told Alice at lunch."
+    },
+    {
+      "index": 15,
+      "text": "She shrugged."
+    },
+    {
+      "index": 16,
+      "text": "'I was just tired of wasting time.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

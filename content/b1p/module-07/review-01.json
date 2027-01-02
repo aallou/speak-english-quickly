@@ -1,0 +1,235 @@
+{
+  "level": "B1+",
+  "module": 7,
+  "module_title_fr": "Sport et dépassement de soi",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m07-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Never too late",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Never too late",
+    "text": "My aunt Rosa decided to run a marathon at sixty. Everyone said it was ridiculous. She remembers buying her first running shoes and feeling dizzy after ten minutes on the track. Despite her age, she kept going. She hired a coach, who taught her to breathe properly and to focus on small goals. During the winter, she injured her knee and had to spend two months in rehabilitation. Although she was frustrated, she did her exercises every day. In spite of the pain, she never thought about giving up for good. On the day of the race, she stopped to drink water at every station and cheered for the other runners. When she crossed the finish line, she was in tears, and we were holding a sign that said 'Our hero'. 'I don't regret a single step,' she says. 'Trust your body, and it will surprise you.'",
+    "word_count": 147
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "marathon",
+      "from_unit": 1
+    },
+    {
+      "word": "ridiculous",
+      "from_unit": 1
+    },
+    {
+      "word": "remember",
+      "from_unit": 1
+    },
+    {
+      "word": "dizzy",
+      "from_unit": 2
+    },
+    {
+      "word": "keep going",
+      "from_unit": 3
+    },
+    {
+      "word": "despite",
+      "from_unit": 2
+    },
+    {
+      "word": "hire",
+      "from_unit": 3
+    },
+    {
+      "word": "coach",
+      "from_unit": 1
+    },
+    {
+      "word": "breathe",
+      "from_unit": 1
+    },
+    {
+      "word": "focus on",
+      "from_unit": 3
+    },
+    {
+      "word": "injure",
+      "from_unit": 3
+    },
+    {
+      "word": "knee",
+      "from_unit": 1
+    },
+    {
+      "word": "rehabilitation",
+      "from_unit": 3
+    },
+    {
+      "word": "although",
+      "from_unit": 2
+    },
+    {
+      "word": "in spite of",
+      "from_unit": 2
+    },
+    {
+      "word": "for good",
+      "from_unit": 1
+    },
+    {
+      "word": "race",
+      "from_unit": 1
+    },
+    {
+      "word": "cheer",
+      "from_unit": 2
+    },
+    {
+      "word": "finish line",
+      "from_unit": 1
+    },
+    {
+      "word": "in tears",
+      "from_unit": 1
+    },
+    {
+      "word": "sign",
+      "from_unit": 1
+    },
+    {
+      "word": "hero",
+      "from_unit": 1
+    },
+    {
+      "word": "regret",
+      "from_unit": 1
+    },
+    {
+      "word": "trust",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Verbes + -ing ou to",
+      "items": [
+        {
+          "sentence": "She stopped ___ (drink) water at every station.",
+          "answer": "to drink"
+        },
+        {
+          "sentence": "She remembers ___ (buy) her first shoes.",
+          "answer": "buying"
+        }
+      ]
+    },
+    {
+      "point": "Despite, in spite of, although",
+      "items": [
+        {
+          "sentence": "___ her age, she ran the race.",
+          "answer": "Despite"
+        },
+        {
+          "sentence": "___ she was tired, she kept going.",
+          "answer": "Although"
+        }
+      ]
+    },
+    {
+      "point": "Les mots de liaison",
+      "items": [
+        {
+          "sentence": "She injured her knee ___ the winter.",
+          "answer": "during"
+        },
+        {
+          "sentence": "She trained ___ six months. (durée)",
+          "answer": "for"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell the story of someone who achieved something difficult. Use at least three words from this module.",
+    "What have you stopped doing, and what must you remember to do this month?",
+    "Describe a challenge you would like to try.",
+    "Is it ever too late to start a sport? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "My aunt Rosa decided to run a marathon at sixty."
+    },
+    {
+      "index": 2,
+      "text": "Everyone said it was ridiculous."
+    },
+    {
+      "index": 3,
+      "text": "She remembers buying her first running shoes and feeling dizzy after ten minutes on the track."
+    },
+    {
+      "index": 4,
+      "text": "Despite her age, she kept going."
+    },
+    {
+      "index": 5,
+      "text": "She hired a coach, who taught her to breathe properly and to focus on small goals."
+    },
+    {
+      "index": 6,
+      "text": "During the winter, she injured her knee and had to spend two months in rehabilitation."
+    },
+    {
+      "index": 7,
+      "text": "Although she was frustrated, she did her exercises every day."
+    },
+    {
+      "index": 8,
+      "text": "In spite of the pain, she never thought about giving up for good."
+    },
+    {
+      "index": 9,
+      "text": "On the day of the race, she stopped to drink water at every station and cheered for the other runners."
+    },
+    {
+      "index": 10,
+      "text": "When she crossed the finish line, she was in tears, and we were holding a sign that said 'Our hero'."
+    },
+    {
+      "index": 11,
+      "text": "'I don't regret a single step,' she says."
+    },
+    {
+      "index": 12,
+      "text": "'Trust your body, and it will surprise you.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

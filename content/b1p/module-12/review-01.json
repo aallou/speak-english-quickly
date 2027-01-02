@@ -1,0 +1,227 @@
+{
+  "level": "B1+",
+  "module": 12,
+  "module_title_fr": "Projets et ambitions",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m12-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "The list on the fridge",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "The list on the fridge",
+    "text": "When my father turned sixty, he was supposed to retire quietly. Instead, he wrote a bucket list and stuck it on the fridge. He was going to learn to sail, run a half-marathon and finally visit his cousin in Argentina. We didn't take it seriously at first. So far, he has ticked off twelve items. Last year, he decided to run for the local council, because he hoped to make a difference for older people in our town. He didn't expect to win, and he was right: the mayor was easily re-elected. But his campaign convinced the council to build two new cycle lanes. Now he is about to leave for Buenos Aires, and he is looking forward to meeting his cousin's grandchildren. 'At my age, I'm bound to have less time,' he says. 'So I'm likely to be very busy.'",
+    "word_count": 141
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "turn",
+      "from_unit": 3
+    },
+    {
+      "word": "be supposed to",
+      "from_unit": 1
+    },
+    {
+      "word": "bucket list",
+      "from_unit": 3
+    },
+    {
+      "word": "was going to",
+      "from_unit": 1
+    },
+    {
+      "word": "sail",
+      "from_unit": 3
+    },
+    {
+      "word": "half-marathon",
+      "from_unit": 3
+    },
+    {
+      "word": "take seriously",
+      "from_unit": 3
+    },
+    {
+      "word": "so far",
+      "from_unit": 3
+    },
+    {
+      "word": "tick off",
+      "from_unit": 3
+    },
+    {
+      "word": "run for",
+      "from_unit": 2
+    },
+    {
+      "word": "council",
+      "from_unit": 2
+    },
+    {
+      "word": "hope",
+      "from_unit": 2
+    },
+    {
+      "word": "make a difference",
+      "from_unit": 2
+    },
+    {
+      "word": "expect",
+      "from_unit": 2
+    },
+    {
+      "word": "mayor",
+      "from_unit": 2
+    },
+    {
+      "word": "re-elect",
+      "from_unit": 2
+    },
+    {
+      "word": "campaign",
+      "from_unit": 2
+    },
+    {
+      "word": "convince",
+      "from_unit": 2
+    },
+    {
+      "word": "cycle lane",
+      "from_unit": 2
+    },
+    {
+      "word": "be about to",
+      "from_unit": 1
+    },
+    {
+      "word": "look forward to",
+      "from_unit": 2
+    },
+    {
+      "word": "bound to",
+      "from_unit": 3
+    },
+    {
+      "word": "likely",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Le futur dans le passé",
+      "items": [
+        {
+          "sentence": "He ___ going to retire, but he changed his mind.",
+          "answer": "was"
+        },
+        {
+          "sentence": "He was ___ to leave when the phone rang. (sur le point de)",
+          "answer": "about"
+        }
+      ]
+    },
+    {
+      "point": "Hope, expect, wish",
+      "items": [
+        {
+          "sentence": "He didn't ___ to win. (s'attendre à)",
+          "answer": "expect"
+        },
+        {
+          "sentence": "He's looking forward to ___ (meet) his cousin.",
+          "answer": "meeting"
+        }
+      ]
+    },
+    {
+      "point": "Be likely to, be bound to",
+      "items": [
+        {
+          "sentence": "It's ___ to rain this weekend. (probable)",
+          "answer": "likely"
+        },
+        {
+          "sentence": "You're ___ to love it. (certain)",
+          "answer": "bound"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about your plans and dreams for the next ten years. Use at least three words from this module.",
+    "Tell me about a plan you had that didn't happen.",
+    "Describe a person who achieved a big dream.",
+    "Is it better to plan your life or to be spontaneous? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When my father turned sixty, he was supposed to retire quietly."
+    },
+    {
+      "index": 2,
+      "text": "Instead, he wrote a bucket list and stuck it on the fridge."
+    },
+    {
+      "index": 3,
+      "text": "He was going to learn to sail, run a half-marathon and finally visit his cousin in Argentina."
+    },
+    {
+      "index": 4,
+      "text": "We didn't take it seriously at first."
+    },
+    {
+      "index": 5,
+      "text": "So far, he has ticked off twelve items."
+    },
+    {
+      "index": 6,
+      "text": "Last year, he decided to run for the local council, because he hoped to make a difference for older people in our town."
+    },
+    {
+      "index": 7,
+      "text": "He didn't expect to win, and he was right: the mayor was easily re-elected."
+    },
+    {
+      "index": 8,
+      "text": "But his campaign convinced the council to build two new cycle lanes."
+    },
+    {
+      "index": 9,
+      "text": "Now he is about to leave for Buenos Aires, and he is looking forward to meeting his cousin's grandchildren."
+    },
+    {
+      "index": 10,
+      "text": "'At my age, I'm bound to have less time,' he says."
+    },
+    {
+      "index": 11,
+      "text": "'So I'm likely to be very busy.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

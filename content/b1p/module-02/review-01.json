@@ -1,0 +1,231 @@
+{
+  "level": "B1+",
+  "module": 2,
+  "module_title_fr": "Carrière et ambitions",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m02-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "A change of direction",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "A change of direction",
+    "text": "By the time Sara turned thirty-five, she had been working in an advertising agency for twelve years. She had been promoted twice, and her life was stable and sensible. On the other hand, she was tired of the same schedule every day. Her twin sister, who had been guiding tourists in Norway, encouraged her to apply for a position abroad. Sara hesitated, but she finally sent her application to a small studio in Lisbon. When she read the word 'Congratulations', her hands started shaking. The first months weren't easy. She wasn't used to the relaxed meetings, and she had to get used to a new language and a very direct supervisor. Slowly, she has been collecting new friends and new habits. She envies nobody now. 'I've been having more fun this year than in the last ten,' she admits. 'Freedom is worth a little fear.'",
+    "word_count": 145
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "by the time",
+      "from_unit": 1
+    },
+    {
+      "word": "advertising agency",
+      "from_unit": 1
+    },
+    {
+      "word": "promote",
+      "from_unit": 3
+    },
+    {
+      "word": "stable",
+      "from_unit": 3
+    },
+    {
+      "word": "sensible",
+      "from_unit": 3
+    },
+    {
+      "word": "on the other hand",
+      "from_unit": 3
+    },
+    {
+      "word": "schedule",
+      "from_unit": 1
+    },
+    {
+      "word": "twin",
+      "from_unit": 3
+    },
+    {
+      "word": "guide",
+      "from_unit": 3
+    },
+    {
+      "word": "apply for",
+      "from_unit": 1
+    },
+    {
+      "word": "position",
+      "from_unit": 1
+    },
+    {
+      "word": "studio",
+      "from_unit": 1
+    },
+    {
+      "word": "congratulations",
+      "from_unit": 1
+    },
+    {
+      "word": "shake",
+      "from_unit": 1
+    },
+    {
+      "word": "be used to",
+      "from_unit": 2
+    },
+    {
+      "word": "get used to",
+      "from_unit": 2
+    },
+    {
+      "word": "direct",
+      "from_unit": 2
+    },
+    {
+      "word": "supervisor",
+      "from_unit": 2
+    },
+    {
+      "word": "collect",
+      "from_unit": 3
+    },
+    {
+      "word": "envy",
+      "from_unit": 3
+    },
+    {
+      "word": "have fun",
+      "from_unit": 3
+    },
+    {
+      "word": "admit",
+      "from_unit": 2
+    },
+    {
+      "word": "freedom",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Le past perfect continu",
+      "items": [
+        {
+          "sentence": "By the time she left, she ___ (work) there for twelve years.",
+          "answer": "had been working"
+        },
+        {
+          "sentence": "How long ___ she ___ (wait) when the email arrived?",
+          "answer": "had / been waiting"
+        }
+      ]
+    },
+    {
+      "point": "Be used to et get used to",
+      "items": [
+        {
+          "sentence": "She wasn't used to ___ (speak) Portuguese.",
+          "answer": "speaking"
+        },
+        {
+          "sentence": "It took her months to ___ used to the language.",
+          "answer": "get"
+        }
+      ]
+    },
+    {
+      "point": "Present perfect simple ou continu",
+      "items": [
+        {
+          "sentence": "She ___ (visit) five cities this year. (résultat)",
+          "answer": "has visited"
+        },
+        {
+          "sentence": "She ___ (learn) Portuguese since March. (durée)",
+          "answer": "has been learning"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell the story of someone who changed career. Use at least three words from this module.",
+    "What have you been doing lately to improve your work or studies?",
+    "Describe a new habit you had to get used to.",
+    "Should people change career after forty? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "By the time Sara turned thirty-five, she had been working in an advertising agency for twelve years."
+    },
+    {
+      "index": 2,
+      "text": "She had been promoted twice, and her life was stable and sensible."
+    },
+    {
+      "index": 3,
+      "text": "On the other hand, she was tired of the same schedule every day."
+    },
+    {
+      "index": 4,
+      "text": "Her twin sister, who had been guiding tourists in Norway, encouraged her to apply for a position abroad."
+    },
+    {
+      "index": 5,
+      "text": "Sara hesitated, but she finally sent her application to a small studio in Lisbon."
+    },
+    {
+      "index": 6,
+      "text": "When she read the word 'Congratulations', her hands started shaking."
+    },
+    {
+      "index": 7,
+      "text": "The first months weren't easy."
+    },
+    {
+      "index": 8,
+      "text": "She wasn't used to the relaxed meetings, and she had to get used to a new language and a very direct supervisor."
+    },
+    {
+      "index": 9,
+      "text": "Slowly, she has been collecting new friends and new habits."
+    },
+    {
+      "index": 10,
+      "text": "She envies nobody now."
+    },
+    {
+      "index": 11,
+      "text": "'I've been having more fun this year than in the last ten,' she admits."
+    },
+    {
+      "index": 12,
+      "text": "'Freedom is worth a little fear.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

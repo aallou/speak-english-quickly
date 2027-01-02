@@ -1,0 +1,227 @@
+{
+  "level": "B1+",
+  "module": 11,
+  "module_title_fr": "Entraide et solidarité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m11-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The missed chance",
+  "theme_fr": "Critiquer avec tact",
+  "passage": {
+    "title": "The missed chance",
+    "text": "Last Saturday, Chris was supposed to help his friend Jade move house, but he overslept and arrived at lunchtime. By then, Jade and her brother had carried almost everything. 'You could have called,' she said, clearly annoyed. 'We could have asked someone else.' Chris apologised, but he felt defensive. 'You should have reminded me last night,' he replied, which only made things worse. On the way home, he thought about it. Jade had helped him many times: she had lent him money, looked after his cat and driven him to the airport at four in the morning. He realised that he could have been more reliable. He shouldn't have blamed her. That evening, he went back with pizza and a plant for her new balcony. He spent the whole evening putting furniture together and hanging pictures. 'You might have brought more pizza,' Jade joked, and he knew he was forgiven.",
+    "word_count": 150
+  },
+  "grammar": {
+    "title_fr": "Could have, should have, might have : le reproche",
+    "explanation_fr": "Could have + participe passé exprime une possibilité passée qui n'a pas été saisie, souvent comme reproche (« tu aurais pu »). Should have et shouldn't have indiquent ce qui aurait été la bonne ou la mauvaise conduite. Might have peut servir de reproche ironique ou poli.",
+    "examples_en": [
+      "You could have called.",
+      "You should have reminded me last night.",
+      "He shouldn't have blamed her."
+    ],
+    "tip_fr": "Prononciation : à l'oral, could have devient souvent « could've », jamais « could of »."
+  },
+  "vocabulary": [
+    {
+      "word": "be supposed to",
+      "part_of_speech": "expr.",
+      "form_in_text": "was supposed to",
+      "definition_en": "to be expected to do something",
+      "translation_fr": "être censé",
+      "example_en": "I was supposed to call her."
+    },
+    {
+      "word": "move house",
+      "part_of_speech": "v.",
+      "form_in_text": "move house",
+      "definition_en": "to go and live in a new home",
+      "translation_fr": "déménager",
+      "example_en": "We're moving house next month."
+    },
+    {
+      "word": "by then",
+      "part_of_speech": "expr.",
+      "form_in_text": "By then",
+      "definition_en": "before that time",
+      "translation_fr": "d'ici là, à ce moment-là",
+      "example_en": "By then, the shop had closed."
+    },
+    {
+      "word": "clearly",
+      "part_of_speech": "adv.",
+      "form_in_text": "clearly",
+      "definition_en": "in a way that is easy to see",
+      "translation_fr": "clairement, visiblement",
+      "example_en": "She was clearly tired."
+    },
+    {
+      "word": "annoyed",
+      "part_of_speech": "adj.",
+      "form_in_text": "annoyed",
+      "definition_en": "slightly angry",
+      "translation_fr": "agacé",
+      "example_en": "I'm annoyed with you."
+    },
+    {
+      "word": "defensive",
+      "part_of_speech": "adj.",
+      "form_in_text": "defensive",
+      "definition_en": "behaving as if you are being attacked",
+      "translation_fr": "sur la défensive",
+      "example_en": "He gets defensive when you criticise him."
+    },
+    {
+      "word": "make things worse",
+      "part_of_speech": "expr.",
+      "form_in_text": "made things worse",
+      "definition_en": "to make a bad situation more difficult",
+      "translation_fr": "aggraver les choses",
+      "example_en": "Don't shout, it will make things worse."
+    },
+    {
+      "word": "look after",
+      "part_of_speech": "v.",
+      "form_in_text": "looked after",
+      "definition_en": "to take care of",
+      "translation_fr": "s'occuper de",
+      "example_en": "Can you look after my dog?"
+    },
+    {
+      "word": "drive",
+      "part_of_speech": "v.",
+      "form_in_text": "driven",
+      "definition_en": "to take someone somewhere in a car",
+      "translation_fr": "conduire, emmener",
+      "example_en": "I'll drive you to the station."
+    },
+    {
+      "word": "reliable",
+      "part_of_speech": "adj.",
+      "form_in_text": "reliable",
+      "definition_en": "someone you can trust to do what they promise",
+      "translation_fr": "fiable",
+      "example_en": "He's a very reliable colleague."
+    },
+    {
+      "word": "blame",
+      "part_of_speech": "v.",
+      "form_in_text": "blamed",
+      "definition_en": "to say someone is responsible for something bad",
+      "translation_fr": "accuser, reprocher",
+      "example_en": "Don't blame me!"
+    },
+    {
+      "word": "balcony",
+      "part_of_speech": "n.",
+      "form_in_text": "balcony",
+      "definition_en": "a platform outside an upstairs window",
+      "translation_fr": "balcon",
+      "example_en": "We have breakfast on the balcony."
+    },
+    {
+      "word": "furniture",
+      "part_of_speech": "n.",
+      "form_in_text": "furniture",
+      "definition_en": "tables, chairs, beds and so on",
+      "translation_fr": "meubles",
+      "example_en": "We bought new furniture."
+    },
+    {
+      "word": "hang",
+      "part_of_speech": "v.",
+      "form_in_text": "hanging",
+      "definition_en": "to put something on a wall or hook",
+      "translation_fr": "accrocher",
+      "example_en": "Hang your coat here."
+    },
+    {
+      "word": "forgive",
+      "part_of_speech": "v.",
+      "form_in_text": "forgiven",
+      "definition_en": "to stop being angry with someone",
+      "translation_fr": "pardonner",
+      "example_en": "Please forgive me."
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a time you let someone down, or someone let you down.",
+    "Think of a recent mistake: what could you have done, and what should you have done?",
+    "Describe a reliable friend.",
+    "Is it always better to say sorry first? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last Saturday, Chris was supposed to help his friend Jade move house, but he overslept and arrived at lunchtime."
+    },
+    {
+      "index": 2,
+      "text": "By then, Jade and her brother had carried almost everything."
+    },
+    {
+      "index": 3,
+      "text": "'You could have called,' she said, clearly annoyed."
+    },
+    {
+      "index": 4,
+      "text": "'We could have asked someone else.'"
+    },
+    {
+      "index": 5,
+      "text": "Chris apologised, but he felt defensive."
+    },
+    {
+      "index": 6,
+      "text": "'You should have reminded me last night,' he replied, which only made things worse."
+    },
+    {
+      "index": 7,
+      "text": "On the way home, he thought about it."
+    },
+    {
+      "index": 8,
+      "text": "Jade had helped him many times: she had lent him money, looked after his cat and driven him to the airport at four in the morning."
+    },
+    {
+      "index": 9,
+      "text": "He realised that he could have been more reliable."
+    },
+    {
+      "index": 10,
+      "text": "He shouldn't have blamed her."
+    },
+    {
+      "index": 11,
+      "text": "That evening, he went back with pizza and a plant for her new balcony."
+    },
+    {
+      "index": 12,
+      "text": "He spent the whole evening putting furniture together and hanging pictures."
+    },
+    {
+      "index": 13,
+      "text": "'You might have brought more pizza,' Jade joked, and he knew he was forgiven."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

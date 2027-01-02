@@ -1,0 +1,227 @@
+{
+  "level": "B1+",
+  "module": 2,
+  "module_title_fr": "Carrière et ambitions",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m02-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "A new country, a new job",
+  "theme_fr": "S'habituer à une nouvelle culture de travail",
+  "passage": {
+    "title": "A new country, a new job",
+    "text": "When Diego moved from Mexico to Germany to work as a nurse, he found the first months difficult. He wasn't used to starting work at six in the morning, and he kept arriving a few minutes late. His colleagues were friendly but very direct, which shocked him at first. In Mexico, people usually softened criticism with a joke. Here, his supervisor simply said, 'This is wrong. Do it again.' He also had to get used to the language. Medical words in German are incredibly long, and he practised them every night with flashcards. Slowly, things changed. He got used to the early shifts and even started to enjoy the quiet mornings. He learnt that directness wasn't rudeness, just a different style. Two years later, he is used to the cold winters too. 'I still miss tacos,' he admits, 'but I'm getting used to sauerkraut.'",
+    "word_count": 144
+  },
+  "grammar": {
+    "title_fr": "Be used to et get used to",
+    "explanation_fr": "Be used to + nom ou verbe en -ing veut dire « être habitué à » (c'est un état). Get used to + nom ou -ing veut dire « s'habituer à » (c'est un processus, un changement). Ne les confondez pas avec used to + base verbale, qui parle d'une habitude passée.",
+    "examples_en": [
+      "He wasn't used to starting work at six in the morning.",
+      "He also had to get used to the language.",
+      "I'm getting used to sauerkraut."
+    ],
+    "tip_fr": "Après be used to et get used to, le verbe prend toujours -ing : I'm used to getting up early."
+  },
+  "vocabulary": [
+    {
+      "word": "direct",
+      "part_of_speech": "adj.",
+      "form_in_text": "direct",
+      "definition_en": "saying exactly what you think",
+      "translation_fr": "direct, franc",
+      "example_en": "My boss is very direct."
+    },
+    {
+      "word": "soften",
+      "part_of_speech": "v.",
+      "form_in_text": "softened",
+      "definition_en": "to make something less hard or severe",
+      "translation_fr": "adoucir",
+      "example_en": "She softened the bad news with a smile."
+    },
+    {
+      "word": "criticism",
+      "part_of_speech": "n.",
+      "form_in_text": "criticism",
+      "definition_en": "comments about what is wrong with something",
+      "translation_fr": "critique",
+      "example_en": "He doesn't accept criticism well."
+    },
+    {
+      "word": "supervisor",
+      "part_of_speech": "n.",
+      "form_in_text": "supervisor",
+      "definition_en": "a person who watches and directs workers",
+      "translation_fr": "responsable, superviseur",
+      "example_en": "Ask your supervisor for permission."
+    },
+    {
+      "word": "wrong",
+      "part_of_speech": "adj.",
+      "form_in_text": "wrong",
+      "definition_en": "not correct",
+      "translation_fr": "faux, incorrect",
+      "example_en": "Your answer is wrong."
+    },
+    {
+      "word": "get used to",
+      "part_of_speech": "v.",
+      "form_in_text": "get used to",
+      "definition_en": "to become familiar with something new",
+      "translation_fr": "s'habituer à",
+      "example_en": "I can't get used to the noise."
+    },
+    {
+      "word": "medical",
+      "part_of_speech": "adj.",
+      "form_in_text": "Medical",
+      "definition_en": "related to medicine and health",
+      "translation_fr": "médical",
+      "example_en": "He has a medical appointment."
+    },
+    {
+      "word": "flashcard",
+      "part_of_speech": "n.",
+      "form_in_text": "flashcards",
+      "definition_en": "a card with a word on one side, used for learning",
+      "translation_fr": "carte mémoire",
+      "example_en": "I learn vocabulary with flashcards."
+    },
+    {
+      "word": "shift",
+      "part_of_speech": "n.",
+      "form_in_text": "shifts",
+      "definition_en": "a period of work in a day",
+      "translation_fr": "poste, service",
+      "example_en": "He works early shifts."
+    },
+    {
+      "word": "directness",
+      "part_of_speech": "n.",
+      "form_in_text": "directness",
+      "definition_en": "the quality of saying things clearly",
+      "translation_fr": "franchise",
+      "example_en": "I like her directness."
+    },
+    {
+      "word": "rudeness",
+      "part_of_speech": "n.",
+      "form_in_text": "rudeness",
+      "definition_en": "behaviour that is not polite",
+      "translation_fr": "impolitesse",
+      "example_en": "I was surprised by his rudeness."
+    },
+    {
+      "word": "style",
+      "part_of_speech": "n.",
+      "form_in_text": "style",
+      "definition_en": "a particular way of doing something",
+      "translation_fr": "style, manière",
+      "example_en": "Everyone has their own working style."
+    },
+    {
+      "word": "be used to",
+      "part_of_speech": "expr.",
+      "form_in_text": "is used to",
+      "definition_en": "to be familiar with something",
+      "translation_fr": "être habitué à",
+      "example_en": "I'm used to the cold."
+    },
+    {
+      "word": "winter",
+      "part_of_speech": "n.",
+      "form_in_text": "winters",
+      "definition_en": "the coldest season of the year",
+      "translation_fr": "hiver",
+      "example_en": "Winters here are long."
+    },
+    {
+      "word": "admit",
+      "part_of_speech": "v.",
+      "form_in_text": "admits",
+      "definition_en": "to agree that something is true",
+      "translation_fr": "reconnaître, avouer",
+      "example_en": "I admit I was wrong."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever worked or studied in another culture? What surprised you?",
+    "What are you used to doing every day? What did you have to get used to recently?",
+    "Describe the working style in your country.",
+    "Is it better to be direct or polite at work? Explain."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Diego moved from Mexico to Germany to work as a nurse, he found the first months difficult."
+    },
+    {
+      "index": 2,
+      "text": "He wasn't used to starting work at six in the morning, and he kept arriving a few minutes late."
+    },
+    {
+      "index": 3,
+      "text": "His colleagues were friendly but very direct, which shocked him at first."
+    },
+    {
+      "index": 4,
+      "text": "In Mexico, people usually softened criticism with a joke."
+    },
+    {
+      "index": 5,
+      "text": "Here, his supervisor simply said, 'This is wrong."
+    },
+    {
+      "index": 6,
+      "text": "Do it again.'"
+    },
+    {
+      "index": 7,
+      "text": "He also had to get used to the language."
+    },
+    {
+      "index": 8,
+      "text": "Medical words in German are incredibly long, and he practised them every night with flashcards."
+    },
+    {
+      "index": 9,
+      "text": "Slowly, things changed."
+    },
+    {
+      "index": 10,
+      "text": "He got used to the early shifts and even started to enjoy the quiet mornings."
+    },
+    {
+      "index": 11,
+      "text": "He learnt that directness wasn't rudeness, just a different style."
+    },
+    {
+      "index": 12,
+      "text": "Two years later, he is used to the cold winters too."
+    },
+    {
+      "index": 13,
+      "text": "'I still miss tacos,' he admits, 'but I'm getting used to sauerkraut.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "level": "B1+",
+  "module": 11,
+  "module_title_fr": "Entraide et solidarité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m11-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "The winter volunteers",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "The winter volunteers",
+    "text": "Last winter, a heavy snowstorm cut off the small town where my parents live. The electricity went off, and many elderly neighbours couldn't leave their homes. My mother decided to take action. She came up with a plan: the volunteers from the food bank would visit every house twice a day. I was supposed to help on Saturday, but I arrived late, and my mother was clearly annoyed. 'You could have called,' she said. I felt defensive at first, but she was right, and I should have apologised immediately. We had to carry firewood and supplies through the snow, and we kept track of everyone's medicines in a notebook. My mother gets on with everybody, so she knew who had allergies and who lived alone. In the end, we needn't have worried so much: the whole town coped with the storm together. 'I can put up with the cold,' she said, 'but not with loneliness.'",
+    "word_count": 155
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "heavy",
+      "from_unit": 1
+    },
+    {
+      "word": "snowstorm",
+      "from_unit": 1
+    },
+    {
+      "word": "cut off",
+      "from_unit": 1
+    },
+    {
+      "word": "take action",
+      "from_unit": 1
+    },
+    {
+      "word": "come up with",
+      "from_unit": 3
+    },
+    {
+      "word": "volunteer",
+      "from_unit": 3
+    },
+    {
+      "word": "food bank",
+      "from_unit": 3
+    },
+    {
+      "word": "be supposed to",
+      "from_unit": 2
+    },
+    {
+      "word": "clearly",
+      "from_unit": 2
+    },
+    {
+      "word": "annoyed",
+      "from_unit": 2
+    },
+    {
+      "word": "could have",
+      "from_unit": 2
+    },
+    {
+      "word": "defensive",
+      "from_unit": 2
+    },
+    {
+      "word": "should have",
+      "from_unit": 2
+    },
+    {
+      "word": "had to",
+      "from_unit": 1
+    },
+    {
+      "word": "firewood",
+      "from_unit": 1
+    },
+    {
+      "word": "supplies",
+      "from_unit": 3
+    },
+    {
+      "word": "keep track of",
+      "from_unit": 3
+    },
+    {
+      "word": "get on with",
+      "from_unit": 3
+    },
+    {
+      "word": "allergy",
+      "from_unit": 3
+    },
+    {
+      "word": "needn't have",
+      "from_unit": 1
+    },
+    {
+      "word": "cope with",
+      "from_unit": 3
+    },
+    {
+      "word": "put up with",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "L'obligation au passé",
+      "items": [
+        {
+          "sentence": "We ___ carry firewood every day. (obligation)",
+          "answer": "had to"
+        },
+        {
+          "sentence": "You ___ have worried. We were fine. (inutile)",
+          "answer": "needn't"
+        }
+      ]
+    },
+    {
+      "point": "Could have, should have",
+      "items": [
+        {
+          "sentence": "You ___ have called me! (reproche)",
+          "answer": "could"
+        },
+        {
+          "sentence": "I ___ have apologised immediately.",
+          "answer": "should"
+        }
+      ]
+    },
+    {
+      "point": "Phrasal verbs à trois éléments",
+      "items": [
+        {
+          "sentence": "She came ___ ___ a great plan.",
+          "answer": "up with"
+        },
+        {
+          "sentence": "I can't put ___ ___ the noise.",
+          "answer": "up with"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a time your community helped people in difficulty. Use at least three words from this module.",
+    "Tell me about something you had to do, and something you could have done better, last month.",
+    "Describe a volunteer or a generous person you know.",
+    "Would you like to volunteer one evening a week? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last winter, a heavy snowstorm cut off the small town where my parents live."
+    },
+    {
+      "index": 2,
+      "text": "The electricity went off, and many elderly neighbours couldn't leave their homes."
+    },
+    {
+      "index": 3,
+      "text": "My mother decided to take action."
+    },
+    {
+      "index": 4,
+      "text": "She came up with a plan: the volunteers from the food bank would visit every house twice a day."
+    },
+    {
+      "index": 5,
+      "text": "I was supposed to help on Saturday, but I arrived late, and my mother was clearly annoyed."
+    },
+    {
+      "index": 6,
+      "text": "'You could have called,' she said."
+    },
+    {
+      "index": 7,
+      "text": "I felt defensive at first, but she was right, and I should have apologised immediately."
+    },
+    {
+      "index": 8,
+      "text": "We had to carry firewood and supplies through the snow, and we kept track of everyone's medicines in a notebook."
+    },
+    {
+      "index": 9,
+      "text": "My mother gets on with everybody, so she knew who had allergies and who lived alone."
+    },
+    {
+      "index": 10,
+      "text": "In the end, we needn't have worried so much: the whole town coped with the storm together."
+    },
+    {
+      "index": 11,
+      "text": "'I can put up with the cold,' she said, 'but not with loneliness.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

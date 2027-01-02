@@ -1,0 +1,235 @@
+{
+  "level": "B1+",
+  "module": 10,
+  "module_title_fr": "À table",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m10-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "The neighbourhood feast",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "The neighbourhood feast",
+    "text": "Last summer, our street organised a big feast, and I offered to cook with my neighbour Karim, who runs a food truck. It was such a hot day that the butter melted in minutes. We started by making a list of ingredients: onions, olive oil, basil and enough rice for eighty guests. Karim insisted on preparing his famous wraps, and my grandmother sent her secret recipe for a vegetable stew that has to simmer for hours. Everyone worried about running out of food, but surprisingly we had too much. Of course, one thing went wrong: the dessert fell as we were carrying it to the table. Karim quickly chopped some fruit and made a salad, and people thought it was part of the plan. The queue for his wraps was so long that he sold out by nine. After all, the best meals are the ones we share.",
+    "word_count": 148
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "run",
+      "from_unit": 2
+    },
+    {
+      "word": "food truck",
+      "from_unit": 2
+    },
+    {
+      "word": "such",
+      "from_unit": 2
+    },
+    {
+      "word": "start by",
+      "from_unit": 3
+    },
+    {
+      "word": "ingredient",
+      "from_unit": 3
+    },
+    {
+      "word": "onion",
+      "from_unit": 1
+    },
+    {
+      "word": "olive oil",
+      "from_unit": 1
+    },
+    {
+      "word": "basil",
+      "from_unit": 1
+    },
+    {
+      "word": "guest",
+      "from_unit": 3
+    },
+    {
+      "word": "insist on",
+      "from_unit": 1
+    },
+    {
+      "word": "prepare",
+      "from_unit": 2
+    },
+    {
+      "word": "wrap",
+      "from_unit": 2
+    },
+    {
+      "word": "secret",
+      "from_unit": 1
+    },
+    {
+      "word": "recipe",
+      "from_unit": 1
+    },
+    {
+      "word": "stew",
+      "from_unit": 3
+    },
+    {
+      "word": "simmer",
+      "from_unit": 1
+    },
+    {
+      "word": "worry about",
+      "from_unit": 3
+    },
+    {
+      "word": "run out of",
+      "from_unit": 3
+    },
+    {
+      "word": "surprisingly",
+      "from_unit": 3
+    },
+    {
+      "word": "go wrong",
+      "from_unit": 3
+    },
+    {
+      "word": "dessert",
+      "from_unit": 3
+    },
+    {
+      "word": "as",
+      "from_unit": 3
+    },
+    {
+      "word": "chop",
+      "from_unit": 1
+    },
+    {
+      "word": "part of the plan",
+      "from_unit": 3
+    },
+    {
+      "word": "queue",
+      "from_unit": 2
+    },
+    {
+      "word": "sell out",
+      "from_unit": 2
+    },
+    {
+      "word": "after all",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Les articles",
+      "items": [
+        {
+          "sentence": "___ people love good food. (en général)",
+          "answer": "(aucun article)"
+        },
+        {
+          "sentence": "I bought ___ onion and some garlic.",
+          "answer": "an"
+        }
+      ]
+    },
+    {
+      "point": "So / such… that",
+      "items": [
+        {
+          "sentence": "It was ___ a hot day that the butter melted.",
+          "answer": "such"
+        },
+        {
+          "sentence": "The queue was ___ long that he sold out.",
+          "answer": "so"
+        }
+      ]
+    },
+    {
+      "point": "Préposition + -ing",
+      "items": [
+        {
+          "sentence": "We started by ___ (make) a list.",
+          "answer": "making"
+        },
+        {
+          "sentence": "Everyone worried about ___ (run) out of food.",
+          "answer": "running"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a big meal you prepared or attended. Use at least three words from this module.",
+    "Describe a traditional dish from your region, with the right articles.",
+    "Describe a food that reminds you of your childhood.",
+    "Is food an important part of culture? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last summer, our street organised a big feast, and I offered to cook with my neighbour Karim, who runs a food truck."
+    },
+    {
+      "index": 2,
+      "text": "It was such a hot day that the butter melted in minutes."
+    },
+    {
+      "index": 3,
+      "text": "We started by making a list of ingredients: onions, olive oil, basil and enough rice for eighty guests."
+    },
+    {
+      "index": 4,
+      "text": "Karim insisted on preparing his famous wraps, and my grandmother sent her secret recipe for a vegetable stew that has to simmer for hours."
+    },
+    {
+      "index": 5,
+      "text": "Everyone worried about running out of food, but surprisingly we had too much."
+    },
+    {
+      "index": 6,
+      "text": "Of course, one thing went wrong: the dessert fell as we were carrying it to the table."
+    },
+    {
+      "index": 7,
+      "text": "Karim quickly chopped some fruit and made a salad, and people thought it was part of the plan."
+    },
+    {
+      "index": 8,
+      "text": "The queue for his wraps was so long that he sold out by nine."
+    },
+    {
+      "index": 9,
+      "text": "After all, the best meals are the ones we share."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

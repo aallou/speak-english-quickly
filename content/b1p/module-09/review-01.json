@@ -1,0 +1,211 @@
+{
+  "level": "B1+",
+  "module": 9,
+  "module_title_fr": "Se loger",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m09-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Home sweet home",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Home sweet home",
+    "text": "Three years ago, my brother and his wife bought an old farmhouse with a leaking roof and damp walls. 'You'd better think carefully,' our father told them. 'The older the house, the more problems you'll have.' But they would rather renovate something with character than buy a new flat. They installed the windows themselves and turned the barn into a small guest room. Of course, nothing went to plan. Their savings shrank, they argued about the tiles, and they lived in dust for months. Their neighbours, an elderly couple, were reluctant at first, because the work was noisy. But my brother knocked on their door with a cake and apologised. Now they exchange vegetables and eggs. By next spring, they will have finished the kitchen, and the fireplace already works. 'The more we do,' my brother says, 'the more we love it.'",
+    "word_count": 142
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "farmhouse",
+      "from_unit": 2
+    },
+    {
+      "word": "roof",
+      "from_unit": 2
+    },
+    {
+      "word": "damp",
+      "from_unit": 2
+    },
+    {
+      "word": "had better",
+      "from_unit": 3
+    },
+    {
+      "word": "would rather",
+      "from_unit": 3
+    },
+    {
+      "word": "renovate",
+      "from_unit": 2
+    },
+    {
+      "word": "install",
+      "from_unit": 2
+    },
+    {
+      "word": "turn into",
+      "from_unit": 2
+    },
+    {
+      "word": "go to plan",
+      "from_unit": 2
+    },
+    {
+      "word": "shrink",
+      "from_unit": 2
+    },
+    {
+      "word": "argue",
+      "from_unit": 2
+    },
+    {
+      "word": "tile",
+      "from_unit": 2
+    },
+    {
+      "word": "dust",
+      "from_unit": 2
+    },
+    {
+      "word": "reluctantly",
+      "from_unit": 3
+    },
+    {
+      "word": "noisy",
+      "from_unit": 3
+    },
+    {
+      "word": "knock on",
+      "from_unit": 3
+    },
+    {
+      "word": "exchange",
+      "from_unit": 3
+    },
+    {
+      "word": "fireplace",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "The… the…",
+      "items": [
+        {
+          "sentence": "___ older the house, ___ more problems you have.",
+          "answer": "The / the"
+        },
+        {
+          "sentence": "The more we do, the ___ (happy) we are.",
+          "answer": "happier"
+        }
+      ]
+    },
+    {
+      "point": "Le future perfect",
+      "items": [
+        {
+          "sentence": "By next spring, they ___ (finish) the kitchen.",
+          "answer": "will have finished"
+        },
+        {
+          "sentence": "In a year, we ___ (paint) every room.",
+          "answer": "will have painted"
+        }
+      ]
+    },
+    {
+      "point": "Had better et would rather",
+      "items": [
+        {
+          "sentence": "You'd better ___ (think) carefully.",
+          "answer": "think"
+        },
+        {
+          "sentence": "I'd rather ___ (not / move) again.",
+          "answer": "not move"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a home that changed someone's life. Use at least three words from this module.",
+    "What will you have done to your home in five years?",
+    "Describe the best neighbour you have ever had.",
+    "Would you rather live in the city or in the countryside? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Three years ago, my brother and his wife bought an old farmhouse with a leaking roof and damp walls."
+    },
+    {
+      "index": 2,
+      "text": "'You'd better think carefully,' our father told them."
+    },
+    {
+      "index": 3,
+      "text": "'The older the house, the more problems you'll have.'"
+    },
+    {
+      "index": 4,
+      "text": "But they would rather renovate something with character than buy a new flat."
+    },
+    {
+      "index": 5,
+      "text": "They installed the windows themselves and turned the barn into a small guest room."
+    },
+    {
+      "index": 6,
+      "text": "Of course, nothing went to plan."
+    },
+    {
+      "index": 7,
+      "text": "Their savings shrank, they argued about the tiles, and they lived in dust for months."
+    },
+    {
+      "index": 8,
+      "text": "Their neighbours, an elderly couple, were reluctant at first, because the work was noisy."
+    },
+    {
+      "index": 9,
+      "text": "But my brother knocked on their door with a cake and apologised."
+    },
+    {
+      "index": 10,
+      "text": "Now they exchange vegetables and eggs."
+    },
+    {
+      "index": 11,
+      "text": "By next spring, they will have finished the kitchen, and the fireplace already works."
+    },
+    {
+      "index": 12,
+      "text": "'The more we do,' my brother says, 'the more we love it.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "level": "B1+",
+  "module": 3,
+  "module_title_fr": "Médias et information",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m03-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Getting things done",
+  "theme_fr": "Faire appel à des professionnels",
+  "passage": {
+    "title": "Getting things done",
+    "text": "Rachel started a small cooking channel two years ago, filming recipes in her kitchen with her phone. At first, she did everything herself. Now that she has more than a hundred thousand followers, she has a lot of things done by professionals. She has her videos edited by a freelance editor in Poland, because editing used to take her whole weekends. She had her kitchen redesigned last year, with better lights and a camera above the cooker. Every month, she gets her accounts checked by an accountant, since the channel now earns real money. Some of her fans were disappointed when she had her logo changed, but most of them liked the new look. Rachel still writes the recipes and cooks every dish herself. 'That part will never be outsourced,' she says. 'If I stopped cooking, the channel would lose its soul.'",
+    "word_count": 142
+  },
+  "grammar": {
+    "title_fr": "Faire faire : have / get something done",
+    "explanation_fr": "Pour dire qu'on fait faire quelque chose par quelqu'un d'autre (souvent un professionnel), on utilise have ou get + objet + participe passé. Get est un peu plus familier. Le verbe have ou get se conjugue normalement.",
+    "examples_en": [
+      "She has her videos edited by a freelance editor.",
+      "She had her kitchen redesigned last year.",
+      "She gets her accounts checked by an accountant."
+    ],
+    "tip_fr": "Comparez : I cut my hair (je me coupe les cheveux moi-même) et I had my hair cut (chez le coiffeur)."
+  },
+  "vocabulary": [
+    {
+      "word": "follower",
+      "part_of_speech": "n.",
+      "form_in_text": "followers",
+      "definition_en": "a person who follows someone on social media",
+      "translation_fr": "abonné",
+      "example_en": "She has ten thousand followers."
+    },
+    {
+      "word": "professional",
+      "part_of_speech": "n.",
+      "form_in_text": "professionals",
+      "definition_en": "a person paid to do a skilled job",
+      "translation_fr": "professionnel",
+      "example_en": "Leave it to the professionals."
+    },
+    {
+      "word": "edit",
+      "part_of_speech": "v.",
+      "form_in_text": "edited",
+      "definition_en": "to change and improve a video or text",
+      "translation_fr": "monter, éditer",
+      "example_en": "He edits videos for a living."
+    },
+    {
+      "word": "freelance",
+      "part_of_speech": "adj.",
+      "form_in_text": "freelance",
+      "definition_en": "working for different companies, not employed by one",
+      "translation_fr": "indépendant, freelance",
+      "example_en": "She's a freelance photographer."
+    },
+    {
+      "word": "redesign",
+      "part_of_speech": "v.",
+      "form_in_text": "redesigned",
+      "definition_en": "to change the design of something",
+      "translation_fr": "réaménager, repenser",
+      "example_en": "They redesigned the website."
+    },
+    {
+      "word": "cooker",
+      "part_of_speech": "n.",
+      "form_in_text": "cooker",
+      "definition_en": "a machine for cooking with an oven on top",
+      "translation_fr": "cuisinière",
+      "example_en": "The cooker is electric.",
+      "variant_us": "stove",
+      "variant_uk": "cooker"
+    },
+    {
+      "word": "accounts",
+      "part_of_speech": "n.",
+      "form_in_text": "accounts",
+      "definition_en": "records of money received and spent",
+      "translation_fr": "comptes, comptabilité",
+      "example_en": "I do my accounts every month."
+    },
+    {
+      "word": "accountant",
+      "part_of_speech": "n.",
+      "form_in_text": "accountant",
+      "definition_en": "a person who manages financial records",
+      "translation_fr": "comptable",
+      "example_en": "Our accountant is very careful."
+    },
+    {
+      "word": "earn",
+      "part_of_speech": "v.",
+      "form_in_text": "earns",
+      "definition_en": "to receive money for work",
+      "translation_fr": "gagner (de l'argent)",
+      "example_en": "He earns a good salary."
+    },
+    {
+      "word": "fan",
+      "part_of_speech": "n.",
+      "form_in_text": "fans",
+      "definition_en": "a person who admires someone",
+      "translation_fr": "fan, admirateur",
+      "example_en": "The singer has millions of fans."
+    },
+    {
+      "word": "disappointed",
+      "part_of_speech": "adj.",
+      "form_in_text": "disappointed",
+      "definition_en": "unhappy because something was not as good as you hoped",
+      "translation_fr": "déçu",
+      "example_en": "I was disappointed with the film."
+    },
+    {
+      "word": "logo",
+      "part_of_speech": "n.",
+      "form_in_text": "logo",
+      "definition_en": "a symbol of a company",
+      "translation_fr": "logo",
+      "example_en": "The company has a new logo."
+    },
+    {
+      "word": "look",
+      "part_of_speech": "n.",
+      "form_in_text": "look",
+      "definition_en": "the appearance of something",
+      "translation_fr": "allure, style",
+      "example_en": "I love the new look of the shop."
+    },
+    {
+      "word": "outsource",
+      "part_of_speech": "v.",
+      "form_in_text": "outsourced",
+      "definition_en": "to pay another company to do some work",
+      "translation_fr": "sous-traiter",
+      "example_en": "They outsourced their customer service."
+    },
+    {
+      "word": "soul",
+      "part_of_speech": "n.",
+      "form_in_text": "soul",
+      "definition_en": "the deep character or spirit of something",
+      "translation_fr": "âme",
+      "example_en": "This old house has a soul."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever started a project online? How did it go?",
+    "What do you usually have done by professionals? Use have or get something done.",
+    "Describe a channel or account that you follow.",
+    "Should we pay professionals for everything, or learn to do things ourselves? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Rachel started a small cooking channel two years ago, filming recipes in her kitchen with her phone."
+    },
+    {
+      "index": 2,
+      "text": "At first, she did everything herself."
+    },
+    {
+      "index": 3,
+      "text": "Now that she has more than a hundred thousand followers, she has a lot of things done by professionals."
+    },
+    {
+      "index": 4,
+      "text": "She has her videos edited by a freelance editor in Poland, because editing used to take her whole weekends."
+    },
+    {
+      "index": 5,
+      "text": "She had her kitchen redesigned last year, with better lights and a camera above the cooker."
+    },
+    {
+      "index": 6,
+      "text": "Every month, she gets her accounts checked by an accountant, since the channel now earns real money."
+    },
+    {
+      "index": 7,
+      "text": "Some of her fans were disappointed when she had her logo changed, but most of them liked the new look."
+    },
+    {
+      "index": 8,
+      "text": "Rachel still writes the recipes and cooks every dish herself."
+    },
+    {
+      "index": 9,
+      "text": "'That part will never be outsourced,' she says."
+    },
+    {
+      "index": 10,
+      "text": "'If I stopped cooking, the channel would lose its soul.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

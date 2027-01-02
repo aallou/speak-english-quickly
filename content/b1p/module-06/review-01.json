@@ -1,0 +1,219 @@
+{
+  "level": "B1+",
+  "module": 6,
+  "module_title_fr": "Sciences et découvertes",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1p-m06-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "The garden scientists",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "The garden scientists",
+    "text": "In our village, where my grandmother has lived for sixty years, a group of amateur scientists meets every Sunday. My grandmother, who used to be a biology teacher, started the group after a talk by a professor about bees. 'It's time we did something,' she told her neighbours. They turned an old playground into a meadow full of wild flowers and stopped using chemicals. Last spring, they noticed something strange: a faint blue spot on a flower. 'It must be a new insect,' said one member. 'It can't be a bee, it's too small,' said another. They sent photos to an observatory and a university, whose experts confirmed that it was a rare beetle. The group was delighted, but my grandmother stayed modest. 'Nature can recover if we let it,' she says. Her work has inspired three other villages, some of which have started their own meadows.",
+    "word_count": 147
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "where",
+      "from_unit": 1
+    },
+    {
+      "word": "amateur",
+      "from_unit": 1
+    },
+    {
+      "word": "scientist",
+      "from_unit": 1
+    },
+    {
+      "word": "professor",
+      "from_unit": 3
+    },
+    {
+      "word": "talk",
+      "from_unit": 3
+    },
+    {
+      "word": "bee",
+      "from_unit": 3
+    },
+    {
+      "word": "it's time",
+      "from_unit": 3
+    },
+    {
+      "word": "meadow",
+      "from_unit": 3
+    },
+    {
+      "word": "playground",
+      "from_unit": 3
+    },
+    {
+      "word": "chemical",
+      "from_unit": 3
+    },
+    {
+      "word": "strange",
+      "from_unit": 2
+    },
+    {
+      "word": "faint",
+      "from_unit": 1
+    },
+    {
+      "word": "spot",
+      "from_unit": 1
+    },
+    {
+      "word": "must",
+      "from_unit": 2
+    },
+    {
+      "word": "can't",
+      "from_unit": 2
+    },
+    {
+      "word": "observatory",
+      "from_unit": 1
+    },
+    {
+      "word": "whose",
+      "from_unit": 1
+    },
+    {
+      "word": "delighted",
+      "from_unit": 1
+    },
+    {
+      "word": "modest",
+      "from_unit": 1
+    },
+    {
+      "word": "recover",
+      "from_unit": 3
+    },
+    {
+      "word": "inspire",
+      "from_unit": 1
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Les relatives",
+      "items": [
+        {
+          "sentence": "My grandmother, ___ used to be a teacher, started the group.",
+          "answer": "who"
+        },
+        {
+          "sentence": "The university, ___ experts confirmed it, was in Edinburgh.",
+          "answer": "whose"
+        }
+      ]
+    },
+    {
+      "point": "Les modaux de déduction",
+      "items": [
+        {
+          "sentence": "It ___ be a bee, it's too small. (impossible)",
+          "answer": "can't"
+        },
+        {
+          "sentence": "Someone must ___ (leave) the door open. (passé)",
+          "answer": "have left"
+        }
+      ]
+    },
+    {
+      "point": "It's time + prétérit",
+      "items": [
+        {
+          "sentence": "It's time we ___ (do) something.",
+          "answer": "did"
+        },
+        {
+          "sentence": "It's high time they ___ (stop) using chemicals.",
+          "answer": "stopped"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell the story of a discovery, big or small. Use at least three words from this module.",
+    "Make deductions about your neighbours: what must, might or can't be true about them?",
+    "Describe a scientist or inventor you admire.",
+    "Is science the answer to our environmental problems? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "In our village, where my grandmother has lived for sixty years, a group of amateur scientists meets every Sunday."
+    },
+    {
+      "index": 2,
+      "text": "My grandmother, who used to be a biology teacher, started the group after a talk by a professor about bees."
+    },
+    {
+      "index": 3,
+      "text": "'It's time we did something,' she told her neighbours."
+    },
+    {
+      "index": 4,
+      "text": "They turned an old playground into a meadow full of wild flowers and stopped using chemicals."
+    },
+    {
+      "index": 5,
+      "text": "Last spring, they noticed something strange: a faint blue spot on a flower."
+    },
+    {
+      "index": 6,
+      "text": "'It must be a new insect,' said one member."
+    },
+    {
+      "index": 7,
+      "text": "'It can't be a bee, it's too small,' said another."
+    },
+    {
+      "index": 8,
+      "text": "They sent photos to an observatory and a university, whose experts confirmed that it was a rare beetle."
+    },
+    {
+      "index": 9,
+      "text": "The group was delighted, but my grandmother stayed modest."
+    },
+    {
+      "index": 10,
+      "text": "'Nature can recover if we let it,' she says."
+    },
+    {
+      "index": 11,
+      "text": "Her work has inspired three other villages, some of which have started their own meadows."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}
