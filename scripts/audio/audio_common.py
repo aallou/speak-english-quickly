@@ -34,6 +34,10 @@ def audio_key(unit: dict, accent: str, ext: str) -> str:
     return f"audio/{level}/module-{unit['module']:02d}/{unit['id']}.{accent}.{ext}"
 
 
+def placement_key(question_id: str, accent: str, ext: str) -> str:
+    return f"audio/placement/{question_id}.{accent}.{ext}"
+
+
 def words_of(text: str) -> list[str]:
     return WORD_RE.findall(text)
 

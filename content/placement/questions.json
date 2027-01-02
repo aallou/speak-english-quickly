@@ -144,12 +144,12 @@
       "id": "pl-a2-10",
       "audio": {
         "us": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-a2-10.us.mp3"
         },
         "uk": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-a2-10.uk.mp3"
         }
       }
     },
@@ -168,12 +168,12 @@
       "id": "pl-a2-11",
       "audio": {
         "us": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-a2-11.us.mp3"
         },
         "uk": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-a2-11.uk.mp3"
         }
       }
     },
@@ -192,12 +192,12 @@
       "id": "pl-a2-12",
       "audio": {
         "us": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-a2-12.us.mp3"
         },
         "uk": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-a2-12.uk.mp3"
         }
       }
     },
@@ -333,12 +333,12 @@
       "id": "pl-b1-10",
       "audio": {
         "us": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b1-10.us.mp3"
         },
         "uk": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b1-10.uk.mp3"
         }
       }
     },
@@ -357,12 +357,12 @@
       "id": "pl-b1-11",
       "audio": {
         "us": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b1-11.us.mp3"
         },
         "uk": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b1-11.uk.mp3"
         }
       }
     },
@@ -381,12 +381,12 @@
       "id": "pl-b1-12",
       "audio": {
         "us": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b1-12.us.mp3"
         },
         "uk": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b1-12.uk.mp3"
         }
       }
     },
@@ -522,12 +522,12 @@
       "id": "pl-b1p-10",
       "audio": {
         "us": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b1p-10.us.mp3"
         },
         "uk": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b1p-10.uk.mp3"
         }
       }
     },
@@ -546,12 +546,12 @@
       "id": "pl-b1p-11",
       "audio": {
         "us": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b1p-11.us.mp3"
         },
         "uk": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b1p-11.uk.mp3"
         }
       }
     },
@@ -570,12 +570,12 @@
       "id": "pl-b1p-12",
       "audio": {
         "us": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b1p-12.us.mp3"
         },
         "uk": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b1p-12.uk.mp3"
         }
       }
     },
@@ -711,12 +711,12 @@
       "id": "pl-b2-10",
       "audio": {
         "us": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b2-10.us.mp3"
         },
         "uk": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b2-10.uk.mp3"
         }
       }
     },
@@ -735,12 +735,12 @@
       "id": "pl-b2-11",
       "audio": {
         "us": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b2-11.us.mp3"
         },
         "uk": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b2-11.uk.mp3"
         }
       }
     },
@@ -759,12 +759,12 @@
       "id": "pl-b2-12",
       "audio": {
         "us": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b2-12.us.mp3"
         },
         "uk": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b2-12.uk.mp3"
         }
       }
     },
@@ -900,12 +900,12 @@
       "id": "pl-b2p-10",
       "audio": {
         "us": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b2p-10.us.mp3"
         },
         "uk": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b2p-10.uk.mp3"
         }
       }
     },
@@ -924,12 +924,12 @@
       "id": "pl-b2p-11",
       "audio": {
         "us": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b2p-11.us.mp3"
         },
         "uk": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b2p-11.uk.mp3"
         }
       }
     },
@@ -948,12 +948,12 @@
       "id": "pl-b2p-12",
       "audio": {
         "us": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b2p-12.us.mp3"
         },
         "uk": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-b2p-12.uk.mp3"
         }
       }
     },
@@ -1089,12 +1089,12 @@
       "id": "pl-c1-10",
       "audio": {
         "us": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-c1-10.us.mp3"
         },
         "uk": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-c1-10.uk.mp3"
         }
       }
     },
@@ -1113,12 +1113,12 @@
       "id": "pl-c1-11",
       "audio": {
         "us": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-c1-11.us.mp3"
         },
         "uk": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-c1-11.uk.mp3"
         }
       }
     },
@@ -1137,12 +1137,12 @@
       "id": "pl-c1-12",
       "audio": {
         "us": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-c1-12.us.mp3"
         },
         "uk": {
-          "status": "to_generate",
-          "file": null
+          "status": "generated",
+          "file": "audio/placement/pl-c1-12.uk.mp3"
         }
       }
     }

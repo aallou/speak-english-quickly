@@ -6,7 +6,7 @@ import { DEFAULT_FLAGS, isFreeUnit, type LEVEL_CODES, listLevels } from '@speakl
 import type { Db } from '../client';
 import type { Prisma } from '../generated/client';
 import { levelCodeToDb } from '../level-code';
-import type { UnitFile } from '@speakloop/core';
+import type { PlacementFile, UnitFile } from '@speakloop/core';
 import { readContent } from './read-content';
 
 const LEVEL_TITLES: Record<(typeof LEVEL_CODES)[number], string> = {
@@ -27,28 +27,36 @@ export interface ImportReport {
   audiosUploaded: number;
 }
 
-/** Envoie dans le stockage les fichiers audio cités par les unités et présents sur le disque. */
+/** Clé de l'audio d'une question du test, s'il est généré. */
+function readyAudio(a: { status: string; file?: string | null } | undefined): string | null {
+  return a && a.status !== 'to_generate' && a.file ? a.file : null;
+}
+
+/** Envoie dans le stockage les fichiers audio cités par les unités et le test, présents sur le disque. */
 async function uploadAudios(
   units: UnitFile[],
+  placement: PlacementFile | null,
   root: string,
   storage: Storage,
   force: boolean,
 ): Promise<number> {
   let count = 0;
-  for (const u of units) {
-    for (const a of Object.values(u.audio)) {
-      if (!a?.file) continue;
-      const path = join(root, a.file);
-      if (!existsSync(path)) continue;
-      if (!force && (await storage.exists(a.file))) continue;
-      const ext = extname(a.file).slice(1);
-      await storage.put(
-        a.file,
-        await readFile(path),
-        AUDIO_CONTENT_TYPES[ext] ?? 'application/octet-stream',
-      );
-      count++;
-    }
+  const audios = [
+    ...units.flatMap((u) => Object.values(u.audio)),
+    ...(placement?.questions ?? []).flatMap((q) => Object.values(q.audio ?? {})),
+  ];
+  for (const a of audios) {
+    if (!a?.file) continue;
+    const path = join(root, a.file);
+    if (!existsSync(path)) continue;
+    if (!force && (await storage.exists(a.file))) continue;
+    const ext = extname(a.file).slice(1);
+    await storage.put(
+      a.file,
+      await readFile(path),
+      AUDIO_CONTENT_TYPES[ext] ?? 'application/octet-stream',
+    );
+    count++;
   }
   return count;
 }
@@ -83,6 +91,7 @@ export async function importContent(
     await options.storage.ensureBucket();
     report.audiosUploaded = await uploadAudios(
       units,
+      placement,
       contentRoot,
       options.storage,
       !!options.forceUpload,
@@ -124,6 +133,8 @@ export async function importContent(
       level: levelCodeToDb(q.level),
       prompt: q.prompt,
       transcript: q.transcript ?? null,
+      audioKeyUs: readyAudio(q.audio?.us),
+      audioKeyUk: readyAudio(q.audio?.uk),
       choices: q.choices,
       answer: q.answer,
       active: true,
