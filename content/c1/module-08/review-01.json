@@ -1,0 +1,279 @@
+{
+  "level": "C1",
+  "module": 8,
+  "module_title_fr": "Mondialisation",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m08-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "A connected world",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "A connected world",
+    "text": "Globalisation touches almost everything we buy. An ordinary cotton T-shirt may be spun, dyed and sewn in different countries, part of supply chains that have made clothing cheaper in real terms and created millions of garment jobs. Notwithstanding these benefits, disasters such as a factory collapse have exposed serious hazards, leading to legally binding safety agreements, albeit ones that leave many problems unsolved, from low wages to restrictions on trade unions. Recent shocks have also revealed the fragility of lean supply chains. A shortage of semiconductors brought factories to a standstill, and a ship wedged in a canal held up global trade. Governments have responded with subsidies for reshoring, yet whether this amounts to a reversal of globalisation is doubtful; diversifying suppliers may offer resilience without costly protectionism or self-sufficiency. Then there is language. English has become a global lingua franca, used mostly by people whose mother tongue is different. In these conversations, mutual intelligibility matters more than native norms, and strikingly, speakers who avoid idioms often communicate best. That is not to say that conventions no longer matter, but the ownership of English is now shared. What links these stories is interdependence: in a connected world, the choices made in one place inevitably weigh on lives elsewhere.",
+    "word_count": 208
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "cotton",
+      "from_unit": 1
+    },
+    {
+      "word": "spin",
+      "from_unit": 1
+    },
+    {
+      "word": "dye",
+      "from_unit": 1
+    },
+    {
+      "word": "supply chain",
+      "from_unit": 1
+    },
+    {
+      "word": "in real terms",
+      "from_unit": 1
+    },
+    {
+      "word": "garment",
+      "from_unit": 1
+    },
+    {
+      "word": "notwithstanding",
+      "from_unit": 1
+    },
+    {
+      "word": "collapse",
+      "from_unit": 1
+    },
+    {
+      "word": "hazard",
+      "from_unit": 1
+    },
+    {
+      "word": "legally binding",
+      "from_unit": 1
+    },
+    {
+      "word": "albeit",
+      "from_unit": 1
+    },
+    {
+      "word": "trade union",
+      "from_unit": 1
+    },
+    {
+      "word": "fragility",
+      "from_unit": 2
+    },
+    {
+      "word": "lean",
+      "from_unit": 2
+    },
+    {
+      "word": "shortage",
+      "from_unit": 2
+    },
+    {
+      "word": "semiconductor",
+      "from_unit": 2
+    },
+    {
+      "word": "standstill",
+      "from_unit": 2
+    },
+    {
+      "word": "wedge",
+      "from_unit": 2
+    },
+    {
+      "word": "hold up",
+      "from_unit": 2
+    },
+    {
+      "word": "subsidy",
+      "from_unit": 2
+    },
+    {
+      "word": "reshoring",
+      "from_unit": 2
+    },
+    {
+      "word": "amount to",
+      "from_unit": 2
+    },
+    {
+      "word": "diversify",
+      "from_unit": 2
+    },
+    {
+      "word": "protectionism",
+      "from_unit": 2
+    },
+    {
+      "word": "self-sufficiency",
+      "from_unit": 2
+    },
+    {
+      "word": "weigh",
+      "from_unit": 2
+    },
+    {
+      "word": "lingua franca",
+      "from_unit": 3
+    },
+    {
+      "word": "mother tongue",
+      "from_unit": 3
+    },
+    {
+      "word": "mutual",
+      "from_unit": 3
+    },
+    {
+      "word": "intelligibility",
+      "from_unit": 3
+    },
+    {
+      "word": "norm",
+      "from_unit": 3
+    },
+    {
+      "word": "strikingly",
+      "from_unit": 3
+    },
+    {
+      "word": "idiom",
+      "from_unit": 3
+    },
+    {
+      "word": "that is not to say",
+      "from_unit": 3
+    },
+    {
+      "word": "convention",
+      "from_unit": 3
+    },
+    {
+      "word": "ownership",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Concessions soutenues",
+      "items": [
+        {
+          "sentence": "___ these benefits, the costs were severe. (malgré)",
+          "answer": "Notwithstanding"
+        },
+        {
+          "sentence": "The agreement helped, ___ slowly. (quoique)",
+          "answer": "albeit"
+        }
+      ]
+    },
+    {
+      "point": "Analyse",
+      "items": [
+        {
+          "sentence": "Then ___ a series of shocks. (came)",
+          "answer": "came"
+        },
+        {
+          "sentence": "Whether this ___ to a reversal is doubtful.",
+          "answer": "amounts"
+        }
+      ]
+    },
+    {
+      "point": "Nuancer une conclusion",
+      "items": [
+        {
+          "sentence": "That is not to ___ that conventions don't matter.",
+          "answer": "say"
+        },
+        {
+          "sentence": "As one linguist put ___, English belongs to everyone.",
+          "answer": "it"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me how globalisation affects your daily life. Use at least four words from this module.",
+    "Balance the pros and cons of global trade using notwithstanding and albeit.",
+    "Describe a product from your country that is sold worldwide.",
+    "Has globalisation done more good than harm? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Globalisation touches almost everything we buy."
+    },
+    {
+      "index": 2,
+      "text": "An ordinary cotton T-shirt may be spun, dyed and sewn in different countries, part of supply chains that have made clothing cheaper in real terms and created millions of garment jobs."
+    },
+    {
+      "index": 3,
+      "text": "Notwithstanding these benefits, disasters such as a factory collapse have exposed serious hazards, leading to legally binding safety agreements, albeit ones that leave many problems unsolved, from low wages to restrictions on trade unions."
+    },
+    {
+      "index": 4,
+      "text": "Recent shocks have also revealed the fragility of lean supply chains."
+    },
+    {
+      "index": 5,
+      "text": "A shortage of semiconductors brought factories to a standstill, and a ship wedged in a canal held up global trade."
+    },
+    {
+      "index": 6,
+      "text": "Governments have responded with subsidies for reshoring, yet whether this amounts to a reversal of globalisation is doubtful; diversifying suppliers may offer resilience without costly protectionism or self-sufficiency."
+    },
+    {
+      "index": 7,
+      "text": "Then there is language."
+    },
+    {
+      "index": 8,
+      "text": "English has become a global lingua franca, used mostly by people whose mother tongue is different."
+    },
+    {
+      "index": 9,
+      "text": "In these conversations, mutual intelligibility matters more than native norms, and strikingly, speakers who avoid idioms often communicate best."
+    },
+    {
+      "index": 10,
+      "text": "That is not to say that conventions no longer matter, but the ownership of English is now shared."
+    },
+    {
+      "index": 11,
+      "text": "What links these stories is interdependence: in a connected world, the choices made in one place inevitably weigh on lives elsewhere."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

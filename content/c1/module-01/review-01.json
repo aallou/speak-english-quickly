@@ -1,0 +1,275 @@
+{
+  "level": "C1",
+  "module": 1,
+  "module_title_fr": "Langage et pensée",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m01-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "The power of words",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "The power of words",
+    "text": "Language is far from a neutral tool. Linguists have long debated whether our native tongue shapes how we perceive the world; the strongest version of that hypothesis has been discredited, but a subtler version has made an intriguing comeback. Speakers of some languages maintain an uncanny sense of direction, describing everything by compass points, while others discriminate between shades of colour more quickly. With every language that dies, therefore, disappears a unique way of classifying reality. Around forty per cent of the world's languages are endangered, often because colonial governments suppressed them or because parents chose not to pass them on. Yet decline is not inevitable: immersion schools have helped indigenous languages stabilise, and activists insist that nothing can substitute for a living community of fluent speakers. Language can also exclude people within a single society. Official documents full of jargon and bureaucratic prose leave many readers unable to decode them, with consequences that are far from trivial. It is precisely this problem that the plain language movement sets out to tackle. Some lawyers argue that simplification creates ambiguity, but advocates counter that clarity and precision go together. Whether we are saving a dying language or rewriting a tax letter, the underlying principle is the same: words shape who is included and who is left out. Paying attention to them is not pedantry; it is a form of respect.",
+    "word_count": 229
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "linguist",
+      "from_unit": 1
+    },
+    {
+      "word": "native tongue",
+      "from_unit": 1
+    },
+    {
+      "word": "perceive",
+      "from_unit": 1
+    },
+    {
+      "word": "hypothesis",
+      "from_unit": 1
+    },
+    {
+      "word": "discredit",
+      "from_unit": 1
+    },
+    {
+      "word": "subtly",
+      "from_unit": 1
+    },
+    {
+      "word": "intriguing",
+      "from_unit": 1
+    },
+    {
+      "word": "comeback",
+      "from_unit": 1
+    },
+    {
+      "word": "uncanny",
+      "from_unit": 1
+    },
+    {
+      "word": "compass",
+      "from_unit": 1
+    },
+    {
+      "word": "discriminate",
+      "from_unit": 1
+    },
+    {
+      "word": "shade",
+      "from_unit": 1
+    },
+    {
+      "word": "classify",
+      "from_unit": 2
+    },
+    {
+      "word": "endangered",
+      "from_unit": 2
+    },
+    {
+      "word": "colonial",
+      "from_unit": 2
+    },
+    {
+      "word": "suppress",
+      "from_unit": 2
+    },
+    {
+      "word": "pass on",
+      "from_unit": 2
+    },
+    {
+      "word": "inevitable",
+      "from_unit": 2
+    },
+    {
+      "word": "immersion",
+      "from_unit": 2
+    },
+    {
+      "word": "indigenous",
+      "from_unit": 2
+    },
+    {
+      "word": "stabilise",
+      "from_unit": 2
+    },
+    {
+      "word": "activist",
+      "from_unit": 2
+    },
+    {
+      "word": "substitute for",
+      "from_unit": 2
+    },
+    {
+      "word": "fluent",
+      "from_unit": 2
+    },
+    {
+      "word": "jargon",
+      "from_unit": 3
+    },
+    {
+      "word": "bureaucratic",
+      "from_unit": 3
+    },
+    {
+      "word": "decode",
+      "from_unit": 3
+    },
+    {
+      "word": "trivial",
+      "from_unit": 3
+    },
+    {
+      "word": "set out to",
+      "from_unit": 3
+    },
+    {
+      "word": "tackle",
+      "from_unit": 3
+    },
+    {
+      "word": "ambiguity",
+      "from_unit": 3
+    },
+    {
+      "word": "counter",
+      "from_unit": 3
+    },
+    {
+      "word": "clarity",
+      "from_unit": 3
+    },
+    {
+      "word": "precision",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Nominalisation",
+      "items": [
+        {
+          "sentence": "They are aware of directions. → They have an ___ of directions.",
+          "answer": "awareness"
+        },
+        {
+          "sentence": "to acquire a language → the ___ of a language",
+          "answer": "acquisition"
+        }
+      ]
+    },
+    {
+      "point": "Inversion et mise en relief",
+      "items": [
+        {
+          "sentence": "With every language that dies ___ a way of seeing the world.",
+          "answer": "disappears"
+        },
+        {
+          "sentence": "It is precisely this problem ___ the movement tackles.",
+          "answer": "that"
+        }
+      ]
+    },
+    {
+      "point": "Rapporter un argument",
+      "items": [
+        {
+          "sentence": "Advocates ___ that clarity and precision go together. (rétorquent)",
+          "answer": "counter"
+        },
+        {
+          "sentence": "The consequences are ___ from trivial.",
+          "answer": "far"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about the role of language in your life. Use at least four words from this module.",
+    "Summarise a debate about language using counter, concede and maintain.",
+    "Describe how your own language has changed in your lifetime.",
+    "Should there be a single global language? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Language is far from a neutral tool."
+    },
+    {
+      "index": 2,
+      "text": "Linguists have long debated whether our native tongue shapes how we perceive the world; the strongest version of that hypothesis has been discredited, but a subtler version has made an intriguing comeback."
+    },
+    {
+      "index": 3,
+      "text": "Speakers of some languages maintain an uncanny sense of direction, describing everything by compass points, while others discriminate between shades of colour more quickly."
+    },
+    {
+      "index": 4,
+      "text": "With every language that dies, therefore, disappears a unique way of classifying reality."
+    },
+    {
+      "index": 5,
+      "text": "Around forty per cent of the world's languages are endangered, often because colonial governments suppressed them or because parents chose not to pass them on."
+    },
+    {
+      "index": 6,
+      "text": "Yet decline is not inevitable: immersion schools have helped indigenous languages stabilise, and activists insist that nothing can substitute for a living community of fluent speakers."
+    },
+    {
+      "index": 7,
+      "text": "Language can also exclude people within a single society."
+    },
+    {
+      "index": 8,
+      "text": "Official documents full of jargon and bureaucratic prose leave many readers unable to decode them, with consequences that are far from trivial."
+    },
+    {
+      "index": 9,
+      "text": "It is precisely this problem that the plain language movement sets out to tackle."
+    },
+    {
+      "index": 10,
+      "text": "Some lawyers argue that simplification creates ambiguity, but advocates counter that clarity and precision go together."
+    },
+    {
+      "index": 11,
+      "text": "Whether we are saving a dying language or rewriting a tax letter, the underlying principle is the same: words shape who is included and who is left out."
+    },
+    {
+      "index": 12,
+      "text": "Paying attention to them is not pedantry; it is a form of respect."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

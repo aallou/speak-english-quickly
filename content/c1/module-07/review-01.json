@@ -1,0 +1,263 @@
+{
+  "level": "C1",
+  "module": 7,
+  "module_title_fr": "Le travail et le sens",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m07-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Why we work",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Why we work",
+    "text": "The pandemic prompted many people to rethink their relationship with work. Millions quit or resigned, some without another job lined up, in what became known as the Great Resignation. Burnout among those who had borne the brunt of the crisis played a role, as did a tight labour market that made switching jobs easier. Was it a revolution in values? Probably not entirely, but expectations undeniably shifted. Employers experimented with hybrid arrangements and, in some cases, four-day week trials. In these trials, staff kept full pay in exchange for a commitment to maintain productivity; companies cut meetings, reorganised workflows and reported better work-life balance. The results come with caveats, since output in many sectors is tied to hours, and compressing the workload could intensify pressure rather than relieve it. Behind these debates lies a deeper question, raised provocatively by an anthropologist who claimed that many jobs are pointless in the eyes of those who do them. His thesis struck a chord, although surveys suggest that only a minority feel this way, and that lack of autonomy or recognition is often to blame. Seen in this light, the problem is less the job than the way it is organised. Either way, the discussion touches a nerve: most of us want our work not only to pay the bills but to mean something.",
+    "word_count": 221
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "quit",
+      "from_unit": 1
+    },
+    {
+      "word": "resign",
+      "from_unit": 1
+    },
+    {
+      "word": "line up",
+      "from_unit": 1
+    },
+    {
+      "word": "burnout",
+      "from_unit": 1
+    },
+    {
+      "word": "bear the brunt of",
+      "from_unit": 1
+    },
+    {
+      "word": "tight",
+      "from_unit": 1
+    },
+    {
+      "word": "labour market",
+      "from_unit": 1
+    },
+    {
+      "word": "undeniable",
+      "from_unit": 1
+    },
+    {
+      "word": "hybrid",
+      "from_unit": 1
+    },
+    {
+      "word": "trial",
+      "from_unit": 2
+    },
+    {
+      "word": "commitment",
+      "from_unit": 2
+    },
+    {
+      "word": "productivity",
+      "from_unit": 2
+    },
+    {
+      "word": "workflow",
+      "from_unit": 2
+    },
+    {
+      "word": "work-life balance",
+      "from_unit": 2
+    },
+    {
+      "word": "caveat",
+      "from_unit": 2
+    },
+    {
+      "word": "tied to",
+      "from_unit": 2
+    },
+    {
+      "word": "compress",
+      "from_unit": 2
+    },
+    {
+      "word": "workload",
+      "from_unit": 2
+    },
+    {
+      "word": "intensify",
+      "from_unit": 2
+    },
+    {
+      "word": "relieve",
+      "from_unit": 2
+    },
+    {
+      "word": "anthropologist",
+      "from_unit": 3
+    },
+    {
+      "word": "pointless",
+      "from_unit": 3
+    },
+    {
+      "word": "thesis",
+      "from_unit": 3
+    },
+    {
+      "word": "strike a chord",
+      "from_unit": 3
+    },
+    {
+      "word": "minority",
+      "from_unit": 3
+    },
+    {
+      "word": "autonomy",
+      "from_unit": 3
+    },
+    {
+      "word": "recognition",
+      "from_unit": 3
+    },
+    {
+      "word": "in this light",
+      "from_unit": 3
+    },
+    {
+      "word": "either way",
+      "from_unit": 3
+    },
+    {
+      "word": "touch a nerve",
+      "from_unit": 3
+    },
+    {
+      "word": "provocative",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Ellipse et substitution",
+      "items": [
+        {
+          "sentence": "Was it a revolution? Probably ___ entirely.",
+          "answer": "not"
+        },
+        {
+          "sentence": "Will the changes last? I hope ___.",
+          "answer": "so"
+        }
+      ]
+    },
+    {
+      "point": "Nuancer des résultats",
+      "items": [
+        {
+          "sentence": "The results come with ___. (réserves)",
+          "answer": "caveats"
+        },
+        {
+          "sentence": "Output is tied ___ hours worked.",
+          "answer": "to"
+        }
+      ]
+    },
+    {
+      "point": "Reformuler",
+      "items": [
+        {
+          "sentence": "Seen in this ___, the problem is the organisation.",
+          "answer": "light"
+        },
+        {
+          "sentence": "___ way, the debate matters. (dans un cas comme dans l'autre)",
+          "answer": "Either"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me what work means to you. Use at least four words from this module.",
+    "Answer questions about your future using so, not and ellipsis.",
+    "Describe the ideal organisation of a working week.",
+    "Should we work less? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "The pandemic prompted many people to rethink their relationship with work."
+    },
+    {
+      "index": 2,
+      "text": "Millions quit or resigned, some without another job lined up, in what became known as the Great Resignation."
+    },
+    {
+      "index": 3,
+      "text": "Burnout among those who had borne the brunt of the crisis played a role, as did a tight labour market that made switching jobs easier."
+    },
+    {
+      "index": 4,
+      "text": "Was it a revolution in values?"
+    },
+    {
+      "index": 5,
+      "text": "Probably not entirely, but expectations undeniably shifted."
+    },
+    {
+      "index": 6,
+      "text": "Employers experimented with hybrid arrangements and, in some cases, four-day week trials."
+    },
+    {
+      "index": 7,
+      "text": "In these trials, staff kept full pay in exchange for a commitment to maintain productivity; companies cut meetings, reorganised workflows and reported better work-life balance."
+    },
+    {
+      "index": 8,
+      "text": "The results come with caveats, since output in many sectors is tied to hours, and compressing the workload could intensify pressure rather than relieve it."
+    },
+    {
+      "index": 9,
+      "text": "Behind these debates lies a deeper question, raised provocatively by an anthropologist who claimed that many jobs are pointless in the eyes of those who do them."
+    },
+    {
+      "index": 10,
+      "text": "His thesis struck a chord, although surveys suggest that only a minority feel this way, and that lack of autonomy or recognition is often to blame."
+    },
+    {
+      "index": 11,
+      "text": "Seen in this light, the problem is less the job than the way it is organised."
+    },
+    {
+      "index": 12,
+      "text": "Either way, the discussion touches a nerve: most of us want our work not only to pay the bills but to mean something."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

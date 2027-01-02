@@ -1,0 +1,239 @@
+{
+  "level": "C1",
+  "module": 12,
+  "module_title_fr": "L'avenir de l'humanité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m12-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Beyond Earth",
+  "theme_fr": "Partir vers les étoiles",
+  "passage": {
+    "title": "Beyond Earth",
+    "text": "In the decades following the Apollo moon landings, space exploration seemed to lose momentum. Today it is experiencing a dramatic revival, driven as much by private companies as by governments. Reusable rockets have slashed the cost of reaching orbit, thousands of satellites now provide internet access from space, and several nations have announced plans to return humans to the Moon. The most ambitious visions go much further. Some entrepreneurs speak openly of establishing a permanent human settlement on Mars, arguing that becoming a 'multiplanetary species' is an insurance policy against catastrophe on Earth. The idea captures the imagination, but it faces enormous obstacles. Mars has a thin atmosphere composed mainly of carbon dioxide, surface temperatures that regularly fall below minus sixty degrees and radiation levels that would pose serious health risks. Reaching it takes around seven months with current technology. Many scientists, while enthusiastic about exploration, doubt that a self-sustaining colony is realistic in the foreseeable future. Others raise ethical objections. Is it right to spend vast sums on space when pressing problems remain unsolved on Earth? Supporters reply that space research has produced countless practical benefits, from weather forecasting to medical imaging, and that satellites are indispensable for monitoring climate change. There are also questions of governance. The 1967 Outer Space Treaty declares that no nation may claim sovereignty over celestial bodies, but it says little about commercial mining or the growing problem of orbital debris. As one astronomer observed, Earth, with all its problems, remains by far the most hospitable planet we know. If space teaches us anything, it may be how precious our home is.",
+    "word_count": 268
+  },
+  "grammar": {
+    "title_fr": "Révision : structures de contraste et d'argumentation",
+    "explanation_fr": "While + adjectif ou participe exprime une concession brève (while enthusiastic about exploration). As much by X as by Y compare deux causes. By far renforce un superlatif. If X teaches us anything, it is… est une structure de conclusion.",
+    "examples_en": [
+      "Many scientists, while enthusiastic about exploration, doubt that a colony is realistic.",
+      "It is driven as much by private companies as by governments.",
+      "Earth remains by far the most hospitable planet we know."
+    ],
+    "tip_fr": "Lose momentum = s'essouffler ; gain momentum = prendre de l'ampleur."
+  },
+  "vocabulary": [
+    {
+      "word": "momentum",
+      "part_of_speech": "n.",
+      "form_in_text": "momentum",
+      "definition_en": "the force that keeps something moving forward",
+      "translation_fr": "élan, dynamique",
+      "example_en": "The campaign is gaining momentum."
+    },
+    {
+      "word": "revival",
+      "part_of_speech": "n.",
+      "form_in_text": "revival",
+      "definition_en": "a return to popularity or activity",
+      "translation_fr": "renouveau, renaissance",
+      "example_en": "The industry is enjoying a revival."
+    },
+    {
+      "word": "reusable",
+      "part_of_speech": "adj.",
+      "form_in_text": "Reusable",
+      "definition_en": "able to be used again",
+      "translation_fr": "réutilisable",
+      "example_en": "Bring a reusable bag."
+    },
+    {
+      "word": "slash",
+      "part_of_speech": "v.",
+      "form_in_text": "slashed",
+      "definition_en": "to reduce greatly",
+      "translation_fr": "réduire fortement",
+      "example_en": "Prices have been slashed."
+    },
+    {
+      "word": "orbit",
+      "part_of_speech": "n.",
+      "form_in_text": "orbit",
+      "definition_en": "the path of an object around a planet",
+      "translation_fr": "orbite",
+      "example_en": "The satellite is in orbit."
+    },
+    {
+      "word": "settlement",
+      "part_of_speech": "n.",
+      "form_in_text": "settlement",
+      "definition_en": "a place where people establish a community",
+      "translation_fr": "implantation, colonie",
+      "example_en": "They built a settlement on the island."
+    },
+    {
+      "word": "insurance policy",
+      "part_of_speech": "n.",
+      "form_in_text": "insurance policy",
+      "definition_en": "protection against a future risk",
+      "translation_fr": "police d'assurance, garantie",
+      "example_en": "Savings are an insurance policy."
+    },
+    {
+      "word": "radiation",
+      "part_of_speech": "n.",
+      "form_in_text": "radiation",
+      "definition_en": "dangerous energy from radioactive sources",
+      "translation_fr": "rayonnement, radiation",
+      "example_en": "Astronauts are exposed to radiation."
+    },
+    {
+      "word": "self-sustaining",
+      "part_of_speech": "adj.",
+      "form_in_text": "self-sustaining",
+      "definition_en": "able to continue without outside help",
+      "translation_fr": "autonome, autosuffisant",
+      "example_en": "The community is self-sustaining."
+    },
+    {
+      "word": "foreseeable",
+      "part_of_speech": "adj.",
+      "form_in_text": "foreseeable",
+      "definition_en": "that can be predicted",
+      "translation_fr": "prévisible",
+      "example_en": "In the foreseeable future, prices will rise."
+    },
+    {
+      "word": "indispensable",
+      "part_of_speech": "adj.",
+      "form_in_text": "indispensable",
+      "definition_en": "absolutely necessary",
+      "translation_fr": "indispensable",
+      "example_en": "Her help was indispensable."
+    },
+    {
+      "word": "governance",
+      "part_of_speech": "n.",
+      "form_in_text": "governance",
+      "definition_en": "the way something is controlled or managed",
+      "translation_fr": "gouvernance",
+      "example_en": "Good governance is essential."
+    },
+    {
+      "word": "celestial",
+      "part_of_speech": "adj.",
+      "form_in_text": "celestial",
+      "definition_en": "related to the sky or space",
+      "translation_fr": "céleste",
+      "example_en": "The Moon is a celestial body."
+    },
+    {
+      "word": "debris",
+      "part_of_speech": "n.",
+      "form_in_text": "debris",
+      "definition_en": "broken pieces left after destruction",
+      "translation_fr": "débris",
+      "example_en": "Space debris is a growing problem."
+    },
+    {
+      "word": "hospitable",
+      "part_of_speech": "adj.",
+      "form_in_text": "hospitable",
+      "definition_en": "providing good conditions for life",
+      "translation_fr": "hospitalier, accueillant",
+      "example_en": "The climate is not very hospitable."
+    }
+  ],
+  "speaking_prompts": [
+    "Would you travel to Mars if you could?",
+    "Build an argument using while + adjective, as much… as and by far.",
+    "Describe a space mission or discovery that fascinates you.",
+    "Is space exploration worth the money? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "In the decades following the Apollo moon landings, space exploration seemed to lose momentum."
+    },
+    {
+      "index": 2,
+      "text": "Today it is experiencing a dramatic revival, driven as much by private companies as by governments."
+    },
+    {
+      "index": 3,
+      "text": "Reusable rockets have slashed the cost of reaching orbit, thousands of satellites now provide internet access from space, and several nations have announced plans to return humans to the Moon."
+    },
+    {
+      "index": 4,
+      "text": "The most ambitious visions go much further."
+    },
+    {
+      "index": 5,
+      "text": "Some entrepreneurs speak openly of establishing a permanent human settlement on Mars, arguing that becoming a 'multiplanetary species' is an insurance policy against catastrophe on Earth."
+    },
+    {
+      "index": 6,
+      "text": "The idea captures the imagination, but it faces enormous obstacles."
+    },
+    {
+      "index": 7,
+      "text": "Mars has a thin atmosphere composed mainly of carbon dioxide, surface temperatures that regularly fall below minus sixty degrees and radiation levels that would pose serious health risks."
+    },
+    {
+      "index": 8,
+      "text": "Reaching it takes around seven months with current technology."
+    },
+    {
+      "index": 9,
+      "text": "Many scientists, while enthusiastic about exploration, doubt that a self-sustaining colony is realistic in the foreseeable future."
+    },
+    {
+      "index": 10,
+      "text": "Others raise ethical objections."
+    },
+    {
+      "index": 11,
+      "text": "Is it right to spend vast sums on space when pressing problems remain unsolved on Earth?"
+    },
+    {
+      "index": 12,
+      "text": "Supporters reply that space research has produced countless practical benefits, from weather forecasting to medical imaging, and that satellites are indispensable for monitoring climate change."
+    },
+    {
+      "index": 13,
+      "text": "There are also questions of governance."
+    },
+    {
+      "index": 14,
+      "text": "The 1967 Outer Space Treaty declares that no nation may claim sovereignty over celestial bodies, but it says little about commercial mining or the growing problem of orbital debris."
+    },
+    {
+      "index": 15,
+      "text": "As one astronomer observed, Earth, with all its problems, remains by far the most hospitable planet we know."
+    },
+    {
+      "index": 16,
+      "text": "If space teaches us anything, it may be how precious our home is."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

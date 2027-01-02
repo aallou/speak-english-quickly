@@ -1,0 +1,267 @@
+{
+  "level": "C1",
+  "module": 12,
+  "module_title_fr": "L'avenir de l'humanité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m12-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "The long view",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "The long view",
+    "text": "What will the future make of us? Thanks to clean water, nutrition and falling child mortality, lifespans have more than doubled, and some billionaires now fund research that aims not merely to treat disease but to slow ageing itself. Even if radical life extension were achieved, it would raise formidable questions, not least whether it would entrench inequality. Many gerontologists argue that extending healthspan matters more than lifespan as such. Space exploration is also enjoying a revival, as reusable rockets have slashed the cost of reaching orbit. Some dream of a self-sustaining settlement on Mars as an insurance policy for humanity, but radiation, cold and distance make that unlikely in the foreseeable future. Satellites, meanwhile, have become indispensable, even as orbital debris raises questions of governance. Earth remains by far the most hospitable world we know. Perhaps the most important question is what we will leave to those who inherit the planet. Our descendants may find some of our habits baffling, and wonder why so many people stood by. Yet countless others tried to change course. Had more of us acted sooner, their world might be easier; whatever they inherit, it will have been shaped choice by choice. If there is one thing we can ask of ourselves, it is this: to think like good ancestors, impatient with injustice and hopeful about what is still possible.",
+    "word_count": 226
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "nutrition",
+      "from_unit": 1
+    },
+    {
+      "word": "mortality",
+      "from_unit": 1
+    },
+    {
+      "word": "lifespan",
+      "from_unit": 1
+    },
+    {
+      "word": "billionaire",
+      "from_unit": 1
+    },
+    {
+      "word": "formidable",
+      "from_unit": 1
+    },
+    {
+      "word": "entrench",
+      "from_unit": 1
+    },
+    {
+      "word": "healthspan",
+      "from_unit": 1
+    },
+    {
+      "word": "as such",
+      "from_unit": 1
+    },
+    {
+      "word": "gerontologist",
+      "from_unit": 1
+    },
+    {
+      "word": "revival",
+      "from_unit": 2
+    },
+    {
+      "word": "reusable",
+      "from_unit": 2
+    },
+    {
+      "word": "slash",
+      "from_unit": 2
+    },
+    {
+      "word": "orbit",
+      "from_unit": 2
+    },
+    {
+      "word": "self-sustaining",
+      "from_unit": 2
+    },
+    {
+      "word": "settlement",
+      "from_unit": 2
+    },
+    {
+      "word": "insurance policy",
+      "from_unit": 2
+    },
+    {
+      "word": "radiation",
+      "from_unit": 2
+    },
+    {
+      "word": "foreseeable",
+      "from_unit": 2
+    },
+    {
+      "word": "indispensable",
+      "from_unit": 2
+    },
+    {
+      "word": "debris",
+      "from_unit": 2
+    },
+    {
+      "word": "governance",
+      "from_unit": 2
+    },
+    {
+      "word": "hospitable",
+      "from_unit": 2
+    },
+    {
+      "word": "make of",
+      "from_unit": 3
+    },
+    {
+      "word": "inherit",
+      "from_unit": 3
+    },
+    {
+      "word": "baffling",
+      "from_unit": 3
+    },
+    {
+      "word": "stand by",
+      "from_unit": 3
+    },
+    {
+      "word": "change course",
+      "from_unit": 3
+    },
+    {
+      "word": "choice by choice",
+      "from_unit": 3
+    },
+    {
+      "word": "ask of",
+      "from_unit": 3
+    },
+    {
+      "word": "ancestor",
+      "from_unit": 3
+    },
+    {
+      "word": "injustice",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Hypothèses soutenues",
+      "items": [
+        {
+          "sentence": "___ ageing to be slowed, society would change.",
+          "answer": "Were"
+        },
+        {
+          "sentence": "Even ___ it were achieved, it would raise questions.",
+          "answer": "if"
+        }
+      ]
+    },
+    {
+      "point": "Contraste et argumentation",
+      "items": [
+        {
+          "sentence": "Many scientists, ___ enthusiastic, doubt it is realistic.",
+          "answer": "while"
+        },
+        {
+          "sentence": "Earth remains ___ far the most hospitable planet.",
+          "answer": "by"
+        }
+      ]
+    },
+    {
+      "point": "Révision C1",
+      "items": [
+        {
+          "sentence": "___ more of us acted sooner, their world might be easier.",
+          "answer": "Had"
+        },
+        {
+          "sentence": "If there is one thing I would ask, it ___ this.",
+          "answer": "is"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me how you imagine the future of humanity. Use at least four words from this module.",
+    "Write a short message to future generations using Had we…, Whatever… and If there is one thing…",
+    "Describe the change you would most like to see in your lifetime.",
+    "Are you optimistic about the future? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "What will the future make of us?"
+    },
+    {
+      "index": 2,
+      "text": "Thanks to clean water, nutrition and falling child mortality, lifespans have more than doubled, and some billionaires now fund research that aims not merely to treat disease but to slow ageing itself."
+    },
+    {
+      "index": 3,
+      "text": "Even if radical life extension were achieved, it would raise formidable questions, not least whether it would entrench inequality."
+    },
+    {
+      "index": 4,
+      "text": "Many gerontologists argue that extending healthspan matters more than lifespan as such."
+    },
+    {
+      "index": 5,
+      "text": "Space exploration is also enjoying a revival, as reusable rockets have slashed the cost of reaching orbit."
+    },
+    {
+      "index": 6,
+      "text": "Some dream of a self-sustaining settlement on Mars as an insurance policy for humanity, but radiation, cold and distance make that unlikely in the foreseeable future."
+    },
+    {
+      "index": 7,
+      "text": "Satellites, meanwhile, have become indispensable, even as orbital debris raises questions of governance."
+    },
+    {
+      "index": 8,
+      "text": "Earth remains by far the most hospitable world we know."
+    },
+    {
+      "index": 9,
+      "text": "Perhaps the most important question is what we will leave to those who inherit the planet."
+    },
+    {
+      "index": 10,
+      "text": "Our descendants may find some of our habits baffling, and wonder why so many people stood by."
+    },
+    {
+      "index": 11,
+      "text": "Yet countless others tried to change course."
+    },
+    {
+      "index": 12,
+      "text": "Had more of us acted sooner, their world might be easier; whatever they inherit, it will have been shaped choice by choice."
+    },
+    {
+      "index": 13,
+      "text": "If there is one thing we can ask of ourselves, it is this: to think like good ancestors, impatient with injustice and hopeful about what is still possible."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

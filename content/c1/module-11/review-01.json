@@ -1,0 +1,279 @@
+{
+  "level": "C1",
+  "module": 11,
+  "module_title_fr": "Voyage et identité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m11-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Where we belong",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Where we belong",
+    "text": "Identity and place are closely linked, yet the connection is rarely simple. Third culture kids, whose upbringings blend the heritage of their parents with that of their host countries, often feel at home nowhere in particular. Many go on to humanitarian or diplomatic careers, but repeated moves can be disorienting, and coming to terms with where they belong may take years. The theory goes that they find kinship mainly with others like themselves. Travel raises its own questions. Residents of popular cities have taken to protesting against overtourism, as day-trippers crowd historic centres and short-term rentals push up rents. The benefits are unevenly distributed, and locals bear the burden. There is no shortage of advice for the conscientious traveller: go off-season, take the train where feasible and travel with humility rather than ticking off sights. Return migration reveals a final paradox. Returnees who go back to their country of origin often bring valuable skills, and some governments court them to reverse the brain drain. But going home is rarely straightforward. The country has changed, and so have they; reverse culture shock is common, and relatives may expect them to slip back into roles they outgrew long ago. Little by little, most find their footing. Perhaps home, in the end, is less a fixed point on a map than something we keep rebuilding wherever we happen to end up.",
+    "word_count": 228
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "upbringing",
+      "from_unit": 1
+    },
+    {
+      "word": "blend",
+      "from_unit": 1
+    },
+    {
+      "word": "host",
+      "from_unit": 1
+    },
+    {
+      "word": "at home",
+      "from_unit": 1
+    },
+    {
+      "word": "go on to",
+      "from_unit": 1
+    },
+    {
+      "word": "humanitarian",
+      "from_unit": 1
+    },
+    {
+      "word": "disorienting",
+      "from_unit": 1
+    },
+    {
+      "word": "come to terms with",
+      "from_unit": 1
+    },
+    {
+      "word": "the theory goes",
+      "from_unit": 1
+    },
+    {
+      "word": "kinship",
+      "from_unit": 1
+    },
+    {
+      "word": "end up",
+      "from_unit": 1
+    },
+    {
+      "word": "take to",
+      "from_unit": 2
+    },
+    {
+      "word": "overtourism",
+      "from_unit": 2
+    },
+    {
+      "word": "day-tripper",
+      "from_unit": 2
+    },
+    {
+      "word": "short-term rental",
+      "from_unit": 2
+    },
+    {
+      "word": "unevenly",
+      "from_unit": 2
+    },
+    {
+      "word": "burden",
+      "from_unit": 2
+    },
+    {
+      "word": "conscientious",
+      "from_unit": 2
+    },
+    {
+      "word": "off-season",
+      "from_unit": 2
+    },
+    {
+      "word": "feasible",
+      "from_unit": 2
+    },
+    {
+      "word": "humility",
+      "from_unit": 2
+    },
+    {
+      "word": "tick off",
+      "from_unit": 2
+    },
+    {
+      "word": "return migration",
+      "from_unit": 3
+    },
+    {
+      "word": "returnee",
+      "from_unit": 3
+    },
+    {
+      "word": "country of origin",
+      "from_unit": 3
+    },
+    {
+      "word": "court",
+      "from_unit": 3
+    },
+    {
+      "word": "brain drain",
+      "from_unit": 3
+    },
+    {
+      "word": "straightforward",
+      "from_unit": 3
+    },
+    {
+      "word": "reverse culture shock",
+      "from_unit": 3
+    },
+    {
+      "word": "slip back into",
+      "from_unit": 3
+    },
+    {
+      "word": "outgrow",
+      "from_unit": 3
+    },
+    {
+      "word": "find your footing",
+      "from_unit": 3
+    },
+    {
+      "word": "happen to",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Expressions idiomatiques",
+      "items": [
+        {
+          "sentence": "She finally came to ___ with her past.",
+          "answer": "terms"
+        },
+        {
+          "sentence": "Many go ___ to humanitarian careers.",
+          "answer": "on"
+        }
+      ]
+    },
+    {
+      "point": "Emphase et nuance",
+      "items": [
+        {
+          "sentence": "Residents have taken ___ protesting.",
+          "answer": "to"
+        },
+        {
+          "sentence": "There is no ___ of advice. (ne manquent pas)",
+          "answer": "shortage"
+        }
+      ]
+    },
+    {
+      "point": "Ellipse et inversion",
+      "items": [
+        {
+          "sentence": "The country has changed, and so ___ they.",
+          "answer": "have"
+        },
+        {
+          "sentence": "Going home is rarely as straightforward ___ it sounds.",
+          "answer": "as"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a place that shaped your identity. Use at least four words from this module.",
+    "Describe how you have changed over the years using and so have…, end up and go on to.",
+    "Describe a journey that made you feel like an outsider.",
+    "Is it possible to belong to more than one place? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Identity and place are closely linked, yet the connection is rarely simple."
+    },
+    {
+      "index": 2,
+      "text": "Third culture kids, whose upbringings blend the heritage of their parents with that of their host countries, often feel at home nowhere in particular."
+    },
+    {
+      "index": 3,
+      "text": "Many go on to humanitarian or diplomatic careers, but repeated moves can be disorienting, and coming to terms with where they belong may take years."
+    },
+    {
+      "index": 4,
+      "text": "The theory goes that they find kinship mainly with others like themselves."
+    },
+    {
+      "index": 5,
+      "text": "Travel raises its own questions."
+    },
+    {
+      "index": 6,
+      "text": "Residents of popular cities have taken to protesting against overtourism, as day-trippers crowd historic centres and short-term rentals push up rents."
+    },
+    {
+      "index": 7,
+      "text": "The benefits are unevenly distributed, and locals bear the burden."
+    },
+    {
+      "index": 8,
+      "text": "There is no shortage of advice for the conscientious traveller: go off-season, take the train where feasible and travel with humility rather than ticking off sights."
+    },
+    {
+      "index": 9,
+      "text": "Return migration reveals a final paradox."
+    },
+    {
+      "index": 10,
+      "text": "Returnees who go back to their country of origin often bring valuable skills, and some governments court them to reverse the brain drain."
+    },
+    {
+      "index": 11,
+      "text": "But going home is rarely straightforward."
+    },
+    {
+      "index": 12,
+      "text": "The country has changed, and so have they; reverse culture shock is common, and relatives may expect them to slip back into roles they outgrew long ago."
+    },
+    {
+      "index": 13,
+      "text": "Little by little, most find their footing."
+    },
+    {
+      "index": 14,
+      "text": "Perhaps home, in the end, is less a fixed point on a map than something we keep rebuilding wherever we happen to end up."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

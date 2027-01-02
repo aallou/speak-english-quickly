@@ -1,0 +1,235 @@
+{
+  "level": "C1",
+  "module": 3,
+  "module_title_fr": "Science et éthique",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m03-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "Editing the human genome",
+  "theme_fr": "Modifier le vivant",
+  "passage": {
+    "title": "Editing the human genome",
+    "text": "In November 2018, a Chinese scientist named He Jiankui announced that he had helped create the world's first genetically edited babies. Twin girls, he claimed, had been born with a modified gene intended to make them resistant to HIV. The announcement provoked almost universal condemnation from the scientific community. He was subsequently sentenced to three years in prison for illegal medical practice, and the episode is widely believed to have set back public trust in gene editing by years. The technique he used, known as CRISPR, is thought to be one of the most significant scientific breakthroughs of the century. It allows researchers to cut and modify DNA with unprecedented precision and at relatively low cost. Its applications are already transforming medicine: in 2023, regulators in the United Kingdom and the United States approved the first CRISPR-based therapy, designed to treat sickle cell disease by editing patients' own blood cells. The crucial distinction, most ethicists argue, lies between editing the cells of an individual patient, whose changes die with them, and editing embryos, whose modifications would be passed on to future generations. The latter raises profound questions. Who would decide which traits count as defects? Could wealthy parents eventually purchase advantages for their children, deepening existing inequalities? And how could we obtain the consent of people not yet born? Some scientists argue that a permanent ban would be unjustified if editing could prevent devastating inherited diseases. Others call for a global moratorium until a broad social consensus has been reached. For now, the case of He Jiankui serves as a warning of how quickly technical capability can outrun ethical agreement.",
+    "word_count": 270
+  },
+  "grammar": {
+    "title_fr": "Le passif de rapport avec l'infinitif passé",
+    "explanation_fr": "Pour rapporter une opinion générale de façon impersonnelle : sujet + is believed / thought / said / known + to + base verbale (présent) ou to have + participe passé (passé). C'est le style des médias et des écrits scientifiques.",
+    "examples_en": [
+      "The episode is widely believed to have set back public trust.",
+      "CRISPR is thought to be one of the most significant breakthroughs.",
+      "He is said to have acted alone."
+    ],
+    "tip_fr": "Forme équivalente : It is widely believed that the episode set back public trust."
+  },
+  "vocabulary": [
+    {
+      "word": "genetically",
+      "part_of_speech": "adv.",
+      "form_in_text": "genetically",
+      "definition_en": "related to genes",
+      "translation_fr": "génétiquement",
+      "example_en": "These crops are genetically modified."
+    },
+    {
+      "word": "modified",
+      "part_of_speech": "adj.",
+      "form_in_text": "modified",
+      "definition_en": "changed slightly",
+      "translation_fr": "modifié",
+      "example_en": "The car has a modified engine."
+    },
+    {
+      "word": "resistant",
+      "part_of_speech": "adj.",
+      "form_in_text": "resistant",
+      "definition_en": "not affected or harmed by something",
+      "translation_fr": "résistant",
+      "example_en": "This plant is resistant to disease."
+    },
+    {
+      "word": "condemnation",
+      "part_of_speech": "n.",
+      "form_in_text": "condemnation",
+      "definition_en": "strong public criticism",
+      "translation_fr": "condamnation",
+      "example_en": "The attack drew international condemnation."
+    },
+    {
+      "word": "set back",
+      "part_of_speech": "v.",
+      "form_in_text": "set back",
+      "definition_en": "to delay progress",
+      "translation_fr": "retarder, faire reculer",
+      "example_en": "The scandal set back the project by years."
+    },
+    {
+      "word": "breakthrough",
+      "part_of_speech": "n.",
+      "form_in_text": "breakthroughs",
+      "definition_en": "an important discovery",
+      "translation_fr": "percée, avancée",
+      "example_en": "Scientists made a major breakthrough."
+    },
+    {
+      "word": "unprecedented",
+      "part_of_speech": "adj.",
+      "form_in_text": "unprecedented",
+      "definition_en": "never happened before",
+      "translation_fr": "sans précédent",
+      "example_en": "The crisis is unprecedented."
+    },
+    {
+      "word": "therapy",
+      "part_of_speech": "n.",
+      "form_in_text": "therapy",
+      "definition_en": "a treatment for illness",
+      "translation_fr": "thérapie, traitement",
+      "example_en": "The new therapy works well."
+    },
+    {
+      "word": "ethicist",
+      "part_of_speech": "n.",
+      "form_in_text": "ethicists",
+      "definition_en": "an expert in moral questions",
+      "translation_fr": "spécialiste de l'éthique",
+      "example_en": "Ethicists have raised concerns."
+    },
+    {
+      "word": "embryo",
+      "part_of_speech": "n.",
+      "form_in_text": "embryos",
+      "definition_en": "a very early stage of human development",
+      "translation_fr": "embryon",
+      "example_en": "The embryos were tested for disease."
+    },
+    {
+      "word": "trait",
+      "part_of_speech": "n.",
+      "form_in_text": "traits",
+      "definition_en": "a characteristic",
+      "translation_fr": "trait, caractéristique",
+      "example_en": "Patience is one of her best traits."
+    },
+    {
+      "word": "consent",
+      "part_of_speech": "n.",
+      "form_in_text": "consent",
+      "definition_en": "permission",
+      "translation_fr": "consentement",
+      "example_en": "You need the patient's consent."
+    },
+    {
+      "word": "inherited",
+      "part_of_speech": "adj.",
+      "form_in_text": "inherited",
+      "definition_en": "passed from parents to children",
+      "translation_fr": "héréditaire",
+      "example_en": "It's an inherited disease."
+    },
+    {
+      "word": "moratorium",
+      "part_of_speech": "n.",
+      "form_in_text": "moratorium",
+      "definition_en": "an official temporary stop",
+      "translation_fr": "moratoire",
+      "example_en": "There is a moratorium on fishing."
+    },
+    {
+      "word": "outrun",
+      "part_of_speech": "v.",
+      "form_in_text": "outrun",
+      "definition_en": "to develop faster than",
+      "translation_fr": "dépasser, devancer",
+      "example_en": "Technology has outrun the law."
+    }
+  ],
+  "speaking_prompts": [
+    "Would you accept gene editing to prevent a serious disease in your child?",
+    "Report three facts using is believed to, is thought to have and is said to.",
+    "Describe a scientific discovery that changed the world.",
+    "Should editing human embryos be banned? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "In November 2018, a Chinese scientist named He Jiankui announced that he had helped create the world's first genetically edited babies."
+    },
+    {
+      "index": 2,
+      "text": "Twin girls, he claimed, had been born with a modified gene intended to make them resistant to HIV."
+    },
+    {
+      "index": 3,
+      "text": "The announcement provoked almost universal condemnation from the scientific community."
+    },
+    {
+      "index": 4,
+      "text": "He was subsequently sentenced to three years in prison for illegal medical practice, and the episode is widely believed to have set back public trust in gene editing by years."
+    },
+    {
+      "index": 5,
+      "text": "The technique he used, known as CRISPR, is thought to be one of the most significant scientific breakthroughs of the century."
+    },
+    {
+      "index": 6,
+      "text": "It allows researchers to cut and modify DNA with unprecedented precision and at relatively low cost."
+    },
+    {
+      "index": 7,
+      "text": "Its applications are already transforming medicine: in 2023, regulators in the United Kingdom and the United States approved the first CRISPR-based therapy, designed to treat sickle cell disease by editing patients' own blood cells."
+    },
+    {
+      "index": 8,
+      "text": "The crucial distinction, most ethicists argue, lies between editing the cells of an individual patient, whose changes die with them, and editing embryos, whose modifications would be passed on to future generations."
+    },
+    {
+      "index": 9,
+      "text": "The latter raises profound questions."
+    },
+    {
+      "index": 10,
+      "text": "Who would decide which traits count as defects?"
+    },
+    {
+      "index": 11,
+      "text": "Could wealthy parents eventually purchase advantages for their children, deepening existing inequalities?"
+    },
+    {
+      "index": 12,
+      "text": "And how could we obtain the consent of people not yet born?"
+    },
+    {
+      "index": 13,
+      "text": "Some scientists argue that a permanent ban would be unjustified if editing could prevent devastating inherited diseases."
+    },
+    {
+      "index": 14,
+      "text": "Others call for a global moratorium until a broad social consensus has been reached."
+    },
+    {
+      "index": 15,
+      "text": "For now, the case of He Jiankui serves as a warning of how quickly technical capability can outrun ethical agreement."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

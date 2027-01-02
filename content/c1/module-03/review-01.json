@@ -1,0 +1,267 @@
+{
+  "level": "C1",
+  "module": 3,
+  "module_title_fr": "Science et éthique",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m03-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Progress and its limits",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Progress and its limits",
+    "text": "Scientific progress raises questions that science alone cannot answer. Gene editing is believed to be one of the great breakthroughs of our time, offering unprecedented therapies for inherited diseases. Yet the scandal of the first edited babies drew universal condemnation and is thought to have set back public trust. Editing embryos would modify traits for future generations who cannot give consent, which is why some ethicists call for a moratorium until technical capability no longer outruns ethical agreement. Science must also be able to correct itself. Many celebrated findings in psychology have been called into question because researchers could not replicate them. The causes are well understood, if not easily solved: they stem from incentives that reward surprising results. None of this implies fraud, and the response, from larger samples to registered reports, has been vigorous. Far from being an embarrassment, the crisis shows that science, unlike dogma, can correct its mistakes. Finally, animal research has contributed to countless medical advances, but the suffering it inflicts and the fact that results often fail to translate to humans have prompted efforts to replace animals wherever possible. Organoids grown from stem cells and devices that mimic human organs are increasingly validated alternatives. Change will not happen overnight. Much as it has served medicine, though, few would mourn the end of animal testing. In each case, the same lesson applies: what we can do is not the same as what we should do.",
+    "word_count": 240
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "breakthrough",
+      "from_unit": 1
+    },
+    {
+      "word": "unprecedented",
+      "from_unit": 1
+    },
+    {
+      "word": "therapy",
+      "from_unit": 1
+    },
+    {
+      "word": "inherited",
+      "from_unit": 1
+    },
+    {
+      "word": "condemnation",
+      "from_unit": 1
+    },
+    {
+      "word": "set back",
+      "from_unit": 1
+    },
+    {
+      "word": "modify",
+      "from_unit": 1
+    },
+    {
+      "word": "trait",
+      "from_unit": 1
+    },
+    {
+      "word": "consent",
+      "from_unit": 1
+    },
+    {
+      "word": "ethicist",
+      "from_unit": 1
+    },
+    {
+      "word": "moratorium",
+      "from_unit": 1
+    },
+    {
+      "word": "outrun",
+      "from_unit": 1
+    },
+    {
+      "word": "celebrated",
+      "from_unit": 2
+    },
+    {
+      "word": "call into question",
+      "from_unit": 2
+    },
+    {
+      "word": "replicate",
+      "from_unit": 2
+    },
+    {
+      "word": "stem from",
+      "from_unit": 2
+    },
+    {
+      "word": "incentive",
+      "from_unit": 2
+    },
+    {
+      "word": "vigorous",
+      "from_unit": 2
+    },
+    {
+      "word": "registered report",
+      "from_unit": 2
+    },
+    {
+      "word": "embarrassment",
+      "from_unit": 2
+    },
+    {
+      "word": "dogma",
+      "from_unit": 2
+    },
+    {
+      "word": "countless",
+      "from_unit": 3
+    },
+    {
+      "word": "inflict",
+      "from_unit": 3
+    },
+    {
+      "word": "translate",
+      "from_unit": 3
+    },
+    {
+      "word": "organoid",
+      "from_unit": 3
+    },
+    {
+      "word": "stem cell",
+      "from_unit": 3
+    },
+    {
+      "word": "mimic",
+      "from_unit": 3
+    },
+    {
+      "word": "validated",
+      "from_unit": 3
+    },
+    {
+      "word": "overnight",
+      "from_unit": 3
+    },
+    {
+      "word": "much as",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Passif de rapport",
+      "items": [
+        {
+          "sentence": "People think the scandal set back trust. → The scandal is thought ___ set back trust.",
+          "answer": "to have"
+        },
+        {
+          "sentence": "People believe it is a breakthrough. → It is believed ___ a breakthrough.",
+          "answer": "to be"
+        }
+      ]
+    },
+    {
+      "point": "Nuances",
+      "items": [
+        {
+          "sentence": "The causes are understood, if ___ easily solved.",
+          "answer": "not"
+        },
+        {
+          "sentence": "The problems ___ from incentives. (proviennent)",
+          "answer": "stem"
+        }
+      ]
+    },
+    {
+      "point": "Much as et wherever possible",
+      "items": [
+        {
+          "sentence": "___ as it has served medicine, few would mourn it.",
+          "answer": "Much"
+        },
+        {
+          "sentence": "Replace animals ___ possible.",
+          "answer": "wherever"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a scientific debate you find important. Use at least four words from this module.",
+    "Report a scientific claim using is believed to and is said to have.",
+    "Describe a limit you think science should not cross.",
+    "Should scientists or citizens decide what research is allowed? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Scientific progress raises questions that science alone cannot answer."
+    },
+    {
+      "index": 2,
+      "text": "Gene editing is believed to be one of the great breakthroughs of our time, offering unprecedented therapies for inherited diseases."
+    },
+    {
+      "index": 3,
+      "text": "Yet the scandal of the first edited babies drew universal condemnation and is thought to have set back public trust."
+    },
+    {
+      "index": 4,
+      "text": "Editing embryos would modify traits for future generations who cannot give consent, which is why some ethicists call for a moratorium until technical capability no longer outruns ethical agreement."
+    },
+    {
+      "index": 5,
+      "text": "Science must also be able to correct itself."
+    },
+    {
+      "index": 6,
+      "text": "Many celebrated findings in psychology have been called into question because researchers could not replicate them."
+    },
+    {
+      "index": 7,
+      "text": "The causes are well understood, if not easily solved: they stem from incentives that reward surprising results."
+    },
+    {
+      "index": 8,
+      "text": "None of this implies fraud, and the response, from larger samples to registered reports, has been vigorous."
+    },
+    {
+      "index": 9,
+      "text": "Far from being an embarrassment, the crisis shows that science, unlike dogma, can correct its mistakes."
+    },
+    {
+      "index": 10,
+      "text": "Finally, animal research has contributed to countless medical advances, but the suffering it inflicts and the fact that results often fail to translate to humans have prompted efforts to replace animals wherever possible."
+    },
+    {
+      "index": 11,
+      "text": "Organoids grown from stem cells and devices that mimic human organs are increasingly validated alternatives."
+    },
+    {
+      "index": 12,
+      "text": "Change will not happen overnight."
+    },
+    {
+      "index": 13,
+      "text": "Much as it has served medicine, though, few would mourn the end of animal testing."
+    },
+    {
+      "index": 14,
+      "text": "In each case, the same lesson applies: what we can do is not the same as what we should do."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

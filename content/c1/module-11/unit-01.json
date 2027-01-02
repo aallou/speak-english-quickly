@@ -1,0 +1,239 @@
+{
+  "level": "C1",
+  "module": 11,
+  "module_title_fr": "Voyage et identité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m11-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "Third culture kids",
+  "theme_fr": "Grandir entre plusieurs cultures",
+  "passage": {
+    "title": "Third culture kids",
+    "text": "Ask Maya where she is from and she will hesitate. Born in Lebanon to a Lebanese father and a Danish mother, she spent her childhood in Singapore, Kenya and Switzerland, moving every few years as her parents' jobs with international organisations dictated. By the time she went to university in Canada, she spoke four languages and had friends on every continent, yet she felt at home nowhere in particular. Maya is what sociologists call a 'third culture kid', a term coined in the 1950s by the researcher Ruth Hill Useem to describe children who grow up in a culture different from that of their parents. Such children, the theory goes, build a 'third culture' of their own, blending elements of their heritage and their host countries, and often feel the deepest kinship with others who have had similar upbringings. The advantages are considerable. Third culture kids tend to be adaptable, linguistically gifted and unusually open to difference. Many go on to careers in diplomacy, international business or humanitarian work. Yet there are hidden costs. Repeated moves can mean repeated losses of friends, schools and familiar places, losses that are rarely acknowledged as grief. Returning to a 'home' country can be especially disorienting, since they may look like they belong while feeling like outsiders. Some report a restlessness in adulthood, an urge to move on every few years. Maya has come to terms with her answer. 'I used to envy people who could name one place,' she says. 'Now I think home isn't a place. It's the people you carry with you, wherever you end up.'",
+    "word_count": 265
+  },
+  "grammar": {
+    "title_fr": "Les expressions idiomatiques et verbes à particule avancés",
+    "explanation_fr": "Le niveau C1 demande de maîtriser des expressions figées : come to terms with (accepter), go on to (finir par, ensuite), end up (se retrouver), move on (passer à autre chose, repartir), feel at home (se sentir chez soi). The theory goes introduit une théorie rapportée.",
+    "examples_en": [
+      "Maya has come to terms with her answer.",
+      "Many go on to careers in diplomacy.",
+      "It's the people you carry with you, wherever you end up."
+    ],
+    "tip_fr": "Go on + -ing = continuer à faire ; go on to + base verbale = faire ensuite."
+  },
+  "vocabulary": [
+    {
+      "word": "dictate",
+      "part_of_speech": "v.",
+      "form_in_text": "dictated",
+      "definition_en": "to decide or control",
+      "translation_fr": "dicter, imposer",
+      "example_en": "The weather will dictate our plans."
+    },
+    {
+      "word": "at home",
+      "part_of_speech": "expr.",
+      "form_in_text": "at home",
+      "definition_en": "comfortable, relaxed",
+      "translation_fr": "chez soi, à l'aise",
+      "example_en": "I feel at home in this city."
+    },
+    {
+      "word": "coin",
+      "part_of_speech": "v.",
+      "form_in_text": "coined",
+      "definition_en": "to invent a new word or phrase",
+      "translation_fr": "forger, inventer",
+      "example_en": "Who coined the term 'internet'?"
+    },
+    {
+      "word": "the theory goes",
+      "part_of_speech": "expr.",
+      "form_in_text": "the theory goes",
+      "definition_en": "according to the theory",
+      "translation_fr": "selon la théorie",
+      "example_en": "The theory goes that stress causes illness."
+    },
+    {
+      "word": "blend",
+      "part_of_speech": "v.",
+      "form_in_text": "blending",
+      "definition_en": "to mix together",
+      "translation_fr": "mélanger",
+      "example_en": "The music blends jazz and rock."
+    },
+    {
+      "word": "host",
+      "part_of_speech": "adj.",
+      "form_in_text": "host",
+      "definition_en": "receiving visitors or immigrants",
+      "translation_fr": "d'accueil",
+      "example_en": "The host country provided support."
+    },
+    {
+      "word": "kinship",
+      "part_of_speech": "n.",
+      "form_in_text": "kinship",
+      "definition_en": "a feeling of being close to others",
+      "translation_fr": "parenté, affinité",
+      "example_en": "She felt a kinship with other immigrants."
+    },
+    {
+      "word": "upbringing",
+      "part_of_speech": "n.",
+      "form_in_text": "upbringings",
+      "definition_en": "the way a child is raised",
+      "translation_fr": "éducation",
+      "example_en": "He had a strict upbringing."
+    },
+    {
+      "word": "linguistically",
+      "part_of_speech": "adv.",
+      "form_in_text": "linguistically",
+      "definition_en": "related to language",
+      "translation_fr": "linguistiquement",
+      "example_en": "She's linguistically gifted."
+    },
+    {
+      "word": "go on to",
+      "part_of_speech": "v.",
+      "form_in_text": "go on to",
+      "definition_en": "to do something next",
+      "translation_fr": "finir par, ensuite",
+      "example_en": "She went on to become a doctor."
+    },
+    {
+      "word": "humanitarian",
+      "part_of_speech": "adj.",
+      "form_in_text": "humanitarian",
+      "definition_en": "helping people who suffer",
+      "translation_fr": "humanitaire",
+      "example_en": "He works for a humanitarian organisation."
+    },
+    {
+      "word": "disorienting",
+      "part_of_speech": "adj.",
+      "form_in_text": "disorienting",
+      "definition_en": "making you confused about where you are",
+      "translation_fr": "déroutant",
+      "example_en": "The new city was disorienting."
+    },
+    {
+      "word": "restlessness",
+      "part_of_speech": "n.",
+      "form_in_text": "restlessness",
+      "definition_en": "inability to stay still or settled",
+      "translation_fr": "agitation, impatience",
+      "example_en": "She felt a growing restlessness."
+    },
+    {
+      "word": "come to terms with",
+      "part_of_speech": "v.",
+      "form_in_text": "come to terms with",
+      "definition_en": "to accept something difficult",
+      "translation_fr": "accepter, se faire à",
+      "example_en": "He came to terms with his illness."
+    },
+    {
+      "word": "end up",
+      "part_of_speech": "v.",
+      "form_in_text": "end up",
+      "definition_en": "to finally be in a place or situation",
+      "translation_fr": "finir par se retrouver",
+      "example_en": "We ended up in a small village."
+    }
+  ],
+  "speaking_prompts": [
+    "Where do you feel most at home?",
+    "Tell your life story using go on to, end up and come to terms with.",
+    "Describe someone you know who grew up between cultures.",
+    "Is it an advantage to grow up in several countries? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Ask Maya where she is from and she will hesitate."
+    },
+    {
+      "index": 2,
+      "text": "Born in Lebanon to a Lebanese father and a Danish mother, she spent her childhood in Singapore, Kenya and Switzerland, moving every few years as her parents' jobs with international organisations dictated."
+    },
+    {
+      "index": 3,
+      "text": "By the time she went to university in Canada, she spoke four languages and had friends on every continent, yet she felt at home nowhere in particular."
+    },
+    {
+      "index": 4,
+      "text": "Maya is what sociologists call a 'third culture kid', a term coined in the 1950s by the researcher Ruth Hill Useem to describe children who grow up in a culture different from that of their parents."
+    },
+    {
+      "index": 5,
+      "text": "Such children, the theory goes, build a 'third culture' of their own, blending elements of their heritage and their host countries, and often feel the deepest kinship with others who have had similar upbringings."
+    },
+    {
+      "index": 6,
+      "text": "The advantages are considerable."
+    },
+    {
+      "index": 7,
+      "text": "Third culture kids tend to be adaptable, linguistically gifted and unusually open to difference."
+    },
+    {
+      "index": 8,
+      "text": "Many go on to careers in diplomacy, international business or humanitarian work."
+    },
+    {
+      "index": 9,
+      "text": "Yet there are hidden costs."
+    },
+    {
+      "index": 10,
+      "text": "Repeated moves can mean repeated losses of friends, schools and familiar places, losses that are rarely acknowledged as grief."
+    },
+    {
+      "index": 11,
+      "text": "Returning to a 'home' country can be especially disorienting, since they may look like they belong while feeling like outsiders."
+    },
+    {
+      "index": 12,
+      "text": "Some report a restlessness in adulthood, an urge to move on every few years."
+    },
+    {
+      "index": 13,
+      "text": "Maya has come to terms with her answer."
+    },
+    {
+      "index": 14,
+      "text": "'I used to envy people who could name one place,' she says."
+    },
+    {
+      "index": 15,
+      "text": "'Now I think home isn't a place."
+    },
+    {
+      "index": 16,
+      "text": "It's the people you carry with you, wherever you end up.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

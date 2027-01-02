@@ -1,0 +1,235 @@
+{
+  "level": "C1",
+  "module": 1,
+  "module_title_fr": "Langage et pensée",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m01-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Plain English",
+  "theme_fr": "Écrire simplement",
+  "passage": {
+    "title": "Plain English",
+    "text": "A letter from a tax office, a mobile phone contract, the instructions for a new medicine: few things are more frustrating than an official document that seems designed to be misunderstood. Faced with sentences of sixty words, double negatives and unexplained jargon, many readers simply give up. The consequences are far from trivial. People miss deadlines, sign agreements they do not understand and take medication incorrectly. It is precisely this problem that the plain language movement sets out to tackle. Its principles are disarmingly simple: use everyday words, keep sentences short, prefer the active voice, address the reader directly and put the most important information first. Several governments have adopted them as official policy. In the United States, a 2010 law requires federal agencies to write public documents in plain language, and Sweden has had dedicated language experts reviewing official texts for decades. The results can be dramatic. When one British local authority rewrote its reminder letters for unpaid taxes, the number of people paying on time rose substantially, and the volume of angry phone calls fell. Not everyone welcomes the trend. Some lawyers argue that legal precision sometimes requires complex wording, and that simplification risks introducing ambiguity. Plain language advocates counter that clarity and precision are not opposites; much legal complexity, they claim, reflects habit rather than necessity. There is also a question of respect. Writing clearly, as one campaigner points out, is not about 'dumbing down' but about treating readers as intelligent adults with better things to do than decode bureaucratic prose.",
+    "word_count": 254
+  },
+  "grammar": {
+    "title_fr": "Les phrases clivées avancées et la mise en relief",
+    "explanation_fr": "It is precisely… that et It is… that permettent de cibler un élément. Far from + adjectif nie avec force (« loin d'être »). Not everyone… introduit une opinion divergente avec nuance. Counter that signifie « rétorquer que ».",
+    "examples_en": [
+      "It is precisely this problem that the movement sets out to tackle.",
+      "The consequences are far from trivial.",
+      "Advocates counter that clarity and precision are not opposites."
+    ],
+    "tip_fr": "Autres verbes pour rapporter un argument : contend, maintain, concede, acknowledge."
+  },
+  "vocabulary": [
+    {
+      "word": "jargon",
+      "part_of_speech": "n.",
+      "form_in_text": "jargon",
+      "definition_en": "special words used by a group, hard for others",
+      "translation_fr": "jargon",
+      "example_en": "The report is full of technical jargon."
+    },
+    {
+      "word": "trivial",
+      "part_of_speech": "adj.",
+      "form_in_text": "trivial",
+      "definition_en": "not important",
+      "translation_fr": "insignifiant",
+      "example_en": "It's a trivial problem."
+    },
+    {
+      "word": "deadline",
+      "part_of_speech": "n.",
+      "form_in_text": "deadlines",
+      "definition_en": "a time by which something must be done",
+      "translation_fr": "date limite",
+      "example_en": "The deadline is Friday."
+    },
+    {
+      "word": "set out to",
+      "part_of_speech": "v.",
+      "form_in_text": "sets out to",
+      "definition_en": "to begin with a particular aim",
+      "translation_fr": "entreprendre de",
+      "example_en": "The book sets out to explain the crisis."
+    },
+    {
+      "word": "tackle",
+      "part_of_speech": "v.",
+      "form_in_text": "tackle",
+      "definition_en": "to deal with a problem",
+      "translation_fr": "s'attaquer à",
+      "example_en": "We need to tackle climate change."
+    },
+    {
+      "word": "disarmingly",
+      "part_of_speech": "adv.",
+      "form_in_text": "disarmingly",
+      "definition_en": "in a way that reduces criticism",
+      "translation_fr": "d'une manière désarmante",
+      "example_en": "He was disarmingly honest."
+    },
+    {
+      "word": "federal",
+      "part_of_speech": "adj.",
+      "form_in_text": "federal",
+      "definition_en": "related to the national government",
+      "translation_fr": "fédéral",
+      "example_en": "It's a federal law."
+    },
+    {
+      "word": "substantially",
+      "part_of_speech": "adv.",
+      "form_in_text": "substantially",
+      "definition_en": "considerably",
+      "translation_fr": "considérablement",
+      "example_en": "Costs have risen substantially."
+    },
+    {
+      "word": "precision",
+      "part_of_speech": "n.",
+      "form_in_text": "precision",
+      "definition_en": "exactness",
+      "translation_fr": "précision",
+      "example_en": "The job requires great precision."
+    },
+    {
+      "word": "ambiguity",
+      "part_of_speech": "n.",
+      "form_in_text": "ambiguity",
+      "definition_en": "the possibility of more than one meaning",
+      "translation_fr": "ambiguïté",
+      "example_en": "The contract contains some ambiguity."
+    },
+    {
+      "word": "counter",
+      "part_of_speech": "v.",
+      "form_in_text": "counter",
+      "definition_en": "to reply to criticism with an argument",
+      "translation_fr": "rétorquer",
+      "example_en": "She countered that the plan was too expensive."
+    },
+    {
+      "word": "clarity",
+      "part_of_speech": "n.",
+      "form_in_text": "clarity",
+      "definition_en": "the quality of being clear",
+      "translation_fr": "clarté",
+      "example_en": "Write with clarity."
+    },
+    {
+      "word": "dumb down",
+      "part_of_speech": "v.",
+      "form_in_text": "dumbing down",
+      "definition_en": "to make something too simple",
+      "translation_fr": "niveler par le bas",
+      "example_en": "TV news is being dumbed down."
+    },
+    {
+      "word": "decode",
+      "part_of_speech": "v.",
+      "form_in_text": "decode",
+      "definition_en": "to understand something difficult",
+      "translation_fr": "déchiffrer",
+      "example_en": "It's hard to decode his handwriting."
+    },
+    {
+      "word": "bureaucratic",
+      "part_of_speech": "adj.",
+      "form_in_text": "bureaucratic",
+      "definition_en": "involving complicated official rules",
+      "translation_fr": "bureaucratique",
+      "example_en": "The process is very bureaucratic."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever struggled to understand an official document?",
+    "Rewrite a complicated sentence in plain English, then emphasise a point with It is precisely… that.",
+    "Describe a text that impressed you by its clarity.",
+    "Should all official documents be written in plain language? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "A letter from a tax office, a mobile phone contract, the instructions for a new medicine: few things are more frustrating than an official document that seems designed to be misunderstood."
+    },
+    {
+      "index": 2,
+      "text": "Faced with sentences of sixty words, double negatives and unexplained jargon, many readers simply give up."
+    },
+    {
+      "index": 3,
+      "text": "The consequences are far from trivial."
+    },
+    {
+      "index": 4,
+      "text": "People miss deadlines, sign agreements they do not understand and take medication incorrectly."
+    },
+    {
+      "index": 5,
+      "text": "It is precisely this problem that the plain language movement sets out to tackle."
+    },
+    {
+      "index": 6,
+      "text": "Its principles are disarmingly simple: use everyday words, keep sentences short, prefer the active voice, address the reader directly and put the most important information first."
+    },
+    {
+      "index": 7,
+      "text": "Several governments have adopted them as official policy."
+    },
+    {
+      "index": 8,
+      "text": "In the United States, a 2010 law requires federal agencies to write public documents in plain language, and Sweden has had dedicated language experts reviewing official texts for decades."
+    },
+    {
+      "index": 9,
+      "text": "The results can be dramatic."
+    },
+    {
+      "index": 10,
+      "text": "When one British local authority rewrote its reminder letters for unpaid taxes, the number of people paying on time rose substantially, and the volume of angry phone calls fell."
+    },
+    {
+      "index": 11,
+      "text": "Not everyone welcomes the trend."
+    },
+    {
+      "index": 12,
+      "text": "Some lawyers argue that legal precision sometimes requires complex wording, and that simplification risks introducing ambiguity."
+    },
+    {
+      "index": 13,
+      "text": "Plain language advocates counter that clarity and precision are not opposites; much legal complexity, they claim, reflects habit rather than necessity."
+    },
+    {
+      "index": 14,
+      "text": "There is also a question of respect."
+    },
+    {
+      "index": 15,
+      "text": "Writing clearly, as one campaigner points out, is not about 'dumbing down' but about treating readers as intelligent adults with better things to do than decode bureaucratic prose."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

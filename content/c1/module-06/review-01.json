@@ -1,0 +1,279 @@
+{
+  "level": "C1",
+  "module": 6,
+  "module_title_fr": "Santé publique",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m06-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Health is public",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Health is public",
+    "text": "Is health a private matter or a collective responsibility? The sugar levy in the United Kingdom was denounced as the nanny state interfering in private choices. Yet manufacturers reformulated their drinks to fall below the threshold, and sugar consumption fell. Had the tax been designed differently, it might have achieved far less. On their own, such measures cannot solve obesity, but they show that changing the environment can be preferable to lecturing people. Loneliness, dubbed an epidemic by health authorities, is another example. Chronic isolation is now recognised as a risk factor comparable to obesity, and contrary to stereotype, it is not confined to the elderly. Some doctors even go as far as to prescribe choirs or walking groups instead of medication. Nonetheless, no policy alone can create friendships. Finally, antimicrobial resistance shows how individual behaviour affects everyone. Bacteria evolve to survive antibiotics that are prescribed for viral infections or used in livestock, while the pipeline of new drugs has slowed to a trickle. Without effective treatment, routine operations and chemotherapy would become dangerous. The damage is not yet irreversible, but unless governments act, regardless of the cost, a scratch could become deadly again. Should we fail to act collectively, in short, we will all pay the price individually.",
+    "word_count": 209
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "levy",
+      "from_unit": 1
+    },
+    {
+      "word": "denounce",
+      "from_unit": 1
+    },
+    {
+      "word": "nanny state",
+      "from_unit": 1
+    },
+    {
+      "word": "interfere",
+      "from_unit": 1
+    },
+    {
+      "word": "reformulate",
+      "from_unit": 1
+    },
+    {
+      "word": "threshold",
+      "from_unit": 1
+    },
+    {
+      "word": "obesity",
+      "from_unit": 1
+    },
+    {
+      "word": "on their own",
+      "from_unit": 1
+    },
+    {
+      "word": "preferable",
+      "from_unit": 1
+    },
+    {
+      "word": "lecture",
+      "from_unit": 1
+    },
+    {
+      "word": "in short",
+      "from_unit": 1
+    },
+    {
+      "word": "dub",
+      "from_unit": 2
+    },
+    {
+      "word": "epidemic",
+      "from_unit": 2
+    },
+    {
+      "word": "chronic",
+      "from_unit": 2
+    },
+    {
+      "word": "isolation",
+      "from_unit": 2
+    },
+    {
+      "word": "risk factor",
+      "from_unit": 2
+    },
+    {
+      "word": "contrary to",
+      "from_unit": 2
+    },
+    {
+      "word": "confined to",
+      "from_unit": 2
+    },
+    {
+      "word": "go as far as to",
+      "from_unit": 2
+    },
+    {
+      "word": "prescribe",
+      "from_unit": 2
+    },
+    {
+      "word": "nonetheless",
+      "from_unit": 2
+    },
+    {
+      "word": "antimicrobial resistance",
+      "from_unit": 3
+    },
+    {
+      "word": "bacteria",
+      "from_unit": 3
+    },
+    {
+      "word": "evolve",
+      "from_unit": 3
+    },
+    {
+      "word": "viral",
+      "from_unit": 3
+    },
+    {
+      "word": "livestock",
+      "from_unit": 3
+    },
+    {
+      "word": "pipeline",
+      "from_unit": 3
+    },
+    {
+      "word": "trickle",
+      "from_unit": 3
+    },
+    {
+      "word": "routine",
+      "from_unit": 3
+    },
+    {
+      "word": "chemotherapy",
+      "from_unit": 3
+    },
+    {
+      "word": "irreversible",
+      "from_unit": 3
+    },
+    {
+      "word": "regardless of",
+      "from_unit": 3
+    },
+    {
+      "word": "scratch",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Conditionnels inversés",
+      "items": [
+        {
+          "sentence": "If the tax had been designed differently… → ___ the tax been designed differently…",
+          "answer": "Had"
+        },
+        {
+          "sentence": "If we fail to act… → ___ we fail to act…",
+          "answer": "Should"
+        }
+      ]
+    },
+    {
+      "point": "Intensité et limitation",
+      "items": [
+        {
+          "sentence": "Doctors go as far ___ to prescribe choirs.",
+          "answer": "as"
+        },
+        {
+          "sentence": "Loneliness is not confined ___ the elderly.",
+          "answer": "to"
+        }
+      ]
+    },
+    {
+      "point": "Unless et regardless of",
+      "items": [
+        {
+          "sentence": "___ governments act, a scratch could kill. (à moins que)",
+          "answer": "Unless"
+        },
+        {
+          "sentence": "Everyone pays, ___ of income.",
+          "answer": "regardless"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a public health issue in your country. Use at least four words from this module.",
+    "Make three recommendations for public health using Should… and Unless…",
+    "Describe a habit you changed for your health.",
+    "How far should governments go to protect our health? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Is health a private matter or a collective responsibility?"
+    },
+    {
+      "index": 2,
+      "text": "The sugar levy in the United Kingdom was denounced as the nanny state interfering in private choices."
+    },
+    {
+      "index": 3,
+      "text": "Yet manufacturers reformulated their drinks to fall below the threshold, and sugar consumption fell."
+    },
+    {
+      "index": 4,
+      "text": "Had the tax been designed differently, it might have achieved far less."
+    },
+    {
+      "index": 5,
+      "text": "On their own, such measures cannot solve obesity, but they show that changing the environment can be preferable to lecturing people."
+    },
+    {
+      "index": 6,
+      "text": "Loneliness, dubbed an epidemic by health authorities, is another example."
+    },
+    {
+      "index": 7,
+      "text": "Chronic isolation is now recognised as a risk factor comparable to obesity, and contrary to stereotype, it is not confined to the elderly."
+    },
+    {
+      "index": 8,
+      "text": "Some doctors even go as far as to prescribe choirs or walking groups instead of medication."
+    },
+    {
+      "index": 9,
+      "text": "Nonetheless, no policy alone can create friendships."
+    },
+    {
+      "index": 10,
+      "text": "Finally, antimicrobial resistance shows how individual behaviour affects everyone."
+    },
+    {
+      "index": 11,
+      "text": "Bacteria evolve to survive antibiotics that are prescribed for viral infections or used in livestock, while the pipeline of new drugs has slowed to a trickle."
+    },
+    {
+      "index": 12,
+      "text": "Without effective treatment, routine operations and chemotherapy would become dangerous."
+    },
+    {
+      "index": 13,
+      "text": "The damage is not yet irreversible, but unless governments act, regardless of the cost, a scratch could become deadly again."
+    },
+    {
+      "index": 14,
+      "text": "Should we fail to act collectively, in short, we will all pay the price individually."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "level": "C1",
+  "module": 3,
+  "module_title_fr": "Science et éthique",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m03-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The replication crisis",
+  "theme_fr": "Quand la science se corrige",
+  "passage": {
+    "title": "The replication crisis",
+    "text": "For years, psychology textbooks reported a fascinating finding: people who had been asked to think about a professor before taking a quiz performed better than those who had thought about a football hooligan. Another celebrated study suggested that adopting a confident 'power pose' for two minutes could raise testosterone and lower stress hormones. Both findings have since been called into question: when independent researchers attempted to reproduce them, the effects either shrank dramatically or disappeared. Nor are they isolated cases: in 2015, a large collaborative project attempted to replicate a hundred published psychology studies and succeeded, by most measures, in fewer than half. Similar problems have been documented in medicine, economics and other fields, prompting what has become known as the replication crisis. Its causes are well understood, if not easily solved. Journals have traditionally favoured surprising, positive results over studies that find nothing. Researchers under pressure to publish may, often without meaning to, analyse their data in multiple ways until something appears statistically significant, and small samples make chance findings more likely. None of this implies widespread fraud; most problems stem from incentives rather than dishonesty. Encouragingly, the response has been vigorous. Many journals now accept 'registered reports', in which a study's methods are reviewed and approved before the data are collected, so that publication does not depend on the results. Researchers increasingly share their data openly and conduct larger studies. Some see the crisis as an embarrassment; others regard it as proof that science, unlike dogma, contains the mechanisms to correct itself. As one researcher remarked, 'The problem is not that we were wrong. It's that we took so long to check.'",
+    "word_count": 274
+  },
+  "grammar": {
+    "title_fr": "Les concessions et nuances : if not, none of this implies, rather than",
+    "explanation_fr": "If not + adjectif ou adverbe signifie « sinon, voire » et nuance une affirmation (well understood, if not easily solved). None of this implies / means that prévient une mauvaise interprétation. Stem from signifie « provenir de ».",
+    "examples_en": [
+      "Its causes are well understood, if not easily solved.",
+      "None of this implies widespread fraud.",
+      "Most problems stem from incentives rather than dishonesty."
+    ],
+    "tip_fr": "If not peut aussi renforcer : It took months, if not years (« voire des années »)."
+  },
+  "vocabulary": [
+    {
+      "word": "hooligan",
+      "part_of_speech": "n.",
+      "form_in_text": "hooligan",
+      "definition_en": "a violent young person, especially at football matches",
+      "translation_fr": "hooligan, voyou",
+      "example_en": "Hooligans attacked the fans."
+    },
+    {
+      "word": "celebrated",
+      "part_of_speech": "adj.",
+      "form_in_text": "celebrated",
+      "definition_en": "famous and praised",
+      "translation_fr": "célèbre, réputé",
+      "example_en": "She is a celebrated author."
+    },
+    {
+      "word": "call into question",
+      "part_of_speech": "v.",
+      "form_in_text": "called into question",
+      "definition_en": "to cause doubts about",
+      "translation_fr": "remettre en question",
+      "example_en": "His honesty has been called into question."
+    },
+    {
+      "word": "reproduce",
+      "part_of_speech": "v.",
+      "form_in_text": "reproduce",
+      "definition_en": "to repeat an experiment with the same result",
+      "translation_fr": "reproduire",
+      "example_en": "Other scientists could not reproduce the results."
+    },
+    {
+      "word": "shrink",
+      "part_of_speech": "v.",
+      "form_in_text": "shrank",
+      "definition_en": "to become smaller",
+      "translation_fr": "rétrécir, diminuer",
+      "example_en": "The effect shrank over time."
+    },
+    {
+      "word": "collaborative",
+      "part_of_speech": "adj.",
+      "form_in_text": "collaborative",
+      "definition_en": "done by several people together",
+      "translation_fr": "collaboratif",
+      "example_en": "It was a collaborative project."
+    },
+    {
+      "word": "replicate",
+      "part_of_speech": "v.",
+      "form_in_text": "replicate",
+      "definition_en": "to repeat exactly",
+      "translation_fr": "reproduire, répliquer",
+      "example_en": "The study has been replicated many times."
+    },
+    {
+      "word": "document",
+      "part_of_speech": "v.",
+      "form_in_text": "documented",
+      "definition_en": "to record in detail",
+      "translation_fr": "documenter",
+      "example_en": "The problem is well documented."
+    },
+    {
+      "word": "statistically significant",
+      "part_of_speech": "adj.",
+      "form_in_text": "statistically significant",
+      "definition_en": "unlikely to be due to chance",
+      "translation_fr": "statistiquement significatif",
+      "example_en": "The difference was statistically significant."
+    },
+    {
+      "word": "stem from",
+      "part_of_speech": "v.",
+      "form_in_text": "stem from",
+      "definition_en": "to be caused by",
+      "translation_fr": "provenir de, découler de",
+      "example_en": "His problems stem from his childhood."
+    },
+    {
+      "word": "incentive",
+      "part_of_speech": "n.",
+      "form_in_text": "incentives",
+      "definition_en": "something that encourages an action",
+      "translation_fr": "incitation",
+      "example_en": "Tax incentives encourage investment."
+    },
+    {
+      "word": "vigorous",
+      "part_of_speech": "adj.",
+      "form_in_text": "vigorous",
+      "definition_en": "strong and energetic",
+      "translation_fr": "vigoureux, énergique",
+      "example_en": "There was a vigorous debate."
+    },
+    {
+      "word": "registered report",
+      "part_of_speech": "n.",
+      "form_in_text": "registered reports",
+      "definition_en": "a study approved before data are collected",
+      "translation_fr": "rapport préenregistré",
+      "example_en": "The journal publishes registered reports."
+    },
+    {
+      "word": "embarrassment",
+      "part_of_speech": "n.",
+      "form_in_text": "embarrassment",
+      "definition_en": "something that makes people feel ashamed",
+      "translation_fr": "embarras, honte",
+      "example_en": "The mistake was an embarrassment."
+    },
+    {
+      "word": "dogma",
+      "part_of_speech": "n.",
+      "form_in_text": "dogma",
+      "definition_en": "beliefs accepted without question",
+      "translation_fr": "dogme",
+      "example_en": "Science should not become dogma."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever believed a scientific claim that turned out to be false?",
+    "Nuance three statements using if not, none of this implies and stem from.",
+    "Describe how you decide whether to trust a study.",
+    "Should scientists be rewarded for failed experiments? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "For years, psychology textbooks reported a fascinating finding: people who had been asked to think about a professor before taking a quiz performed better than those who had thought about a football hooligan."
+    },
+    {
+      "index": 2,
+      "text": "Another celebrated study suggested that adopting a confident 'power pose' for two minutes could raise testosterone and lower stress hormones."
+    },
+    {
+      "index": 3,
+      "text": "Both findings have since been called into question: when independent researchers attempted to reproduce them, the effects either shrank dramatically or disappeared."
+    },
+    {
+      "index": 4,
+      "text": "Nor are they isolated cases: in 2015, a large collaborative project attempted to replicate a hundred published psychology studies and succeeded, by most measures, in fewer than half."
+    },
+    {
+      "index": 5,
+      "text": "Similar problems have been documented in medicine, economics and other fields, prompting what has become known as the replication crisis."
+    },
+    {
+      "index": 6,
+      "text": "Its causes are well understood, if not easily solved."
+    },
+    {
+      "index": 7,
+      "text": "Journals have traditionally favoured surprising, positive results over studies that find nothing."
+    },
+    {
+      "index": 8,
+      "text": "Researchers under pressure to publish may, often without meaning to, analyse their data in multiple ways until something appears statistically significant, and small samples make chance findings more likely."
+    },
+    {
+      "index": 9,
+      "text": "None of this implies widespread fraud; most problems stem from incentives rather than dishonesty."
+    },
+    {
+      "index": 10,
+      "text": "Encouragingly, the response has been vigorous."
+    },
+    {
+      "index": 11,
+      "text": "Many journals now accept 'registered reports', in which a study's methods are reviewed and approved before the data are collected, so that publication does not depend on the results."
+    },
+    {
+      "index": 12,
+      "text": "Researchers increasingly share their data openly and conduct larger studies."
+    },
+    {
+      "index": 13,
+      "text": "Some see the crisis as an embarrassment; others regard it as proof that science, unlike dogma, contains the mechanisms to correct itself."
+    },
+    {
+      "index": 14,
+      "text": "As one researcher remarked, 'The problem is not that we were wrong."
+    },
+    {
+      "index": 15,
+      "text": "It's that we took so long to check.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

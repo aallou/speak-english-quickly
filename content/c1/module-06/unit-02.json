@@ -1,0 +1,239 @@
+{
+  "level": "C1",
+  "module": 6,
+  "module_title_fr": "Santé publique",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m06-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Loneliness as a health risk",
+  "theme_fr": "La solitude, un enjeu sanitaire",
+  "passage": {
+    "title": "Loneliness as a health risk",
+    "text": "In 2018, the United Kingdom appointed what the press quickly dubbed a 'minister for loneliness'. To many, the idea sounded faintly absurd. Was loneliness not a private feeling rather than a matter for government? The evidence that prompted the decision, however, was striking. A widely cited analysis of studies involving hundreds of thousands of people concluded that chronic social isolation was associated with an increased risk of early death comparable to that of well-established risk factors such as obesity. Lonely people are more likely to suffer from heart disease, depression and cognitive decline. In 2023, the United States Surgeon General went as far as to describe loneliness as an 'epidemic'. The causes are multiple and contested. Smaller households, the decline of religious and community organisations, longer working hours and geographical mobility have all been blamed. The role of social media remains hotly debated: it may connect some people while leaving others feeling more isolated. Contrary to stereotype, loneliness is not confined to the elderly; surveys in several countries find that young adults report some of the highest levels. Responses range from the clinical to the strikingly simple. Some doctors now practise 'social prescribing', referring patients not to medication but to walking groups, choirs or volunteering. Community initiatives pair older and younger people, or encourage conversations on so-called 'chatty benches'. Experts caution that loneliness cannot be solved by policy alone, since it concerns the quality of relationships rather than merely their number. Nonetheless, recognising it as a public health issue has made it easier to talk about, which is, in itself, a significant step.",
+    "word_count": 263
+  },
+  "grammar": {
+    "title_fr": "Les structures d'intensité et de limitation : go as far as to, contrary to, confined to",
+    "explanation_fr": "Go as far as to + base verbale signifie « aller jusqu'à ». Contrary to + nom signifie « contrairement à ». Be confined to signifie « être limité à ». Not… rather than merely… oppose deux niveaux d'analyse.",
+    "examples_en": [
+      "The Surgeon General went as far as to describe loneliness as an epidemic.",
+      "Contrary to stereotype, loneliness is not confined to the elderly.",
+      "It concerns the quality of relationships rather than merely their number."
+    ],
+    "tip_fr": "Practise (verbe, UK) / practice (nom, UK ; verbe et nom, US)."
+  },
+  "vocabulary": [
+    {
+      "word": "dub",
+      "part_of_speech": "v.",
+      "form_in_text": "dubbed",
+      "definition_en": "to give a nickname to",
+      "translation_fr": "surnommer",
+      "example_en": "The press dubbed him 'the Iron Man'."
+    },
+    {
+      "word": "faintly",
+      "part_of_speech": "adv.",
+      "form_in_text": "faintly",
+      "definition_en": "slightly",
+      "translation_fr": "vaguement, légèrement",
+      "example_en": "The idea sounded faintly ridiculous."
+    },
+    {
+      "word": "absurd",
+      "part_of_speech": "adj.",
+      "form_in_text": "absurd",
+      "definition_en": "completely unreasonable or silly",
+      "translation_fr": "absurde",
+      "example_en": "That's an absurd suggestion."
+    },
+    {
+      "word": "chronic",
+      "part_of_speech": "adj.",
+      "form_in_text": "chronic",
+      "definition_en": "lasting a long time",
+      "translation_fr": "chronique",
+      "example_en": "She suffers from chronic pain."
+    },
+    {
+      "word": "isolation",
+      "part_of_speech": "n.",
+      "form_in_text": "isolation",
+      "definition_en": "the state of being alone or separated",
+      "translation_fr": "isolement",
+      "example_en": "Many elderly people live in isolation."
+    },
+    {
+      "word": "risk factor",
+      "part_of_speech": "n.",
+      "form_in_text": "risk factors",
+      "definition_en": "something that increases the chance of disease",
+      "translation_fr": "facteur de risque",
+      "example_en": "Smoking is a major risk factor."
+    },
+    {
+      "word": "go as far as to",
+      "part_of_speech": "expr.",
+      "form_in_text": "went as far as to",
+      "definition_en": "to do or say something extreme",
+      "translation_fr": "aller jusqu'à",
+      "example_en": "He went as far as to call her a liar."
+    },
+    {
+      "word": "epidemic",
+      "part_of_speech": "n.",
+      "form_in_text": "epidemic",
+      "definition_en": "a disease or problem affecting many people",
+      "translation_fr": "épidémie",
+      "example_en": "There's a flu epidemic."
+    },
+    {
+      "word": "mobility",
+      "part_of_speech": "n.",
+      "form_in_text": "mobility",
+      "definition_en": "the ability to move from place to place",
+      "translation_fr": "mobilité",
+      "example_en": "Job mobility has increased."
+    },
+    {
+      "word": "hotly",
+      "part_of_speech": "adv.",
+      "form_in_text": "hotly",
+      "definition_en": "with strong feeling",
+      "translation_fr": "vivement",
+      "example_en": "The issue is hotly debated."
+    },
+    {
+      "word": "contrary to",
+      "part_of_speech": "prep.",
+      "form_in_text": "Contrary to",
+      "definition_en": "in opposition to",
+      "translation_fr": "contrairement à",
+      "example_en": "Contrary to popular belief, it's safe."
+    },
+    {
+      "word": "confined to",
+      "part_of_speech": "adj.",
+      "form_in_text": "confined to",
+      "definition_en": "limited to",
+      "translation_fr": "limité à, cantonné à",
+      "example_en": "The problem is not confined to cities."
+    },
+    {
+      "word": "prescribe",
+      "part_of_speech": "v.",
+      "form_in_text": "prescribing",
+      "definition_en": "to recommend a medicine or treatment",
+      "translation_fr": "prescrire",
+      "example_en": "The doctor prescribed antibiotics."
+    },
+    {
+      "word": "refer",
+      "part_of_speech": "v.",
+      "form_in_text": "referring",
+      "definition_en": "to send someone to a specialist",
+      "translation_fr": "orienter, adresser",
+      "example_en": "My doctor referred me to a specialist."
+    },
+    {
+      "word": "nonetheless",
+      "part_of_speech": "adv.",
+      "form_in_text": "Nonetheless",
+      "definition_en": "however, despite this",
+      "translation_fr": "néanmoins",
+      "example_en": "It was difficult. Nonetheless, we succeeded."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever felt lonely in a crowd or a big city?",
+    "Make three statements using go as far as to, contrary to and confined to.",
+    "Describe an activity that helps people feel less lonely.",
+    "Should loneliness be treated as a public health problem? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "In 2018, the United Kingdom appointed what the press quickly dubbed a 'minister for loneliness'."
+    },
+    {
+      "index": 2,
+      "text": "To many, the idea sounded faintly absurd."
+    },
+    {
+      "index": 3,
+      "text": "Was loneliness not a private feeling rather than a matter for government?"
+    },
+    {
+      "index": 4,
+      "text": "The evidence that prompted the decision, however, was striking."
+    },
+    {
+      "index": 5,
+      "text": "A widely cited analysis of studies involving hundreds of thousands of people concluded that chronic social isolation was associated with an increased risk of early death comparable to that of well-established risk factors such as obesity."
+    },
+    {
+      "index": 6,
+      "text": "Lonely people are more likely to suffer from heart disease, depression and cognitive decline."
+    },
+    {
+      "index": 7,
+      "text": "In 2023, the United States Surgeon General went as far as to describe loneliness as an 'epidemic'."
+    },
+    {
+      "index": 8,
+      "text": "The causes are multiple and contested."
+    },
+    {
+      "index": 9,
+      "text": "Smaller households, the decline of religious and community organisations, longer working hours and geographical mobility have all been blamed."
+    },
+    {
+      "index": 10,
+      "text": "The role of social media remains hotly debated: it may connect some people while leaving others feeling more isolated."
+    },
+    {
+      "index": 11,
+      "text": "Contrary to stereotype, loneliness is not confined to the elderly; surveys in several countries find that young adults report some of the highest levels."
+    },
+    {
+      "index": 12,
+      "text": "Responses range from the clinical to the strikingly simple."
+    },
+    {
+      "index": 13,
+      "text": "Some doctors now practise 'social prescribing', referring patients not to medication but to walking groups, choirs or volunteering."
+    },
+    {
+      "index": 14,
+      "text": "Community initiatives pair older and younger people, or encourage conversations on so-called 'chatty benches'."
+    },
+    {
+      "index": 15,
+      "text": "Experts caution that loneliness cannot be solved by policy alone, since it concerns the quality of relationships rather than merely their number."
+    },
+    {
+      "index": 16,
+      "text": "Nonetheless, recognising it as a public health issue has made it easier to talk about, which is, in itself, a significant step."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

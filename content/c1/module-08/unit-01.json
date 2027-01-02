@@ -1,0 +1,233 @@
+{
+  "level": "C1",
+  "module": 8,
+  "module_title_fr": "Mondialisation",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m08-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The journey of a T-shirt",
+  "theme_fr": "L'histoire d'un tee-shirt",
+  "passage": {
+    "title": "The journey of a T-shirt",
+    "text": "Pick up an ordinary cotton T-shirt and consider the distance it has travelled. The cotton may have been grown in Texas or Uzbekistan, spun into yarn in China, knitted and dyed in Bangladesh, sewn in Vietnam and shipped to a warehouse in the Netherlands before reaching a shop near you. The economist Pietra Rivoli famously traced this journey in a book that became a classic introduction to globalisation. Supply chains of this kind have brought undeniable benefits. Clothing has become dramatically cheaper in real terms, and the garment industry has provided millions of jobs, many of them for women, in countries that previously had few alternatives to subsistence agriculture. Bangladesh, notwithstanding its many challenges, has seen significant poverty reduction partly driven by its export-oriented textile sector. Yet the human costs have been severe. In 2013, the collapse of the Rana Plaza building near Dhaka, which housed several garment factories, killed more than eleven hundred workers, most of them young women. Cracks had been reported the day before, but workers were ordered back inside. The disaster exposed the gap between the ethical codes of the global brands sourcing from such factories and the reality on the ground. It led to a legally binding safety accord, under which thousands of factories have since been inspected and many hazards corrected. Campaigners argue that deeper problems persist, including low wages, restrictions on trade unions and, in some supply chains, forced labour. The European Union has adopted rules requiring large companies to identify and address human rights abuses in their supply chains. The T-shirt, in other words, carries not only a label but a story, albeit one most buyers never read.",
+    "word_count": 276
+  },
+  "grammar": {
+    "title_fr": "Les connecteurs concessifs soutenus : notwithstanding, albeit, in real terms",
+    "explanation_fr": "Notwithstanding + nom (« malgré ») et albeit + adjectif ou groupe nominal (« quoique, bien que ») sont des concessions du registre écrit soutenu. In real terms signifie « en termes réels, corrigé de l'inflation ».",
+    "examples_en": [
+      "Bangladesh, notwithstanding its many challenges, has reduced poverty.",
+      "The T-shirt carries a story, albeit one most buyers never read.",
+      "Clothing has become cheaper in real terms."
+    ],
+    "tip_fr": "Albeit ne s'emploie pas devant une proposition complète : on dit albeit slowly, pas albeit it was slow."
+  },
+  "vocabulary": [
+    {
+      "word": "cotton",
+      "part_of_speech": "n.",
+      "form_in_text": "cotton",
+      "definition_en": "a natural fibre from a plant",
+      "translation_fr": "coton",
+      "example_en": "This shirt is made of cotton."
+    },
+    {
+      "word": "spin",
+      "part_of_speech": "v.",
+      "form_in_text": "spun",
+      "definition_en": "to twist fibres into thread",
+      "translation_fr": "filer",
+      "example_en": "The wool is spun by hand."
+    },
+    {
+      "word": "yarn",
+      "part_of_speech": "n.",
+      "form_in_text": "yarn",
+      "definition_en": "thread used for knitting or weaving",
+      "translation_fr": "fil",
+      "example_en": "She bought some red yarn."
+    },
+    {
+      "word": "dye",
+      "part_of_speech": "v.",
+      "form_in_text": "dyed",
+      "definition_en": "to change the colour of material",
+      "translation_fr": "teindre",
+      "example_en": "She dyed her hair red."
+    },
+    {
+      "word": "supply chain",
+      "part_of_speech": "n.",
+      "form_in_text": "Supply chains",
+      "definition_en": "the steps from raw materials to the customer",
+      "translation_fr": "chaîne d'approvisionnement",
+      "example_en": "The pandemic disrupted supply chains."
+    },
+    {
+      "word": "in real terms",
+      "part_of_speech": "expr.",
+      "form_in_text": "in real terms",
+      "definition_en": "after taking inflation into account",
+      "translation_fr": "en termes réels",
+      "example_en": "Wages have fallen in real terms."
+    },
+    {
+      "word": "garment",
+      "part_of_speech": "n.",
+      "form_in_text": "garment",
+      "definition_en": "a piece of clothing",
+      "translation_fr": "vêtement",
+      "example_en": "The factory produces garments."
+    },
+    {
+      "word": "subsistence",
+      "part_of_speech": "n.",
+      "form_in_text": "subsistence",
+      "definition_en": "producing only enough to survive",
+      "translation_fr": "subsistance",
+      "example_en": "They practise subsistence farming."
+    },
+    {
+      "word": "notwithstanding",
+      "part_of_speech": "prep.",
+      "form_in_text": "notwithstanding",
+      "definition_en": "despite",
+      "translation_fr": "nonobstant, malgré",
+      "example_en": "Notwithstanding the rain, the event went ahead."
+    },
+    {
+      "word": "collapse",
+      "part_of_speech": "n.",
+      "form_in_text": "collapse",
+      "definition_en": "a sudden fall of a structure",
+      "translation_fr": "effondrement",
+      "example_en": "The collapse killed many people."
+    },
+    {
+      "word": "source",
+      "part_of_speech": "v.",
+      "form_in_text": "sourcing",
+      "definition_en": "to obtain from a supplier",
+      "translation_fr": "s'approvisionner",
+      "example_en": "We source our coffee from Ethiopia."
+    },
+    {
+      "word": "legally binding",
+      "part_of_speech": "adj.",
+      "form_in_text": "legally binding",
+      "definition_en": "required by law",
+      "translation_fr": "juridiquement contraignant",
+      "example_en": "The contract is legally binding."
+    },
+    {
+      "word": "hazard",
+      "part_of_speech": "n.",
+      "form_in_text": "hazards",
+      "definition_en": "a danger",
+      "translation_fr": "danger, risque",
+      "example_en": "Smoking is a health hazard."
+    },
+    {
+      "word": "trade union",
+      "part_of_speech": "n.",
+      "form_in_text": "trade unions",
+      "definition_en": "an organisation that protects workers' rights",
+      "translation_fr": "syndicat",
+      "example_en": "She joined a trade union.",
+      "variant_us": "labor union",
+      "variant_uk": "trade union"
+    },
+    {
+      "word": "albeit",
+      "part_of_speech": "conj.",
+      "form_in_text": "albeit",
+      "definition_en": "although",
+      "translation_fr": "quoique, bien que",
+      "example_en": "He agreed, albeit reluctantly."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you know where your clothes were made?",
+    "Make three balanced statements using notwithstanding and albeit.",
+    "Describe the journey of an object you own.",
+    "Are consumers responsible for working conditions in distant factories? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Pick up an ordinary cotton T-shirt and consider the distance it has travelled."
+    },
+    {
+      "index": 2,
+      "text": "The cotton may have been grown in Texas or Uzbekistan, spun into yarn in China, knitted and dyed in Bangladesh, sewn in Vietnam and shipped to a warehouse in the Netherlands before reaching a shop near you."
+    },
+    {
+      "index": 3,
+      "text": "The economist Pietra Rivoli famously traced this journey in a book that became a classic introduction to globalisation."
+    },
+    {
+      "index": 4,
+      "text": "Supply chains of this kind have brought undeniable benefits."
+    },
+    {
+      "index": 5,
+      "text": "Clothing has become dramatically cheaper in real terms, and the garment industry has provided millions of jobs, many of them for women, in countries that previously had few alternatives to subsistence agriculture."
+    },
+    {
+      "index": 6,
+      "text": "Bangladesh, notwithstanding its many challenges, has seen significant poverty reduction partly driven by its export-oriented textile sector."
+    },
+    {
+      "index": 7,
+      "text": "Yet the human costs have been severe."
+    },
+    {
+      "index": 8,
+      "text": "In 2013, the collapse of the Rana Plaza building near Dhaka, which housed several garment factories, killed more than eleven hundred workers, most of them young women."
+    },
+    {
+      "index": 9,
+      "text": "Cracks had been reported the day before, but workers were ordered back inside."
+    },
+    {
+      "index": 10,
+      "text": "The disaster exposed the gap between the ethical codes of the global brands sourcing from such factories and the reality on the ground."
+    },
+    {
+      "index": 11,
+      "text": "It led to a legally binding safety accord, under which thousands of factories have since been inspected and many hazards corrected."
+    },
+    {
+      "index": 12,
+      "text": "Campaigners argue that deeper problems persist, including low wages, restrictions on trade unions and, in some supply chains, forced labour."
+    },
+    {
+      "index": 13,
+      "text": "The European Union has adopted rules requiring large companies to identify and address human rights abuses in their supply chains."
+    },
+    {
+      "index": 14,
+      "text": "The T-shirt, in other words, carries not only a label but a story, albeit one most buyers never read."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

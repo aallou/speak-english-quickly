@@ -2,7 +2,7 @@
 
 Généré par `python3 scripts/content/programme.py` à partir de `content/`. Ne pas modifier à la main.
 
-Total : 180 unités et 60 révisions.
+Total : 216 unités et 72 révisions.
 
 ## A2 (12 modules, 36 unités, 12 révisions)
 
@@ -268,3 +268,56 @@ Total : 180 unités et 60 révisions.
 | 12. Choisir sa vie | 2 | Less is more | Vivre avec moins | Révision : les relatives avancées et les concessions |
 | 12. Choisir sa vie | 3 | Letter to my younger self | Regarder le chemin parcouru | Révision générale du niveau B2+ |
 | 12. Choisir sa vie | R | The life I choose | Révision des unités 1 à 3 | Révision |
+
+## C1 (12 modules, 36 unités, 12 révisions)
+
+| Module | Unité | Titre | Thème | Grammaire |
+|---|---|---|---|---|
+| 1. Langage et pensée | 1 | Words that shape the world | La langue façonne-t-elle la pensée ? | La nominalisation |
+| 1. Langage et pensée | 2 | The death of languages | Quand une langue disparaît | L'inversion après un complément en tête de phrase et les structures avec with |
+| 1. Langage et pensée | 3 | Plain English | Écrire simplement | Les phrases clivées avancées et la mise en relief |
+| 1. Langage et pensée | R | The power of words | Révision des unités 1 à 3 | Révision |
+| 2. Économie et inégalités | 1 | A basic income experiment | Tester le revenu universel | Le subjonctif et were it not for |
+| 2. Économie et inégalités | 2 | The price of a postcode | Inégalités et territoire | Les structures comparatives progressives et les compléments d'emphase |
+| 2. Économie et inégalités | 3 | The hidden economy of care | Le travail invisible | Les propositions nominales avec what et la concession |
+| 2. Économie et inégalités | R | Rethinking value | Révision des unités 1 à 3 | Révision |
+| 3. Science et éthique | 1 | Editing the human genome | Modifier le vivant | Le passif de rapport avec l'infinitif passé |
+| 3. Science et éthique | 2 | The replication crisis | Quand la science se corrige | Les concessions et nuances : if not, none of this implies, rather than |
+| 3. Science et éthique | 3 | Animals in the laboratory | L'expérimentation animale | Much as et les structures de concession avancées |
+| 3. Science et éthique | R | Progress and its limits | Révision des unités 1 à 3 | Révision |
+| 4. Villes de demain | 1 | The fifteen-minute city | Tout à un quart d'heure | Les participiales et les structures absolues |
+| 4. Villes de demain | 2 | Cities and the heat | Rafraîchir la ville | Les constructions absolues et les compléments participiaux |
+| 4. Villes de demain | 3 | Smart cities, watchful cities | Ville intelligente, ville surveillée | L'inversion après so + adjectif et les structures de focalisation |
+| 4. Villes de demain | R | The city we want | Révision des unités 1 à 3 | Révision |
+| 5. Art et authenticité | 1 | The perfect forgery | Le faussaire de génie | Such et so en tête de phrase avec inversion |
+| 5. Art et authenticité | 2 | Art made by machines | L'art à l'ère des algorithmes | Les structures de pensée conditionnelle : if… then, on the other hand, turn on |
+| 5. Art et authenticité | 3 | Who owns the past? | Restituer les œuvres pillées | Les relatives et les incises complexes |
+| 5. Art et authenticité | R | The value of art | Révision des unités 1 à 3 | Révision |
+| 6. Santé publique | 1 | The sugar tax | Taxer pour soigner | Les conditionnels inversés avec should et had |
+| 6. Santé publique | 2 | Loneliness as a health risk | La solitude, un enjeu sanitaire | Les structures d'intensité et de limitation : go as far as to, contrary to, confined to |
+| 6. Santé publique | 3 | The antibiotic cliff | La fin des antibiotiques ? | Les conditions avec unless, without, regardless of |
+| 6. Santé publique | R | Health is public | Révision des unités 1 à 3 | Révision |
+| 7. Le travail et le sens | 1 | The great resignation | Quand les salariés partent | L'ellipse et la substitution |
+| 7. Le travail et le sens | 2 | The four-day week | Travailler moins, produire autant ? | Les structures de restriction et de réserve |
+| 7. Le travail et le sens | 3 | Bullshit jobs? | Le sens du travail | Les structures de reformulation et de point de vue |
+| 7. Le travail et le sens | R | Why we work | Révision des unités 1 à 3 | Révision |
+| 8. Mondialisation | 1 | The journey of a T-shirt | L'histoire d'un tee-shirt | Les connecteurs concessifs soutenus : notwithstanding, albeit, in real terms |
+| 8. Mondialisation | 2 | Bringing production home | La relocalisation | Les structures d'exposition et d'analyse : then came, whether this amounts to, not… but… |
+| 8. Mondialisation | 3 | One language, many Englishes | L'anglais, langue du monde | Les structures de conclusion et de nuance : that is not to say, as one… put it |
+| 8. Mondialisation | R | A connected world | Révision des unités 1 à 3 | Révision |
+| 9. Démocratie et citoyenneté | 1 | Citizens' assemblies | Tirer les citoyens au sort | Les modaux au passé : must have, need not have, should have |
+| 9. Démocratie et citoyenneté | 2 | The filter bubble | Chacun dans sa bulle | Les hypothèses contrastées et la structure not so much… as |
+| 9. Démocratie et citoyenneté | 3 | Should voting be compulsory? | Le vote obligatoire | Les verbes d'argumentation et les structures de pesée |
+| 9. Démocratie et citoyenneté | R | Reviving democracy | Révision des unités 1 à 3 | Révision |
+| 10. Climat et responsabilité | 1 | The carbon footprint | Qui doit porter le fardeau ? | Les concessives avec inversion : try as they might, much as, whatever |
+| 10. Climat et responsabilité | 2 | Suing for the climate | Le climat devant les tribunaux | Le vocabulaire juridique et les structures de conséquence |
+| 10. Climat et responsabilité | 3 | Eco-anxiety | L'angoisse climatique | Les structures de définition et de distinction |
+| 10. Climat et responsabilité | R | Facing the climate challenge | Révision des unités 1 à 3 | Révision |
+| 11. Voyage et identité | 1 | Third culture kids | Grandir entre plusieurs cultures | Les expressions idiomatiques et verbes à particule avancés |
+| 11. Voyage et identité | 2 | The ethics of travel | Voyager sans abîmer | Révision des structures d'emphase et de nuance |
+| 11. Voyage et identité | 3 | Going home | Le retour au pays | Révision : ellipse, substitution et inversion |
+| 11. Voyage et identité | R | Where we belong | Révision des unités 1 à 3 | Révision |
+| 12. L'avenir de l'humanité | 1 | Living longer | Vivre plus longtemps | Révision : hypothèses soutenues (were to, were… to be) |
+| 12. L'avenir de l'humanité | 2 | Beyond Earth | Partir vers les étoiles | Révision : structures de contraste et d'argumentation |
+| 12. L'avenir de l'humanité | 3 | A letter to the future | Écrire au futur | Révision générale du niveau C1 |
+| 12. L'avenir de l'humanité | R | The long view | Révision des unités 1 à 3 | Révision |

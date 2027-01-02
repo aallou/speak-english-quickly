@@ -1,0 +1,233 @@
+{
+  "level": "C1",
+  "module": 1,
+  "module_title_fr": "Langage et pensée",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m01-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The death of languages",
+  "theme_fr": "Quand une langue disparaît",
+  "passage": {
+    "title": "The death of languages",
+    "text": "Somewhere in the world, roughly every few months, the last fluent speaker of a language dies. With them disappears not only a vocabulary and a grammar, but an entire way of describing reality: songs, jokes, medicinal knowledge and ways of classifying plants and animals that may exist nowhere else. Of the roughly seven thousand languages spoken today, linguists estimate that around forty per cent are endangered, many with fewer than a thousand speakers. The causes are rarely mysterious. Historically, colonial governments often actively suppressed indigenous languages, punishing children for speaking them at school. Today the pressure is more often economic: parents who see a dominant language as the key to education and employment may understandably choose not to pass on their own. Within a generation or two, a language can go from being spoken at every kitchen table to surviving only among a handful of elderly people. Yet decline is not inevitable. Hebrew, which for centuries was used mainly in religious contexts, was revived as an everyday language and now has millions of native speakers. Welsh, once thought to be in terminal decline, has stabilised thanks to bilingual education and Welsh-language media. In New Zealand, immersion preschools known as 'language nests' have helped a new generation grow up speaking Māori. Technology offers new tools, from recording archives to language-learning apps, although activists stress that no app can substitute for a community that actually uses the language. As one Māori educator put it, 'A language is not saved by being written down. It is saved by being spoken to a child.'",
+    "word_count": 260
+  },
+  "grammar": {
+    "title_fr": "L'inversion après un complément en tête de phrase et les structures avec with",
+    "explanation_fr": "Dans un style littéraire, on peut placer un complément en tête de phrase et inverser le verbe (With them disappears…). With + nom + participe ou adjectif ajoute une circonstance (many with fewer than a thousand speakers).",
+    "examples_en": [
+      "With them disappears an entire way of describing reality.",
+      "Around forty per cent are endangered, many with fewer than a thousand speakers.",
+      "Of the seven thousand languages spoken today, most are small."
+    ],
+    "tip_fr": "Of + groupe nominal en tête de phrase introduit un ensemble dont on extrait une partie."
+  },
+  "vocabulary": [
+    {
+      "word": "fluent",
+      "part_of_speech": "adj.",
+      "form_in_text": "fluent",
+      "definition_en": "able to speak a language easily",
+      "translation_fr": "courant, qui parle couramment",
+      "example_en": "She is fluent in three languages."
+    },
+    {
+      "word": "medicinal",
+      "part_of_speech": "adj.",
+      "form_in_text": "medicinal",
+      "definition_en": "used to treat illness",
+      "translation_fr": "médicinal",
+      "example_en": "These plants have medicinal properties."
+    },
+    {
+      "word": "classify",
+      "part_of_speech": "v.",
+      "form_in_text": "classifying",
+      "definition_en": "to arrange into groups",
+      "translation_fr": "classer, classifier",
+      "example_en": "Scientists classify animals by species."
+    },
+    {
+      "word": "endangered",
+      "part_of_speech": "adj.",
+      "form_in_text": "endangered",
+      "definition_en": "at risk of disappearing",
+      "translation_fr": "menacé",
+      "example_en": "The tiger is an endangered species."
+    },
+    {
+      "word": "colonial",
+      "part_of_speech": "adj.",
+      "form_in_text": "colonial",
+      "definition_en": "related to a colony or colonialism",
+      "translation_fr": "colonial",
+      "example_en": "The country was under colonial rule."
+    },
+    {
+      "word": "suppress",
+      "part_of_speech": "v.",
+      "form_in_text": "suppressed",
+      "definition_en": "to stop something by force",
+      "translation_fr": "réprimer, étouffer",
+      "example_en": "The government suppressed the protests."
+    },
+    {
+      "word": "indigenous",
+      "part_of_speech": "adj.",
+      "form_in_text": "indigenous",
+      "definition_en": "originally from a place",
+      "translation_fr": "autochtone",
+      "example_en": "Indigenous peoples have lived here for centuries."
+    },
+    {
+      "word": "dominant",
+      "part_of_speech": "adj.",
+      "form_in_text": "dominant",
+      "definition_en": "more powerful than others",
+      "translation_fr": "dominant",
+      "example_en": "English is the dominant language online."
+    },
+    {
+      "word": "pass on",
+      "part_of_speech": "v.",
+      "form_in_text": "pass on",
+      "definition_en": "to give to the next generation",
+      "translation_fr": "transmettre",
+      "example_en": "She passed on her recipes to her daughter."
+    },
+    {
+      "word": "inevitable",
+      "part_of_speech": "adj.",
+      "form_in_text": "inevitable",
+      "definition_en": "certain to happen",
+      "translation_fr": "inévitable",
+      "example_en": "Change is inevitable."
+    },
+    {
+      "word": "terminal",
+      "part_of_speech": "adj.",
+      "form_in_text": "terminal",
+      "definition_en": "leading to the end, impossible to stop",
+      "translation_fr": "terminal, irréversible",
+      "example_en": "The industry is in terminal decline."
+    },
+    {
+      "word": "stabilise",
+      "part_of_speech": "v.",
+      "form_in_text": "stabilised",
+      "definition_en": "to become steady",
+      "translation_fr": "se stabiliser",
+      "example_en": "Prices have stabilised.",
+      "variant_us": "stabilize",
+      "variant_uk": "stabilise"
+    },
+    {
+      "word": "immersion",
+      "part_of_speech": "n.",
+      "form_in_text": "immersion",
+      "definition_en": "learning by being surrounded by a language",
+      "translation_fr": "immersion",
+      "example_en": "Immersion is the best way to learn."
+    },
+    {
+      "word": "substitute for",
+      "part_of_speech": "v.",
+      "form_in_text": "substitute for",
+      "definition_en": "to replace",
+      "translation_fr": "remplacer",
+      "example_en": "Nothing can substitute for experience."
+    },
+    {
+      "word": "activist",
+      "part_of_speech": "n.",
+      "form_in_text": "activists",
+      "definition_en": "a person who works for social change",
+      "translation_fr": "militant",
+      "example_en": "Activists protested outside parliament."
+    }
+  ],
+  "speaking_prompts": [
+    "Is there a regional or minority language in your country?",
+    "Describe a situation starting with a phrase and inversion, for example With the rain came…",
+    "Describe a tradition that is disappearing.",
+    "Should governments spend money saving endangered languages? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Somewhere in the world, roughly every few months, the last fluent speaker of a language dies."
+    },
+    {
+      "index": 2,
+      "text": "With them disappears not only a vocabulary and a grammar, but an entire way of describing reality: songs, jokes, medicinal knowledge and ways of classifying plants and animals that may exist nowhere else."
+    },
+    {
+      "index": 3,
+      "text": "Of the roughly seven thousand languages spoken today, linguists estimate that around forty per cent are endangered, many with fewer than a thousand speakers."
+    },
+    {
+      "index": 4,
+      "text": "The causes are rarely mysterious."
+    },
+    {
+      "index": 5,
+      "text": "Historically, colonial governments often actively suppressed indigenous languages, punishing children for speaking them at school."
+    },
+    {
+      "index": 6,
+      "text": "Today the pressure is more often economic: parents who see a dominant language as the key to education and employment may understandably choose not to pass on their own."
+    },
+    {
+      "index": 7,
+      "text": "Within a generation or two, a language can go from being spoken at every kitchen table to surviving only among a handful of elderly people."
+    },
+    {
+      "index": 8,
+      "text": "Yet decline is not inevitable."
+    },
+    {
+      "index": 9,
+      "text": "Hebrew, which for centuries was used mainly in religious contexts, was revived as an everyday language and now has millions of native speakers."
+    },
+    {
+      "index": 10,
+      "text": "Welsh, once thought to be in terminal decline, has stabilised thanks to bilingual education and Welsh-language media."
+    },
+    {
+      "index": 11,
+      "text": "In New Zealand, immersion preschools known as 'language nests' have helped a new generation grow up speaking Māori."
+    },
+    {
+      "index": 12,
+      "text": "Technology offers new tools, from recording archives to language-learning apps, although activists stress that no app can substitute for a community that actually uses the language."
+    },
+    {
+      "index": 13,
+      "text": "As one Māori educator put it, 'A language is not saved by being written down."
+    },
+    {
+      "index": 14,
+      "text": "It is saved by being spoken to a child.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

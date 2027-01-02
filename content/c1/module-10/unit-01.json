@@ -1,0 +1,241 @@
+{
+  "level": "C1",
+  "module": 10,
+  "module_title_fr": "Climat et responsabilité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m10-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The carbon footprint",
+  "theme_fr": "Qui doit porter le fardeau ?",
+  "passage": {
+    "title": "The carbon footprint",
+    "text": "The term 'carbon footprint' is now so familiar that few people stop to ask where it came from. One of its most influential popularisers was, remarkably, the oil company BP, which in the mid-2000s launched an advertising campaign inviting consumers to calculate their personal emissions online. Critics have since argued that the campaign subtly shifted responsibility for climate change from producers to individuals. Whatever the intention, the concept raises a genuine question: how should responsibility for emissions be shared? At the individual level, choices do matter. A single long-haul return flight can produce more emissions than an average person in many low-income countries generates in a year. Switching to a plant-rich diet, flying less and living without a car are among the most effective personal actions. Yet try as they might, individuals cannot decarbonise the electricity grid, redesign cities or reform steel production on their own. Those require collective action, regulation and investment. Inequality complicates the picture further. Research by Oxfam and others suggests that the wealthiest ten per cent of the world's population is responsible for roughly half of consumption-based emissions, while the poorest half accounts for around a tenth. Historically, industrialised nations have emitted the bulk of the carbon now in the atmosphere, while many of the countries most vulnerable to its effects have contributed least. Some philosophers argue that focusing on individual guilt is counterproductive, fostering anxiety and paralysis rather than political engagement. Others respond that personal and systemic change are not alternatives but reinforce each other: people who change their own behaviour are often more likely to support ambitious policies. Either way, the footprint metaphor captures only part of the story.",
+    "word_count": 275
+  },
+  "grammar": {
+    "title_fr": "Les concessives avec inversion : try as they might, much as, whatever",
+    "explanation_fr": "Try as + sujet + might / may signifie « ils ont beau essayer ». Adjectif / adverbe + as + sujet + verbe exprime aussi une concession (Hard as it is…). Whatever + nom signifie « quel que soit ».",
+    "examples_en": [
+      "Try as they might, individuals cannot decarbonise the grid on their own.",
+      "Whatever the intention, the concept raises a genuine question.",
+      "Hard as it may be, we must fly less."
+    ],
+    "tip_fr": "Forme neutre : However hard they try, individuals cannot…"
+  },
+  "vocabulary": [
+    {
+      "word": "carbon footprint",
+      "part_of_speech": "n.",
+      "form_in_text": "carbon footprint",
+      "definition_en": "the amount of carbon dioxide produced by a person or activity",
+      "translation_fr": "empreinte carbone",
+      "example_en": "Flying increases your carbon footprint."
+    },
+    {
+      "word": "populariser",
+      "part_of_speech": "n.",
+      "form_in_text": "popularisers",
+      "definition_en": "a person who makes an idea widely known",
+      "translation_fr": "vulgarisateur, promoteur",
+      "example_en": "He was a great populariser of science.",
+      "variant_us": "popularizer",
+      "variant_uk": "populariser"
+    },
+    {
+      "word": "long-haul",
+      "part_of_speech": "adj.",
+      "form_in_text": "long-haul",
+      "definition_en": "travelling a long distance",
+      "translation_fr": "long-courrier",
+      "example_en": "Long-haul flights are tiring."
+    },
+    {
+      "word": "plant-rich",
+      "part_of_speech": "adj.",
+      "form_in_text": "plant-rich",
+      "definition_en": "containing mostly plants",
+      "translation_fr": "à base de végétaux",
+      "example_en": "A plant-rich diet is healthier."
+    },
+    {
+      "word": "try as they might",
+      "part_of_speech": "expr.",
+      "form_in_text": "try as they might",
+      "definition_en": "however hard they try",
+      "translation_fr": "ils ont beau essayer",
+      "example_en": "Try as they might, they couldn't open the door."
+    },
+    {
+      "word": "decarbonise",
+      "part_of_speech": "v.",
+      "form_in_text": "decarbonise",
+      "definition_en": "to remove carbon emissions from",
+      "translation_fr": "décarboner",
+      "example_en": "We must decarbonise transport.",
+      "variant_us": "decarbonize",
+      "variant_uk": "decarbonise"
+    },
+    {
+      "word": "grid",
+      "part_of_speech": "n.",
+      "form_in_text": "grid",
+      "definition_en": "the network that distributes electricity",
+      "translation_fr": "réseau électrique",
+      "example_en": "Solar panels feed power into the grid."
+    },
+    {
+      "word": "steel",
+      "part_of_speech": "n.",
+      "form_in_text": "steel",
+      "definition_en": "a strong metal made from iron",
+      "translation_fr": "acier",
+      "example_en": "The bridge is made of steel."
+    },
+    {
+      "word": "consumption-based",
+      "part_of_speech": "adj.",
+      "form_in_text": "consumption-based",
+      "definition_en": "calculated according to what is consumed",
+      "translation_fr": "fondé sur la consommation",
+      "example_en": "Consumption-based emissions include imports."
+    },
+    {
+      "word": "industrialised",
+      "part_of_speech": "adj.",
+      "form_in_text": "industrialised",
+      "definition_en": "having many industries",
+      "translation_fr": "industrialisé",
+      "example_en": "Industrialised countries pollute more.",
+      "variant_us": "industrialized",
+      "variant_uk": "industrialised"
+    },
+    {
+      "word": "bulk",
+      "part_of_speech": "n.",
+      "form_in_text": "bulk",
+      "definition_en": "the largest part",
+      "translation_fr": "la majeure partie",
+      "example_en": "The bulk of the work is done."
+    },
+    {
+      "word": "counterproductive",
+      "part_of_speech": "adj.",
+      "form_in_text": "counterproductive",
+      "definition_en": "having the opposite effect",
+      "translation_fr": "contre-productif",
+      "example_en": "Punishing him would be counterproductive."
+    },
+    {
+      "word": "foster",
+      "part_of_speech": "v.",
+      "form_in_text": "fostering",
+      "definition_en": "to encourage the development of",
+      "translation_fr": "favoriser, encourager",
+      "example_en": "Sport fosters team spirit."
+    },
+    {
+      "word": "paralysis",
+      "part_of_speech": "n.",
+      "form_in_text": "paralysis",
+      "definition_en": "inability to act",
+      "translation_fr": "paralysie",
+      "example_en": "Fear led to paralysis."
+    },
+    {
+      "word": "systemic",
+      "part_of_speech": "adj.",
+      "form_in_text": "systemic",
+      "definition_en": "affecting a whole system",
+      "translation_fr": "systémique",
+      "example_en": "The problem is systemic."
+    }
+  ],
+  "speaking_prompts": [
+    "What have you changed in your life to reduce your carbon footprint?",
+    "Express three concessions using Try as I might, Whatever and adjective + as.",
+    "Describe a change that requires collective rather than individual action.",
+    "Who should carry the main responsibility for climate change? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "The term 'carbon footprint' is now so familiar that few people stop to ask where it came from."
+    },
+    {
+      "index": 2,
+      "text": "One of its most influential popularisers was, remarkably, the oil company BP, which in the mid-2000s launched an advertising campaign inviting consumers to calculate their personal emissions online."
+    },
+    {
+      "index": 3,
+      "text": "Critics have since argued that the campaign subtly shifted responsibility for climate change from producers to individuals."
+    },
+    {
+      "index": 4,
+      "text": "Whatever the intention, the concept raises a genuine question: how should responsibility for emissions be shared?"
+    },
+    {
+      "index": 5,
+      "text": "At the individual level, choices do matter."
+    },
+    {
+      "index": 6,
+      "text": "A single long-haul return flight can produce more emissions than an average person in many low-income countries generates in a year."
+    },
+    {
+      "index": 7,
+      "text": "Switching to a plant-rich diet, flying less and living without a car are among the most effective personal actions."
+    },
+    {
+      "index": 8,
+      "text": "Yet try as they might, individuals cannot decarbonise the electricity grid, redesign cities or reform steel production on their own."
+    },
+    {
+      "index": 9,
+      "text": "Those require collective action, regulation and investment."
+    },
+    {
+      "index": 10,
+      "text": "Inequality complicates the picture further."
+    },
+    {
+      "index": 11,
+      "text": "Research by Oxfam and others suggests that the wealthiest ten per cent of the world's population is responsible for roughly half of consumption-based emissions, while the poorest half accounts for around a tenth."
+    },
+    {
+      "index": 12,
+      "text": "Historically, industrialised nations have emitted the bulk of the carbon now in the atmosphere, while many of the countries most vulnerable to its effects have contributed least."
+    },
+    {
+      "index": 13,
+      "text": "Some philosophers argue that focusing on individual guilt is counterproductive, fostering anxiety and paralysis rather than political engagement."
+    },
+    {
+      "index": 14,
+      "text": "Others respond that personal and systemic change are not alternatives but reinforce each other: people who change their own behaviour are often more likely to support ambitious policies."
+    },
+    {
+      "index": 15,
+      "text": "Either way, the footprint metaphor captures only part of the story."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

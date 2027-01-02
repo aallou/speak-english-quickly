@@ -1,0 +1,237 @@
+{
+  "level": "C1",
+  "module": 2,
+  "module_title_fr": "Économie et inégalités",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m02-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "The hidden economy of care",
+  "theme_fr": "Le travail invisible",
+  "passage": {
+    "title": "The hidden economy of care",
+    "text": "If you cooked dinner last night, helped a child with homework or looked after an ageing parent, you contributed to one of the largest sectors of the economy. You will not, however, find it in official statistics. Unpaid care and domestic work is excluded from gross domestic product, the measure most governments use to judge economic performance. According to estimates by the International Labour Organization, it accounts for billions of hours every day worldwide, and if it were valued at a modest wage, it would represent a substantial share of global output. This exclusion is not merely a technicality. What is not measured tends not to be valued, and what is not valued tends to be overlooked when policies are designed. Because women perform, on average, around three-quarters of unpaid care work globally, its invisibility has consequences for gender equality. Women are more likely to reduce their working hours or leave employment altogether to care for relatives, with lasting effects on their earnings and pensions. Economists have proposed various remedies. Some countries now publish 'satellite accounts' estimating the value of household work alongside traditional statistics. Others have expanded public childcare or introduced paid leave for carers. Iceland and several Nordic countries have reserved non-transferable parental leave for fathers, which appears to have shifted attitudes as well as behaviour. The broader point, advocates argue, is philosophical as much as economic. An economy, after all, is not only a system for producing goods; it is also a system for sustaining human life. To ignore the work that makes all other work possible is, in their view, a curious blind spot.",
+    "word_count": 268
+  },
+  "grammar": {
+    "title_fr": "Les propositions nominales avec what et la concession",
+    "explanation_fr": "What + proposition peut servir de sujet : What is not measured tends not to be valued. Not merely signifie « pas seulement ». After all introduit un argument de bon sens. As much as exprime une égalité d'importance.",
+    "examples_en": [
+      "What is not measured tends not to be valued.",
+      "This exclusion is not merely a technicality.",
+      "The point is philosophical as much as economic."
+    ],
+    "tip_fr": "Altogether signifie « complètement » (leave employment altogether), à ne pas confondre avec all together (« tous ensemble »)."
+  },
+  "vocabulary": [
+    {
+      "word": "ageing",
+      "part_of_speech": "adj.",
+      "form_in_text": "ageing",
+      "definition_en": "becoming old",
+      "translation_fr": "vieillissant",
+      "example_en": "She cares for her ageing parents.",
+      "variant_us": "aging",
+      "variant_uk": "ageing"
+    },
+    {
+      "word": "domestic",
+      "part_of_speech": "adj.",
+      "form_in_text": "domestic",
+      "definition_en": "related to the home",
+      "translation_fr": "domestique",
+      "example_en": "Domestic work is often unpaid."
+    },
+    {
+      "word": "gross domestic product",
+      "part_of_speech": "n.",
+      "form_in_text": "gross domestic product",
+      "definition_en": "the total value of goods and services a country produces",
+      "translation_fr": "produit intérieur brut",
+      "example_en": "Gross domestic product grew by two per cent."
+    },
+    {
+      "word": "performance",
+      "part_of_speech": "n.",
+      "form_in_text": "performance",
+      "definition_en": "how well something works",
+      "translation_fr": "performance, résultats",
+      "example_en": "The company's performance improved."
+    },
+    {
+      "word": "output",
+      "part_of_speech": "n.",
+      "form_in_text": "output",
+      "definition_en": "the amount produced",
+      "translation_fr": "production",
+      "example_en": "Industrial output has fallen."
+    },
+    {
+      "word": "technicality",
+      "part_of_speech": "n.",
+      "form_in_text": "technicality",
+      "definition_en": "a small formal detail",
+      "translation_fr": "détail technique",
+      "example_en": "He was released on a technicality."
+    },
+    {
+      "word": "overlook",
+      "part_of_speech": "v.",
+      "form_in_text": "overlooked",
+      "definition_en": "to fail to notice",
+      "translation_fr": "négliger, ignorer",
+      "example_en": "Her contribution was overlooked."
+    },
+    {
+      "word": "invisibility",
+      "part_of_speech": "n.",
+      "form_in_text": "invisibility",
+      "definition_en": "the state of not being seen",
+      "translation_fr": "invisibilité",
+      "example_en": "The invisibility of this work is a problem."
+    },
+    {
+      "word": "altogether",
+      "part_of_speech": "adv.",
+      "form_in_text": "altogether",
+      "definition_en": "completely",
+      "translation_fr": "complètement",
+      "example_en": "He stopped smoking altogether."
+    },
+    {
+      "word": "pension",
+      "part_of_speech": "n.",
+      "form_in_text": "pensions",
+      "definition_en": "money paid regularly after retirement",
+      "translation_fr": "pension de retraite",
+      "example_en": "She lives on a small pension."
+    },
+    {
+      "word": "remedy",
+      "part_of_speech": "n.",
+      "form_in_text": "remedies",
+      "definition_en": "a solution to a problem",
+      "translation_fr": "remède, solution",
+      "example_en": "There is no simple remedy."
+    },
+    {
+      "word": "childcare",
+      "part_of_speech": "n.",
+      "form_in_text": "childcare",
+      "definition_en": "looking after children while parents work",
+      "translation_fr": "garde d'enfants",
+      "example_en": "Childcare is very expensive."
+    },
+    {
+      "word": "non-transferable",
+      "part_of_speech": "adj.",
+      "form_in_text": "non-transferable",
+      "definition_en": "that cannot be given to someone else",
+      "translation_fr": "non transférable",
+      "example_en": "The ticket is non-transferable."
+    },
+    {
+      "word": "sustain",
+      "part_of_speech": "v.",
+      "form_in_text": "sustaining",
+      "definition_en": "to keep alive or in existence",
+      "translation_fr": "entretenir, faire vivre",
+      "example_en": "Water is essential for sustaining life."
+    },
+    {
+      "word": "blind spot",
+      "part_of_speech": "n.",
+      "form_in_text": "blind spot",
+      "definition_en": "an area where someone fails to see or understand",
+      "translation_fr": "angle mort",
+      "example_en": "Finance is my blind spot."
+    }
+  ],
+  "speaking_prompts": [
+    "Who does most of the unpaid work in your household?",
+    "Make three statements using What… is… and not merely.",
+    "Describe the care work someone did for you.",
+    "Should unpaid care work be paid or counted in GDP? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "If you cooked dinner last night, helped a child with homework or looked after an ageing parent, you contributed to one of the largest sectors of the economy."
+    },
+    {
+      "index": 2,
+      "text": "You will not, however, find it in official statistics."
+    },
+    {
+      "index": 3,
+      "text": "Unpaid care and domestic work is excluded from gross domestic product, the measure most governments use to judge economic performance."
+    },
+    {
+      "index": 4,
+      "text": "According to estimates by the International Labour Organization, it accounts for billions of hours every day worldwide, and if it were valued at a modest wage, it would represent a substantial share of global output."
+    },
+    {
+      "index": 5,
+      "text": "This exclusion is not merely a technicality."
+    },
+    {
+      "index": 6,
+      "text": "What is not measured tends not to be valued, and what is not valued tends to be overlooked when policies are designed."
+    },
+    {
+      "index": 7,
+      "text": "Because women perform, on average, around three-quarters of unpaid care work globally, its invisibility has consequences for gender equality."
+    },
+    {
+      "index": 8,
+      "text": "Women are more likely to reduce their working hours or leave employment altogether to care for relatives, with lasting effects on their earnings and pensions."
+    },
+    {
+      "index": 9,
+      "text": "Economists have proposed various remedies."
+    },
+    {
+      "index": 10,
+      "text": "Some countries now publish 'satellite accounts' estimating the value of household work alongside traditional statistics."
+    },
+    {
+      "index": 11,
+      "text": "Others have expanded public childcare or introduced paid leave for carers."
+    },
+    {
+      "index": 12,
+      "text": "Iceland and several Nordic countries have reserved non-transferable parental leave for fathers, which appears to have shifted attitudes as well as behaviour."
+    },
+    {
+      "index": 13,
+      "text": "The broader point, advocates argue, is philosophical as much as economic."
+    },
+    {
+      "index": 14,
+      "text": "An economy, after all, is not only a system for producing goods; it is also a system for sustaining human life."
+    },
+    {
+      "index": 15,
+      "text": "To ignore the work that makes all other work possible is, in their view, a curious blind spot."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "level": "C1",
+  "module": 5,
+  "module_title_fr": "Art et authenticité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m05-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Who owns the past?",
+  "theme_fr": "Restituer les œuvres pillées",
+  "passage": {
+    "title": "Who owns the past?",
+    "text": "In the British Museum in London sit the Parthenon Sculptures, a series of marble figures removed from the Acropolis in Athens in the early nineteenth century by agents of Lord Elgin, a British diplomat. Greece has been requesting their return for decades. The museum maintains that they were acquired legally under a permit from the Ottoman authorities who then ruled Greece, a claim historians continue to dispute. The case is the most famous of many. Museums in Europe and North America hold hundreds of thousands of objects taken during the colonial era, some purchased, some given, and many looted during military campaigns. The Benin Bronzes, thousands of sculptures and plaques seized by British troops from the Kingdom of Benin, in present-day Nigeria, in 1897, have become a symbol of the debate. In recent years, attitudes have shifted markedly. Germany has transferred ownership of hundreds of Benin Bronzes to Nigeria, and France returned twenty-six treasures to Benin in 2021, following a report commissioned by President Macron. Opponents of restitution raise several objections: that objects may be less well preserved, that museums offer a universal perspective on human culture, and that returning one item may set a precedent for emptying entire collections. Advocates respond that such arguments often conceal a paternalistic assumption that former colonies cannot be trusted with their own heritage. Some institutions are exploring intermediate solutions, such as long-term loans, shared ownership and collaborative exhibitions. What is increasingly clear is that questions of provenance, once considered a technical matter for curators, have become central to how museums understand their role in the twenty-first century.",
+    "word_count": 264
+  },
+  "grammar": {
+    "title_fr": "Les relatives et les incises complexes",
+    "explanation_fr": "Le registre soutenu multiplie les incises et appositions : some purchased, some given, and many looted (ellipse du verbe être). Un groupe nominal en apposition précise un nom (Lord Elgin, a British diplomat). L'inversion après un lieu (In the British Museum sit the sculptures) ouvre un texte de façon littéraire.",
+    "examples_en": [
+      "In the British Museum sit the Parthenon Sculptures.",
+      "Some were purchased, some given, and many looted.",
+      "Lord Elgin, a British diplomat, removed them."
+    ],
+    "tip_fr": "On peut omettre le verbe répété dans une énumération : Some were sold, others (were) stolen."
+  },
+  "vocabulary": [
+    {
+      "word": "marble",
+      "part_of_speech": "n.",
+      "form_in_text": "marble",
+      "definition_en": "a hard stone used in sculpture",
+      "translation_fr": "marbre",
+      "example_en": "The statue is made of marble."
+    },
+    {
+      "word": "diplomat",
+      "part_of_speech": "n.",
+      "form_in_text": "diplomat",
+      "definition_en": "a person who represents their country abroad",
+      "translation_fr": "diplomate",
+      "example_en": "She worked as a diplomat in Rome."
+    },
+    {
+      "word": "acquire",
+      "part_of_speech": "v.",
+      "form_in_text": "acquired",
+      "definition_en": "to obtain",
+      "translation_fr": "acquérir",
+      "example_en": "The museum acquired the painting in 1950."
+    },
+    {
+      "word": "permit",
+      "part_of_speech": "n.",
+      "form_in_text": "permit",
+      "definition_en": "an official document giving permission",
+      "translation_fr": "permis, autorisation",
+      "example_en": "You need a permit to park here."
+    },
+    {
+      "word": "loot",
+      "part_of_speech": "v.",
+      "form_in_text": "looted",
+      "definition_en": "to steal during war or chaos",
+      "translation_fr": "piller",
+      "example_en": "Shops were looted during the riots."
+    },
+    {
+      "word": "seize",
+      "part_of_speech": "v.",
+      "form_in_text": "seized",
+      "definition_en": "to take by force",
+      "translation_fr": "saisir, s'emparer de",
+      "example_en": "The police seized the drugs."
+    },
+    {
+      "word": "markedly",
+      "part_of_speech": "adv.",
+      "form_in_text": "markedly",
+      "definition_en": "clearly, noticeably",
+      "translation_fr": "nettement",
+      "example_en": "Her health has improved markedly."
+    },
+    {
+      "word": "treasure",
+      "part_of_speech": "n.",
+      "form_in_text": "treasures",
+      "definition_en": "a very valuable object",
+      "translation_fr": "trésor",
+      "example_en": "The museum displays royal treasures."
+    },
+    {
+      "word": "restitution",
+      "part_of_speech": "n.",
+      "form_in_text": "restitution",
+      "definition_en": "the return of something to its owner",
+      "translation_fr": "restitution",
+      "example_en": "They demanded the restitution of the land."
+    },
+    {
+      "word": "set a precedent",
+      "part_of_speech": "expr.",
+      "form_in_text": "set a precedent",
+      "definition_en": "to create an example for the future",
+      "translation_fr": "créer un précédent",
+      "example_en": "The decision could set a precedent."
+    },
+    {
+      "word": "conceal",
+      "part_of_speech": "v.",
+      "form_in_text": "conceal",
+      "definition_en": "to hide",
+      "translation_fr": "dissimuler",
+      "example_en": "He tried to conceal the truth."
+    },
+    {
+      "word": "paternalistic",
+      "part_of_speech": "adj.",
+      "form_in_text": "paternalistic",
+      "definition_en": "controlling people 'for their own good'",
+      "translation_fr": "paternaliste",
+      "example_en": "The policy was criticised as paternalistic."
+    },
+    {
+      "word": "heritage",
+      "part_of_speech": "n.",
+      "form_in_text": "heritage",
+      "definition_en": "the history and culture of a group",
+      "translation_fr": "patrimoine",
+      "example_en": "We must protect our cultural heritage."
+    },
+    {
+      "word": "provenance",
+      "part_of_speech": "n.",
+      "form_in_text": "provenance",
+      "definition_en": "the origin and history of an object",
+      "translation_fr": "provenance",
+      "example_en": "The provenance of the statue is unclear."
+    },
+    {
+      "word": "curator",
+      "part_of_speech": "n.",
+      "form_in_text": "curators",
+      "definition_en": "a person in charge of a museum collection",
+      "translation_fr": "conservateur",
+      "example_en": "The curator organised the exhibition."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you visited a museum with objects from other countries?",
+    "Describe a collection using ellipsis: some…, others… and many…",
+    "Describe an object from your country's heritage.",
+    "Should museums return objects taken during the colonial era? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "In the British Museum in London sit the Parthenon Sculptures, a series of marble figures removed from the Acropolis in Athens in the early nineteenth century by agents of Lord Elgin, a British diplomat."
+    },
+    {
+      "index": 2,
+      "text": "Greece has been requesting their return for decades."
+    },
+    {
+      "index": 3,
+      "text": "The museum maintains that they were acquired legally under a permit from the Ottoman authorities who then ruled Greece, a claim historians continue to dispute."
+    },
+    {
+      "index": 4,
+      "text": "The case is the most famous of many."
+    },
+    {
+      "index": 5,
+      "text": "Museums in Europe and North America hold hundreds of thousands of objects taken during the colonial era, some purchased, some given, and many looted during military campaigns."
+    },
+    {
+      "index": 6,
+      "text": "The Benin Bronzes, thousands of sculptures and plaques seized by British troops from the Kingdom of Benin, in present-day Nigeria, in 1897, have become a symbol of the debate."
+    },
+    {
+      "index": 7,
+      "text": "In recent years, attitudes have shifted markedly."
+    },
+    {
+      "index": 8,
+      "text": "Germany has transferred ownership of hundreds of Benin Bronzes to Nigeria, and France returned twenty-six treasures to Benin in 2021, following a report commissioned by President Macron."
+    },
+    {
+      "index": 9,
+      "text": "Opponents of restitution raise several objections: that objects may be less well preserved, that museums offer a universal perspective on human culture, and that returning one item may set a precedent for emptying entire collections."
+    },
+    {
+      "index": 10,
+      "text": "Advocates respond that such arguments often conceal a paternalistic assumption that former colonies cannot be trusted with their own heritage."
+    },
+    {
+      "index": 11,
+      "text": "Some institutions are exploring intermediate solutions, such as long-term loans, shared ownership and collaborative exhibitions."
+    },
+    {
+      "index": 12,
+      "text": "What is increasingly clear is that questions of provenance, once considered a technical matter for curators, have become central to how museums understand their role in the twenty-first century."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

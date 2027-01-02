@@ -1,0 +1,219 @@
+{
+  "level": "C1",
+  "module": 7,
+  "module_title_fr": "Le travail et le sens",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m07-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Bullshit jobs?",
+  "theme_fr": "Le sens du travail",
+  "passage": {
+    "title": "Bullshit jobs?",
+    "text": "In 2013, the anthropologist David Graeber published a short essay with a provocative title, in which he argued that a large proportion of jobs in modern economies are, in the eyes of those who hold them, essentially pointless. He received so many responses from readers describing their own experiences that he expanded the essay into a book. Graeber distinguished between jobs that are unpleasant or badly paid and those that their holders themselves believe contribute nothing of value: roles devoted to filling in forms, attending meetings about meetings, or making managers look important. Paradoxically, he noted, many of the jobs society depends on most, such as nursing, cleaning and care work, are among the least well rewarded. The thesis struck a chord with many readers, but it has also been challenged. Several surveys have found that only a small minority of workers describe their jobs as socially useless, far fewer than Graeber suggested, and that those who do are spread across many occupations rather than concentrated in particular sectors. Sociologists have argued that feelings of pointlessness often reflect poor management, lack of autonomy or lack of recognition rather than the nature of the job itself. Seen in this light, the problem is less that certain jobs are meaningless than that they are organised in ways that make them feel meaningless. This distinction matters, because it implies that meaning can be restored through better work design, rather than requiring mass career changes. Either way, the debate Graeber provoked touches a nerve. Few of us would be content to spend forty years doing something we believed served no purpose.",
+    "word_count": 267
+  },
+  "grammar": {
+    "title_fr": "Les structures de reformulation et de point de vue",
+    "explanation_fr": "Seen in this light (« vu sous cet angle »), in the eyes of (« aux yeux de »), either way (« dans un cas comme dans l'autre ») et the problem is less that… than that… permettent de reformuler une idée et de déplacer l'analyse.",
+    "examples_en": [
+      "Seen in this light, the problem is less that jobs are meaningless than that they feel meaningless.",
+      "In the eyes of those who hold them, the jobs are pointless.",
+      "Either way, the debate touches a nerve."
+    ],
+    "tip_fr": "Strike a chord / touch a nerve : toucher une corde sensible."
+  },
+  "vocabulary": [
+    {
+      "word": "anthropologist",
+      "part_of_speech": "n.",
+      "form_in_text": "anthropologist",
+      "definition_en": "a person who studies human societies",
+      "translation_fr": "anthropologue",
+      "example_en": "The anthropologist lived with the tribe."
+    },
+    {
+      "word": "provocative",
+      "part_of_speech": "adj.",
+      "form_in_text": "provocative",
+      "definition_en": "intended to cause a reaction",
+      "translation_fr": "provocateur",
+      "example_en": "He made a provocative statement."
+    },
+    {
+      "word": "pointless",
+      "part_of_speech": "adj.",
+      "form_in_text": "pointless",
+      "definition_en": "having no purpose",
+      "translation_fr": "inutile, vain",
+      "example_en": "It's pointless to argue."
+    },
+    {
+      "word": "devoted to",
+      "part_of_speech": "adj.",
+      "form_in_text": "devoted to",
+      "definition_en": "used only for",
+      "translation_fr": "consacré à",
+      "example_en": "The museum is devoted to modern art."
+    },
+    {
+      "word": "paradoxically",
+      "part_of_speech": "adv.",
+      "form_in_text": "Paradoxically",
+      "definition_en": "in a way that seems contradictory",
+      "translation_fr": "paradoxalement",
+      "example_en": "Paradoxically, the rich pay less tax."
+    },
+    {
+      "word": "thesis",
+      "part_of_speech": "n.",
+      "form_in_text": "thesis",
+      "definition_en": "an argument or theory",
+      "translation_fr": "thèse",
+      "example_en": "His thesis was widely criticised."
+    },
+    {
+      "word": "strike a chord",
+      "part_of_speech": "expr.",
+      "form_in_text": "struck a chord",
+      "definition_en": "to cause a strong reaction of sympathy",
+      "translation_fr": "toucher une corde sensible",
+      "example_en": "Her speech struck a chord with voters."
+    },
+    {
+      "word": "minority",
+      "part_of_speech": "n.",
+      "form_in_text": "minority",
+      "definition_en": "a smaller number or part",
+      "translation_fr": "minorité",
+      "example_en": "Only a minority disagreed."
+    },
+    {
+      "word": "occupation",
+      "part_of_speech": "n.",
+      "form_in_text": "occupations",
+      "definition_en": "a job or profession",
+      "translation_fr": "profession, métier",
+      "example_en": "Please state your occupation."
+    },
+    {
+      "word": "autonomy",
+      "part_of_speech": "n.",
+      "form_in_text": "autonomy",
+      "definition_en": "the freedom to make your own decisions",
+      "translation_fr": "autonomie",
+      "example_en": "Workers want more autonomy."
+    },
+    {
+      "word": "recognition",
+      "part_of_speech": "n.",
+      "form_in_text": "recognition",
+      "definition_en": "praise for an achievement",
+      "translation_fr": "reconnaissance",
+      "example_en": "She received recognition for her work."
+    },
+    {
+      "word": "in this light",
+      "part_of_speech": "expr.",
+      "form_in_text": "in this light",
+      "definition_en": "from this point of view",
+      "translation_fr": "sous cet angle",
+      "example_en": "Seen in this light, the decision makes sense."
+    },
+    {
+      "word": "meaningless",
+      "part_of_speech": "adj.",
+      "form_in_text": "meaningless",
+      "definition_en": "without purpose or importance",
+      "translation_fr": "dénué de sens",
+      "example_en": "His life felt meaningless."
+    },
+    {
+      "word": "either way",
+      "part_of_speech": "expr.",
+      "form_in_text": "Either way",
+      "definition_en": "whichever happens",
+      "translation_fr": "dans un cas comme dans l'autre",
+      "example_en": "Either way, we'll be late."
+    },
+    {
+      "word": "touch a nerve",
+      "part_of_speech": "expr.",
+      "form_in_text": "touches a nerve",
+      "definition_en": "to upset or interest people strongly",
+      "translation_fr": "toucher un point sensible",
+      "example_en": "The question touched a nerve."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever done a job or task that felt pointless?",
+    "Reformulate an argument using Seen in this light and the problem is less that… than that…",
+    "Describe a job you think is undervalued.",
+    "What makes work meaningful? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "In 2013, the anthropologist David Graeber published a short essay with a provocative title, in which he argued that a large proportion of jobs in modern economies are, in the eyes of those who hold them, essentially pointless."
+    },
+    {
+      "index": 2,
+      "text": "He received so many responses from readers describing their own experiences that he expanded the essay into a book."
+    },
+    {
+      "index": 3,
+      "text": "Graeber distinguished between jobs that are unpleasant or badly paid and those that their holders themselves believe contribute nothing of value: roles devoted to filling in forms, attending meetings about meetings, or making managers look important."
+    },
+    {
+      "index": 4,
+      "text": "Paradoxically, he noted, many of the jobs society depends on most, such as nursing, cleaning and care work, are among the least well rewarded."
+    },
+    {
+      "index": 5,
+      "text": "The thesis struck a chord with many readers, but it has also been challenged."
+    },
+    {
+      "index": 6,
+      "text": "Several surveys have found that only a small minority of workers describe their jobs as socially useless, far fewer than Graeber suggested, and that those who do are spread across many occupations rather than concentrated in particular sectors."
+    },
+    {
+      "index": 7,
+      "text": "Sociologists have argued that feelings of pointlessness often reflect poor management, lack of autonomy or lack of recognition rather than the nature of the job itself."
+    },
+    {
+      "index": 8,
+      "text": "Seen in this light, the problem is less that certain jobs are meaningless than that they are organised in ways that make them feel meaningless."
+    },
+    {
+      "index": 9,
+      "text": "This distinction matters, because it implies that meaning can be restored through better work design, rather than requiring mass career changes."
+    },
+    {
+      "index": 10,
+      "text": "Either way, the debate Graeber provoked touches a nerve."
+    },
+    {
+      "index": 11,
+      "text": "Few of us would be content to spend forty years doing something we believed served no purpose."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

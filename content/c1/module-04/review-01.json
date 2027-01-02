@@ -1,0 +1,287 @@
+{
+  "level": "C1",
+  "module": 4,
+  "module_title_fr": "Villes de demain",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m04-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "The city we want",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "The city we want",
+    "text": "What makes a city good to live in? In essence, many urbanists now champion proximity over speed. The fifteen-minute city, which aims to revitalise neighbourhoods by bringing amenities within walking distance, has been adopted in various forms, though it has also provoked fierce controversy, becoming entangled with conspiracy theories. Its real challenge is equity: outer districts lack the density of services that central areas enjoy. Heat is another pressing concern. The heat island phenomenon means that city centres, covered in asphalt and deprived of vegetation, become dangerously hot during heatwaves, the elderly being particularly vulnerable. Mature trees, green corridors, roofs that reflect sunlight and permeable surfaces can help, as can simply checking on isolated neighbours. All things considered, the solutions are well known; what is lacking is political will. Finally, technology promises a smarter city, with sensors easing congestion and detecting every leak. The benefits are tangible, but the same infrastructure, equipped with facial recognition, could be used for surveillance, and such fears are far from hypothetical. So pervasive is this technology becoming that democratic oversight can no longer be an afterthought. Some cities have insisted that urban data be treated as a common good. Nobody can dispute that cities will keep changing. The real question is whether they will be designed for cars, for companies or for the people who live in them.",
+    "word_count": 224
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "in essence",
+      "from_unit": 1
+    },
+    {
+      "word": "urbanist",
+      "from_unit": 1
+    },
+    {
+      "word": "champion",
+      "from_unit": 1
+    },
+    {
+      "word": "proximity",
+      "from_unit": 1
+    },
+    {
+      "word": "revitalise",
+      "from_unit": 1
+    },
+    {
+      "word": "amenity",
+      "from_unit": 1
+    },
+    {
+      "word": "fierce",
+      "from_unit": 1
+    },
+    {
+      "word": "entangled",
+      "from_unit": 1
+    },
+    {
+      "word": "conspiracy theory",
+      "from_unit": 1
+    },
+    {
+      "word": "equity",
+      "from_unit": 1
+    },
+    {
+      "word": "density",
+      "from_unit": 1
+    },
+    {
+      "word": "dispute",
+      "from_unit": 1
+    },
+    {
+      "word": "heat island",
+      "from_unit": 2
+    },
+    {
+      "word": "phenomenon",
+      "from_unit": 2
+    },
+    {
+      "word": "asphalt",
+      "from_unit": 2
+    },
+    {
+      "word": "deprive",
+      "from_unit": 2
+    },
+    {
+      "word": "heatwave",
+      "from_unit": 2
+    },
+    {
+      "word": "vulnerable",
+      "from_unit": 2
+    },
+    {
+      "word": "mature",
+      "from_unit": 2
+    },
+    {
+      "word": "corridor",
+      "from_unit": 2
+    },
+    {
+      "word": "reflect",
+      "from_unit": 2
+    },
+    {
+      "word": "permeable",
+      "from_unit": 2
+    },
+    {
+      "word": "check on",
+      "from_unit": 2
+    },
+    {
+      "word": "all things considered",
+      "from_unit": 2
+    },
+    {
+      "word": "sensor",
+      "from_unit": 3
+    },
+    {
+      "word": "congestion",
+      "from_unit": 3
+    },
+    {
+      "word": "leak",
+      "from_unit": 3
+    },
+    {
+      "word": "tangible",
+      "from_unit": 3
+    },
+    {
+      "word": "infrastructure",
+      "from_unit": 3
+    },
+    {
+      "word": "facial recognition",
+      "from_unit": 3
+    },
+    {
+      "word": "hypothetical",
+      "from_unit": 3
+    },
+    {
+      "word": "pervasive",
+      "from_unit": 3
+    },
+    {
+      "word": "oversight",
+      "from_unit": 3
+    },
+    {
+      "word": "afterthought",
+      "from_unit": 3
+    },
+    {
+      "word": "common good",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Participiales et constructions absolues",
+      "items": [
+        {
+          "sentence": "Many people died, and the elderly were especially vulnerable. → Many died, the elderly ___ especially vulnerable.",
+          "answer": "being"
+        },
+        {
+          "sentence": "___ than organising cities around cars, we should…",
+          "answer": "Rather"
+        }
+      ]
+    },
+    {
+      "point": "Inversion après so",
+      "items": [
+        {
+          "sentence": "The technology is so pervasive that… → So pervasive ___ the technology that…",
+          "answer": "is"
+        },
+        {
+          "sentence": "Such fears are far ___ hypothetical.",
+          "answer": "from"
+        }
+      ]
+    },
+    {
+      "point": "Formules figées",
+      "items": [
+        {
+          "sentence": "___ things considered, it was a success.",
+          "answer": "All"
+        },
+        {
+          "sentence": "In ___, the idea is simple.",
+          "answer": "essence"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about the city you would like to live in. Use at least four words from this module.",
+    "Describe your ideal neighbourhood using Rather than… and With…",
+    "Describe a change that has improved or worsened your town.",
+    "Should cars be banned from city centres? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "What makes a city good to live in?"
+    },
+    {
+      "index": 2,
+      "text": "In essence, many urbanists now champion proximity over speed."
+    },
+    {
+      "index": 3,
+      "text": "The fifteen-minute city, which aims to revitalise neighbourhoods by bringing amenities within walking distance, has been adopted in various forms, though it has also provoked fierce controversy, becoming entangled with conspiracy theories."
+    },
+    {
+      "index": 4,
+      "text": "Its real challenge is equity: outer districts lack the density of services that central areas enjoy."
+    },
+    {
+      "index": 5,
+      "text": "Heat is another pressing concern."
+    },
+    {
+      "index": 6,
+      "text": "The heat island phenomenon means that city centres, covered in asphalt and deprived of vegetation, become dangerously hot during heatwaves, the elderly being particularly vulnerable."
+    },
+    {
+      "index": 7,
+      "text": "Mature trees, green corridors, roofs that reflect sunlight and permeable surfaces can help, as can simply checking on isolated neighbours."
+    },
+    {
+      "index": 8,
+      "text": "All things considered, the solutions are well known; what is lacking is political will."
+    },
+    {
+      "index": 9,
+      "text": "Finally, technology promises a smarter city, with sensors easing congestion and detecting every leak."
+    },
+    {
+      "index": 10,
+      "text": "The benefits are tangible, but the same infrastructure, equipped with facial recognition, could be used for surveillance, and such fears are far from hypothetical."
+    },
+    {
+      "index": 11,
+      "text": "So pervasive is this technology becoming that democratic oversight can no longer be an afterthought."
+    },
+    {
+      "index": 12,
+      "text": "Some cities have insisted that urban data be treated as a common good."
+    },
+    {
+      "index": 13,
+      "text": "Nobody can dispute that cities will keep changing."
+    },
+    {
+      "index": 14,
+      "text": "The real question is whether they will be designed for cars, for companies or for the people who live in them."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

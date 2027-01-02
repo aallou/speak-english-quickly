@@ -1,0 +1,231 @@
+{
+  "level": "C1",
+  "module": 5,
+  "module_title_fr": "Art et authenticité",
+  "schema_version": 1,
+  "status": "published",
+  "id": "c1-m05-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Art made by machines",
+  "theme_fr": "L'art à l'ère des algorithmes",
+  "passage": {
+    "title": "Art made by machines",
+    "text": "In 2022, a digitally generated image won first prize in the digital art category of a state fair in Colorado. Its creator, Jason Allen, had produced it using an artificial intelligence program that turns written prompts into images. His victory provoked outrage among artists, some of whom accused him of cheating, while others saw it as a sign of things to come. Since then, image and music generators have become extraordinarily capable, raising questions that are at once legal, economic and philosophical. The legal questions are perhaps the most pressing. These systems are trained on vast collections of images and texts, many of them protected by copyright, usually without the creators' permission. Several lawsuits brought by artists, photographers and authors are working their way through the courts, and their outcomes could reshape the industry. Economically, illustrators, translators and voice actors report losing commissions to cheaper automated alternatives. Philosophically, the debate turns on what we value in art. If art is primarily about the finished object, a machine might produce it as well as anyone. If, on the other hand, art is fundamentally a form of communication between human beings, an expression of experience and intention, then an image without an author may be decorative but lacks something essential. Many artists have adopted a middle position, using these tools as one instrument among many, much as photographers once adapted to digital cameras. History suggests caution about predicting the death of art: photography was once expected to destroy painting, and instead freed it to explore new directions. Whether the same will prove true this time remains to be seen.",
+    "word_count": 267
+  },
+  "grammar": {
+    "title_fr": "Les structures de pensée conditionnelle : if… then, on the other hand, turn on",
+    "explanation_fr": "If X, (then) Y structure un raisonnement. On the other hand introduit l'argument opposé. The debate turns on (« porte sur, dépend de »), remains to be seen (« reste à voir ») et at once… and… (« à la fois ») servent à organiser une analyse.",
+    "examples_en": [
+      "If art is about the finished object, a machine might produce it.",
+      "The debate turns on what we value in art.",
+      "Whether the same will prove true remains to be seen."
+    ],
+    "tip_fr": "Much as peut aussi signifier « tout comme » : much as photographers once adapted to digital cameras."
+  },
+  "vocabulary": [
+    {
+      "word": "generate",
+      "part_of_speech": "v.",
+      "form_in_text": "generated",
+      "definition_en": "to produce",
+      "translation_fr": "générer",
+      "example_en": "The software generates images automatically."
+    },
+    {
+      "word": "state fair",
+      "part_of_speech": "n.",
+      "form_in_text": "state fair",
+      "definition_en": "an annual public event with competitions in a US state",
+      "translation_fr": "foire agricole régionale",
+      "example_en": "We won a prize at the state fair."
+    },
+    {
+      "word": "prompt",
+      "part_of_speech": "n.",
+      "form_in_text": "prompts",
+      "definition_en": "an instruction given to an AI system",
+      "translation_fr": "requête, consigne",
+      "example_en": "Type a prompt to create an image."
+    },
+    {
+      "word": "outrage",
+      "part_of_speech": "n.",
+      "form_in_text": "outrage",
+      "definition_en": "strong anger and shock",
+      "translation_fr": "indignation",
+      "example_en": "The decision caused public outrage."
+    },
+    {
+      "word": "at once",
+      "part_of_speech": "expr.",
+      "form_in_text": "at once",
+      "definition_en": "at the same time",
+      "translation_fr": "à la fois",
+      "example_en": "The film is at once funny and sad."
+    },
+    {
+      "word": "pressing",
+      "part_of_speech": "adj.",
+      "form_in_text": "pressing",
+      "definition_en": "urgent",
+      "translation_fr": "urgent, pressant",
+      "example_en": "We have more pressing problems."
+    },
+    {
+      "word": "copyright",
+      "part_of_speech": "n.",
+      "form_in_text": "copyright",
+      "definition_en": "the legal right to control a creative work",
+      "translation_fr": "droit d'auteur",
+      "example_en": "The book is protected by copyright."
+    },
+    {
+      "word": "work its way through",
+      "part_of_speech": "v.",
+      "form_in_text": "working their way through",
+      "definition_en": "to progress slowly through a process",
+      "translation_fr": "suivre son cours",
+      "example_en": "The case is working its way through the courts."
+    },
+    {
+      "word": "reshape",
+      "part_of_speech": "v.",
+      "form_in_text": "reshape",
+      "definition_en": "to change the form or structure of",
+      "translation_fr": "remodeler",
+      "example_en": "The internet reshaped the music industry."
+    },
+    {
+      "word": "illustrator",
+      "part_of_speech": "n.",
+      "form_in_text": "illustrators",
+      "definition_en": "a person who draws pictures for books",
+      "translation_fr": "illustrateur",
+      "example_en": "She's a children's book illustrator."
+    },
+    {
+      "word": "commission",
+      "part_of_speech": "n.",
+      "form_in_text": "commissions",
+      "definition_en": "a request for a piece of work",
+      "translation_fr": "commande",
+      "example_en": "The artist received a commission for a portrait."
+    },
+    {
+      "word": "turn on",
+      "part_of_speech": "v.",
+      "form_in_text": "turns on",
+      "definition_en": "to depend on",
+      "translation_fr": "porter sur, dépendre de",
+      "example_en": "The case turns on one piece of evidence."
+    },
+    {
+      "word": "fundamentally",
+      "part_of_speech": "adv.",
+      "form_in_text": "fundamentally",
+      "definition_en": "in a basic and important way",
+      "translation_fr": "fondamentalement",
+      "example_en": "The two ideas are fundamentally different."
+    },
+    {
+      "word": "decorative",
+      "part_of_speech": "adj.",
+      "form_in_text": "decorative",
+      "definition_en": "attractive but not useful",
+      "translation_fr": "décoratif",
+      "example_en": "The vase is purely decorative."
+    },
+    {
+      "word": "remain to be seen",
+      "part_of_speech": "expr.",
+      "form_in_text": "remains to be seen",
+      "definition_en": "is not yet known",
+      "translation_fr": "rester à voir",
+      "example_en": "Whether it works remains to be seen."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever used an AI tool to create an image or a text?",
+    "Build an argument using If…, then… and On the other hand…",
+    "Describe a creative activity you enjoy.",
+    "Can a machine be an artist? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "In 2022, a digitally generated image won first prize in the digital art category of a state fair in Colorado."
+    },
+    {
+      "index": 2,
+      "text": "Its creator, Jason Allen, had produced it using an artificial intelligence program that turns written prompts into images."
+    },
+    {
+      "index": 3,
+      "text": "His victory provoked outrage among artists, some of whom accused him of cheating, while others saw it as a sign of things to come."
+    },
+    {
+      "index": 4,
+      "text": "Since then, image and music generators have become extraordinarily capable, raising questions that are at once legal, economic and philosophical."
+    },
+    {
+      "index": 5,
+      "text": "The legal questions are perhaps the most pressing."
+    },
+    {
+      "index": 6,
+      "text": "These systems are trained on vast collections of images and texts, many of them protected by copyright, usually without the creators' permission."
+    },
+    {
+      "index": 7,
+      "text": "Several lawsuits brought by artists, photographers and authors are working their way through the courts, and their outcomes could reshape the industry."
+    },
+    {
+      "index": 8,
+      "text": "Economically, illustrators, translators and voice actors report losing commissions to cheaper automated alternatives."
+    },
+    {
+      "index": 9,
+      "text": "Philosophically, the debate turns on what we value in art."
+    },
+    {
+      "index": 10,
+      "text": "If art is primarily about the finished object, a machine might produce it as well as anyone."
+    },
+    {
+      "index": 11,
+      "text": "If, on the other hand, art is fundamentally a form of communication between human beings, an expression of experience and intention, then an image without an author may be decorative but lacks something essential."
+    },
+    {
+      "index": 12,
+      "text": "Many artists have adopted a middle position, using these tools as one instrument among many, much as photographers once adapted to digital cameras."
+    },
+    {
+      "index": 13,
+      "text": "History suggests caution about predicting the death of art: photography was once expected to destroy painting, and instead freed it to explore new directions."
+    },
+    {
+      "index": 14,
+      "text": "Whether the same will prove true this time remains to be seen."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}
