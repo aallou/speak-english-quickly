@@ -5,11 +5,11 @@ import { useRouter } from 'next/navigation';
 import { useState, type FormEvent } from 'react';
 import { browserApi, errorMessage } from '../lib/api';
 import { clearGuest, guestProgressToMerge } from '../lib/guest';
-
-const locale = 'fr';
+import { rememberLocale, useLocale } from '../lib/locale';
 
 /** Connexion en deux temps : email, puis code à 6 chiffres reçu par email (F-01). */
 export function LoginForm({ next = null }: { next?: string | null }) {
+  const locale = useLocale();
   const router = useRouter();
   const [step, setStep] = useState<'email' | 'code'>('email');
   const [email, setEmail] = useState('');
@@ -50,6 +50,8 @@ export function LoginForm({ next = null }: { next?: string | null }) {
         await browserApi.mergeGuestProgress(guest).catch(() => undefined);
         clearGuest();
       }
+      // La langue du profil devient celle de l'interface.
+      rememberLocale(res.user.locale);
       if (!res.user.preferredAccent) router.push('/bienvenue/accent');
       else router.push(next ?? '/tableau-de-bord');
     } catch (err) {

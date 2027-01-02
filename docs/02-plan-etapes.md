@@ -64,7 +64,7 @@ Démo : débloquer B1 avec un code. (1 à 2 jours)
 Édition des niveaux, modules, unités, vocabulaire, questions et de la banque du test ; téléversement des audios et des horodatages ; brouillon et publication ; génération et export des codes ; gestion des utilisateurs ; écran des paramètres activables.
 Démo : créer une unité de bout en bout sans toucher au code. (4 à 5 jours)
 
-**Étape 15. Pages publiques et i18n**
+**Étape 15. Pages publiques et i18n** *(livrée et fusionnée le 02/01/2027 ; informations de l'éditeur et prix à compléter)*
 Accueil, méthode, niveaux, mentions légales, confidentialité, CGU ; FR + EN ; référencement.
 Démo : site public complet. (2 jours)
 

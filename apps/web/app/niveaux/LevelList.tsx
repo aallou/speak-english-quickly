@@ -5,11 +5,11 @@ import { t, type MessageKey } from '@speakloop/i18n';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { browserApi, errorMessage } from '../lib/api';
-
-const locale = 'fr';
+import { useLocale } from '../lib/locale';
 
 /** Page Niveaux (F-10) : visible sans compte. */
 export function LevelList() {
+  const locale = useLocale();
   const [levels, setLevels] = useState<LevelCard[] | null>(null);
   const [error, setError] = useState<string | null>(null);
 

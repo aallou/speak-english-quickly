@@ -6,8 +6,7 @@ import { t, type MessageKey } from '@speakloop/i18n';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { browserApi, errorMessage } from '../../lib/api';
-
-const locale = 'fr';
+import { useLocale } from '../../lib/locale';
 
 const ICONS: Record<CatalogUnit['status'], string> = {
   locked_access: '🔒',
@@ -19,6 +18,7 @@ const ICONS: Record<CatalogUnit['status'], string> = {
 
 /** Page d'un niveau (F-11) : modules et statut de chaque unité. */
 export function LevelView({ code }: { code: string }) {
+  const locale = useLocale();
   const [level, setLevel] = useState<LevelDetail | null>(null);
   const [signedIn, setSignedIn] = useState(false);
   const [error, setError] = useState<string | null>(null);

@@ -5,11 +5,11 @@ import { t } from '@speakloop/i18n';
 import { useRouter } from 'next/navigation';
 import { useState } from 'react';
 import { browserApi, errorMessage } from '../../lib/api';
-
-const locale = 'fr';
+import { useLocale } from '../../lib/locale';
 
 /** Choix de l'accent juste après la première connexion (F-21b, écran « 2 bis » des maquettes). */
 export function AccentPicker() {
+  const locale = useLocale();
   const router = useRouter();
   const [accent, setAccent] = useState<Accent>('us');
   const [busy, setBusy] = useState(false);

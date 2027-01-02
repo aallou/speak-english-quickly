@@ -7,8 +7,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { browserApi, errorMessage } from '../lib/api';
-
-const locale = 'fr';
+import { useLocale } from '../lib/locale';
 
 /**
  * Lecture provisoire des questions d'écoute par la synthèse vocale du navigateur,
@@ -28,6 +27,7 @@ function speak(text: string, accent: Accent) {
 
 /** Test de positionnement adaptatif (F-05), écran 3 des maquettes. */
 export function PlacementTest() {
+  const locale = useLocale();
   const router = useRouter();
   const [state, setState] = useState<PlacementState | null>(null);
   const [hasCurrent, setHasCurrent] = useState(false);

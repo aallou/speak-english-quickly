@@ -7,12 +7,11 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { browserApi, errorMessage } from '../lib/api';
-
-const locale = 'fr';
-const DAY_LETTERS = ['D', 'L', 'M', 'M', 'J', 'V', 'S'];
+import { useLocale } from '../lib/locale';
 
 /** Tableau de bord (F-40, F-41) : reprise, streak, objectif du jour, niveaux. */
 export function DashboardView() {
+  const locale = useLocale();
   const router = useRouter();
   const [d, setD] = useState<Dashboard | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -49,7 +48,12 @@ export function DashboardView() {
               key={w.day}
               className={`day ${w.active ? 'on' : ''} ${w.day === d.today.day ? 'today' : ''}`}
             >
-              <span>{DAY_LETTERS[new Date(`${w.day}T12:00:00Z`).getUTCDay()]}</span>
+              <span>
+                {new Date(`${w.day}T12:00:00Z`).toLocaleDateString(locale, {
+                  weekday: 'narrow',
+                  timeZone: 'UTC',
+                })}
+              </span>
             </div>
           ))}
         </div>

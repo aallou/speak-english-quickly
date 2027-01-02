@@ -7,11 +7,11 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useEffect, useState, type FormEvent } from 'react';
 import { browserApi, errorMessage } from '../lib/api';
-
-const locale = 'fr';
+import { useLocale } from '../lib/locale';
 
 /** Saisie d'un code d'activation (F-51) : vérification, puis accès immédiat au niveau. */
 export function ActivateForm({ level }: { level: string | null }) {
+  const locale = useLocale();
   const router = useRouter();
   const [code, setCode] = useState('');
   const [busy, setBusy] = useState(false);

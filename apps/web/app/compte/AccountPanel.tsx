@@ -7,6 +7,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { useEffect, useState, type FormEvent } from 'react';
 import { browserApi, errorMessage } from '../lib/api';
+import { useLocale, useSetLocale } from '../lib/locale';
 
 /** Mon compte : profil (F-04), accent préféré, déconnexion, suppression du compte. */
 export function AccountPanel() {
@@ -18,7 +19,9 @@ export function AccountPanel() {
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [nameStatus, setNameStatus] = useState<'idle' | 'saving' | 'saved'>('idle');
   const [rights, setRights] = useState<EntitlementInfo[]>([]);
-  const locale: Locale = user?.locale ?? 'fr';
+  const uiLocale = useLocale();
+  const setLocale = useSetLocale();
+  const locale: Locale = user?.locale ?? uiLocale;
 
   useEffect(() => {
     browserApi
@@ -118,7 +121,9 @@ export function AccountPanel() {
                 key={l}
                 type="button"
                 aria-pressed={user.locale === l}
-                onClick={() => update({ locale: l })}
+                onClick={async () => {
+                  if (await update({ locale: l })) setLocale(l);
+                }}
               >
                 {l.toUpperCase()}
               </button>

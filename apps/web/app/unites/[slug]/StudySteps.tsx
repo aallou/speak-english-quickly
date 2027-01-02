@@ -13,8 +13,7 @@ import { useCallback, useEffect, useRef, useState } from 'react';
 import { browserApi, errorMessage } from '../../lib/api';
 import { setGuestMarks } from '../../lib/guest';
 import type { UnitAudio } from './useUnitAudio';
-
-const locale = 'fr';
+import { useLocale } from '../../lib/locale';
 
 /** Fiche vocabulaire (F-25, F-26) et grammaire (F-24), ou contenu d'une révision. */
 export function VocabularyStep({
@@ -32,6 +31,7 @@ export function VocabularyStep({
   onChanged: () => Promise<void>;
   guest: boolean;
 }) {
+  const locale = useLocale();
   const study = unit.study!;
   const words = unit.audio[accent].words ?? [];
   const [marks, setMarks] = useState<Record<string, number>>(() =>
@@ -159,6 +159,7 @@ export function VocabularyStep({
 }
 
 function RecapItem({ sentence, answer }: { sentence: string; answer: string }) {
+  const locale = useLocale();
   const [shown, setShown] = useState(false);
   return (
     <div className="recap row between">
@@ -181,6 +182,7 @@ export function StepDoneButton({
   step: UnitStep;
   onMarkStep: (step: UnitStep) => Promise<void>;
 }) {
+  const locale = useLocale();
   if (unit.progress?.stepsDone.includes(step))
     return <p className="ok small">✓ {t(locale, 'unit.stepDone')}</p>;
   return (
@@ -199,6 +201,7 @@ const MAX_MS = 2 * 60 * 1000;
 
 /** Enregistreur du micro pour une question orale (F-28). */
 function Recorder({ onDone }: { onDone: (blob: Blob, durationMs: number) => Promise<void> }) {
+  const locale = useLocale();
   const [state, setState] = useState<'idle' | 'recording' | 'saving'>('idle');
   const [elapsed, setElapsed] = useState(0);
   const [error, setError] = useState<string | null>(null);
@@ -274,6 +277,7 @@ export function SpeakStep({
   onChanged: () => Promise<void>;
   guest: boolean;
 }) {
+  const locale = useLocale();
   const prompts = unit.study!.prompts;
   const [recordings, setRecordings] = useState<RecordingPublic[]>([]);
   const [error, setError] = useState<string | null>(null);
