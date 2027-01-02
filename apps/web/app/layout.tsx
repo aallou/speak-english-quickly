@@ -1,6 +1,8 @@
 import type { Metadata } from 'next';
 import { cssVariables } from '@speakloop/ui-tokens';
 import type { ReactNode } from 'react';
+import '@fontsource-variable/dm-sans';
+import '@fontsource-variable/fraunces';
 import './globals.css';
 import { LocaleProvider } from './lib/locale';
 import { getLocale } from './lib/locale-server';

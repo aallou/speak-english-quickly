@@ -11,6 +11,8 @@
     "typecheck": "tsc -p tsconfig.json"
   },
   "dependencies": {
+    "@fontsource-variable/dm-sans": "6.0.2",
+    "@fontsource-variable/fraunces": "6.0.4",
     "@speakloop/api-client": "workspace:*",
     "@speakloop/core": "workspace:*",
     "@speakloop/i18n": "workspace:*",
