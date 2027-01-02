@@ -29,7 +29,9 @@ test.describe('parcours apprenant', () => {
     await expect(page.getByTestId('continue')).toContainText('Lire');
     // Menu de l'application (replié derrière un bouton sur mobile).
     const menu = page.getByRole('navigation', { name: 'Menu de l’application' });
-    if (!(await menu.isVisible())) await page.getByRole('button', { name: /Menu/ }).click();
+    await page.locator('.app-side').waitFor();
+    const toggle = page.getByRole('button', { name: /Menu/ });
+    if (await toggle.isVisible()) await toggle.click();
     await expect(menu.getByRole('link', { name: 'Mon parcours' })).toHaveAttribute(
       'aria-current',
       'page',
