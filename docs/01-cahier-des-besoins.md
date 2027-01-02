@@ -225,7 +225,7 @@ Légende des priorités : **MVP** (première version web), **V2** (après lancem
 |---|---|---|
 | F-60 | Gestion des niveaux, modules, unités, textes, vocabulaire, questions, banque de questions du test de positionnement | MVP |
 | F-61 | Téléversement des audios et découpage en phrases (horodatage) | MVP |
-| F-62 | Génération et export de codes d'activation, suivi de leur utilisation | MVP |
+| F-62 | Génération et export de codes d'activation, suivi de leur utilisation (qui a utilisé quel code), révocation d'un code, d'une sélection ou d'un lot | MVP |
 | F-63 | Gestion des utilisateurs (recherche, droits, blocage) | MVP |
 | F-64 | Tableaux de bord d'usage (inscriptions, rétention, unités terminées) | V2 |
 | F-65 | Brouillon / publication d'une unité, prévisualisation | MVP |
@@ -283,7 +283,7 @@ Créer une unité en brouillon → saisir texte, vocabulaire, grammaire, questio
 - **R-02** Une unité peut être terminée quand : 3 écoutes faites, et au moins 1 question orale enregistrée (ajustable dans l'admin).
 - **R-03** L'ordre des unités dépend du paramètre `unitOrder` (§6.1) : en mode **libre**, toutes les unités d'un niveau débloqué sont ouvertes ; en mode **imposé**, une unité s'ouvre quand la précédente est terminée.
 - **R-04** Un mot est « maîtrisé » quand il a 5 marques. En V2, avec la vérification automatique, les marques doivent être obtenues sur **au moins 3 jours différents** (§6.2).
-- **R-05** Un code d'activation est utilisable une seule fois, par un seul compte ; il peut avoir une date d'expiration.
+- **R-05** Un code d'activation est utilisable une seule fois, par un seul compte ; il peut avoir une date d'expiration et être révoqué (l'admin choisit alors si l'accès déjà ouvert est retiré).
 - **R-06** L'unité 1 de chaque niveau est toujours gratuite.
 - **R-06b** Un code de connexion compte 6 chiffres, vaut 10 minutes, accepte 5 essais, et un email ne peut en recevoir que 5 par heure.
 - **R-07** Le streak augmente si l'utilisateur termine au moins une étape dans la journée (fuseau horaire de l'utilisateur).
@@ -361,9 +361,9 @@ VocabularyItem (id, unitId, word, variantUs?, variantUk?, partOfSpeech, definiti
 SpeakingPrompt (id, unitId, order, text)
 
 Offer (id, name, levelIds[])
-Entitlement (userId, offerId, source[code|subscription], grantedAt, expiresAt)
+Entitlement (userId, offerId, source[code|subscription], grantedAt, expiresAt, activationCode)
 Subscription (userId, stripeCustomerId, status, currentPeriodEnd)   -- V2
-ActivationCode (code, offerId, batchId, redeemedBy, redeemedAt, expiresAt)
+ActivationCode (code, offerId, batchId, redeemedBy, redeemedAt, expiresAt, revokedAt)
 
 FeatureFlag (key, scope[global|level], scopeId?, value, updatedAt)
 

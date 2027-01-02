@@ -1,4 +1,4 @@
-import { publishIssues, unitFileSchema, type UnitFile } from '@speakloop/core';
+import { adminCodesSchema, publishIssues, unitFileSchema, type UnitFile } from '@speakloop/core';
 import { createDb, importContent, type Db } from '@speakloop/db';
 import type { Storage } from '@speakloop/storage';
 import { readFileSync } from 'node:fs';
@@ -266,6 +266,80 @@ describe.skipIf(!process.env.DATABASE_URL)('back-office (base réelle)', () => {
       headers: admin,
     });
     expect(removed.json().activeRights).toBe(0);
+  });
+
+  it('liste les codes avec leur utilisateur et les révoque', async () => {
+    const { batchId } = (
+      await app.inject({
+        method: 'POST',
+        url: '/v1/admin/code-batches',
+        headers: admin,
+        payload: {
+          offer: { name: `test-admin-codes-${stamp}`, levels: ['C1'], durationDays: 30 },
+          count: 3,
+        },
+      })
+    ).json();
+    const list = async (query: string) =>
+      adminCodesSchema.parse(
+        (
+          await app.inject({
+            method: 'GET',
+            url: `/v1/admin/codes?batchId=${batchId}&${query}`,
+            headers: admin,
+          })
+        ).json(),
+      );
+    const all = await list('');
+    expect(all.total).toBe(3);
+    expect(all.codes.every((c) => c.status === 'available' && !c.user)).toBe(true);
+    const code = all.codes[0]!.code;
+    const student = await login('codes');
+    await app.inject({
+      method: 'POST',
+      url: '/v1/activation/redeem',
+      headers: student.headers,
+      payload: { code },
+    });
+
+    // Qui a utilisé ce code ? Et l'inverse : quel code pour cette personne ?
+    for (const q of [code.slice(-9).toLowerCase(), student.email]) {
+      const found = await list(`q=${encodeURIComponent(q)}`);
+      expect(found.codes).toHaveLength(1);
+      expect(found.codes[0]).toMatchObject({
+        code,
+        status: 'used',
+        accessActive: true,
+        user: { id: student.userId, email: student.email },
+      });
+    }
+    expect((await list('status=available')).total).toBe(2);
+    expect((await list('page=2')).codes).toEqual([]);
+    const batchStats = async () =>
+      (await app.inject({ method: 'GET', url: '/v1/admin/offers', headers: admin }))
+        .json()
+        .offers.flatMap((o: { batches: { batchId: string }[] }) => o.batches)
+        .find((b: { batchId: string }) => b.batchId === batchId);
+    expect(await batchStats()).toMatchObject({ redeemed: 1, revoked: 0, activeAccess: 1 });
+
+    const revoke = (headers: Record<string, string>, payload: object) =>
+      app.inject({ method: 'POST', url: '/v1/admin/codes/revoke', headers, payload });
+    expect((await revoke(learner, { batchId, removeAccess: true })).statusCode).toBe(403);
+    // Ni codes ni lot, ou les deux : refusé (jamais de révocation générale par erreur).
+    expect((await revoke(admin, { removeAccess: true })).statusCode).toBe(400);
+    expect((await revoke(admin, { codes: [], removeAccess: true })).statusCode).toBe(400);
+    expect((await revoke(admin, { codes: [code], batchId, removeAccess: true })).statusCode).toBe(
+      400,
+    );
+    const done = await revoke(admin, { batchId, removeAccess: true });
+    expect(done.json()).toEqual({ revoked: 3, accessRemoved: 1 });
+    expect(await batchStats()).toMatchObject({ redeemed: 1, revoked: 3, activeAccess: 0 });
+    // L'historique reste : on sait toujours qui avait utilisé le code.
+    expect((await list('status=used')).codes[0]).toMatchObject({
+      status: 'revoked',
+      accessActive: false,
+      user: { email: student.email },
+    });
   });
 
   it('cherche, bloque et débloque un utilisateur', async () => {

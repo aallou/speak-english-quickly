@@ -1,5 +1,5 @@
 import { dashboardSchema, localDay } from '@speakloop/core';
-import { createDb, importContent, type Db } from '@speakloop/db';
+import { createDb, importContent, levelCodeToDb, type Db } from '@speakloop/db';
 import { fileURLToPath } from 'node:url';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { buildApp } from './app';
@@ -104,7 +104,9 @@ describe.skipIf(!process.env.DATABASE_URL)('tableau de bord et mode invité (bas
     );
     expect(d.streak).toBe(1); // hier compte encore jusqu'à minuit
     expect(d.today).toMatchObject({ day: today, minutes: 0, goal: 10, goalMet: false });
-    expect(d.continue).toMatchObject({ slug: 'b1-m01-unit-01', started: false });
+    // Sans niveau conseillé : première unité du premier niveau rédigé (A2 dès que son contenu existe).
+    expect(d.continue).toMatchObject({ started: false });
+    expect(d.continue?.slug).toMatch(/^[a-c][12]p?-m01-unit-01$/);
 
     await app.inject({ method: 'POST', url: '/v1/activity/ping', headers });
     const second = await app.inject({ method: 'POST', url: '/v1/activity/ping', headers });
@@ -133,6 +135,12 @@ describe.skipIf(!process.env.DATABASE_URL)('tableau de bord et mode invité (bas
     expect(d.today.steps).toBe(2); // fusion invitée + shadowing
     expect(d.continue).toMatchObject({ slug: 'b1-m01-unit-01', started: true, nextStep: 'read' });
     expect(d.week).toHaveLength(7);
-    expect(d.levels.find((l) => l.code === 'B1')).toMatchObject({ completed: 0, available: 12 });
+    const b1Units = await db.unit.count({
+      where: { status: 'published', module: { level: { code: levelCodeToDb('B1') } } },
+    });
+    expect(d.levels.find((l) => l.code === 'B1')).toMatchObject({
+      completed: 0,
+      available: b1Units,
+    });
   });
 });

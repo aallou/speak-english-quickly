@@ -25,6 +25,9 @@ export function UsersAdmin() {
   };
   useEffect(() => {
     void search('');
+    // Lien direct depuis un code d'activation : /admin/utilisateurs?id=…
+    const id = new URLSearchParams(window.location.search).get('id');
+    if (id) browserApi.admin.user(id).then(setDetail, (e) => setErr(errorMessage(e, 'fr')));
     browserApi.admin.offers().then(
       (r) => setOffers(r.offers),
       () => undefined,
@@ -110,6 +113,7 @@ export function UsersAdmin() {
                   </td>
                   <td className="small nowrap">
                     {{ code: 'code', subscription: 'abonnement', manual: 'manuel' }[e.source]}
+                    {e.code && <span className="code-text"> {e.code}</span>}
                   </td>
                   <td className="small nowrap">
                     {e.expiresAt
