@@ -213,19 +213,1857 @@
   "audio": {
     "us": {
       "voice": "af_heart",
-      "status": "to_generate",
-      "file": null,
-      "duration_ms": null,
-      "segment_timings": null,
-      "word_timings": null
+      "status": "aligned",
+      "file": "audio/b1/module-02/b1-m02-unit-02.us.mp3",
+      "duration_ms": 56450,
+      "segment_timings": [
+        {
+          "index": 1,
+          "start_ms": 0,
+          "end_ms": 6600
+        },
+        {
+          "index": 2,
+          "start_ms": 6950,
+          "end_ms": 13250
+        },
+        {
+          "index": 3,
+          "start_ms": 13600,
+          "end_ms": 15775
+        },
+        {
+          "index": 4,
+          "start_ms": 16125,
+          "end_ms": 19300
+        },
+        {
+          "index": 5,
+          "start_ms": 19650,
+          "end_ms": 23525
+        },
+        {
+          "index": 6,
+          "start_ms": 23875,
+          "end_ms": 27275
+        },
+        {
+          "index": 7,
+          "start_ms": 27625,
+          "end_ms": 30425
+        },
+        {
+          "index": 8,
+          "start_ms": 30775,
+          "end_ms": 34950
+        },
+        {
+          "index": 9,
+          "start_ms": 35300,
+          "end_ms": 38525
+        },
+        {
+          "index": 10,
+          "start_ms": 38875,
+          "end_ms": 42000
+        },
+        {
+          "index": 11,
+          "start_ms": 42350,
+          "end_ms": 45075
+        },
+        {
+          "index": 12,
+          "start_ms": 45425,
+          "end_ms": 48925
+        },
+        {
+          "index": 13,
+          "start_ms": 49275,
+          "end_ms": 56100
+        }
+      ],
+      "word_timings": [
+        {
+          "index": 0,
+          "word": "Sam",
+          "start_ms": 300,
+          "end_ms": 625
+        },
+        {
+          "index": 1,
+          "word": "enjoys",
+          "start_ms": 625,
+          "end_ms": 1038
+        },
+        {
+          "index": 2,
+          "word": "his",
+          "start_ms": 1038,
+          "end_ms": 1212
+        },
+        {
+          "index": 3,
+          "word": "job",
+          "start_ms": 1212,
+          "end_ms": 1625
+        },
+        {
+          "index": 4,
+          "word": "at",
+          "start_ms": 1625,
+          "end_ms": 1712
+        },
+        {
+          "index": 5,
+          "word": "a",
+          "start_ms": 1712,
+          "end_ms": 1825
+        },
+        {
+          "index": 6,
+          "word": "small",
+          "start_ms": 1825,
+          "end_ms": 2225
+        },
+        {
+          "index": 7,
+          "word": "design",
+          "start_ms": 2225,
+          "end_ms": 2650
+        },
+        {
+          "index": 8,
+          "word": "studio",
+          "start_ms": 2650,
+          "end_ms": 3475
+        },
+        {
+          "index": 9,
+          "word": "but",
+          "start_ms": 3600,
+          "end_ms": 3750
+        },
+        {
+          "index": 10,
+          "word": "one",
+          "start_ms": 3750,
+          "end_ms": 3912
+        },
+        {
+          "index": 11,
+          "word": "of",
+          "start_ms": 3912,
+          "end_ms": 3988
+        },
+        {
+          "index": 12,
+          "word": "his",
+          "start_ms": 3988,
+          "end_ms": 4150
+        },
+        {
+          "index": 13,
+          "word": "colleagues",
+          "start_ms": 4150,
+          "end_ms": 4725
+        },
+        {
+          "index": 14,
+          "word": "is",
+          "start_ms": 4725,
+          "end_ms": 4875
+        },
+        {
+          "index": 15,
+          "word": "making",
+          "start_ms": 4875,
+          "end_ms": 5188
+        },
+        {
+          "index": 16,
+          "word": "his",
+          "start_ms": 5188,
+          "end_ms": 5350
+        },
+        {
+          "index": 17,
+          "word": "life",
+          "start_ms": 5350,
+          "end_ms": 5625
+        },
+        {
+          "index": 18,
+          "word": "difficult",
+          "start_ms": 5625,
+          "end_ms": 6350
+        },
+        {
+          "index": 19,
+          "word": "Greg",
+          "start_ms": 7225,
+          "end_ms": 7575
+        },
+        {
+          "index": 20,
+          "word": "interrupts",
+          "start_ms": 7575,
+          "end_ms": 8062
+        },
+        {
+          "index": 21,
+          "word": "him",
+          "start_ms": 8062,
+          "end_ms": 8188
+        },
+        {
+          "index": 22,
+          "word": "in",
+          "start_ms": 8188,
+          "end_ms": 8275
+        },
+        {
+          "index": 23,
+          "word": "meetings",
+          "start_ms": 8275,
+          "end_ms": 8975
+        },
+        {
+          "index": 24,
+          "word": "takes",
+          "start_ms": 9075,
+          "end_ms": 9375
+        },
+        {
+          "index": 25,
+          "word": "credit",
+          "start_ms": 9375,
+          "end_ms": 9725
+        },
+        {
+          "index": 26,
+          "word": "for",
+          "start_ms": 9725,
+          "end_ms": 9838
+        },
+        {
+          "index": 27,
+          "word": "his",
+          "start_ms": 9838,
+          "end_ms": 9988
+        },
+        {
+          "index": 28,
+          "word": "ideas",
+          "start_ms": 9988,
+          "end_ms": 10688
+        },
+        {
+          "index": 29,
+          "word": "and",
+          "start_ms": 10688,
+          "end_ms": 10825
+        },
+        {
+          "index": 30,
+          "word": "never",
+          "start_ms": 10825,
+          "end_ms": 11162
+        },
+        {
+          "index": 31,
+          "word": "answers",
+          "start_ms": 11162,
+          "end_ms": 11562
+        },
+        {
+          "index": 32,
+          "word": "his",
+          "start_ms": 11562,
+          "end_ms": 11738
+        },
+        {
+          "index": 33,
+          "word": "emails",
+          "start_ms": 11738,
+          "end_ms": 12188
+        },
+        {
+          "index": 34,
+          "word": "on",
+          "start_ms": 12188,
+          "end_ms": 12350
+        },
+        {
+          "index": 35,
+          "word": "time",
+          "start_ms": 12350,
+          "end_ms": 13000
+        },
+        {
+          "index": 36,
+          "word": "For",
+          "start_ms": 13875,
+          "end_ms": 14000
+        },
+        {
+          "index": 37,
+          "word": "weeks",
+          "start_ms": 14000,
+          "end_ms": 14375
+        },
+        {
+          "index": 38,
+          "word": "Sam",
+          "start_ms": 14450,
+          "end_ms": 14725
+        },
+        {
+          "index": 39,
+          "word": "said",
+          "start_ms": 14725,
+          "end_ms": 14862
+        },
+        {
+          "index": 40,
+          "word": "nothing",
+          "start_ms": 14862,
+          "end_ms": 15525
+        },
+        {
+          "index": 41,
+          "word": "He",
+          "start_ms": 16400,
+          "end_ms": 16525
+        },
+        {
+          "index": 42,
+          "word": "didn't",
+          "start_ms": 16525,
+          "end_ms": 16738
+        },
+        {
+          "index": 43,
+          "word": "want",
+          "start_ms": 16738,
+          "end_ms": 16888
+        },
+        {
+          "index": 44,
+          "word": "to",
+          "start_ms": 16888,
+          "end_ms": 16962
+        },
+        {
+          "index": 45,
+          "word": "complain",
+          "start_ms": 16962,
+          "end_ms": 17688
+        },
+        {
+          "index": 46,
+          "word": "or",
+          "start_ms": 17688,
+          "end_ms": 17850
+        },
+        {
+          "index": 47,
+          "word": "create",
+          "start_ms": 17850,
+          "end_ms": 18138
+        },
+        {
+          "index": 48,
+          "word": "a",
+          "start_ms": 18138,
+          "end_ms": 18200
+        },
+        {
+          "index": 49,
+          "word": "conflict",
+          "start_ms": 18200,
+          "end_ms": 19050
+        },
+        {
+          "index": 50,
+          "word": "But",
+          "start_ms": 19900,
+          "end_ms": 20012
+        },
+        {
+          "index": 51,
+          "word": "the",
+          "start_ms": 20012,
+          "end_ms": 20100
+        },
+        {
+          "index": 52,
+          "word": "situation",
+          "start_ms": 20100,
+          "end_ms": 20725
+        },
+        {
+          "index": 53,
+          "word": "started",
+          "start_ms": 20725,
+          "end_ms": 21050
+        },
+        {
+          "index": 54,
+          "word": "to",
+          "start_ms": 21050,
+          "end_ms": 21150
+        },
+        {
+          "index": 55,
+          "word": "affect",
+          "start_ms": 21150,
+          "end_ms": 21488
+        },
+        {
+          "index": 56,
+          "word": "his",
+          "start_ms": 21488,
+          "end_ms": 21650
+        },
+        {
+          "index": 57,
+          "word": "mood",
+          "start_ms": 21650,
+          "end_ms": 22150
+        },
+        {
+          "index": 58,
+          "word": "even",
+          "start_ms": 22275,
+          "end_ms": 22550
+        },
+        {
+          "index": 59,
+          "word": "at",
+          "start_ms": 22550,
+          "end_ms": 22650
+        },
+        {
+          "index": 60,
+          "word": "home",
+          "start_ms": 22650,
+          "end_ms": 23275
+        },
+        {
+          "index": 61,
+          "word": "One",
+          "start_ms": 24175,
+          "end_ms": 24400
+        },
+        {
+          "index": 62,
+          "word": "evening",
+          "start_ms": 24400,
+          "end_ms": 24900
+        },
+        {
+          "index": 63,
+          "word": "he",
+          "start_ms": 25000,
+          "end_ms": 25162
+        },
+        {
+          "index": 64,
+          "word": "asked",
+          "start_ms": 25162,
+          "end_ms": 25438
+        },
+        {
+          "index": 65,
+          "word": "his",
+          "start_ms": 25438,
+          "end_ms": 25600
+        },
+        {
+          "index": 66,
+          "word": "friend",
+          "start_ms": 25600,
+          "end_ms": 25825
+        },
+        {
+          "index": 67,
+          "word": "Nadia",
+          "start_ms": 25825,
+          "end_ms": 26200
+        },
+        {
+          "index": 68,
+          "word": "for",
+          "start_ms": 26200,
+          "end_ms": 26312
+        },
+        {
+          "index": 69,
+          "word": "advice",
+          "start_ms": 26312,
+          "end_ms": 27025
+        },
+        {
+          "index": 70,
+          "word": "You",
+          "start_ms": 27925,
+          "end_ms": 28062
+        },
+        {
+          "index": 71,
+          "word": "shouldn't",
+          "start_ms": 28062,
+          "end_ms": 28300
+        },
+        {
+          "index": 72,
+          "word": "keep",
+          "start_ms": 28300,
+          "end_ms": 28488
+        },
+        {
+          "index": 73,
+          "word": "it",
+          "start_ms": 28488,
+          "end_ms": 28562
+        },
+        {
+          "index": 74,
+          "word": "all",
+          "start_ms": 28562,
+          "end_ms": 28712
+        },
+        {
+          "index": 75,
+          "word": "inside",
+          "start_ms": 28712,
+          "end_ms": 29350
+        },
+        {
+          "index": 76,
+          "word": "she",
+          "start_ms": 29500,
+          "end_ms": 29650
+        },
+        {
+          "index": 77,
+          "word": "said",
+          "start_ms": 29650,
+          "end_ms": 30150
+        },
+        {
+          "index": 78,
+          "word": "You",
+          "start_ms": 31075,
+          "end_ms": 31175
+        },
+        {
+          "index": 79,
+          "word": "should",
+          "start_ms": 31175,
+          "end_ms": 31325
+        },
+        {
+          "index": 80,
+          "word": "talk",
+          "start_ms": 31325,
+          "end_ms": 31600
+        },
+        {
+          "index": 81,
+          "word": "to",
+          "start_ms": 31600,
+          "end_ms": 31688
+        },
+        {
+          "index": 82,
+          "word": "him",
+          "start_ms": 31688,
+          "end_ms": 31825
+        },
+        {
+          "index": 83,
+          "word": "directly",
+          "start_ms": 31825,
+          "end_ms": 32500
+        },
+        {
+          "index": 84,
+          "word": "but",
+          "start_ms": 32600,
+          "end_ms": 32775
+        },
+        {
+          "index": 85,
+          "word": "stay",
+          "start_ms": 32775,
+          "end_ms": 33088
+        },
+        {
+          "index": 86,
+          "word": "calm",
+          "start_ms": 33088,
+          "end_ms": 33450
+        },
+        {
+          "index": 87,
+          "word": "and",
+          "start_ms": 33450,
+          "end_ms": 33575
+        },
+        {
+          "index": 88,
+          "word": "stick",
+          "start_ms": 33575,
+          "end_ms": 33825
+        },
+        {
+          "index": 89,
+          "word": "to",
+          "start_ms": 33825,
+          "end_ms": 33912
+        },
+        {
+          "index": 90,
+          "word": "the",
+          "start_ms": 33912,
+          "end_ms": 34000
+        },
+        {
+          "index": 91,
+          "word": "facts",
+          "start_ms": 34000,
+          "end_ms": 34700
+        },
+        {
+          "index": 92,
+          "word": "The",
+          "start_ms": 35550,
+          "end_ms": 35612
+        },
+        {
+          "index": 93,
+          "word": "next",
+          "start_ms": 35612,
+          "end_ms": 35862
+        },
+        {
+          "index": 94,
+          "word": "day",
+          "start_ms": 35862,
+          "end_ms": 36250
+        },
+        {
+          "index": 95,
+          "word": "Sam",
+          "start_ms": 36388,
+          "end_ms": 36638
+        },
+        {
+          "index": 96,
+          "word": "invited",
+          "start_ms": 36638,
+          "end_ms": 37100
+        },
+        {
+          "index": 97,
+          "word": "Greg",
+          "start_ms": 37100,
+          "end_ms": 37400
+        },
+        {
+          "index": 98,
+          "word": "for",
+          "start_ms": 37400,
+          "end_ms": 37512
+        },
+        {
+          "index": 99,
+          "word": "a",
+          "start_ms": 37512,
+          "end_ms": 37575
+        },
+        {
+          "index": 100,
+          "word": "coffee",
+          "start_ms": 37575,
+          "end_ms": 38275
+        },
+        {
+          "index": 101,
+          "word": "He",
+          "start_ms": 39125,
+          "end_ms": 39250
+        },
+        {
+          "index": 102,
+          "word": "explained",
+          "start_ms": 39250,
+          "end_ms": 39775
+        },
+        {
+          "index": 103,
+          "word": "how",
+          "start_ms": 39775,
+          "end_ms": 39912
+        },
+        {
+          "index": 104,
+          "word": "he",
+          "start_ms": 39912,
+          "end_ms": 40038
+        },
+        {
+          "index": 105,
+          "word": "felt",
+          "start_ms": 40038,
+          "end_ms": 40475
+        },
+        {
+          "index": 106,
+          "word": "without",
+          "start_ms": 40550,
+          "end_ms": 40875
+        },
+        {
+          "index": 107,
+          "word": "blaming",
+          "start_ms": 40875,
+          "end_ms": 41225
+        },
+        {
+          "index": 108,
+          "word": "him",
+          "start_ms": 41225,
+          "end_ms": 41750
+        },
+        {
+          "index": 109,
+          "word": "To",
+          "start_ms": 42625,
+          "end_ms": 42738
+        },
+        {
+          "index": 110,
+          "word": "his",
+          "start_ms": 42738,
+          "end_ms": 42875
+        },
+        {
+          "index": 111,
+          "word": "surprise",
+          "start_ms": 42875,
+          "end_ms": 43500
+        },
+        {
+          "index": 112,
+          "word": "Greg",
+          "start_ms": 43575,
+          "end_ms": 43812
+        },
+        {
+          "index": 113,
+          "word": "apologised",
+          "start_ms": 43812,
+          "end_ms": 44825
+        },
+        {
+          "index": 114,
+          "word": "He",
+          "start_ms": 45700,
+          "end_ms": 45800
+        },
+        {
+          "index": 115,
+          "word": "had",
+          "start_ms": 45800,
+          "end_ms": 46012
+        },
+        {
+          "index": 116,
+          "word": "no",
+          "start_ms": 46012,
+          "end_ms": 46300
+        },
+        {
+          "index": 117,
+          "word": "idea",
+          "start_ms": 46300,
+          "end_ms": 46850
+        },
+        {
+          "index": 118,
+          "word": "that",
+          "start_ms": 46850,
+          "end_ms": 46988
+        },
+        {
+          "index": 119,
+          "word": "his",
+          "start_ms": 46988,
+          "end_ms": 47150
+        },
+        {
+          "index": 120,
+          "word": "behaviour",
+          "start_ms": 47150,
+          "end_ms": 47725
+        },
+        {
+          "index": 121,
+          "word": "was",
+          "start_ms": 47725,
+          "end_ms": 47862
+        },
+        {
+          "index": 122,
+          "word": "a",
+          "start_ms": 47862,
+          "end_ms": 47925
+        },
+        {
+          "index": 123,
+          "word": "problem",
+          "start_ms": 47925,
+          "end_ms": 48675
+        },
+        {
+          "index": 124,
+          "word": "Things",
+          "start_ms": 49550,
+          "end_ms": 49838
+        },
+        {
+          "index": 125,
+          "word": "are",
+          "start_ms": 49838,
+          "end_ms": 49925
+        },
+        {
+          "index": 126,
+          "word": "not",
+          "start_ms": 49925,
+          "end_ms": 50150
+        },
+        {
+          "index": 127,
+          "word": "perfect",
+          "start_ms": 50150,
+          "end_ms": 50600
+        },
+        {
+          "index": 128,
+          "word": "yet",
+          "start_ms": 50600,
+          "end_ms": 51175
+        },
+        {
+          "index": 129,
+          "word": "but",
+          "start_ms": 51275,
+          "end_ms": 51412
+        },
+        {
+          "index": 130,
+          "word": "the",
+          "start_ms": 51412,
+          "end_ms": 51562
+        },
+        {
+          "index": 131,
+          "word": "atmosphere",
+          "start_ms": 51562,
+          "end_ms": 52162
+        },
+        {
+          "index": 132,
+          "word": "in",
+          "start_ms": 52162,
+          "end_ms": 52238
+        },
+        {
+          "index": 133,
+          "word": "the",
+          "start_ms": 52238,
+          "end_ms": 52350
+        },
+        {
+          "index": 134,
+          "word": "office",
+          "start_ms": 52350,
+          "end_ms": 52750
+        },
+        {
+          "index": 135,
+          "word": "has",
+          "start_ms": 52750,
+          "end_ms": 52925
+        },
+        {
+          "index": 136,
+          "word": "improved",
+          "start_ms": 52925,
+          "end_ms": 53775
+        },
+        {
+          "index": 137,
+          "word": "and",
+          "start_ms": 53875,
+          "end_ms": 54012
+        },
+        {
+          "index": 138,
+          "word": "Sam",
+          "start_ms": 54012,
+          "end_ms": 54388
+        },
+        {
+          "index": 139,
+          "word": "feels",
+          "start_ms": 54388,
+          "end_ms": 54688
+        },
+        {
+          "index": 140,
+          "word": "respected",
+          "start_ms": 54688,
+          "end_ms": 55200
+        },
+        {
+          "index": 141,
+          "word": "again",
+          "start_ms": 55200,
+          "end_ms": 55850
+        }
+      ]
     },
     "uk": {
       "voice": "bm_fable",
-      "status": "to_generate",
-      "file": null,
-      "duration_ms": null,
-      "segment_timings": null,
-      "word_timings": null
+      "status": "aligned",
+      "file": "audio/b1/module-02/b1-m02-unit-02.uk.mp3",
+      "duration_ms": 60175,
+      "segment_timings": [
+        {
+          "index": 1,
+          "start_ms": 0,
+          "end_ms": 6550
+        },
+        {
+          "index": 2,
+          "start_ms": 6900,
+          "end_ms": 13225
+        },
+        {
+          "index": 3,
+          "start_ms": 13575,
+          "end_ms": 16300
+        },
+        {
+          "index": 4,
+          "start_ms": 16650,
+          "end_ms": 20350
+        },
+        {
+          "index": 5,
+          "start_ms": 20700,
+          "end_ms": 25000
+        },
+        {
+          "index": 6,
+          "start_ms": 25350,
+          "end_ms": 29150
+        },
+        {
+          "index": 7,
+          "start_ms": 29500,
+          "end_ms": 32700
+        },
+        {
+          "index": 8,
+          "start_ms": 33050,
+          "end_ms": 37625
+        },
+        {
+          "index": 9,
+          "start_ms": 37975,
+          "end_ms": 41575
+        },
+        {
+          "index": 10,
+          "start_ms": 41925,
+          "end_ms": 45550
+        },
+        {
+          "index": 11,
+          "start_ms": 45900,
+          "end_ms": 48950
+        },
+        {
+          "index": 12,
+          "start_ms": 49300,
+          "end_ms": 52925
+        },
+        {
+          "index": 13,
+          "start_ms": 53275,
+          "end_ms": 59825
+        }
+      ],
+      "word_timings": [
+        {
+          "index": 0,
+          "word": "Sam",
+          "start_ms": 300,
+          "end_ms": 600
+        },
+        {
+          "index": 1,
+          "word": "enjoys",
+          "start_ms": 600,
+          "end_ms": 1038
+        },
+        {
+          "index": 2,
+          "word": "his",
+          "start_ms": 1038,
+          "end_ms": 1212
+        },
+        {
+          "index": 3,
+          "word": "job",
+          "start_ms": 1212,
+          "end_ms": 1512
+        },
+        {
+          "index": 4,
+          "word": "at",
+          "start_ms": 1512,
+          "end_ms": 1588
+        },
+        {
+          "index": 5,
+          "word": "a",
+          "start_ms": 1588,
+          "end_ms": 1688
+        },
+        {
+          "index": 6,
+          "word": "small",
+          "start_ms": 1688,
+          "end_ms": 2050
+        },
+        {
+          "index": 7,
+          "word": "design",
+          "start_ms": 2050,
+          "end_ms": 2475
+        },
+        {
+          "index": 8,
+          "word": "studio",
+          "start_ms": 2475,
+          "end_ms": 3175
+        },
+        {
+          "index": 9,
+          "word": "but",
+          "start_ms": 3275,
+          "end_ms": 3425
+        },
+        {
+          "index": 10,
+          "word": "one",
+          "start_ms": 3425,
+          "end_ms": 3562
+        },
+        {
+          "index": 11,
+          "word": "of",
+          "start_ms": 3562,
+          "end_ms": 3638
+        },
+        {
+          "index": 12,
+          "word": "his",
+          "start_ms": 3638,
+          "end_ms": 3800
+        },
+        {
+          "index": 13,
+          "word": "colleagues",
+          "start_ms": 3800,
+          "end_ms": 4275
+        },
+        {
+          "index": 14,
+          "word": "is",
+          "start_ms": 4275,
+          "end_ms": 4425
+        },
+        {
+          "index": 15,
+          "word": "making",
+          "start_ms": 4425,
+          "end_ms": 4738
+        },
+        {
+          "index": 16,
+          "word": "his",
+          "start_ms": 4738,
+          "end_ms": 4900
+        },
+        {
+          "index": 17,
+          "word": "life",
+          "start_ms": 4900,
+          "end_ms": 5175
+        },
+        {
+          "index": 18,
+          "word": "difficult",
+          "start_ms": 5175,
+          "end_ms": 6250
+        },
+        {
+          "index": 19,
+          "word": "Greg",
+          "start_ms": 7150,
+          "end_ms": 7425
+        },
+        {
+          "index": 20,
+          "word": "interrupts",
+          "start_ms": 7425,
+          "end_ms": 7888
+        },
+        {
+          "index": 21,
+          "word": "him",
+          "start_ms": 7888,
+          "end_ms": 8050
+        },
+        {
+          "index": 22,
+          "word": "in",
+          "start_ms": 8050,
+          "end_ms": 8175
+        },
+        {
+          "index": 23,
+          "word": "meetings",
+          "start_ms": 8175,
+          "end_ms": 8900
+        },
+        {
+          "index": 24,
+          "word": "takes",
+          "start_ms": 9000,
+          "end_ms": 9300
+        },
+        {
+          "index": 25,
+          "word": "credit",
+          "start_ms": 9300,
+          "end_ms": 9650
+        },
+        {
+          "index": 26,
+          "word": "for",
+          "start_ms": 9650,
+          "end_ms": 9762
+        },
+        {
+          "index": 27,
+          "word": "his",
+          "start_ms": 9762,
+          "end_ms": 9912
+        },
+        {
+          "index": 28,
+          "word": "ideas",
+          "start_ms": 9912,
+          "end_ms": 10562
+        },
+        {
+          "index": 29,
+          "word": "and",
+          "start_ms": 10562,
+          "end_ms": 10700
+        },
+        {
+          "index": 30,
+          "word": "never",
+          "start_ms": 10700,
+          "end_ms": 10975
+        },
+        {
+          "index": 31,
+          "word": "answers",
+          "start_ms": 10975,
+          "end_ms": 11338
+        },
+        {
+          "index": 32,
+          "word": "his",
+          "start_ms": 11338,
+          "end_ms": 11500
+        },
+        {
+          "index": 33,
+          "word": "emails",
+          "start_ms": 11500,
+          "end_ms": 11838
+        },
+        {
+          "index": 34,
+          "word": "on",
+          "start_ms": 11838,
+          "end_ms": 12000
+        },
+        {
+          "index": 35,
+          "word": "time",
+          "start_ms": 12000,
+          "end_ms": 12950
+        },
+        {
+          "index": 36,
+          "word": "For",
+          "start_ms": 13850,
+          "end_ms": 13975
+        },
+        {
+          "index": 37,
+          "word": "weeks",
+          "start_ms": 13975,
+          "end_ms": 14350
+        },
+        {
+          "index": 38,
+          "word": "Sam",
+          "start_ms": 14412,
+          "end_ms": 14725
+        },
+        {
+          "index": 39,
+          "word": "said",
+          "start_ms": 14725,
+          "end_ms": 14975
+        },
+        {
+          "index": 40,
+          "word": "nothing",
+          "start_ms": 14975,
+          "end_ms": 15975
+        },
+        {
+          "index": 41,
+          "word": "He",
+          "start_ms": 16900,
+          "end_ms": 17012
+        },
+        {
+          "index": 42,
+          "word": "didn't",
+          "start_ms": 17012,
+          "end_ms": 17212
+        },
+        {
+          "index": 43,
+          "word": "want",
+          "start_ms": 17212,
+          "end_ms": 17362
+        },
+        {
+          "index": 44,
+          "word": "to",
+          "start_ms": 17362,
+          "end_ms": 17450
+        },
+        {
+          "index": 45,
+          "word": "complain",
+          "start_ms": 17450,
+          "end_ms": 18162
+        },
+        {
+          "index": 46,
+          "word": "or",
+          "start_ms": 18162,
+          "end_ms": 18325
+        },
+        {
+          "index": 47,
+          "word": "create",
+          "start_ms": 18325,
+          "end_ms": 18725
+        },
+        {
+          "index": 48,
+          "word": "a",
+          "start_ms": 18725,
+          "end_ms": 18825
+        },
+        {
+          "index": 49,
+          "word": "conflict",
+          "start_ms": 18825,
+          "end_ms": 20050
+        },
+        {
+          "index": 50,
+          "word": "But",
+          "start_ms": 20950,
+          "end_ms": 21062
+        },
+        {
+          "index": 51,
+          "word": "the",
+          "start_ms": 21062,
+          "end_ms": 21150
+        },
+        {
+          "index": 52,
+          "word": "situation",
+          "start_ms": 21150,
+          "end_ms": 21775
+        },
+        {
+          "index": 53,
+          "word": "started",
+          "start_ms": 21775,
+          "end_ms": 22175
+        },
+        {
+          "index": 54,
+          "word": "to",
+          "start_ms": 22175,
+          "end_ms": 22275
+        },
+        {
+          "index": 55,
+          "word": "affect",
+          "start_ms": 22275,
+          "end_ms": 22612
+        },
+        {
+          "index": 56,
+          "word": "his",
+          "start_ms": 22612,
+          "end_ms": 22775
+        },
+        {
+          "index": 57,
+          "word": "mood",
+          "start_ms": 22775,
+          "end_ms": 23200
+        },
+        {
+          "index": 58,
+          "word": "even",
+          "start_ms": 23325,
+          "end_ms": 23600
+        },
+        {
+          "index": 59,
+          "word": "at",
+          "start_ms": 23600,
+          "end_ms": 23725
+        },
+        {
+          "index": 60,
+          "word": "home",
+          "start_ms": 23725,
+          "end_ms": 24700
+        },
+        {
+          "index": 61,
+          "word": "One",
+          "start_ms": 25625,
+          "end_ms": 25838
+        },
+        {
+          "index": 62,
+          "word": "evening",
+          "start_ms": 25838,
+          "end_ms": 26250
+        },
+        {
+          "index": 63,
+          "word": "he",
+          "start_ms": 26300,
+          "end_ms": 26425
+        },
+        {
+          "index": 64,
+          "word": "asked",
+          "start_ms": 26425,
+          "end_ms": 26738
+        },
+        {
+          "index": 65,
+          "word": "his",
+          "start_ms": 26738,
+          "end_ms": 26900
+        },
+        {
+          "index": 66,
+          "word": "friend",
+          "start_ms": 26900,
+          "end_ms": 27200
+        },
+        {
+          "index": 67,
+          "word": "Nadia",
+          "start_ms": 27200,
+          "end_ms": 27650
+        },
+        {
+          "index": 68,
+          "word": "for",
+          "start_ms": 27650,
+          "end_ms": 27762
+        },
+        {
+          "index": 69,
+          "word": "advice",
+          "start_ms": 27762,
+          "end_ms": 28825
+        },
+        {
+          "index": 70,
+          "word": "You",
+          "start_ms": 29775,
+          "end_ms": 29900
+        },
+        {
+          "index": 71,
+          "word": "shouldn't",
+          "start_ms": 29900,
+          "end_ms": 30150
+        },
+        {
+          "index": 72,
+          "word": "keep",
+          "start_ms": 30150,
+          "end_ms": 30362
+        },
+        {
+          "index": 73,
+          "word": "it",
+          "start_ms": 30362,
+          "end_ms": 30438
+        },
+        {
+          "index": 74,
+          "word": "all",
+          "start_ms": 30438,
+          "end_ms": 30588
+        },
+        {
+          "index": 75,
+          "word": "inside",
+          "start_ms": 30588,
+          "end_ms": 31250
+        },
+        {
+          "index": 76,
+          "word": "she",
+          "start_ms": 31375,
+          "end_ms": 31525
+        },
+        {
+          "index": 77,
+          "word": "said",
+          "start_ms": 31525,
+          "end_ms": 32350
+        },
+        {
+          "index": 78,
+          "word": "You",
+          "start_ms": 33325,
+          "end_ms": 33450
+        },
+        {
+          "index": 79,
+          "word": "should",
+          "start_ms": 33450,
+          "end_ms": 33600
+        },
+        {
+          "index": 80,
+          "word": "talk",
+          "start_ms": 33600,
+          "end_ms": 33850
+        },
+        {
+          "index": 81,
+          "word": "to",
+          "start_ms": 33850,
+          "end_ms": 33938
+        },
+        {
+          "index": 82,
+          "word": "him",
+          "start_ms": 33938,
+          "end_ms": 34125
+        },
+        {
+          "index": 83,
+          "word": "directly",
+          "start_ms": 34125,
+          "end_ms": 34750
+        },
+        {
+          "index": 84,
+          "word": "but",
+          "start_ms": 34850,
+          "end_ms": 35000
+        },
+        {
+          "index": 85,
+          "word": "stay",
+          "start_ms": 35000,
+          "end_ms": 35288
+        },
+        {
+          "index": 86,
+          "word": "calm",
+          "start_ms": 35288,
+          "end_ms": 35612
+        },
+        {
+          "index": 87,
+          "word": "and",
+          "start_ms": 35612,
+          "end_ms": 35738
+        },
+        {
+          "index": 88,
+          "word": "stick",
+          "start_ms": 35738,
+          "end_ms": 36050
+        },
+        {
+          "index": 89,
+          "word": "to",
+          "start_ms": 36050,
+          "end_ms": 36138
+        },
+        {
+          "index": 90,
+          "word": "the",
+          "start_ms": 36138,
+          "end_ms": 36225
+        },
+        {
+          "index": 91,
+          "word": "facts",
+          "start_ms": 36225,
+          "end_ms": 37300
+        },
+        {
+          "index": 92,
+          "word": "The",
+          "start_ms": 38225,
+          "end_ms": 38288
+        },
+        {
+          "index": 93,
+          "word": "next",
+          "start_ms": 38288,
+          "end_ms": 38575
+        },
+        {
+          "index": 94,
+          "word": "day",
+          "start_ms": 38575,
+          "end_ms": 38900
+        },
+        {
+          "index": 95,
+          "word": "Sam",
+          "start_ms": 38988,
+          "end_ms": 39238
+        },
+        {
+          "index": 96,
+          "word": "invited",
+          "start_ms": 39238,
+          "end_ms": 39750
+        },
+        {
+          "index": 97,
+          "word": "Greg",
+          "start_ms": 39750,
+          "end_ms": 40075
+        },
+        {
+          "index": 98,
+          "word": "for",
+          "start_ms": 40075,
+          "end_ms": 40188
+        },
+        {
+          "index": 99,
+          "word": "a",
+          "start_ms": 40188,
+          "end_ms": 40250
+        },
+        {
+          "index": 100,
+          "word": "coffee",
+          "start_ms": 40250,
+          "end_ms": 41250
+        },
+        {
+          "index": 101,
+          "word": "He",
+          "start_ms": 42175,
+          "end_ms": 42288
+        },
+        {
+          "index": 102,
+          "word": "explained",
+          "start_ms": 42288,
+          "end_ms": 42850
+        },
+        {
+          "index": 103,
+          "word": "how",
+          "start_ms": 42850,
+          "end_ms": 43012
+        },
+        {
+          "index": 104,
+          "word": "he",
+          "start_ms": 43012,
+          "end_ms": 43138
+        },
+        {
+          "index": 105,
+          "word": "felt",
+          "start_ms": 43138,
+          "end_ms": 43550
+        },
+        {
+          "index": 106,
+          "word": "without",
+          "start_ms": 43625,
+          "end_ms": 43950
+        },
+        {
+          "index": 107,
+          "word": "blaming",
+          "start_ms": 43950,
+          "end_ms": 44375
+        },
+        {
+          "index": 108,
+          "word": "him",
+          "start_ms": 44375,
+          "end_ms": 45225
+        },
+        {
+          "index": 109,
+          "word": "To",
+          "start_ms": 46175,
+          "end_ms": 46300
+        },
+        {
+          "index": 110,
+          "word": "his",
+          "start_ms": 46300,
+          "end_ms": 46450
+        },
+        {
+          "index": 111,
+          "word": "surprise",
+          "start_ms": 46450,
+          "end_ms": 47050
+        },
+        {
+          "index": 112,
+          "word": "Greg",
+          "start_ms": 47100,
+          "end_ms": 47375
+        },
+        {
+          "index": 113,
+          "word": "apologised",
+          "start_ms": 47375,
+          "end_ms": 48625
+        },
+        {
+          "index": 114,
+          "word": "He",
+          "start_ms": 49550,
+          "end_ms": 49662
+        },
+        {
+          "index": 115,
+          "word": "had",
+          "start_ms": 49662,
+          "end_ms": 49850
+        },
+        {
+          "index": 116,
+          "word": "no",
+          "start_ms": 49850,
+          "end_ms": 50038
+        },
+        {
+          "index": 117,
+          "word": "idea",
+          "start_ms": 50038,
+          "end_ms": 50500
+        },
+        {
+          "index": 118,
+          "word": "that",
+          "start_ms": 50500,
+          "end_ms": 50612
+        },
+        {
+          "index": 119,
+          "word": "his",
+          "start_ms": 50612,
+          "end_ms": 50775
+        },
+        {
+          "index": 120,
+          "word": "behaviour",
+          "start_ms": 50775,
+          "end_ms": 51350
+        },
+        {
+          "index": 121,
+          "word": "was",
+          "start_ms": 51350,
+          "end_ms": 51488
+        },
+        {
+          "index": 122,
+          "word": "a",
+          "start_ms": 51488,
+          "end_ms": 51550
+        },
+        {
+          "index": 123,
+          "word": "problem",
+          "start_ms": 51550,
+          "end_ms": 52625
+        },
+        {
+          "index": 124,
+          "word": "Things",
+          "start_ms": 53550,
+          "end_ms": 53788
+        },
+        {
+          "index": 125,
+          "word": "are",
+          "start_ms": 53788,
+          "end_ms": 53862
+        },
+        {
+          "index": 126,
+          "word": "not",
+          "start_ms": 53862,
+          "end_ms": 54050
+        },
+        {
+          "index": 127,
+          "word": "perfect",
+          "start_ms": 54050,
+          "end_ms": 54475
+        },
+        {
+          "index": 128,
+          "word": "yet",
+          "start_ms": 54475,
+          "end_ms": 54900
+        },
+        {
+          "index": 129,
+          "word": "but",
+          "start_ms": 54975,
+          "end_ms": 55112
+        },
+        {
+          "index": 130,
+          "word": "the",
+          "start_ms": 55112,
+          "end_ms": 55238
+        },
+        {
+          "index": 131,
+          "word": "atmosphere",
+          "start_ms": 55238,
+          "end_ms": 55762
+        },
+        {
+          "index": 132,
+          "word": "in",
+          "start_ms": 55762,
+          "end_ms": 55838
+        },
+        {
+          "index": 133,
+          "word": "the",
+          "start_ms": 55838,
+          "end_ms": 55925
+        },
+        {
+          "index": 134,
+          "word": "office",
+          "start_ms": 55925,
+          "end_ms": 56275
+        },
+        {
+          "index": 135,
+          "word": "has",
+          "start_ms": 56275,
+          "end_ms": 56425
+        },
+        {
+          "index": 136,
+          "word": "improved",
+          "start_ms": 56425,
+          "end_ms": 57200
+        },
+        {
+          "index": 137,
+          "word": "and",
+          "start_ms": 57300,
+          "end_ms": 57438
+        },
+        {
+          "index": 138,
+          "word": "Sam",
+          "start_ms": 57438,
+          "end_ms": 57775
+        },
+        {
+          "index": 139,
+          "word": "feels",
+          "start_ms": 57775,
+          "end_ms": 58050
+        },
+        {
+          "index": 140,
+          "word": "respected",
+          "start_ms": 58050,
+          "end_ms": 58588
+        },
+        {
+          "index": 141,
+          "word": "again",
+          "start_ms": 58588,
+          "end_ms": 59525
+        }
+      ]
     }
   }
 }

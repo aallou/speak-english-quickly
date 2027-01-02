@@ -215,19 +215,1879 @@
   "audio": {
     "us": {
       "voice": "af_heart",
-      "status": "to_generate",
-      "file": null,
-      "duration_ms": null,
-      "segment_timings": null,
-      "word_timings": null
+      "status": "aligned",
+      "file": "audio/b1/module-02/b1-m02-unit-01.us.mp3",
+      "duration_ms": 57550,
+      "segment_timings": [
+        {
+          "index": 1,
+          "start_ms": 0,
+          "end_ms": 4575
+        },
+        {
+          "index": 2,
+          "start_ms": 4925,
+          "end_ms": 9925
+        },
+        {
+          "index": 3,
+          "start_ms": 10275,
+          "end_ms": 15400
+        },
+        {
+          "index": 4,
+          "start_ms": 15750,
+          "end_ms": 17900
+        },
+        {
+          "index": 5,
+          "start_ms": 18250,
+          "end_ms": 20725
+        },
+        {
+          "index": 6,
+          "start_ms": 21075,
+          "end_ms": 23600
+        },
+        {
+          "index": 7,
+          "start_ms": 23950,
+          "end_ms": 28125
+        },
+        {
+          "index": 8,
+          "start_ms": 28475,
+          "end_ms": 30775
+        },
+        {
+          "index": 9,
+          "start_ms": 31125,
+          "end_ms": 37525
+        },
+        {
+          "index": 10,
+          "start_ms": 37875,
+          "end_ms": 41450
+        },
+        {
+          "index": 11,
+          "start_ms": 41800,
+          "end_ms": 45425
+        },
+        {
+          "index": 12,
+          "start_ms": 45775,
+          "end_ms": 50075
+        },
+        {
+          "index": 13,
+          "start_ms": 50425,
+          "end_ms": 53675
+        },
+        {
+          "index": 14,
+          "start_ms": 54025,
+          "end_ms": 57200
+        }
+      ],
+      "word_timings": [
+        {
+          "index": 0,
+          "word": "Next",
+          "start_ms": 300,
+          "end_ms": 600
+        },
+        {
+          "index": 1,
+          "word": "Monday",
+          "start_ms": 600,
+          "end_ms": 1225
+        },
+        {
+          "index": 2,
+          "word": "Leila",
+          "start_ms": 1362,
+          "end_ms": 1725
+        },
+        {
+          "index": 3,
+          "word": "is",
+          "start_ms": 1725,
+          "end_ms": 1838
+        },
+        {
+          "index": 4,
+          "word": "going",
+          "start_ms": 1838,
+          "end_ms": 2038
+        },
+        {
+          "index": 5,
+          "word": "to",
+          "start_ms": 2038,
+          "end_ms": 2125
+        },
+        {
+          "index": 6,
+          "word": "have",
+          "start_ms": 2125,
+          "end_ms": 2312
+        },
+        {
+          "index": 7,
+          "word": "her",
+          "start_ms": 2312,
+          "end_ms": 2475
+        },
+        {
+          "index": 8,
+          "word": "first",
+          "start_ms": 2475,
+          "end_ms": 2862
+        },
+        {
+          "index": 9,
+          "word": "job",
+          "start_ms": 2862,
+          "end_ms": 3112
+        },
+        {
+          "index": 10,
+          "word": "interview",
+          "start_ms": 3112,
+          "end_ms": 3525
+        },
+        {
+          "index": 11,
+          "word": "in",
+          "start_ms": 3525,
+          "end_ms": 3625
+        },
+        {
+          "index": 12,
+          "word": "English",
+          "start_ms": 3625,
+          "end_ms": 4325
+        },
+        {
+          "index": 13,
+          "word": "The",
+          "start_ms": 5175,
+          "end_ms": 5275
+        },
+        {
+          "index": 14,
+          "word": "company",
+          "start_ms": 5275,
+          "end_ms": 5775
+        },
+        {
+          "index": 15,
+          "word": "is",
+          "start_ms": 5775,
+          "end_ms": 5925
+        },
+        {
+          "index": 16,
+          "word": "looking",
+          "start_ms": 5925,
+          "end_ms": 6250
+        },
+        {
+          "index": 17,
+          "word": "for",
+          "start_ms": 6250,
+          "end_ms": 6362
+        },
+        {
+          "index": 18,
+          "word": "a",
+          "start_ms": 6362,
+          "end_ms": 6425
+        },
+        {
+          "index": 19,
+          "word": "project",
+          "start_ms": 6425,
+          "end_ms": 6912
+        },
+        {
+          "index": 20,
+          "word": "assistant",
+          "start_ms": 6912,
+          "end_ms": 7725
+        },
+        {
+          "index": 21,
+          "word": "and",
+          "start_ms": 7825,
+          "end_ms": 7962
+        },
+        {
+          "index": 22,
+          "word": "she",
+          "start_ms": 7962,
+          "end_ms": 8162
+        },
+        {
+          "index": 23,
+          "word": "really",
+          "start_ms": 8162,
+          "end_ms": 8450
+        },
+        {
+          "index": 24,
+          "word": "wants",
+          "start_ms": 8450,
+          "end_ms": 8750
+        },
+        {
+          "index": 25,
+          "word": "the",
+          "start_ms": 8750,
+          "end_ms": 8850
+        },
+        {
+          "index": 26,
+          "word": "position",
+          "start_ms": 8850,
+          "end_ms": 9675
+        },
+        {
+          "index": 27,
+          "word": "She",
+          "start_ms": 10575,
+          "end_ms": 10662
+        },
+        {
+          "index": 28,
+          "word": "has",
+          "start_ms": 10662,
+          "end_ms": 10825
+        },
+        {
+          "index": 29,
+          "word": "already",
+          "start_ms": 10825,
+          "end_ms": 11200
+        },
+        {
+          "index": 30,
+          "word": "prepared",
+          "start_ms": 11200,
+          "end_ms": 11612
+        },
+        {
+          "index": 31,
+          "word": "her",
+          "start_ms": 11612,
+          "end_ms": 11750
+        },
+        {
+          "index": 32,
+          "word": "answers",
+          "start_ms": 11750,
+          "end_ms": 12225
+        },
+        {
+          "index": 33,
+          "word": "to",
+          "start_ms": 12225,
+          "end_ms": 12312
+        },
+        {
+          "index": 34,
+          "word": "the",
+          "start_ms": 12312,
+          "end_ms": 12400
+        },
+        {
+          "index": 35,
+          "word": "usual",
+          "start_ms": 12400,
+          "end_ms": 12725
+        },
+        {
+          "index": 36,
+          "word": "questions",
+          "start_ms": 12725,
+          "end_ms": 13600
+        },
+        {
+          "index": 37,
+          "word": "but",
+          "start_ms": 13675,
+          "end_ms": 13838
+        },
+        {
+          "index": 38,
+          "word": "she",
+          "start_ms": 13838,
+          "end_ms": 14000
+        },
+        {
+          "index": 39,
+          "word": "is",
+          "start_ms": 14000,
+          "end_ms": 14125
+        },
+        {
+          "index": 40,
+          "word": "still",
+          "start_ms": 14125,
+          "end_ms": 14400
+        },
+        {
+          "index": 41,
+          "word": "nervous",
+          "start_ms": 14400,
+          "end_ms": 15150
+        },
+        {
+          "index": 42,
+          "word": "Her",
+          "start_ms": 16025,
+          "end_ms": 16175
+        },
+        {
+          "index": 43,
+          "word": "brother",
+          "start_ms": 16175,
+          "end_ms": 16562
+        },
+        {
+          "index": 44,
+          "word": "offers",
+          "start_ms": 16562,
+          "end_ms": 16950
+        },
+        {
+          "index": 45,
+          "word": "to",
+          "start_ms": 16950,
+          "end_ms": 17050
+        },
+        {
+          "index": 46,
+          "word": "help",
+          "start_ms": 17050,
+          "end_ms": 17625
+        },
+        {
+          "index": 47,
+          "word": "I'll",
+          "start_ms": 18550,
+          "end_ms": 18725
+        },
+        {
+          "index": 48,
+          "word": "play",
+          "start_ms": 18725,
+          "end_ms": 18938
+        },
+        {
+          "index": 49,
+          "word": "the",
+          "start_ms": 18938,
+          "end_ms": 19025
+        },
+        {
+          "index": 50,
+          "word": "manager",
+          "start_ms": 19025,
+          "end_ms": 19625
+        },
+        {
+          "index": 51,
+          "word": "he",
+          "start_ms": 19750,
+          "end_ms": 19900
+        },
+        {
+          "index": 52,
+          "word": "says",
+          "start_ms": 19900,
+          "end_ms": 20450
+        },
+        {
+          "index": 53,
+          "word": "Sit",
+          "start_ms": 21400,
+          "end_ms": 21625
+        },
+        {
+          "index": 54,
+          "word": "down",
+          "start_ms": 21625,
+          "end_ms": 21975
+        },
+        {
+          "index": 55,
+          "word": "and",
+          "start_ms": 21975,
+          "end_ms": 22100
+        },
+        {
+          "index": 56,
+          "word": "tell",
+          "start_ms": 22100,
+          "end_ms": 22288
+        },
+        {
+          "index": 57,
+          "word": "me",
+          "start_ms": 22288,
+          "end_ms": 22388
+        },
+        {
+          "index": 58,
+          "word": "about",
+          "start_ms": 22388,
+          "end_ms": 22612
+        },
+        {
+          "index": 59,
+          "word": "yourself",
+          "start_ms": 22612,
+          "end_ms": 23350
+        },
+        {
+          "index": 60,
+          "word": "At",
+          "start_ms": 24200,
+          "end_ms": 24375
+        },
+        {
+          "index": 61,
+          "word": "first",
+          "start_ms": 24375,
+          "end_ms": 24800
+        },
+        {
+          "index": 62,
+          "word": "Leila",
+          "start_ms": 24912,
+          "end_ms": 25225
+        },
+        {
+          "index": 63,
+          "word": "speaks",
+          "start_ms": 25225,
+          "end_ms": 25550
+        },
+        {
+          "index": 64,
+          "word": "too",
+          "start_ms": 25550,
+          "end_ms": 25762
+        },
+        {
+          "index": 65,
+          "word": "fast",
+          "start_ms": 25762,
+          "end_ms": 26388
+        },
+        {
+          "index": 66,
+          "word": "and",
+          "start_ms": 26388,
+          "end_ms": 26525
+        },
+        {
+          "index": 67,
+          "word": "forgets",
+          "start_ms": 26525,
+          "end_ms": 26888
+        },
+        {
+          "index": 68,
+          "word": "her",
+          "start_ms": 26888,
+          "end_ms": 26988
+        },
+        {
+          "index": 69,
+          "word": "examples",
+          "start_ms": 26988,
+          "end_ms": 27875
+        },
+        {
+          "index": 70,
+          "word": "So",
+          "start_ms": 28750,
+          "end_ms": 28838
+        },
+        {
+          "index": 71,
+          "word": "they",
+          "start_ms": 28838,
+          "end_ms": 28975
+        },
+        {
+          "index": 72,
+          "word": "practise",
+          "start_ms": 28975,
+          "end_ms": 29450
+        },
+        {
+          "index": 73,
+          "word": "again",
+          "start_ms": 29450,
+          "end_ms": 29800
+        },
+        {
+          "index": 74,
+          "word": "and",
+          "start_ms": 29800,
+          "end_ms": 29912
+        },
+        {
+          "index": 75,
+          "word": "again",
+          "start_ms": 29912,
+          "end_ms": 30525
+        },
+        {
+          "index": 76,
+          "word": "After",
+          "start_ms": 31400,
+          "end_ms": 31700
+        },
+        {
+          "index": 77,
+          "word": "every",
+          "start_ms": 31700,
+          "end_ms": 32000
+        },
+        {
+          "index": 78,
+          "word": "answer",
+          "start_ms": 32000,
+          "end_ms": 32375
+        },
+        {
+          "index": 79,
+          "word": "her",
+          "start_ms": 32425,
+          "end_ms": 32550
+        },
+        {
+          "index": 80,
+          "word": "brother",
+          "start_ms": 32550,
+          "end_ms": 32825
+        },
+        {
+          "index": 81,
+          "word": "gives",
+          "start_ms": 32825,
+          "end_ms": 33012
+        },
+        {
+          "index": 82,
+          "word": "her",
+          "start_ms": 33012,
+          "end_ms": 33162
+        },
+        {
+          "index": 83,
+          "word": "feedback",
+          "start_ms": 33162,
+          "end_ms": 34000
+        },
+        {
+          "index": 84,
+          "word": "slow",
+          "start_ms": 34175,
+          "end_ms": 34500
+        },
+        {
+          "index": 85,
+          "word": "down",
+          "start_ms": 34500,
+          "end_ms": 34950
+        },
+        {
+          "index": 86,
+          "word": "smile",
+          "start_ms": 35075,
+          "end_ms": 35600
+        },
+        {
+          "index": 87,
+          "word": "and",
+          "start_ms": 35600,
+          "end_ms": 35725
+        },
+        {
+          "index": 88,
+          "word": "give",
+          "start_ms": 35725,
+          "end_ms": 35962
+        },
+        {
+          "index": 89,
+          "word": "concrete",
+          "start_ms": 35962,
+          "end_ms": 36450
+        },
+        {
+          "index": 90,
+          "word": "details",
+          "start_ms": 36450,
+          "end_ms": 37275
+        },
+        {
+          "index": 91,
+          "word": "By",
+          "start_ms": 38125,
+          "end_ms": 38338
+        },
+        {
+          "index": 92,
+          "word": "Sunday",
+          "start_ms": 38338,
+          "end_ms": 38725
+        },
+        {
+          "index": 93,
+          "word": "evening",
+          "start_ms": 38725,
+          "end_ms": 39300
+        },
+        {
+          "index": 94,
+          "word": "she",
+          "start_ms": 39400,
+          "end_ms": 39550
+        },
+        {
+          "index": 95,
+          "word": "feels",
+          "start_ms": 39550,
+          "end_ms": 39888
+        },
+        {
+          "index": 96,
+          "word": "much",
+          "start_ms": 39888,
+          "end_ms": 40125
+        },
+        {
+          "index": 97,
+          "word": "more",
+          "start_ms": 40125,
+          "end_ms": 40325
+        },
+        {
+          "index": 98,
+          "word": "confident",
+          "start_ms": 40325,
+          "end_ms": 41200
+        },
+        {
+          "index": 99,
+          "word": "She",
+          "start_ms": 42100,
+          "end_ms": 42188
+        },
+        {
+          "index": 100,
+          "word": "has",
+          "start_ms": 42188,
+          "end_ms": 42362
+        },
+        {
+          "index": 101,
+          "word": "chosen",
+          "start_ms": 42362,
+          "end_ms": 42712
+        },
+        {
+          "index": 102,
+          "word": "her",
+          "start_ms": 42712,
+          "end_ms": 42825
+        },
+        {
+          "index": 103,
+          "word": "clothes",
+          "start_ms": 42825,
+          "end_ms": 43512
+        },
+        {
+          "index": 104,
+          "word": "and",
+          "start_ms": 43512,
+          "end_ms": 43662
+        },
+        {
+          "index": 105,
+          "word": "checked",
+          "start_ms": 43662,
+          "end_ms": 43938
+        },
+        {
+          "index": 106,
+          "word": "the",
+          "start_ms": 43938,
+          "end_ms": 44025
+        },
+        {
+          "index": 107,
+          "word": "route",
+          "start_ms": 44025,
+          "end_ms": 44250
+        },
+        {
+          "index": 108,
+          "word": "to",
+          "start_ms": 44250,
+          "end_ms": 44338
+        },
+        {
+          "index": 109,
+          "word": "the",
+          "start_ms": 44338,
+          "end_ms": 44450
+        },
+        {
+          "index": 110,
+          "word": "office",
+          "start_ms": 44450,
+          "end_ms": 45175
+        },
+        {
+          "index": 111,
+          "word": "I'm",
+          "start_ms": 46075,
+          "end_ms": 46212
+        },
+        {
+          "index": 112,
+          "word": "going",
+          "start_ms": 46212,
+          "end_ms": 46425
+        },
+        {
+          "index": 113,
+          "word": "to",
+          "start_ms": 46425,
+          "end_ms": 46525
+        },
+        {
+          "index": 114,
+          "word": "leave",
+          "start_ms": 46525,
+          "end_ms": 46800
+        },
+        {
+          "index": 115,
+          "word": "early",
+          "start_ms": 46800,
+          "end_ms": 47250
+        },
+        {
+          "index": 116,
+          "word": "she",
+          "start_ms": 47400,
+          "end_ms": 47525
+        },
+        {
+          "index": 117,
+          "word": "decides",
+          "start_ms": 47525,
+          "end_ms": 48200
+        },
+        {
+          "index": 118,
+          "word": "in",
+          "start_ms": 48375,
+          "end_ms": 48450
+        },
+        {
+          "index": 119,
+          "word": "case",
+          "start_ms": 48450,
+          "end_ms": 48725
+        },
+        {
+          "index": 120,
+          "word": "the",
+          "start_ms": 48725,
+          "end_ms": 48825
+        },
+        {
+          "index": 121,
+          "word": "bus",
+          "start_ms": 48825,
+          "end_ms": 49075
+        },
+        {
+          "index": 122,
+          "word": "is",
+          "start_ms": 49075,
+          "end_ms": 49225
+        },
+        {
+          "index": 123,
+          "word": "late",
+          "start_ms": 49225,
+          "end_ms": 49825
+        },
+        {
+          "index": 124,
+          "word": "Whatever",
+          "start_ms": 50700,
+          "end_ms": 51050
+        },
+        {
+          "index": 125,
+          "word": "happens",
+          "start_ms": 51050,
+          "end_ms": 51700
+        },
+        {
+          "index": 126,
+          "word": "she",
+          "start_ms": 51812,
+          "end_ms": 51975
+        },
+        {
+          "index": 127,
+          "word": "knows",
+          "start_ms": 51975,
+          "end_ms": 52275
+        },
+        {
+          "index": 128,
+          "word": "she",
+          "start_ms": 52275,
+          "end_ms": 52388
+        },
+        {
+          "index": 129,
+          "word": "has",
+          "start_ms": 52388,
+          "end_ms": 52500
+        },
+        {
+          "index": 130,
+          "word": "done",
+          "start_ms": 52500,
+          "end_ms": 52662
+        },
+        {
+          "index": 131,
+          "word": "her",
+          "start_ms": 52662,
+          "end_ms": 52775
+        },
+        {
+          "index": 132,
+          "word": "best",
+          "start_ms": 52775,
+          "end_ms": 53425
+        },
+        {
+          "index": 133,
+          "word": "And",
+          "start_ms": 54300,
+          "end_ms": 54438
+        },
+        {
+          "index": 134,
+          "word": "if",
+          "start_ms": 54438,
+          "end_ms": 54550
+        },
+        {
+          "index": 135,
+          "word": "they",
+          "start_ms": 54550,
+          "end_ms": 54700
+        },
+        {
+          "index": 136,
+          "word": "don't",
+          "start_ms": 54700,
+          "end_ms": 54900
+        },
+        {
+          "index": 137,
+          "word": "hire",
+          "start_ms": 54900,
+          "end_ms": 55225
+        },
+        {
+          "index": 138,
+          "word": "her",
+          "start_ms": 55225,
+          "end_ms": 55525
+        },
+        {
+          "index": 139,
+          "word": "she'll",
+          "start_ms": 55650,
+          "end_ms": 55812
+        },
+        {
+          "index": 140,
+          "word": "apply",
+          "start_ms": 55812,
+          "end_ms": 56138
+        },
+        {
+          "index": 141,
+          "word": "somewhere",
+          "start_ms": 56138,
+          "end_ms": 56412
+        },
+        {
+          "index": 142,
+          "word": "else",
+          "start_ms": 56412,
+          "end_ms": 56950
+        }
+      ]
     },
     "uk": {
       "voice": "bm_fable",
-      "status": "to_generate",
-      "file": null,
-      "duration_ms": null,
-      "segment_timings": null,
-      "word_timings": null
+      "status": "aligned",
+      "file": "audio/b1/module-02/b1-m02-unit-01.uk.mp3",
+      "duration_ms": 60900,
+      "segment_timings": [
+        {
+          "index": 1,
+          "start_ms": 0,
+          "end_ms": 4700
+        },
+        {
+          "index": 2,
+          "start_ms": 5050,
+          "end_ms": 10100
+        },
+        {
+          "index": 3,
+          "start_ms": 10450,
+          "end_ms": 15550
+        },
+        {
+          "index": 4,
+          "start_ms": 15900,
+          "end_ms": 18250
+        },
+        {
+          "index": 5,
+          "start_ms": 18600,
+          "end_ms": 21375
+        },
+        {
+          "index": 6,
+          "start_ms": 21725,
+          "end_ms": 24850
+        },
+        {
+          "index": 7,
+          "start_ms": 25200,
+          "end_ms": 29750
+        },
+        {
+          "index": 8,
+          "start_ms": 30100,
+          "end_ms": 32925
+        },
+        {
+          "index": 9,
+          "start_ms": 33275,
+          "end_ms": 39600
+        },
+        {
+          "index": 10,
+          "start_ms": 39950,
+          "end_ms": 43650
+        },
+        {
+          "index": 11,
+          "start_ms": 44000,
+          "end_ms": 48000
+        },
+        {
+          "index": 12,
+          "start_ms": 48350,
+          "end_ms": 52800
+        },
+        {
+          "index": 13,
+          "start_ms": 53150,
+          "end_ms": 56700
+        },
+        {
+          "index": 14,
+          "start_ms": 57050,
+          "end_ms": 60550
+        }
+      ],
+      "word_timings": [
+        {
+          "index": 0,
+          "word": "Next",
+          "start_ms": 300,
+          "end_ms": 575
+        },
+        {
+          "index": 1,
+          "word": "Monday",
+          "start_ms": 575,
+          "end_ms": 1050
+        },
+        {
+          "index": 2,
+          "word": "Leila",
+          "start_ms": 1162,
+          "end_ms": 1525
+        },
+        {
+          "index": 3,
+          "word": "is",
+          "start_ms": 1525,
+          "end_ms": 1675
+        },
+        {
+          "index": 4,
+          "word": "going",
+          "start_ms": 1675,
+          "end_ms": 1900
+        },
+        {
+          "index": 5,
+          "word": "to",
+          "start_ms": 1900,
+          "end_ms": 2000
+        },
+        {
+          "index": 6,
+          "word": "have",
+          "start_ms": 2000,
+          "end_ms": 2162
+        },
+        {
+          "index": 7,
+          "word": "her",
+          "start_ms": 2162,
+          "end_ms": 2312
+        },
+        {
+          "index": 8,
+          "word": "first",
+          "start_ms": 2312,
+          "end_ms": 2688
+        },
+        {
+          "index": 9,
+          "word": "job",
+          "start_ms": 2688,
+          "end_ms": 2938
+        },
+        {
+          "index": 10,
+          "word": "interview",
+          "start_ms": 2938,
+          "end_ms": 3288
+        },
+        {
+          "index": 11,
+          "word": "in",
+          "start_ms": 3288,
+          "end_ms": 3362
+        },
+        {
+          "index": 12,
+          "word": "English",
+          "start_ms": 3362,
+          "end_ms": 4400
+        },
+        {
+          "index": 13,
+          "word": "The",
+          "start_ms": 5300,
+          "end_ms": 5375
+        },
+        {
+          "index": 14,
+          "word": "company",
+          "start_ms": 5375,
+          "end_ms": 5850
+        },
+        {
+          "index": 15,
+          "word": "is",
+          "start_ms": 5850,
+          "end_ms": 5975
+        },
+        {
+          "index": 16,
+          "word": "looking",
+          "start_ms": 5975,
+          "end_ms": 6275
+        },
+        {
+          "index": 17,
+          "word": "for",
+          "start_ms": 6275,
+          "end_ms": 6388
+        },
+        {
+          "index": 18,
+          "word": "a",
+          "start_ms": 6388,
+          "end_ms": 6450
+        },
+        {
+          "index": 19,
+          "word": "project",
+          "start_ms": 6450,
+          "end_ms": 6862
+        },
+        {
+          "index": 20,
+          "word": "assistant",
+          "start_ms": 6862,
+          "end_ms": 7575
+        },
+        {
+          "index": 21,
+          "word": "and",
+          "start_ms": 7675,
+          "end_ms": 7800
+        },
+        {
+          "index": 22,
+          "word": "she",
+          "start_ms": 7800,
+          "end_ms": 7950
+        },
+        {
+          "index": 23,
+          "word": "really",
+          "start_ms": 7950,
+          "end_ms": 8250
+        },
+        {
+          "index": 24,
+          "word": "wants",
+          "start_ms": 8250,
+          "end_ms": 8575
+        },
+        {
+          "index": 25,
+          "word": "the",
+          "start_ms": 8575,
+          "end_ms": 8675
+        },
+        {
+          "index": 26,
+          "word": "position",
+          "start_ms": 8675,
+          "end_ms": 9825
+        },
+        {
+          "index": 27,
+          "word": "She",
+          "start_ms": 10750,
+          "end_ms": 10862
+        },
+        {
+          "index": 28,
+          "word": "has",
+          "start_ms": 10862,
+          "end_ms": 10975
+        },
+        {
+          "index": 29,
+          "word": "already",
+          "start_ms": 10975,
+          "end_ms": 11300
+        },
+        {
+          "index": 30,
+          "word": "prepared",
+          "start_ms": 11300,
+          "end_ms": 11688
+        },
+        {
+          "index": 31,
+          "word": "her",
+          "start_ms": 11688,
+          "end_ms": 11800
+        },
+        {
+          "index": 32,
+          "word": "answers",
+          "start_ms": 11800,
+          "end_ms": 12225
+        },
+        {
+          "index": 33,
+          "word": "to",
+          "start_ms": 12225,
+          "end_ms": 12312
+        },
+        {
+          "index": 34,
+          "word": "the",
+          "start_ms": 12312,
+          "end_ms": 12400
+        },
+        {
+          "index": 35,
+          "word": "usual",
+          "start_ms": 12400,
+          "end_ms": 12725
+        },
+        {
+          "index": 36,
+          "word": "questions",
+          "start_ms": 12725,
+          "end_ms": 13450
+        },
+        {
+          "index": 37,
+          "word": "but",
+          "start_ms": 13550,
+          "end_ms": 13700
+        },
+        {
+          "index": 38,
+          "word": "she",
+          "start_ms": 13700,
+          "end_ms": 13812
+        },
+        {
+          "index": 39,
+          "word": "is",
+          "start_ms": 13812,
+          "end_ms": 13900
+        },
+        {
+          "index": 40,
+          "word": "still",
+          "start_ms": 13900,
+          "end_ms": 14175
+        },
+        {
+          "index": 41,
+          "word": "nervous",
+          "start_ms": 14175,
+          "end_ms": 15250
+        },
+        {
+          "index": 42,
+          "word": "Her",
+          "start_ms": 16150,
+          "end_ms": 16275
+        },
+        {
+          "index": 43,
+          "word": "brother",
+          "start_ms": 16275,
+          "end_ms": 16600
+        },
+        {
+          "index": 44,
+          "word": "offers",
+          "start_ms": 16600,
+          "end_ms": 16975
+        },
+        {
+          "index": 45,
+          "word": "to",
+          "start_ms": 16975,
+          "end_ms": 17100
+        },
+        {
+          "index": 46,
+          "word": "help",
+          "start_ms": 17100,
+          "end_ms": 17925
+        },
+        {
+          "index": 47,
+          "word": "I'll",
+          "start_ms": 18875,
+          "end_ms": 19050
+        },
+        {
+          "index": 48,
+          "word": "play",
+          "start_ms": 19050,
+          "end_ms": 19262
+        },
+        {
+          "index": 49,
+          "word": "the",
+          "start_ms": 19262,
+          "end_ms": 19350
+        },
+        {
+          "index": 50,
+          "word": "manager",
+          "start_ms": 19350,
+          "end_ms": 19875
+        },
+        {
+          "index": 51,
+          "word": "he",
+          "start_ms": 19975,
+          "end_ms": 20125
+        },
+        {
+          "index": 52,
+          "word": "says",
+          "start_ms": 20125,
+          "end_ms": 21050
+        },
+        {
+          "index": 53,
+          "word": "Sit",
+          "start_ms": 22050,
+          "end_ms": 22275
+        },
+        {
+          "index": 54,
+          "word": "down",
+          "start_ms": 22275,
+          "end_ms": 22625
+        },
+        {
+          "index": 55,
+          "word": "and",
+          "start_ms": 22625,
+          "end_ms": 22750
+        },
+        {
+          "index": 56,
+          "word": "tell",
+          "start_ms": 22750,
+          "end_ms": 22962
+        },
+        {
+          "index": 57,
+          "word": "me",
+          "start_ms": 22962,
+          "end_ms": 23088
+        },
+        {
+          "index": 58,
+          "word": "about",
+          "start_ms": 23088,
+          "end_ms": 23350
+        },
+        {
+          "index": 59,
+          "word": "yourself",
+          "start_ms": 23350,
+          "end_ms": 24500
+        },
+        {
+          "index": 60,
+          "word": "At",
+          "start_ms": 25450,
+          "end_ms": 25625
+        },
+        {
+          "index": 61,
+          "word": "first",
+          "start_ms": 25625,
+          "end_ms": 26075
+        },
+        {
+          "index": 62,
+          "word": "Leila",
+          "start_ms": 26150,
+          "end_ms": 26425
+        },
+        {
+          "index": 63,
+          "word": "speaks",
+          "start_ms": 26425,
+          "end_ms": 26750
+        },
+        {
+          "index": 64,
+          "word": "too",
+          "start_ms": 26750,
+          "end_ms": 26988
+        },
+        {
+          "index": 65,
+          "word": "fast",
+          "start_ms": 26988,
+          "end_ms": 27612
+        },
+        {
+          "index": 66,
+          "word": "and",
+          "start_ms": 27612,
+          "end_ms": 27750
+        },
+        {
+          "index": 67,
+          "word": "forgets",
+          "start_ms": 27750,
+          "end_ms": 28112
+        },
+        {
+          "index": 68,
+          "word": "her",
+          "start_ms": 28112,
+          "end_ms": 28212
+        },
+        {
+          "index": 69,
+          "word": "examples",
+          "start_ms": 28212,
+          "end_ms": 29450
+        },
+        {
+          "index": 70,
+          "word": "So",
+          "start_ms": 30375,
+          "end_ms": 30462
+        },
+        {
+          "index": 71,
+          "word": "they",
+          "start_ms": 30462,
+          "end_ms": 30600
+        },
+        {
+          "index": 72,
+          "word": "practise",
+          "start_ms": 30600,
+          "end_ms": 31075
+        },
+        {
+          "index": 73,
+          "word": "again",
+          "start_ms": 31075,
+          "end_ms": 31512
+        },
+        {
+          "index": 74,
+          "word": "and",
+          "start_ms": 31512,
+          "end_ms": 31650
+        },
+        {
+          "index": 75,
+          "word": "again",
+          "start_ms": 31650,
+          "end_ms": 32600
+        },
+        {
+          "index": 76,
+          "word": "After",
+          "start_ms": 33550,
+          "end_ms": 33800
+        },
+        {
+          "index": 77,
+          "word": "every",
+          "start_ms": 33800,
+          "end_ms": 34050
+        },
+        {
+          "index": 78,
+          "word": "answer",
+          "start_ms": 34050,
+          "end_ms": 34375
+        },
+        {
+          "index": 79,
+          "word": "her",
+          "start_ms": 34425,
+          "end_ms": 34550
+        },
+        {
+          "index": 80,
+          "word": "brother",
+          "start_ms": 34550,
+          "end_ms": 34800
+        },
+        {
+          "index": 81,
+          "word": "gives",
+          "start_ms": 34800,
+          "end_ms": 35012
+        },
+        {
+          "index": 82,
+          "word": "her",
+          "start_ms": 35012,
+          "end_ms": 35138
+        },
+        {
+          "index": 83,
+          "word": "feedback",
+          "start_ms": 35138,
+          "end_ms": 35875
+        },
+        {
+          "index": 84,
+          "word": "slow",
+          "start_ms": 36025,
+          "end_ms": 36350
+        },
+        {
+          "index": 85,
+          "word": "down",
+          "start_ms": 36350,
+          "end_ms": 36775
+        },
+        {
+          "index": 86,
+          "word": "smile",
+          "start_ms": 36900,
+          "end_ms": 37350
+        },
+        {
+          "index": 87,
+          "word": "and",
+          "start_ms": 37350,
+          "end_ms": 37475
+        },
+        {
+          "index": 88,
+          "word": "give",
+          "start_ms": 37475,
+          "end_ms": 37675
+        },
+        {
+          "index": 89,
+          "word": "concrete",
+          "start_ms": 37675,
+          "end_ms": 38125
+        },
+        {
+          "index": 90,
+          "word": "details",
+          "start_ms": 38125,
+          "end_ms": 39300
+        },
+        {
+          "index": 91,
+          "word": "By",
+          "start_ms": 40200,
+          "end_ms": 40412
+        },
+        {
+          "index": 92,
+          "word": "Sunday",
+          "start_ms": 40412,
+          "end_ms": 40800
+        },
+        {
+          "index": 93,
+          "word": "evening",
+          "start_ms": 40800,
+          "end_ms": 41275
+        },
+        {
+          "index": 94,
+          "word": "she",
+          "start_ms": 41350,
+          "end_ms": 41475
+        },
+        {
+          "index": 95,
+          "word": "feels",
+          "start_ms": 41475,
+          "end_ms": 41750
+        },
+        {
+          "index": 96,
+          "word": "much",
+          "start_ms": 41750,
+          "end_ms": 41975
+        },
+        {
+          "index": 97,
+          "word": "more",
+          "start_ms": 41975,
+          "end_ms": 42175
+        },
+        {
+          "index": 98,
+          "word": "confident",
+          "start_ms": 42175,
+          "end_ms": 43350
+        },
+        {
+          "index": 99,
+          "word": "She",
+          "start_ms": 44275,
+          "end_ms": 44388
+        },
+        {
+          "index": 100,
+          "word": "has",
+          "start_ms": 44388,
+          "end_ms": 44538
+        },
+        {
+          "index": 101,
+          "word": "chosen",
+          "start_ms": 44538,
+          "end_ms": 44912
+        },
+        {
+          "index": 102,
+          "word": "her",
+          "start_ms": 44912,
+          "end_ms": 45025
+        },
+        {
+          "index": 103,
+          "word": "clothes",
+          "start_ms": 45025,
+          "end_ms": 45638
+        },
+        {
+          "index": 104,
+          "word": "and",
+          "start_ms": 45638,
+          "end_ms": 45788
+        },
+        {
+          "index": 105,
+          "word": "checked",
+          "start_ms": 45788,
+          "end_ms": 46075
+        },
+        {
+          "index": 106,
+          "word": "the",
+          "start_ms": 46075,
+          "end_ms": 46175
+        },
+        {
+          "index": 107,
+          "word": "route",
+          "start_ms": 46175,
+          "end_ms": 46425
+        },
+        {
+          "index": 108,
+          "word": "to",
+          "start_ms": 46425,
+          "end_ms": 46512
+        },
+        {
+          "index": 109,
+          "word": "the",
+          "start_ms": 46512,
+          "end_ms": 46625
+        },
+        {
+          "index": 110,
+          "word": "office",
+          "start_ms": 46625,
+          "end_ms": 47700
+        },
+        {
+          "index": 111,
+          "word": "I'm",
+          "start_ms": 48625,
+          "end_ms": 48762
+        },
+        {
+          "index": 112,
+          "word": "going",
+          "start_ms": 48762,
+          "end_ms": 48950
+        },
+        {
+          "index": 113,
+          "word": "to",
+          "start_ms": 48950,
+          "end_ms": 49050
+        },
+        {
+          "index": 114,
+          "word": "leave",
+          "start_ms": 49050,
+          "end_ms": 49300
+        },
+        {
+          "index": 115,
+          "word": "early",
+          "start_ms": 49300,
+          "end_ms": 49700
+        },
+        {
+          "index": 116,
+          "word": "she",
+          "start_ms": 49825,
+          "end_ms": 49938
+        },
+        {
+          "index": 117,
+          "word": "decides",
+          "start_ms": 49938,
+          "end_ms": 50550
+        },
+        {
+          "index": 118,
+          "word": "in",
+          "start_ms": 50700,
+          "end_ms": 50775
+        },
+        {
+          "index": 119,
+          "word": "case",
+          "start_ms": 50775,
+          "end_ms": 51050
+        },
+        {
+          "index": 120,
+          "word": "the",
+          "start_ms": 51050,
+          "end_ms": 51150
+        },
+        {
+          "index": 121,
+          "word": "bus",
+          "start_ms": 51150,
+          "end_ms": 51400
+        },
+        {
+          "index": 122,
+          "word": "is",
+          "start_ms": 51400,
+          "end_ms": 51550
+        },
+        {
+          "index": 123,
+          "word": "late",
+          "start_ms": 51550,
+          "end_ms": 52475
+        },
+        {
+          "index": 124,
+          "word": "Whatever",
+          "start_ms": 53425,
+          "end_ms": 53800
+        },
+        {
+          "index": 125,
+          "word": "happens",
+          "start_ms": 53800,
+          "end_ms": 54325
+        },
+        {
+          "index": 126,
+          "word": "she",
+          "start_ms": 54400,
+          "end_ms": 54525
+        },
+        {
+          "index": 127,
+          "word": "knows",
+          "start_ms": 54525,
+          "end_ms": 54800
+        },
+        {
+          "index": 128,
+          "word": "she",
+          "start_ms": 54800,
+          "end_ms": 54912
+        },
+        {
+          "index": 129,
+          "word": "has",
+          "start_ms": 54912,
+          "end_ms": 55050
+        },
+        {
+          "index": 130,
+          "word": "done",
+          "start_ms": 55050,
+          "end_ms": 55275
+        },
+        {
+          "index": 131,
+          "word": "her",
+          "start_ms": 55275,
+          "end_ms": 55400
+        },
+        {
+          "index": 132,
+          "word": "best",
+          "start_ms": 55400,
+          "end_ms": 56375
+        },
+        {
+          "index": 133,
+          "word": "And",
+          "start_ms": 57300,
+          "end_ms": 57412
+        },
+        {
+          "index": 134,
+          "word": "if",
+          "start_ms": 57412,
+          "end_ms": 57525
+        },
+        {
+          "index": 135,
+          "word": "they",
+          "start_ms": 57525,
+          "end_ms": 57675
+        },
+        {
+          "index": 136,
+          "word": "don't",
+          "start_ms": 57675,
+          "end_ms": 57900
+        },
+        {
+          "index": 137,
+          "word": "hire",
+          "start_ms": 57900,
+          "end_ms": 58150
+        },
+        {
+          "index": 138,
+          "word": "her",
+          "start_ms": 58150,
+          "end_ms": 58400
+        },
+        {
+          "index": 139,
+          "word": "she'll",
+          "start_ms": 58512,
+          "end_ms": 58675
+        },
+        {
+          "index": 140,
+          "word": "apply",
+          "start_ms": 58675,
+          "end_ms": 59000
+        },
+        {
+          "index": 141,
+          "word": "somewhere",
+          "start_ms": 59000,
+          "end_ms": 59312
+        },
+        {
+          "index": 142,
+          "word": "else",
+          "start_ms": 59312,
+          "end_ms": 60225
+        }
+      ]
     }
   }
 }

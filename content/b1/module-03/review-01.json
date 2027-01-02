@@ -181,19 +181,1815 @@
   "audio": {
     "us": {
       "voice": "af_heart",
-      "status": "to_generate",
-      "file": null,
-      "duration_ms": null,
-      "segment_timings": null,
-      "word_timings": null
+      "status": "aligned",
+      "file": "audio/b1/module-03/b1-m03-review-01.us.mp3",
+      "duration_ms": 51750,
+      "segment_timings": [
+        {
+          "index": 1,
+          "start_ms": 0,
+          "end_ms": 4675
+        },
+        {
+          "index": 2,
+          "start_ms": 5025,
+          "end_ms": 10300
+        },
+        {
+          "index": 3,
+          "start_ms": 10650,
+          "end_ms": 17450
+        },
+        {
+          "index": 4,
+          "start_ms": 17800,
+          "end_ms": 22825
+        },
+        {
+          "index": 5,
+          "start_ms": 23175,
+          "end_ms": 28825
+        },
+        {
+          "index": 6,
+          "start_ms": 29175,
+          "end_ms": 36700
+        },
+        {
+          "index": 7,
+          "start_ms": 37050,
+          "end_ms": 39975
+        },
+        {
+          "index": 8,
+          "start_ms": 40325,
+          "end_ms": 43750
+        },
+        {
+          "index": 9,
+          "start_ms": 44100,
+          "end_ms": 48650
+        },
+        {
+          "index": 10,
+          "start_ms": 49000,
+          "end_ms": 51400
+        }
+      ],
+      "word_timings": [
+        {
+          "index": 0,
+          "word": "Last",
+          "start_ms": 300,
+          "end_ms": 588
+        },
+        {
+          "index": 1,
+          "word": "autumn",
+          "start_ms": 588,
+          "end_ms": 1100
+        },
+        {
+          "index": 2,
+          "word": "Sofia",
+          "start_ms": 1212,
+          "end_ms": 1650
+        },
+        {
+          "index": 3,
+          "word": "spent",
+          "start_ms": 1650,
+          "end_ms": 1912
+        },
+        {
+          "index": 4,
+          "word": "two",
+          "start_ms": 1912,
+          "end_ms": 2125
+        },
+        {
+          "index": 5,
+          "word": "weeks",
+          "start_ms": 2125,
+          "end_ms": 2425
+        },
+        {
+          "index": 6,
+          "word": "travelling",
+          "start_ms": 2425,
+          "end_ms": 2850
+        },
+        {
+          "index": 7,
+          "word": "around",
+          "start_ms": 2850,
+          "end_ms": 3175
+        },
+        {
+          "index": 8,
+          "word": "Scotland",
+          "start_ms": 3175,
+          "end_ms": 3638
+        },
+        {
+          "index": 9,
+          "word": "on",
+          "start_ms": 3638,
+          "end_ms": 3738
+        },
+        {
+          "index": 10,
+          "word": "her",
+          "start_ms": 3738,
+          "end_ms": 3850
+        },
+        {
+          "index": 11,
+          "word": "own",
+          "start_ms": 3850,
+          "end_ms": 4425
+        },
+        {
+          "index": 12,
+          "word": "On",
+          "start_ms": 5275,
+          "end_ms": 5388
+        },
+        {
+          "index": 13,
+          "word": "her",
+          "start_ms": 5388,
+          "end_ms": 5538
+        },
+        {
+          "index": 14,
+          "word": "first",
+          "start_ms": 5538,
+          "end_ms": 5875
+        },
+        {
+          "index": 15,
+          "word": "day",
+          "start_ms": 5875,
+          "end_ms": 6350
+        },
+        {
+          "index": 16,
+          "word": "she",
+          "start_ms": 6512,
+          "end_ms": 6662
+        },
+        {
+          "index": 17,
+          "word": "was",
+          "start_ms": 6662,
+          "end_ms": 6825
+        },
+        {
+          "index": 18,
+          "word": "looking",
+          "start_ms": 6825,
+          "end_ms": 7150
+        },
+        {
+          "index": 19,
+          "word": "for",
+          "start_ms": 7150,
+          "end_ms": 7262
+        },
+        {
+          "index": 20,
+          "word": "the",
+          "start_ms": 7262,
+          "end_ms": 7388
+        },
+        {
+          "index": 21,
+          "word": "right",
+          "start_ms": 7388,
+          "end_ms": 7675
+        },
+        {
+          "index": 22,
+          "word": "platform",
+          "start_ms": 7675,
+          "end_ms": 8300
+        },
+        {
+          "index": 23,
+          "word": "when",
+          "start_ms": 8300,
+          "end_ms": 8438
+        },
+        {
+          "index": 24,
+          "word": "her",
+          "start_ms": 8438,
+          "end_ms": 8588
+        },
+        {
+          "index": 25,
+          "word": "train",
+          "start_ms": 8588,
+          "end_ms": 9000
+        },
+        {
+          "index": 26,
+          "word": "left",
+          "start_ms": 9000,
+          "end_ms": 9262
+        },
+        {
+          "index": 27,
+          "word": "without",
+          "start_ms": 9262,
+          "end_ms": 9562
+        },
+        {
+          "index": 28,
+          "word": "her",
+          "start_ms": 9562,
+          "end_ms": 10025
+        },
+        {
+          "index": 29,
+          "word": "Instead",
+          "start_ms": 10925,
+          "end_ms": 11238
+        },
+        {
+          "index": 30,
+          "word": "of",
+          "start_ms": 11238,
+          "end_ms": 11325
+        },
+        {
+          "index": 31,
+          "word": "panicking",
+          "start_ms": 11325,
+          "end_ms": 12050
+        },
+        {
+          "index": 32,
+          "word": "she",
+          "start_ms": 12188,
+          "end_ms": 12362
+        },
+        {
+          "index": 33,
+          "word": "asked",
+          "start_ms": 12362,
+          "end_ms": 12688
+        },
+        {
+          "index": 34,
+          "word": "a",
+          "start_ms": 12688,
+          "end_ms": 12750
+        },
+        {
+          "index": 35,
+          "word": "station",
+          "start_ms": 12750,
+          "end_ms": 13200
+        },
+        {
+          "index": 36,
+          "word": "worker",
+          "start_ms": 13200,
+          "end_ms": 13900
+        },
+        {
+          "index": 37,
+          "word": "who",
+          "start_ms": 14025,
+          "end_ms": 14150
+        },
+        {
+          "index": 38,
+          "word": "explained",
+          "start_ms": 14150,
+          "end_ms": 14712
+        },
+        {
+          "index": 39,
+          "word": "that",
+          "start_ms": 14712,
+          "end_ms": 14812
+        },
+        {
+          "index": 40,
+          "word": "her",
+          "start_ms": 14812,
+          "end_ms": 14962
+        },
+        {
+          "index": 41,
+          "word": "ticket",
+          "start_ms": 14962,
+          "end_ms": 15375
+        },
+        {
+          "index": 42,
+          "word": "was",
+          "start_ms": 15375,
+          "end_ms": 15500
+        },
+        {
+          "index": 43,
+          "word": "still",
+          "start_ms": 15500,
+          "end_ms": 15775
+        },
+        {
+          "index": 44,
+          "word": "valid",
+          "start_ms": 15775,
+          "end_ms": 16175
+        },
+        {
+          "index": 45,
+          "word": "for",
+          "start_ms": 16175,
+          "end_ms": 16288
+        },
+        {
+          "index": 46,
+          "word": "the",
+          "start_ms": 16288,
+          "end_ms": 16375
+        },
+        {
+          "index": 47,
+          "word": "next",
+          "start_ms": 16375,
+          "end_ms": 16662
+        },
+        {
+          "index": 48,
+          "word": "one",
+          "start_ms": 16662,
+          "end_ms": 17200
+        },
+        {
+          "index": 49,
+          "word": "In",
+          "start_ms": 18075,
+          "end_ms": 18162
+        },
+        {
+          "index": 50,
+          "word": "the",
+          "start_ms": 18162,
+          "end_ms": 18250
+        },
+        {
+          "index": 51,
+          "word": "Highlands",
+          "start_ms": 18250,
+          "end_ms": 19000
+        },
+        {
+          "index": 52,
+          "word": "she",
+          "start_ms": 19112,
+          "end_ms": 19238
+        },
+        {
+          "index": 53,
+          "word": "went",
+          "start_ms": 19238,
+          "end_ms": 19400
+        },
+        {
+          "index": 54,
+          "word": "hiking",
+          "start_ms": 19400,
+          "end_ms": 19738
+        },
+        {
+          "index": 55,
+          "word": "on",
+          "start_ms": 19738,
+          "end_ms": 19838
+        },
+        {
+          "index": 56,
+          "word": "a",
+          "start_ms": 19838,
+          "end_ms": 19938
+        },
+        {
+          "index": 57,
+          "word": "narrow",
+          "start_ms": 19938,
+          "end_ms": 20338
+        },
+        {
+          "index": 58,
+          "word": "trail",
+          "start_ms": 20338,
+          "end_ms": 20775
+        },
+        {
+          "index": 59,
+          "word": "which",
+          "start_ms": 20775,
+          "end_ms": 20988
+        },
+        {
+          "index": 60,
+          "word": "offered",
+          "start_ms": 20988,
+          "end_ms": 21375
+        },
+        {
+          "index": 61,
+          "word": "amazing",
+          "start_ms": 21375,
+          "end_ms": 21875
+        },
+        {
+          "index": 62,
+          "word": "views",
+          "start_ms": 21875,
+          "end_ms": 22575
+        },
+        {
+          "index": 63,
+          "word": "One",
+          "start_ms": 23475,
+          "end_ms": 23700
+        },
+        {
+          "index": 64,
+          "word": "afternoon",
+          "start_ms": 23700,
+          "end_ms": 24450
+        },
+        {
+          "index": 65,
+          "word": "a",
+          "start_ms": 24550,
+          "end_ms": 24650
+        },
+        {
+          "index": 66,
+          "word": "storm",
+          "start_ms": 24650,
+          "end_ms": 24975
+        },
+        {
+          "index": 67,
+          "word": "arrived",
+          "start_ms": 24975,
+          "end_ms": 25750
+        },
+        {
+          "index": 68,
+          "word": "and",
+          "start_ms": 25850,
+          "end_ms": 25975
+        },
+        {
+          "index": 69,
+          "word": "she",
+          "start_ms": 25975,
+          "end_ms": 26125
+        },
+        {
+          "index": 70,
+          "word": "waited",
+          "start_ms": 26125,
+          "end_ms": 26438
+        },
+        {
+          "index": 71,
+          "word": "in",
+          "start_ms": 26438,
+          "end_ms": 26512
+        },
+        {
+          "index": 72,
+          "word": "a",
+          "start_ms": 26512,
+          "end_ms": 26612
+        },
+        {
+          "index": 73,
+          "word": "tiny",
+          "start_ms": 26612,
+          "end_ms": 27000
+        },
+        {
+          "index": 74,
+          "word": "hut",
+          "start_ms": 27000,
+          "end_ms": 27275
+        },
+        {
+          "index": 75,
+          "word": "until",
+          "start_ms": 27275,
+          "end_ms": 27512
+        },
+        {
+          "index": 76,
+          "word": "the",
+          "start_ms": 27512,
+          "end_ms": 27600
+        },
+        {
+          "index": 77,
+          "word": "rain",
+          "start_ms": 27600,
+          "end_ms": 27900
+        },
+        {
+          "index": 78,
+          "word": "stopped",
+          "start_ms": 27900,
+          "end_ms": 28575
+        },
+        {
+          "index": 79,
+          "word": "There",
+          "start_ms": 29450,
+          "end_ms": 29562
+        },
+        {
+          "index": 80,
+          "word": "were",
+          "start_ms": 29562,
+          "end_ms": 29662
+        },
+        {
+          "index": 81,
+          "word": "a",
+          "start_ms": 29662,
+          "end_ms": 29762
+        },
+        {
+          "index": 82,
+          "word": "few",
+          "start_ms": 29762,
+          "end_ms": 30000
+        },
+        {
+          "index": 83,
+          "word": "misunderstandings",
+          "start_ms": 30000,
+          "end_ms": 30888
+        },
+        {
+          "index": 84,
+          "word": "too",
+          "start_ms": 30888,
+          "end_ms": 31475
+        },
+        {
+          "index": 85,
+          "word": "in",
+          "start_ms": 31662,
+          "end_ms": 31788
+        },
+        {
+          "index": 86,
+          "word": "a",
+          "start_ms": 31788,
+          "end_ms": 31862
+        },
+        {
+          "index": 87,
+          "word": "pub",
+          "start_ms": 31862,
+          "end_ms": 32400
+        },
+        {
+          "index": 88,
+          "word": "she",
+          "start_ms": 32538,
+          "end_ms": 32700
+        },
+        {
+          "index": 89,
+          "word": "ordered",
+          "start_ms": 32700,
+          "end_ms": 33012
+        },
+        {
+          "index": 90,
+          "word": "a",
+          "start_ms": 33012,
+          "end_ms": 33100
+        },
+        {
+          "index": 91,
+          "word": "local",
+          "start_ms": 33100,
+          "end_ms": 33450
+        },
+        {
+          "index": 92,
+          "word": "speciality",
+          "start_ms": 33450,
+          "end_ms": 34175
+        },
+        {
+          "index": 93,
+          "word": "by",
+          "start_ms": 34175,
+          "end_ms": 34350
+        },
+        {
+          "index": 94,
+          "word": "mistake",
+          "start_ms": 34350,
+          "end_ms": 35050
+        },
+        {
+          "index": 95,
+          "word": "and",
+          "start_ms": 35050,
+          "end_ms": 35200
+        },
+        {
+          "index": 96,
+          "word": "didn't",
+          "start_ms": 35200,
+          "end_ms": 35412
+        },
+        {
+          "index": 97,
+          "word": "enjoy",
+          "start_ms": 35412,
+          "end_ms": 35738
+        },
+        {
+          "index": 98,
+          "word": "it",
+          "start_ms": 35738,
+          "end_ms": 35812
+        },
+        {
+          "index": 99,
+          "word": "at",
+          "start_ms": 35812,
+          "end_ms": 35900
+        },
+        {
+          "index": 100,
+          "word": "all",
+          "start_ms": 35900,
+          "end_ms": 36450
+        },
+        {
+          "index": 101,
+          "word": "But",
+          "start_ms": 37300,
+          "end_ms": 37438
+        },
+        {
+          "index": 102,
+          "word": "everyone",
+          "start_ms": 37438,
+          "end_ms": 37938
+        },
+        {
+          "index": 103,
+          "word": "she",
+          "start_ms": 37938,
+          "end_ms": 38100
+        },
+        {
+          "index": 104,
+          "word": "met",
+          "start_ms": 38100,
+          "end_ms": 38288
+        },
+        {
+          "index": 105,
+          "word": "was",
+          "start_ms": 38288,
+          "end_ms": 38462
+        },
+        {
+          "index": 106,
+          "word": "kind",
+          "start_ms": 38462,
+          "end_ms": 38875
+        },
+        {
+          "index": 107,
+          "word": "and",
+          "start_ms": 38875,
+          "end_ms": 39000
+        },
+        {
+          "index": 108,
+          "word": "helpful",
+          "start_ms": 39000,
+          "end_ms": 39725
+        },
+        {
+          "index": 109,
+          "word": "Each",
+          "start_ms": 40600,
+          "end_ms": 40800
+        },
+        {
+          "index": 110,
+          "word": "evening",
+          "start_ms": 40800,
+          "end_ms": 41300
+        },
+        {
+          "index": 111,
+          "word": "she",
+          "start_ms": 41412,
+          "end_ms": 41575
+        },
+        {
+          "index": 112,
+          "word": "wrote",
+          "start_ms": 41575,
+          "end_ms": 41800
+        },
+        {
+          "index": 113,
+          "word": "down",
+          "start_ms": 41800,
+          "end_ms": 42038
+        },
+        {
+          "index": 114,
+          "word": "her",
+          "start_ms": 42038,
+          "end_ms": 42150
+        },
+        {
+          "index": 115,
+          "word": "memories",
+          "start_ms": 42150,
+          "end_ms": 42650
+        },
+        {
+          "index": 116,
+          "word": "in",
+          "start_ms": 42650,
+          "end_ms": 42738
+        },
+        {
+          "index": 117,
+          "word": "a",
+          "start_ms": 42738,
+          "end_ms": 42800
+        },
+        {
+          "index": 118,
+          "word": "notebook",
+          "start_ms": 42800,
+          "end_ms": 43500
+        },
+        {
+          "index": 119,
+          "word": "If",
+          "start_ms": 44375,
+          "end_ms": 44500
+        },
+        {
+          "index": 120,
+          "word": "you",
+          "start_ms": 44500,
+          "end_ms": 44625
+        },
+        {
+          "index": 121,
+          "word": "travel",
+          "start_ms": 44625,
+          "end_ms": 45038
+        },
+        {
+          "index": 122,
+          "word": "with",
+          "start_ms": 45038,
+          "end_ms": 45162
+        },
+        {
+          "index": 123,
+          "word": "an",
+          "start_ms": 45162,
+          "end_ms": 45275
+        },
+        {
+          "index": 124,
+          "word": "open",
+          "start_ms": 45275,
+          "end_ms": 45600
+        },
+        {
+          "index": 125,
+          "word": "mind",
+          "start_ms": 45600,
+          "end_ms": 46175
+        },
+        {
+          "index": 126,
+          "word": "you'll",
+          "start_ms": 46275,
+          "end_ms": 46400
+        },
+        {
+          "index": 127,
+          "word": "have",
+          "start_ms": 46400,
+          "end_ms": 46562
+        },
+        {
+          "index": 128,
+          "word": "a",
+          "start_ms": 46562,
+          "end_ms": 46662
+        },
+        {
+          "index": 129,
+          "word": "real",
+          "start_ms": 46662,
+          "end_ms": 46912
+        },
+        {
+          "index": 130,
+          "word": "adventure",
+          "start_ms": 46912,
+          "end_ms": 47525
+        },
+        {
+          "index": 131,
+          "word": "she",
+          "start_ms": 47675,
+          "end_ms": 47825
+        },
+        {
+          "index": 132,
+          "word": "says",
+          "start_ms": 47825,
+          "end_ms": 48375
+        },
+        {
+          "index": 133,
+          "word": "It",
+          "start_ms": 49250,
+          "end_ms": 49362
+        },
+        {
+          "index": 134,
+          "word": "was",
+          "start_ms": 49362,
+          "end_ms": 49512
+        },
+        {
+          "index": 135,
+          "word": "the",
+          "start_ms": 49512,
+          "end_ms": 49638
+        },
+        {
+          "index": 136,
+          "word": "best",
+          "start_ms": 49638,
+          "end_ms": 50000
+        },
+        {
+          "index": 137,
+          "word": "journey",
+          "start_ms": 50000,
+          "end_ms": 50338
+        },
+        {
+          "index": 138,
+          "word": "of",
+          "start_ms": 50338,
+          "end_ms": 50412
+        },
+        {
+          "index": 139,
+          "word": "her",
+          "start_ms": 50412,
+          "end_ms": 50525
+        },
+        {
+          "index": 140,
+          "word": "life",
+          "start_ms": 50525,
+          "end_ms": 51150
+        }
+      ]
     },
     "uk": {
       "voice": "bm_fable",
-      "status": "to_generate",
-      "file": null,
-      "duration_ms": null,
-      "segment_timings": null,
-      "word_timings": null
+      "status": "aligned",
+      "file": "audio/b1/module-03/b1-m03-review-01.uk.mp3",
+      "duration_ms": 53075,
+      "segment_timings": [
+        {
+          "index": 1,
+          "start_ms": 0,
+          "end_ms": 4800
+        },
+        {
+          "index": 2,
+          "start_ms": 5150,
+          "end_ms": 10300
+        },
+        {
+          "index": 3,
+          "start_ms": 10650,
+          "end_ms": 17250
+        },
+        {
+          "index": 4,
+          "start_ms": 17600,
+          "end_ms": 22725
+        },
+        {
+          "index": 5,
+          "start_ms": 23075,
+          "end_ms": 28700
+        },
+        {
+          "index": 6,
+          "start_ms": 29050,
+          "end_ms": 36275
+        },
+        {
+          "index": 7,
+          "start_ms": 36625,
+          "end_ms": 40275
+        },
+        {
+          "index": 8,
+          "start_ms": 40625,
+          "end_ms": 44525
+        },
+        {
+          "index": 9,
+          "start_ms": 44875,
+          "end_ms": 49525
+        },
+        {
+          "index": 10,
+          "start_ms": 49875,
+          "end_ms": 52725
+        }
+      ],
+      "word_timings": [
+        {
+          "index": 0,
+          "word": "Last",
+          "start_ms": 300,
+          "end_ms": 575
+        },
+        {
+          "index": 1,
+          "word": "autumn",
+          "start_ms": 575,
+          "end_ms": 1000
+        },
+        {
+          "index": 2,
+          "word": "Sofia",
+          "start_ms": 1088,
+          "end_ms": 1500
+        },
+        {
+          "index": 3,
+          "word": "spent",
+          "start_ms": 1500,
+          "end_ms": 1738
+        },
+        {
+          "index": 4,
+          "word": "two",
+          "start_ms": 1738,
+          "end_ms": 1925
+        },
+        {
+          "index": 5,
+          "word": "weeks",
+          "start_ms": 1925,
+          "end_ms": 2238
+        },
+        {
+          "index": 6,
+          "word": "travelling",
+          "start_ms": 2238,
+          "end_ms": 2650
+        },
+        {
+          "index": 7,
+          "word": "around",
+          "start_ms": 2650,
+          "end_ms": 2975
+        },
+        {
+          "index": 8,
+          "word": "Scotland",
+          "start_ms": 2975,
+          "end_ms": 3438
+        },
+        {
+          "index": 9,
+          "word": "on",
+          "start_ms": 3438,
+          "end_ms": 3538
+        },
+        {
+          "index": 10,
+          "word": "her",
+          "start_ms": 3538,
+          "end_ms": 3650
+        },
+        {
+          "index": 11,
+          "word": "own",
+          "start_ms": 3650,
+          "end_ms": 4525
+        },
+        {
+          "index": 12,
+          "word": "On",
+          "start_ms": 5400,
+          "end_ms": 5512
+        },
+        {
+          "index": 13,
+          "word": "her",
+          "start_ms": 5512,
+          "end_ms": 5688
+        },
+        {
+          "index": 14,
+          "word": "first",
+          "start_ms": 5688,
+          "end_ms": 6000
+        },
+        {
+          "index": 15,
+          "word": "day",
+          "start_ms": 6000,
+          "end_ms": 6350
+        },
+        {
+          "index": 16,
+          "word": "she",
+          "start_ms": 6462,
+          "end_ms": 6588
+        },
+        {
+          "index": 17,
+          "word": "was",
+          "start_ms": 6588,
+          "end_ms": 6700
+        },
+        {
+          "index": 18,
+          "word": "looking",
+          "start_ms": 6700,
+          "end_ms": 7000
+        },
+        {
+          "index": 19,
+          "word": "for",
+          "start_ms": 7000,
+          "end_ms": 7112
+        },
+        {
+          "index": 20,
+          "word": "the",
+          "start_ms": 7112,
+          "end_ms": 7225
+        },
+        {
+          "index": 21,
+          "word": "right",
+          "start_ms": 7225,
+          "end_ms": 7500
+        },
+        {
+          "index": 22,
+          "word": "platform",
+          "start_ms": 7500,
+          "end_ms": 8062
+        },
+        {
+          "index": 23,
+          "word": "when",
+          "start_ms": 8062,
+          "end_ms": 8188
+        },
+        {
+          "index": 24,
+          "word": "her",
+          "start_ms": 8188,
+          "end_ms": 8300
+        },
+        {
+          "index": 25,
+          "word": "train",
+          "start_ms": 8300,
+          "end_ms": 8650
+        },
+        {
+          "index": 26,
+          "word": "left",
+          "start_ms": 8650,
+          "end_ms": 8912
+        },
+        {
+          "index": 27,
+          "word": "without",
+          "start_ms": 8912,
+          "end_ms": 9212
+        },
+        {
+          "index": 28,
+          "word": "her",
+          "start_ms": 9212,
+          "end_ms": 10000
+        },
+        {
+          "index": 29,
+          "word": "Instead",
+          "start_ms": 10925,
+          "end_ms": 11238
+        },
+        {
+          "index": 30,
+          "word": "of",
+          "start_ms": 11238,
+          "end_ms": 11325
+        },
+        {
+          "index": 31,
+          "word": "panicking",
+          "start_ms": 11325,
+          "end_ms": 11875
+        },
+        {
+          "index": 32,
+          "word": "she",
+          "start_ms": 11950,
+          "end_ms": 12075
+        },
+        {
+          "index": 33,
+          "word": "asked",
+          "start_ms": 12075,
+          "end_ms": 12412
+        },
+        {
+          "index": 34,
+          "word": "a",
+          "start_ms": 12412,
+          "end_ms": 12475
+        },
+        {
+          "index": 35,
+          "word": "station",
+          "start_ms": 12475,
+          "end_ms": 12950
+        },
+        {
+          "index": 36,
+          "word": "worker",
+          "start_ms": 12950,
+          "end_ms": 13475
+        },
+        {
+          "index": 37,
+          "word": "who",
+          "start_ms": 13600,
+          "end_ms": 13738
+        },
+        {
+          "index": 38,
+          "word": "explained",
+          "start_ms": 13738,
+          "end_ms": 14212
+        },
+        {
+          "index": 39,
+          "word": "that",
+          "start_ms": 14212,
+          "end_ms": 14312
+        },
+        {
+          "index": 40,
+          "word": "her",
+          "start_ms": 14312,
+          "end_ms": 14425
+        },
+        {
+          "index": 41,
+          "word": "ticket",
+          "start_ms": 14425,
+          "end_ms": 14850
+        },
+        {
+          "index": 42,
+          "word": "was",
+          "start_ms": 14850,
+          "end_ms": 14975
+        },
+        {
+          "index": 43,
+          "word": "still",
+          "start_ms": 14975,
+          "end_ms": 15250
+        },
+        {
+          "index": 44,
+          "word": "valid",
+          "start_ms": 15250,
+          "end_ms": 15650
+        },
+        {
+          "index": 45,
+          "word": "for",
+          "start_ms": 15650,
+          "end_ms": 15762
+        },
+        {
+          "index": 46,
+          "word": "the",
+          "start_ms": 15762,
+          "end_ms": 15850
+        },
+        {
+          "index": 47,
+          "word": "next",
+          "start_ms": 15850,
+          "end_ms": 16138
+        },
+        {
+          "index": 48,
+          "word": "one",
+          "start_ms": 16138,
+          "end_ms": 16975
+        },
+        {
+          "index": 49,
+          "word": "In",
+          "start_ms": 17875,
+          "end_ms": 17962
+        },
+        {
+          "index": 50,
+          "word": "the",
+          "start_ms": 17962,
+          "end_ms": 18050
+        },
+        {
+          "index": 51,
+          "word": "Highlands",
+          "start_ms": 18050,
+          "end_ms": 18650
+        },
+        {
+          "index": 52,
+          "word": "she",
+          "start_ms": 18725,
+          "end_ms": 18838
+        },
+        {
+          "index": 53,
+          "word": "went",
+          "start_ms": 18838,
+          "end_ms": 19000
+        },
+        {
+          "index": 54,
+          "word": "hiking",
+          "start_ms": 19000,
+          "end_ms": 19338
+        },
+        {
+          "index": 55,
+          "word": "on",
+          "start_ms": 19338,
+          "end_ms": 19438
+        },
+        {
+          "index": 56,
+          "word": "a",
+          "start_ms": 19438,
+          "end_ms": 19500
+        },
+        {
+          "index": 57,
+          "word": "narrow",
+          "start_ms": 19500,
+          "end_ms": 19862
+        },
+        {
+          "index": 58,
+          "word": "trail",
+          "start_ms": 19862,
+          "end_ms": 20350
+        },
+        {
+          "index": 59,
+          "word": "which",
+          "start_ms": 20350,
+          "end_ms": 20588
+        },
+        {
+          "index": 60,
+          "word": "offered",
+          "start_ms": 20588,
+          "end_ms": 20925
+        },
+        {
+          "index": 61,
+          "word": "amazing",
+          "start_ms": 20925,
+          "end_ms": 21375
+        },
+        {
+          "index": 62,
+          "word": "views",
+          "start_ms": 21375,
+          "end_ms": 22425
+        },
+        {
+          "index": 63,
+          "word": "One",
+          "start_ms": 23350,
+          "end_ms": 23575
+        },
+        {
+          "index": 64,
+          "word": "afternoon",
+          "start_ms": 23575,
+          "end_ms": 24175
+        },
+        {
+          "index": 65,
+          "word": "a",
+          "start_ms": 24212,
+          "end_ms": 24300
+        },
+        {
+          "index": 66,
+          "word": "storm",
+          "start_ms": 24300,
+          "end_ms": 24625
+        },
+        {
+          "index": 67,
+          "word": "arrived",
+          "start_ms": 24625,
+          "end_ms": 25275
+        },
+        {
+          "index": 68,
+          "word": "and",
+          "start_ms": 25375,
+          "end_ms": 25500
+        },
+        {
+          "index": 69,
+          "word": "she",
+          "start_ms": 25500,
+          "end_ms": 25625
+        },
+        {
+          "index": 70,
+          "word": "waited",
+          "start_ms": 25625,
+          "end_ms": 25962
+        },
+        {
+          "index": 71,
+          "word": "in",
+          "start_ms": 25962,
+          "end_ms": 26038
+        },
+        {
+          "index": 72,
+          "word": "a",
+          "start_ms": 26038,
+          "end_ms": 26100
+        },
+        {
+          "index": 73,
+          "word": "tiny",
+          "start_ms": 26100,
+          "end_ms": 26450
+        },
+        {
+          "index": 74,
+          "word": "hut",
+          "start_ms": 26450,
+          "end_ms": 26775
+        },
+        {
+          "index": 75,
+          "word": "until",
+          "start_ms": 26775,
+          "end_ms": 27038
+        },
+        {
+          "index": 76,
+          "word": "the",
+          "start_ms": 27038,
+          "end_ms": 27125
+        },
+        {
+          "index": 77,
+          "word": "rain",
+          "start_ms": 27125,
+          "end_ms": 27425
+        },
+        {
+          "index": 78,
+          "word": "stopped",
+          "start_ms": 27425,
+          "end_ms": 28400
+        },
+        {
+          "index": 79,
+          "word": "There",
+          "start_ms": 29300,
+          "end_ms": 29412
+        },
+        {
+          "index": 80,
+          "word": "were",
+          "start_ms": 29412,
+          "end_ms": 29512
+        },
+        {
+          "index": 81,
+          "word": "a",
+          "start_ms": 29512,
+          "end_ms": 29575
+        },
+        {
+          "index": 82,
+          "word": "few",
+          "start_ms": 29575,
+          "end_ms": 29762
+        },
+        {
+          "index": 83,
+          "word": "misunderstandings",
+          "start_ms": 29762,
+          "end_ms": 30688
+        },
+        {
+          "index": 84,
+          "word": "too",
+          "start_ms": 30688,
+          "end_ms": 31175
+        },
+        {
+          "index": 85,
+          "word": "in",
+          "start_ms": 31300,
+          "end_ms": 31412
+        },
+        {
+          "index": 86,
+          "word": "a",
+          "start_ms": 31412,
+          "end_ms": 31488
+        },
+        {
+          "index": 87,
+          "word": "pub",
+          "start_ms": 31488,
+          "end_ms": 31900
+        },
+        {
+          "index": 88,
+          "word": "she",
+          "start_ms": 32000,
+          "end_ms": 32125
+        },
+        {
+          "index": 89,
+          "word": "ordered",
+          "start_ms": 32125,
+          "end_ms": 32388
+        },
+        {
+          "index": 90,
+          "word": "a",
+          "start_ms": 32388,
+          "end_ms": 32450
+        },
+        {
+          "index": 91,
+          "word": "local",
+          "start_ms": 32450,
+          "end_ms": 32775
+        },
+        {
+          "index": 92,
+          "word": "speciality",
+          "start_ms": 32775,
+          "end_ms": 33475
+        },
+        {
+          "index": 93,
+          "word": "by",
+          "start_ms": 33475,
+          "end_ms": 33650
+        },
+        {
+          "index": 94,
+          "word": "mistake",
+          "start_ms": 33650,
+          "end_ms": 34262
+        },
+        {
+          "index": 95,
+          "word": "and",
+          "start_ms": 34262,
+          "end_ms": 34388
+        },
+        {
+          "index": 96,
+          "word": "didn't",
+          "start_ms": 34388,
+          "end_ms": 34588
+        },
+        {
+          "index": 97,
+          "word": "enjoy",
+          "start_ms": 34588,
+          "end_ms": 34912
+        },
+        {
+          "index": 98,
+          "word": "it",
+          "start_ms": 34912,
+          "end_ms": 35012
+        },
+        {
+          "index": 99,
+          "word": "at",
+          "start_ms": 35012,
+          "end_ms": 35125
+        },
+        {
+          "index": 100,
+          "word": "all",
+          "start_ms": 35125,
+          "end_ms": 36000
+        },
+        {
+          "index": 101,
+          "word": "But",
+          "start_ms": 36850,
+          "end_ms": 36975
+        },
+        {
+          "index": 102,
+          "word": "everyone",
+          "start_ms": 36975,
+          "end_ms": 37475
+        },
+        {
+          "index": 103,
+          "word": "she",
+          "start_ms": 37475,
+          "end_ms": 37625
+        },
+        {
+          "index": 104,
+          "word": "met",
+          "start_ms": 37625,
+          "end_ms": 37925
+        },
+        {
+          "index": 105,
+          "word": "was",
+          "start_ms": 37925,
+          "end_ms": 38112
+        },
+        {
+          "index": 106,
+          "word": "kind",
+          "start_ms": 38112,
+          "end_ms": 38662
+        },
+        {
+          "index": 107,
+          "word": "and",
+          "start_ms": 38662,
+          "end_ms": 38800
+        },
+        {
+          "index": 108,
+          "word": "helpful",
+          "start_ms": 38800,
+          "end_ms": 39925
+        },
+        {
+          "index": 109,
+          "word": "Each",
+          "start_ms": 40900,
+          "end_ms": 41175
+        },
+        {
+          "index": 110,
+          "word": "evening",
+          "start_ms": 41175,
+          "end_ms": 41625
+        },
+        {
+          "index": 111,
+          "word": "she",
+          "start_ms": 41712,
+          "end_ms": 41850
+        },
+        {
+          "index": 112,
+          "word": "wrote",
+          "start_ms": 41850,
+          "end_ms": 42075
+        },
+        {
+          "index": 113,
+          "word": "down",
+          "start_ms": 42075,
+          "end_ms": 42312
+        },
+        {
+          "index": 114,
+          "word": "her",
+          "start_ms": 42312,
+          "end_ms": 42425
+        },
+        {
+          "index": 115,
+          "word": "memories",
+          "start_ms": 42425,
+          "end_ms": 42975
+        },
+        {
+          "index": 116,
+          "word": "in",
+          "start_ms": 42975,
+          "end_ms": 43062
+        },
+        {
+          "index": 117,
+          "word": "a",
+          "start_ms": 43062,
+          "end_ms": 43125
+        },
+        {
+          "index": 118,
+          "word": "notebook",
+          "start_ms": 43125,
+          "end_ms": 44200
+        },
+        {
+          "index": 119,
+          "word": "If",
+          "start_ms": 45125,
+          "end_ms": 45238
+        },
+        {
+          "index": 120,
+          "word": "you",
+          "start_ms": 45238,
+          "end_ms": 45350
+        },
+        {
+          "index": 121,
+          "word": "travel",
+          "start_ms": 45350,
+          "end_ms": 45738
+        },
+        {
+          "index": 122,
+          "word": "with",
+          "start_ms": 45738,
+          "end_ms": 45862
+        },
+        {
+          "index": 123,
+          "word": "an",
+          "start_ms": 45862,
+          "end_ms": 45950
+        },
+        {
+          "index": 124,
+          "word": "open",
+          "start_ms": 45950,
+          "end_ms": 46275
+        },
+        {
+          "index": 125,
+          "word": "mind",
+          "start_ms": 46275,
+          "end_ms": 46700
+        },
+        {
+          "index": 126,
+          "word": "you'll",
+          "start_ms": 46775,
+          "end_ms": 46912
+        },
+        {
+          "index": 127,
+          "word": "have",
+          "start_ms": 46912,
+          "end_ms": 47062
+        },
+        {
+          "index": 128,
+          "word": "a",
+          "start_ms": 47062,
+          "end_ms": 47125
+        },
+        {
+          "index": 129,
+          "word": "real",
+          "start_ms": 47125,
+          "end_ms": 47362
+        },
+        {
+          "index": 130,
+          "word": "adventure",
+          "start_ms": 47362,
+          "end_ms": 48025
+        },
+        {
+          "index": 131,
+          "word": "she",
+          "start_ms": 48175,
+          "end_ms": 48300
+        },
+        {
+          "index": 132,
+          "word": "says",
+          "start_ms": 48300,
+          "end_ms": 49225
+        },
+        {
+          "index": 133,
+          "word": "It",
+          "start_ms": 50125,
+          "end_ms": 50238
+        },
+        {
+          "index": 134,
+          "word": "was",
+          "start_ms": 50238,
+          "end_ms": 50388
+        },
+        {
+          "index": 135,
+          "word": "the",
+          "start_ms": 50388,
+          "end_ms": 50512
+        },
+        {
+          "index": 136,
+          "word": "best",
+          "start_ms": 50512,
+          "end_ms": 50912
+        },
+        {
+          "index": 137,
+          "word": "journey",
+          "start_ms": 50912,
+          "end_ms": 51288
+        },
+        {
+          "index": 138,
+          "word": "of",
+          "start_ms": 51288,
+          "end_ms": 51362
+        },
+        {
+          "index": 139,
+          "word": "her",
+          "start_ms": 51362,
+          "end_ms": 51475
+        },
+        {
+          "index": 140,
+          "word": "life",
+          "start_ms": 51475,
+          "end_ms": 52400
+        }
+      ]
     }
   }
 }
