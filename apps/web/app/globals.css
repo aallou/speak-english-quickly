@@ -67,6 +67,23 @@ h2 {
 .container.narrow {
   max-width: 460px;
 }
+/* Page unité sur ordinateur : toute la largeur utile ; le texte garde une longueur de ligne lisible. */
+.container.wide {
+  max-width: 1040px;
+}
+.container.wide .passage,
+.container.wide .sentence {
+  max-width: 72ch;
+}
+@media (min-width: 900px) {
+  .container.wide .vocab {
+    list-style: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+}
 .stack {
   display: flex;
   flex-direction: column;
@@ -369,30 +386,104 @@ a {
 .row.tight {
   gap: 6px;
 }
-.steps {
-  display: flex;
-  gap: 6px;
-  overflow-x: auto;
-  padding-bottom: 2px;
+/* Parcours de l'unité : 5 étapes numérotées reliées par un trait, l'une après l'autre. */
+.stepper ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
 }
-.step {
-  flex: none;
+.stepper-item {
+  position: relative;
+}
+/* Trait qui relie une étape à la suivante (vert d'eau une fois l'étape faite). */
+.stepper-item:not(:last-child)::after {
+  content: '';
+  position: absolute;
+  top: 21px;
+  left: calc(50% + 26px);
+  right: calc(-50% + 26px);
+  height: 3px;
+  border-radius: 3px;
+  background: var(--color-border);
+}
+.stepper-item.done:not(:last-child)::after {
+  background: var(--color-success);
+}
+.stepper-item button {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 0 4px;
   border: 0;
-  border-radius: 999px;
-  padding: 8px 14px;
-  background: var(--color-white);
-  color: var(--color-ink);
+  background: none;
   font: inherit;
-  font-weight: 600;
+  color: var(--color-ink);
   cursor: pointer;
 }
-.step.active {
-  background: var(--color-ink);
-  color: var(--color-white);
+.stepper-item button:disabled {
+  cursor: not-allowed;
+  opacity: 1;
 }
-.step:disabled {
-  opacity: 0.5;
-  cursor: default;
+.stepper-dot {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  background: var(--color-white);
+  box-shadow: 0 0 0 2px var(--color-border);
+}
+.stepper-item.done .stepper-dot {
+  background: var(--color-success-light);
+  color: var(--color-success-dark);
+  box-shadow: 0 0 0 2px var(--color-success);
+}
+.stepper-item.current .stepper-dot {
+  background: var(--color-action);
+  color: var(--color-white);
+  box-shadow: 0 0 0 4px var(--color-accent-light);
+}
+.stepper-item.locked .stepper-dot {
+  background: var(--color-disabled);
+  font-size: 15px;
+}
+.stepper-label {
+  font-weight: 600;
+  font-size: 15px;
+  text-align: center;
+}
+.stepper-item.locked .stepper-label {
+  color: var(--color-muted);
+}
+.stepper-item.current .stepper-label {
+  color: var(--color-action-hover);
+}
+.stepper-current {
+  display: none;
+  margin: 12px 0 0;
+  text-align: center;
+}
+@media (max-width: 640px) {
+  /* Sur téléphone : les pastilles seules, et le nom de l'étape en cours en dessous. */
+  .stepper-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+  }
+  .stepper-current {
+    display: block;
+  }
+  .stepper-item:not(:last-child)::after {
+    left: calc(50% + 24px);
+    right: calc(-50% + 24px);
+  }
 }
 .play {
   width: 52px;

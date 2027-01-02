@@ -108,7 +108,10 @@ export function UnitPage({ slug }: { slug: string }) {
       }
       try {
         const res = await browserApi.units.listen(slug, { accent, playedMs });
-        if (!res.counted) return;
+        if (!res.counted) {
+          setNotice(t(locale, 'unit.listenNotCounted'));
+          return;
+        }
         setNotice(
           t(
             locale,
@@ -157,22 +160,36 @@ export function UnitPage({ slug }: { slug: string }) {
         <span className="muted">{unit.themeFr}</span>
       </header>
 
-      <nav className="steps" aria-label="Étapes">
-        {TABS.map((s) => {
-          const done = unit.progress?.stepsDone.includes(s);
-          return (
-            <button
-              key={s}
-              type="button"
-              className={`step ${tab === s ? 'active' : ''}`}
-              aria-current={tab === s ? 'step' : undefined}
-              onClick={() => setTab(s)}
-            >
-              {done ? '✓ ' : ''}
-              {t(locale, `unit.step.${s}` as MessageKey)}
-            </button>
-          );
-        })}
+      <nav className="stepper" aria-label={t(locale, 'unit.steps')}>
+        <ol>
+          {TABS.map((s, i) => {
+            const done = unit.progress?.stepsDone.includes(s);
+            const stepLocked = s !== 'listen' && !unit.textUnlocked;
+            const state = tab === s ? 'current' : done ? 'done' : stepLocked ? 'locked' : 'todo';
+            return (
+              <li key={s} className={`stepper-item ${state}`}>
+                <button
+                  type="button"
+                  disabled={stepLocked}
+                  aria-current={tab === s ? 'step' : undefined}
+                  aria-label={t(locale, `unit.step.${s}` as MessageKey)}
+                  title={stepLocked ? t(locale, 'unit.stepLockedHint', { required }) : undefined}
+                  onClick={() => setTab(s)}
+                  data-testid={`step-${s}`}
+                >
+                  <span className="stepper-dot" aria-hidden="true">
+                    {stepLocked ? '🔒' : done && tab !== s ? '✓' : i + 1}
+                  </span>
+                  <span className="stepper-label">{t(locale, `unit.step.${s}` as MessageKey)}</span>
+                </button>
+              </li>
+            );
+          })}
+        </ol>
+        <p className="stepper-current muted small">
+          {t(locale, 'unit.stepOf', { n: TABS.indexOf(tab) + 1, total: TABS.length })} ·{' '}
+          {t(locale, `unit.step.${tab}` as MessageKey)}
+        </p>
       </nav>
 
       <div className="row between">
