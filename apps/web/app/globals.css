@@ -32,7 +32,7 @@ h2 {
   font-size: 14px;
 }
 .badge.ok {
-  background: var(--color-sage);
+  background: var(--color-sage-dark);
   color: var(--color-white);
 }
 .badge.down {
@@ -123,8 +123,12 @@ button:disabled {
   cursor: default;
 }
 .primary {
-  background: var(--color-terracotta);
+  /* Terracotta foncé : le blanc sur #D97757 ne fait que 3,1:1 (WCAG AA exige 4,5:1). */
+  background: var(--color-terracotta-dark);
   color: var(--color-white);
+}
+.primary:hover:not(:disabled) {
+  background: var(--color-terracotta-darker);
 }
 .secondary {
   background: transparent;
@@ -264,6 +268,11 @@ a {
 .level-card {
   padding: 18px;
   border: 2px solid transparent;
+  min-height: 140px;
+}
+.level-card.skeleton {
+  background: var(--color-white);
+  opacity: 0.6;
 }
 .level-card.recommended {
   border-color: var(--color-terracotta);
@@ -278,7 +287,9 @@ a {
   text-decoration: none;
 }
 .disabled {
-  opacity: 0.55;
+  /* Pas d'opacité : elle fait tomber le contraste du texte sous 4,5:1. */
+  background: var(--color-beige);
+  border-style: dashed;
 }
 .module-title {
   margin: 2px 0 0;
@@ -692,7 +703,7 @@ a {
   white-space: nowrap;
 }
 .pill-ok {
-  background: var(--color-sage);
+  background: var(--color-sage-dark);
   color: var(--color-white);
 }
 .link-button {

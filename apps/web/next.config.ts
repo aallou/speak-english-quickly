@@ -1,3 +1,4 @@
+import { fileURLToPath } from 'node:url';
 import type { NextConfig } from 'next';
 
 const config: NextConfig = {
@@ -9,6 +10,9 @@ const config: NextConfig = {
     '@speakloop/ui-tokens',
   ],
   reactStrictMode: true,
+  // Serveur autonome (.next/standalone) pour l'image Docker de production.
+  output: 'standalone',
+  outputFileTracingRoot: fileURLToPath(new URL('../..', import.meta.url)),
 };
 
 export default config;

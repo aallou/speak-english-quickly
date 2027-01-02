@@ -1,0 +1,13 @@
+**/node_modules
+**/.next
+**/dist
+**/.turbo
+.git
+.env
+.env.*
+!.env.example
+content/audio
+apps/e2e/test-results
+apps/e2e/playwright-report
+.venv-audio
+**/__pycache__
