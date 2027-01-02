@@ -41,8 +41,8 @@ test.describe('site public', () => {
 
   test('page du niveau B1 : modules non activés grisés', async ({ page }) => {
     await page.goto('/niveaux/B1');
-    // Sans code : le module 1 a son unité gratuite, les modules 2 et 3 sont grisés.
-    await expect(page.getByTestId('module-locked')).toHaveCount(2);
+    // Sans code : le module 1 a son unité gratuite, les 11 autres modules sont grisés.
+    await expect(page.getByTestId('module-locked')).toHaveCount(11);
     await expect(page.getByTestId('module-locked').first()).toContainText('Non activé');
     await expectAccessible(page);
   });

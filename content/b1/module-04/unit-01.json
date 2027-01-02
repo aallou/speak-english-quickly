@@ -1,0 +1,227 @@
+{
+  "level": "B1",
+  "module": 4,
+  "module_title_fr": "Santé et bien-être",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m04-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The morning run",
+  "theme_fr": "Prendre soin de son corps",
+  "passage": {
+    "title": "The morning run",
+    "text": "Last winter, Sofia's doctor told her that she had to take better care of herself. She worked long hours, skipped breakfast and hardly ever moved. 'You don't have to join a gym,' the doctor said, 'but you must do some exercise every day.' So Sofia started running before work. The first week was terrible: she was out of breath after five minutes and her legs ached all day. Still, she didn't give up. She set a simple rule: run three times a week, whatever the weather. Slowly, she built up her strength. Now she runs for forty minutes without stopping, and she sleeps much better. She has also cut down on coffee and sugar. 'I don't have to do it,' she says with a smile. 'I want to do it. It's the best part of my day.'",
+    "word_count": 137
+  },
+  "grammar": {
+    "title_fr": "Have to, must, don't have to",
+    "explanation_fr": "Must et have to expriment une obligation : must vient souvent de la personne qui parle (un conseil fort, une règle qu'on se donne), have to d'une contrainte extérieure. Don't have to veut dire que ce n'est pas nécessaire : on a le choix. Attention, mustn't signifie au contraire que c'est interdit.",
+    "examples_en": [
+      "Her doctor told her that she had to take better care of herself.",
+      "You must do some exercise every day.",
+      "You don't have to join a gym."
+    ],
+    "tip_fr": "Au passé, must n'existe pas : on utilise had to (she had to rest)."
+  },
+  "vocabulary": [
+    {
+      "word": "take care of",
+      "part_of_speech": "v.",
+      "form_in_text": "take better care of",
+      "definition_en": "to look after someone or something",
+      "translation_fr": "prendre soin de",
+      "example_en": "You should take care of your health."
+    },
+    {
+      "word": "skip",
+      "part_of_speech": "v.",
+      "form_in_text": "skipped",
+      "definition_en": "to not do something you usually do",
+      "translation_fr": "sauter (un repas, un cours)",
+      "example_en": "Don't skip lunch, even when you're busy."
+    },
+    {
+      "word": "hardly ever",
+      "part_of_speech": "adv.",
+      "form_in_text": "hardly ever",
+      "definition_en": "almost never",
+      "translation_fr": "presque jamais",
+      "example_en": "I hardly ever watch television."
+    },
+    {
+      "word": "join",
+      "part_of_speech": "v.",
+      "form_in_text": "join",
+      "definition_en": "to become a member of a group or club",
+      "translation_fr": "s'inscrire à, rejoindre",
+      "example_en": "He joined a football club last year."
+    },
+    {
+      "word": "exercise",
+      "part_of_speech": "n.",
+      "form_in_text": "exercise",
+      "definition_en": "physical activity to stay healthy",
+      "translation_fr": "exercice physique",
+      "example_en": "Walking is good exercise."
+    },
+    {
+      "word": "out of breath",
+      "part_of_speech": "expr.",
+      "form_in_text": "out of breath",
+      "definition_en": "breathing fast because of effort",
+      "translation_fr": "essoufflé",
+      "example_en": "I was out of breath after climbing the stairs."
+    },
+    {
+      "word": "ache",
+      "part_of_speech": "v.",
+      "form_in_text": "ached",
+      "definition_en": "to feel a continuous pain",
+      "translation_fr": "faire mal",
+      "example_en": "My back aches when I sit too long."
+    },
+    {
+      "word": "give up",
+      "part_of_speech": "v.",
+      "form_in_text": "give up",
+      "definition_en": "to stop trying",
+      "translation_fr": "abandonner",
+      "example_en": "Don't give up, you're nearly there."
+    },
+    {
+      "word": "rule",
+      "part_of_speech": "n.",
+      "form_in_text": "rule",
+      "definition_en": "something you decide you must always do",
+      "translation_fr": "règle",
+      "example_en": "My rule is no phone at dinner."
+    },
+    {
+      "word": "whatever",
+      "part_of_speech": "det.",
+      "form_in_text": "whatever",
+      "definition_en": "it doesn't matter what",
+      "translation_fr": "quel que soit",
+      "example_en": "We'll go out whatever the weather."
+    },
+    {
+      "word": "build up",
+      "part_of_speech": "v.",
+      "form_in_text": "built up",
+      "definition_en": "to make something stronger little by little",
+      "translation_fr": "développer, renforcer",
+      "example_en": "She built up her confidence slowly."
+    },
+    {
+      "word": "strength",
+      "part_of_speech": "n.",
+      "form_in_text": "strength",
+      "definition_en": "the physical power of your body",
+      "translation_fr": "force",
+      "example_en": "You need strength to carry these boxes."
+    },
+    {
+      "word": "without stopping",
+      "part_of_speech": "expr.",
+      "form_in_text": "without stopping",
+      "definition_en": "continuously",
+      "translation_fr": "sans s'arrêter",
+      "example_en": "He talked for an hour without stopping."
+    },
+    {
+      "word": "cut down on",
+      "part_of_speech": "v.",
+      "form_in_text": "cut down on",
+      "definition_en": "to use or eat less of something",
+      "translation_fr": "réduire, consommer moins de",
+      "example_en": "I'm trying to cut down on salt."
+    },
+    {
+      "word": "the best part",
+      "part_of_speech": "expr.",
+      "form_in_text": "the best part",
+      "definition_en": "the most enjoyable moment",
+      "translation_fr": "le meilleur moment",
+      "example_en": "The best part of the trip was the food."
+    }
+  ],
+  "speaking_prompts": [
+    "How do you take care of your health during a busy week?",
+    "What do you have to do every day, and what don't you have to do at the weekend?",
+    "Describe a sport or activity that you enjoy.",
+    "Do you think doctors should tell people how to live? Why or why not?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last winter, Sofia's doctor told her that she had to take better care of herself."
+    },
+    {
+      "index": 2,
+      "text": "She worked long hours, skipped breakfast and hardly ever moved."
+    },
+    {
+      "index": 3,
+      "text": "'You don't have to join a gym,' the doctor said, 'but you must do some exercise every day.'"
+    },
+    {
+      "index": 4,
+      "text": "So Sofia started running before work."
+    },
+    {
+      "index": 5,
+      "text": "The first week was terrible: she was out of breath after five minutes and her legs ached all day."
+    },
+    {
+      "index": 6,
+      "text": "Still, she didn't give up."
+    },
+    {
+      "index": 7,
+      "text": "She set a simple rule: run three times a week, whatever the weather."
+    },
+    {
+      "index": 8,
+      "text": "Slowly, she built up her strength."
+    },
+    {
+      "index": 9,
+      "text": "Now she runs for forty minutes without stopping, and she sleeps much better."
+    },
+    {
+      "index": 10,
+      "text": "She has also cut down on coffee and sugar."
+    },
+    {
+      "index": 11,
+      "text": "'I don't have to do it,' she says with a smile."
+    },
+    {
+      "index": 12,
+      "text": "'I want to do it."
+    },
+    {
+      "index": 13,
+      "text": "It's the best part of my day.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

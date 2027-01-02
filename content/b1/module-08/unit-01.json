@@ -1,0 +1,231 @@
+{
+  "level": "B1",
+  "module": 8,
+  "module_title_fr": "Nature et environnement",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m08-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The community garden",
+  "theme_fr": "Jardiner en ville",
+  "passage": {
+    "title": "The community garden",
+    "text": "Behind Amira's building, there used to be an empty car park full of rubbish. Two years ago, the neighbours turned it into a community garden. Now it is full of vegetables, flowers and fruit trees. Amira goes there almost every evening after work. She has learnt a lot about nature. If you water tomatoes in the morning, they grow better. If the soil is too dry, the plants die quickly. And if you leave a small corner wild, insects and birds come to live there. The garden has also changed the neighbourhood. People who never spoke before now share tools, seeds and recipes. Children come after school to pick strawberries and learn the names of plants. In summer, everyone brings food for a big meal under the trees. 'When you grow something together,' Amira says, 'you grow closer as well.'",
+    "word_count": 140
+  },
+  "grammar": {
+    "title_fr": "Le conditionnel zéro (zero conditional)",
+    "explanation_fr": "Pour exprimer une vérité générale, un fait scientifique ou une conséquence toujours vraie, on utilise if + présent simple, puis présent simple. If a ici presque le sens de when (« chaque fois que »).",
+    "examples_en": [
+      "If you water tomatoes in the morning, they grow better.",
+      "If the soil is too dry, the plants die quickly.",
+      "When you grow something together, you grow closer."
+    ],
+    "tip_fr": "Si la conséquence est toujours vraie, on peut remplacer if par when sans changer le sens."
+  },
+  "vocabulary": [
+    {
+      "word": "empty",
+      "part_of_speech": "adj.",
+      "form_in_text": "empty",
+      "definition_en": "with nothing or nobody inside",
+      "translation_fr": "vide",
+      "example_en": "The streets were empty on Sunday morning."
+    },
+    {
+      "word": "car park",
+      "part_of_speech": "n.",
+      "form_in_text": "car park",
+      "definition_en": "an area where cars are left",
+      "translation_fr": "parking",
+      "example_en": "The car park is full.",
+      "variant_us": "parking lot",
+      "variant_uk": "car park"
+    },
+    {
+      "word": "rubbish",
+      "part_of_speech": "n.",
+      "form_in_text": "rubbish",
+      "definition_en": "things that people throw away",
+      "translation_fr": "ordures, déchets",
+      "example_en": "Please put your rubbish in the bin.",
+      "variant_us": "trash",
+      "variant_uk": "rubbish"
+    },
+    {
+      "word": "turn into",
+      "part_of_speech": "v.",
+      "form_in_text": "turned it into",
+      "definition_en": "to change something into something else",
+      "translation_fr": "transformer en",
+      "example_en": "They turned the old station into a museum."
+    },
+    {
+      "word": "community",
+      "part_of_speech": "n.",
+      "form_in_text": "community",
+      "definition_en": "the people who live in one area",
+      "translation_fr": "communauté, quartier",
+      "example_en": "It's a friendly community."
+    },
+    {
+      "word": "vegetables",
+      "part_of_speech": "n.",
+      "form_in_text": "vegetables",
+      "definition_en": "plants you eat, like carrots or beans",
+      "translation_fr": "légumes",
+      "example_en": "Eat more vegetables."
+    },
+    {
+      "word": "water",
+      "part_of_speech": "v.",
+      "form_in_text": "water",
+      "definition_en": "to give water to plants",
+      "translation_fr": "arroser",
+      "example_en": "Can you water my plants while I'm away?"
+    },
+    {
+      "word": "soil",
+      "part_of_speech": "n.",
+      "form_in_text": "soil",
+      "definition_en": "the ground in which plants grow",
+      "translation_fr": "terre, sol",
+      "example_en": "This soil is good for roses."
+    },
+    {
+      "word": "dry",
+      "part_of_speech": "adj.",
+      "form_in_text": "dry",
+      "definition_en": "without water",
+      "translation_fr": "sec",
+      "example_en": "The grass is very dry this summer."
+    },
+    {
+      "word": "wild",
+      "part_of_speech": "adj.",
+      "form_in_text": "wild",
+      "definition_en": "natural, not controlled by people",
+      "translation_fr": "sauvage",
+      "example_en": "Wild flowers grow along the road."
+    },
+    {
+      "word": "insect",
+      "part_of_speech": "n.",
+      "form_in_text": "insects",
+      "definition_en": "a very small animal with six legs",
+      "translation_fr": "insecte",
+      "example_en": "Bees are useful insects."
+    },
+    {
+      "word": "tool",
+      "part_of_speech": "n.",
+      "form_in_text": "tools",
+      "definition_en": "an object you use to do a job",
+      "translation_fr": "outil",
+      "example_en": "I keep my tools in the garage."
+    },
+    {
+      "word": "seed",
+      "part_of_speech": "n.",
+      "form_in_text": "seeds",
+      "definition_en": "the small part of a plant that grows into a new plant",
+      "translation_fr": "graine",
+      "example_en": "Plant the seeds in spring."
+    },
+    {
+      "word": "pick",
+      "part_of_speech": "v.",
+      "form_in_text": "pick",
+      "definition_en": "to take fruit or flowers from a plant",
+      "translation_fr": "cueillir",
+      "example_en": "We picked apples in the orchard."
+    },
+    {
+      "word": "as well",
+      "part_of_speech": "adv.",
+      "form_in_text": "as well",
+      "definition_en": "also",
+      "translation_fr": "aussi",
+      "example_en": "I'd like a coffee, and a cake as well."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever grown fruit, vegetables or flowers? Tell me about it.",
+    "What happens if you forget to water a plant? Give two general truths about nature.",
+    "Describe a green place in your town.",
+    "Should every city have community gardens? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Behind Amira's building, there used to be an empty car park full of rubbish."
+    },
+    {
+      "index": 2,
+      "text": "Two years ago, the neighbours turned it into a community garden."
+    },
+    {
+      "index": 3,
+      "text": "Now it is full of vegetables, flowers and fruit trees."
+    },
+    {
+      "index": 4,
+      "text": "Amira goes there almost every evening after work."
+    },
+    {
+      "index": 5,
+      "text": "She has learnt a lot about nature."
+    },
+    {
+      "index": 6,
+      "text": "If you water tomatoes in the morning, they grow better."
+    },
+    {
+      "index": 7,
+      "text": "If the soil is too dry, the plants die quickly."
+    },
+    {
+      "index": 8,
+      "text": "And if you leave a small corner wild, insects and birds come to live there."
+    },
+    {
+      "index": 9,
+      "text": "The garden has also changed the neighbourhood."
+    },
+    {
+      "index": 10,
+      "text": "People who never spoke before now share tools, seeds and recipes."
+    },
+    {
+      "index": 11,
+      "text": "Children come after school to pick strawberries and learn the names of plants."
+    },
+    {
+      "index": 12,
+      "text": "In summer, everyone brings food for a big meal under the trees."
+    },
+    {
+      "index": 13,
+      "text": "'When you grow something together,' Amira says, 'you grow closer as well.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "level": "B1",
+  "module": 8,
+  "module_title_fr": "Nature et environnement",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m08-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "A month without plastic",
+  "theme_fr": "Réduire ses déchets",
+  "passage": {
+    "title": "A month without plastic",
+    "text": "In June, Pierre accepted a challenge from his colleagues: one month without buying single-use plastic. He knew it would be hard, but he didn't expect it to be so hard. On the first day, he realised that almost everything in the supermarket was wrapped in plastic. 'I won't manage unless I change where I shop,' he thought. So he went to the local market with his own bags and glass jars. He bought loose fruit, cheese wrapped in paper and bread from the baker. As soon as he got home, he made his own cleaning products with vinegar and lemon. Some days he forgot his reusable bottle and had to go thirsty. By the end of the month, his bin was almost empty. 'I won't be perfect,' he admits, 'but as soon as you start, you notice how much plastic we really use.'",
+    "word_count": 143
+  },
+  "grammar": {
+    "title_fr": "Unless et as soon as",
+    "explanation_fr": "Unless veut dire « à moins que, sauf si » (= if… not). As soon as veut dire « dès que ». Quand on parle du futur, ces mots sont suivis du présent simple, pas de will, comme après if ou when.",
+    "examples_en": [
+      "I won't manage unless I change where I shop.",
+      "As soon as he got home, he made his own cleaning products.",
+      "As soon as you start, you notice how much plastic we use."
+    ],
+    "tip_fr": "On dit I'll call you as soon as I arrive, jamais as soon as I will arrive."
+  },
+  "vocabulary": [
+    {
+      "word": "accept",
+      "part_of_speech": "v.",
+      "form_in_text": "accepted",
+      "definition_en": "to say yes to an offer or invitation",
+      "translation_fr": "accepter",
+      "example_en": "She accepted the job offer."
+    },
+    {
+      "word": "single-use",
+      "part_of_speech": "adj.",
+      "form_in_text": "single-use",
+      "definition_en": "made to be used once and thrown away",
+      "translation_fr": "à usage unique",
+      "example_en": "Single-use cups are bad for the planet."
+    },
+    {
+      "word": "expect",
+      "part_of_speech": "v.",
+      "form_in_text": "expect",
+      "definition_en": "to think that something will happen",
+      "translation_fr": "s'attendre à",
+      "example_en": "I didn't expect so many people."
+    },
+    {
+      "word": "wrap",
+      "part_of_speech": "v.",
+      "form_in_text": "wrapped",
+      "definition_en": "to cover something in paper or plastic",
+      "translation_fr": "emballer",
+      "example_en": "She wrapped the present in red paper."
+    },
+    {
+      "word": "manage",
+      "part_of_speech": "v.",
+      "form_in_text": "manage",
+      "definition_en": "to succeed in doing something difficult",
+      "translation_fr": "y arriver, réussir",
+      "example_en": "I managed to finish on time."
+    },
+    {
+      "word": "unless",
+      "part_of_speech": "conj.",
+      "form_in_text": "unless",
+      "definition_en": "except if",
+      "translation_fr": "à moins que, sauf si",
+      "example_en": "We'll go out unless it rains."
+    },
+    {
+      "word": "jar",
+      "part_of_speech": "n.",
+      "form_in_text": "jars",
+      "definition_en": "a glass container with a lid",
+      "translation_fr": "bocal, pot",
+      "example_en": "A jar of honey, please."
+    },
+    {
+      "word": "loose",
+      "part_of_speech": "adj.",
+      "form_in_text": "loose",
+      "definition_en": "not in a package",
+      "translation_fr": "en vrac",
+      "example_en": "You can buy loose tea at the market."
+    },
+    {
+      "word": "as soon as",
+      "part_of_speech": "conj.",
+      "form_in_text": "as soon as",
+      "definition_en": "at the moment when",
+      "translation_fr": "dès que",
+      "example_en": "Call me as soon as you arrive."
+    },
+    {
+      "word": "cleaning product",
+      "part_of_speech": "n.",
+      "form_in_text": "cleaning products",
+      "definition_en": "something used to clean the house",
+      "translation_fr": "produit ménager",
+      "example_en": "Keep cleaning products away from children."
+    },
+    {
+      "word": "vinegar",
+      "part_of_speech": "n.",
+      "form_in_text": "vinegar",
+      "definition_en": "a sour liquid used in cooking and cleaning",
+      "translation_fr": "vinaigre",
+      "example_en": "Add a little vinegar to the salad."
+    },
+    {
+      "word": "reusable",
+      "part_of_speech": "adj.",
+      "form_in_text": "reusable",
+      "definition_en": "that can be used again",
+      "translation_fr": "réutilisable",
+      "example_en": "Bring a reusable bag."
+    },
+    {
+      "word": "thirsty",
+      "part_of_speech": "adj.",
+      "form_in_text": "thirsty",
+      "definition_en": "needing to drink",
+      "translation_fr": "assoiffé, avoir soif",
+      "example_en": "I'm really thirsty after the run."
+    },
+    {
+      "word": "bin",
+      "part_of_speech": "n.",
+      "form_in_text": "bin",
+      "definition_en": "a container for rubbish",
+      "translation_fr": "poubelle",
+      "example_en": "Throw it in the bin.",
+      "variant_us": "trash can",
+      "variant_uk": "bin"
+    },
+    {
+      "word": "perfect",
+      "part_of_speech": "adj.",
+      "form_in_text": "perfect",
+      "definition_en": "without any mistakes",
+      "translation_fr": "parfait",
+      "example_en": "Nobody is perfect."
+    }
+  ],
+  "speaking_prompts": [
+    "What do you do to reduce waste at home?",
+    "Complete these ideas: I won't go out unless… / I'll relax as soon as…",
+    "Describe what you usually buy at the supermarket.",
+    "Should single-use plastic be banned? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "In June, Pierre accepted a challenge from his colleagues: one month without buying single-use plastic."
+    },
+    {
+      "index": 2,
+      "text": "He knew it would be hard, but he didn't expect it to be so hard."
+    },
+    {
+      "index": 3,
+      "text": "On the first day, he realised that almost everything in the supermarket was wrapped in plastic."
+    },
+    {
+      "index": 4,
+      "text": "'I won't manage unless I change where I shop,' he thought."
+    },
+    {
+      "index": 5,
+      "text": "So he went to the local market with his own bags and glass jars."
+    },
+    {
+      "index": 6,
+      "text": "He bought loose fruit, cheese wrapped in paper and bread from the baker."
+    },
+    {
+      "index": 7,
+      "text": "As soon as he got home, he made his own cleaning products with vinegar and lemon."
+    },
+    {
+      "index": 8,
+      "text": "Some days he forgot his reusable bottle and had to go thirsty."
+    },
+    {
+      "index": 9,
+      "text": "By the end of the month, his bin was almost empty."
+    },
+    {
+      "index": 10,
+      "text": "'I won't be perfect,' he admits, 'but as soon as you start, you notice how much plastic we really use.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

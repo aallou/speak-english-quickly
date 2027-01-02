@@ -1,0 +1,227 @@
+{
+  "level": "B1",
+  "module": 11,
+  "module_title_fr": "Études et formation",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m11-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Learning never stops",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Learning never stops",
+    "text": "Last year, my neighbour Paul, a retired miner, decided to train as a tour guide. His daughter encouraged him to go for it. At first, he was terrified, because he had dropped out of school at sixteen. His tutor asked him to research the history of our town and present it to the group. She didn't make him learn everything by heart. Instead, she let him tell his own stories. Paul said that he had never felt so stupid in his life during the first week. But he didn't give up. He took short breaks, asked questions on the forum and practised with his grandchildren. In his final exam, the examiner told him that his tour was the best of the year, and he got the highest mark. 'My opinion matters now,' Paul laughs. 'Tourists listen to me!' His story proves that you can follow your dream at any age.",
+    "word_count": 150
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "miner",
+      "from_unit": 2
+    },
+    {
+      "word": "train",
+      "from_unit": 3
+    },
+    {
+      "word": "encourage",
+      "from_unit": 3
+    },
+    {
+      "word": "go for it",
+      "from_unit": 3
+    },
+    {
+      "word": "terrify",
+      "from_unit": 2
+    },
+    {
+      "word": "drop out",
+      "from_unit": 2
+    },
+    {
+      "word": "tutor",
+      "from_unit": 3
+    },
+    {
+      "word": "research",
+      "from_unit": 2
+    },
+    {
+      "word": "present",
+      "from_unit": 2
+    },
+    {
+      "word": "by heart",
+      "from_unit": 2
+    },
+    {
+      "word": "instead",
+      "from_unit": 2
+    },
+    {
+      "word": "stupid",
+      "from_unit": 2
+    },
+    {
+      "word": "break",
+      "from_unit": 3
+    },
+    {
+      "word": "forum",
+      "from_unit": 3
+    },
+    {
+      "word": "final",
+      "from_unit": 3
+    },
+    {
+      "word": "examiner",
+      "from_unit": 1
+    },
+    {
+      "word": "mark",
+      "from_unit": 3
+    },
+    {
+      "word": "opinion",
+      "from_unit": 2
+    },
+    {
+      "word": "matter",
+      "from_unit": 2
+    },
+    {
+      "word": "prove",
+      "from_unit": 3
+    },
+    {
+      "word": "follow your dream",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Le discours indirect",
+      "items": [
+        {
+          "sentence": "'I am ready.' → He said that he ___ ready.",
+          "answer": "was"
+        },
+        {
+          "sentence": "'You will pass.' → She told me that I ___ pass.",
+          "answer": "would"
+        }
+      ]
+    },
+    {
+      "point": "Make, let et allow",
+      "items": [
+        {
+          "sentence": "She let him ___ (tell) his own stories.",
+          "answer": "tell"
+        },
+        {
+          "sentence": "They allowed us ___ (leave) early.",
+          "answer": "to leave"
+        }
+      ]
+    },
+    {
+      "point": "Verbe + complément + to",
+      "items": [
+        {
+          "sentence": "His tutor asked him ___ (research) the town.",
+          "answer": "to research"
+        },
+        {
+          "sentence": "I want you ___ (come) with me.",
+          "answer": "to come"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell the story of someone who learnt something new late in life. Use at least three words from this module.",
+    "Report three things a teacher or a parent told you when you were young.",
+    "Describe the best course or class you have ever taken.",
+    "Is a diploma more important than experience? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last year, my neighbour Paul, a retired miner, decided to train as a tour guide."
+    },
+    {
+      "index": 2,
+      "text": "His daughter encouraged him to go for it."
+    },
+    {
+      "index": 3,
+      "text": "At first, he was terrified, because he had dropped out of school at sixteen."
+    },
+    {
+      "index": 4,
+      "text": "His tutor asked him to research the history of our town and present it to the group."
+    },
+    {
+      "index": 5,
+      "text": "She didn't make him learn everything by heart."
+    },
+    {
+      "index": 6,
+      "text": "Instead, she let him tell his own stories."
+    },
+    {
+      "index": 7,
+      "text": "Paul said that he had never felt so stupid in his life during the first week."
+    },
+    {
+      "index": 8,
+      "text": "But he didn't give up."
+    },
+    {
+      "index": 9,
+      "text": "He took short breaks, asked questions on the forum and practised with his grandchildren."
+    },
+    {
+      "index": 10,
+      "text": "In his final exam, the examiner told him that his tour was the best of the year, and he got the highest mark."
+    },
+    {
+      "index": 11,
+      "text": "'My opinion matters now,' Paul laughs."
+    },
+    {
+      "index": 12,
+      "text": "'Tourists listen to me!'"
+    },
+    {
+      "index": 13,
+      "text": "His story proves that you can follow your dream at any age."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

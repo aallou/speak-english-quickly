@@ -1,0 +1,231 @@
+{
+  "level": "B1",
+  "module": 7,
+  "module_title_fr": "Technologie au quotidien",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m07-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The smart home",
+  "theme_fr": "Vivre avec les objets connectés",
+  "passage": {
+    "title": "The smart home",
+    "text": "When Grace moved into her new flat, she found that it was a smart home. The lights, the heating and even the fridge were connected to an app. At first, she loved it. She could turn on the heating from the bus, and the lights switched off automatically when she left. But soon, strange things started happening. One night, the music suddenly started playing at three in the morning. 'It might be a software update,' her brother suggested. 'Or it could be the neighbours' app.' Grace wasn't sure. Then the fridge sent her a message saying that she was out of milk, even though the carton was full. She contacted the company, and a technician came to check the system. He said the sensors may have been set up incorrectly. Now everything works, but Grace keeps a normal light switch for emergencies. 'Technology is great,' she jokes, 'when it isn't trying to be clever.'",
+    "word_count": 154
+  },
+  "grammar": {
+    "title_fr": "May, might, could : la possibilité",
+    "explanation_fr": "May, might et could + base verbale expriment une possibilité dans le présent ou le futur : « il se peut que ». Might et could indiquent souvent une possibilité un peu plus faible que may. Pour une possibilité dans le passé, on utilise may have, might have ou could have + participe passé.",
+    "examples_en": [
+      "It might be a software update.",
+      "It could be the neighbours' app.",
+      "The sensors may have been set up incorrectly."
+    ],
+    "tip_fr": "Ne confondez pas : could peut aussi exprimer une capacité passée (I could swim at five). Le contexte indique le sens."
+  },
+  "vocabulary": [
+    {
+      "word": "smart",
+      "part_of_speech": "adj.",
+      "form_in_text": "smart",
+      "definition_en": "connected to the internet and controlled by a computer",
+      "translation_fr": "intelligent, connecté",
+      "example_en": "I'd like a smart watch for my birthday."
+    },
+    {
+      "word": "heating",
+      "part_of_speech": "n.",
+      "form_in_text": "heating",
+      "definition_en": "the system that keeps a building warm",
+      "translation_fr": "chauffage",
+      "example_en": "The heating is broken again."
+    },
+    {
+      "word": "connected",
+      "part_of_speech": "adj.",
+      "form_in_text": "connected",
+      "definition_en": "joined to a network or system",
+      "translation_fr": "connecté",
+      "example_en": "Is your printer connected to the wifi?"
+    },
+    {
+      "word": "turn on",
+      "part_of_speech": "v.",
+      "form_in_text": "turn on",
+      "definition_en": "to start a machine or system",
+      "translation_fr": "allumer",
+      "example_en": "Turn on the radio, please."
+    },
+    {
+      "word": "switch off",
+      "part_of_speech": "v.",
+      "form_in_text": "switched off",
+      "definition_en": "to stop a machine by pressing a button",
+      "translation_fr": "éteindre",
+      "example_en": "Switch off the lights when you leave."
+    },
+    {
+      "word": "automatically",
+      "part_of_speech": "adv.",
+      "form_in_text": "automatically",
+      "definition_en": "by itself, without a person doing it",
+      "translation_fr": "automatiquement",
+      "example_en": "The door opens automatically."
+    },
+    {
+      "word": "suddenly",
+      "part_of_speech": "adv.",
+      "form_in_text": "suddenly",
+      "definition_en": "quickly and unexpectedly",
+      "translation_fr": "soudain",
+      "example_en": "Suddenly, the phone rang."
+    },
+    {
+      "word": "update",
+      "part_of_speech": "n.",
+      "form_in_text": "update",
+      "definition_en": "a new version of software",
+      "translation_fr": "mise à jour",
+      "example_en": "My laptop needs an update."
+    },
+    {
+      "word": "be out of",
+      "part_of_speech": "expr.",
+      "form_in_text": "was out of",
+      "definition_en": "to have no more of something",
+      "translation_fr": "ne plus avoir de",
+      "example_en": "We're out of bread."
+    },
+    {
+      "word": "even though",
+      "part_of_speech": "conj.",
+      "form_in_text": "even though",
+      "definition_en": "despite the fact that",
+      "translation_fr": "bien que, même si",
+      "example_en": "He went out even though it was raining."
+    },
+    {
+      "word": "contact",
+      "part_of_speech": "v.",
+      "form_in_text": "contacted",
+      "definition_en": "to communicate with someone",
+      "translation_fr": "contacter",
+      "example_en": "Please contact us by email."
+    },
+    {
+      "word": "sensor",
+      "part_of_speech": "n.",
+      "form_in_text": "sensors",
+      "definition_en": "a device that notices movement, heat or light",
+      "translation_fr": "capteur",
+      "example_en": "The light has a movement sensor."
+    },
+    {
+      "word": "incorrectly",
+      "part_of_speech": "adv.",
+      "form_in_text": "incorrectly",
+      "definition_en": "in a wrong way",
+      "translation_fr": "de manière incorrecte",
+      "example_en": "The address was written incorrectly."
+    },
+    {
+      "word": "emergency",
+      "part_of_speech": "n.",
+      "form_in_text": "emergencies",
+      "definition_en": "a sudden dangerous situation",
+      "translation_fr": "urgence",
+      "example_en": "Call this number in an emergency."
+    },
+    {
+      "word": "clever",
+      "part_of_speech": "adj.",
+      "form_in_text": "clever",
+      "definition_en": "intelligent",
+      "translation_fr": "intelligent, malin",
+      "example_en": "What a clever idea!"
+    }
+  ],
+  "speaking_prompts": [
+    "Do you use any smart devices at home? Which ones?",
+    "Your internet stops working. What might be the reason? Give three possibilities.",
+    "Describe your ideal home of the future.",
+    "Are smart homes a good idea or a risk? Explain."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Grace moved into her new flat, she found that it was a smart home."
+    },
+    {
+      "index": 2,
+      "text": "The lights, the heating and even the fridge were connected to an app."
+    },
+    {
+      "index": 3,
+      "text": "At first, she loved it."
+    },
+    {
+      "index": 4,
+      "text": "She could turn on the heating from the bus, and the lights switched off automatically when she left."
+    },
+    {
+      "index": 5,
+      "text": "But soon, strange things started happening."
+    },
+    {
+      "index": 6,
+      "text": "One night, the music suddenly started playing at three in the morning."
+    },
+    {
+      "index": 7,
+      "text": "'It might be a software update,' her brother suggested."
+    },
+    {
+      "index": 8,
+      "text": "'Or it could be the neighbours' app.'"
+    },
+    {
+      "index": 9,
+      "text": "Grace wasn't sure."
+    },
+    {
+      "index": 10,
+      "text": "Then the fridge sent her a message saying that she was out of milk, even though the carton was full."
+    },
+    {
+      "index": 11,
+      "text": "She contacted the company, and a technician came to check the system."
+    },
+    {
+      "index": 12,
+      "text": "He said the sensors may have been set up incorrectly."
+    },
+    {
+      "index": 13,
+      "text": "Now everything works, but Grace keeps a normal light switch for emergencies."
+    },
+    {
+      "index": 14,
+      "text": "'Technology is great,' she jokes, 'when it isn't trying to be clever.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

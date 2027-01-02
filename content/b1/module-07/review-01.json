@@ -1,0 +1,243 @@
+{
+  "level": "B1",
+  "module": 7,
+  "module_title_fr": "Technologie au quotidien",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m07-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "A weekend of surprises",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "A weekend of surprises",
+    "text": "Last spring, I rented a cottage with my cousin for a whole weekend. It was supposed to be a smart house: the heating and the lights were connected to an app. But on the first night, the system suddenly stopped working. We panicked a little, because we were out of candles. I contacted the owner, who said it might be a problem with the update. The next morning, a technician examined the sensors and replaced a broken part. While we were waiting, we went for such a long walk that we got lost. A farmer gave us directions and some fresh bread. In the evening, we switched off our devices and played cards. It was so peaceful that we forgot our phones completely. Of course, we were anxious at first, but in the end nothing urgent happened. We learnt the hard way that the best technology is sometimes a good conversation.",
+    "word_count": 151
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "rent",
+      "from_unit": 3
+    },
+    {
+      "word": "cottage",
+      "from_unit": 3
+    },
+    {
+      "word": "whole",
+      "from_unit": 3
+    },
+    {
+      "word": "smart",
+      "from_unit": 2
+    },
+    {
+      "word": "heating",
+      "from_unit": 2
+    },
+    {
+      "word": "connected",
+      "from_unit": 2
+    },
+    {
+      "word": "suddenly",
+      "from_unit": 2
+    },
+    {
+      "word": "panic",
+      "from_unit": 1
+    },
+    {
+      "word": "be out of",
+      "from_unit": 2
+    },
+    {
+      "word": "contact",
+      "from_unit": 2
+    },
+    {
+      "word": "update",
+      "from_unit": 2
+    },
+    {
+      "word": "technician",
+      "from_unit": 1
+    },
+    {
+      "word": "examine",
+      "from_unit": 1
+    },
+    {
+      "word": "sensor",
+      "from_unit": 2
+    },
+    {
+      "word": "replace",
+      "from_unit": 1
+    },
+    {
+      "word": "get lost",
+      "from_unit": 3
+    },
+    {
+      "word": "directions",
+      "from_unit": 3
+    },
+    {
+      "word": "fresh",
+      "from_unit": 3
+    },
+    {
+      "word": "switch off",
+      "from_unit": 2
+    },
+    {
+      "word": "device",
+      "from_unit": 3
+    },
+    {
+      "word": "peaceful",
+      "from_unit": 3
+    },
+    {
+      "word": "forget",
+      "from_unit": 3
+    },
+    {
+      "word": "of course",
+      "from_unit": 3
+    },
+    {
+      "word": "anxious",
+      "from_unit": 3
+    },
+    {
+      "word": "urgent",
+      "from_unit": 3
+    },
+    {
+      "word": "the hard way",
+      "from_unit": 1
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Le passif au prétérit",
+      "items": [
+        {
+          "sentence": "The sensors ___ (examine) by a technician.",
+          "answer": "were examined"
+        },
+        {
+          "sentence": "A broken part ___ (replace).",
+          "answer": "was replaced"
+        }
+      ]
+    },
+    {
+      "point": "May, might, could",
+      "items": [
+        {
+          "sentence": "It ___ be a problem with the update. (possibilité)",
+          "answer": "might"
+        },
+        {
+          "sentence": "The owner may ___ (forget) to pay the bill. (passé)",
+          "answer": "have forgotten"
+        }
+      ]
+    },
+    {
+      "point": "So et such",
+      "items": [
+        {
+          "sentence": "It was ___ a long walk that we got lost.",
+          "answer": "such"
+        },
+        {
+          "sentence": "The evening was ___ peaceful.",
+          "answer": "so"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell the story of a day when technology stopped working. Use at least three words from this module.",
+    "What might happen if the internet stopped for a week?",
+    "Describe a device that you couldn't live without.",
+    "Is technology making our lives simpler or more complicated? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last spring, I rented a cottage with my cousin for a whole weekend."
+    },
+    {
+      "index": 2,
+      "text": "It was supposed to be a smart house: the heating and the lights were connected to an app."
+    },
+    {
+      "index": 3,
+      "text": "But on the first night, the system suddenly stopped working."
+    },
+    {
+      "index": 4,
+      "text": "We panicked a little, because we were out of candles."
+    },
+    {
+      "index": 5,
+      "text": "I contacted the owner, who said it might be a problem with the update."
+    },
+    {
+      "index": 6,
+      "text": "The next morning, a technician examined the sensors and replaced a broken part."
+    },
+    {
+      "index": 7,
+      "text": "While we were waiting, we went for such a long walk that we got lost."
+    },
+    {
+      "index": 8,
+      "text": "A farmer gave us directions and some fresh bread."
+    },
+    {
+      "index": 9,
+      "text": "In the evening, we switched off our devices and played cards."
+    },
+    {
+      "index": 10,
+      "text": "It was so peaceful that we forgot our phones completely."
+    },
+    {
+      "index": 11,
+      "text": "Of course, we were anxious at first, but in the end nothing urgent happened."
+    },
+    {
+      "index": 12,
+      "text": "We learnt the hard way that the best technology is sometimes a good conversation."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "level": "B1",
+  "module": 7,
+  "module_title_fr": "Technologie au quotidien",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m07-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "The offline weekend",
+  "theme_fr": "Se déconnecter",
+  "passage": {
+    "title": "The offline weekend",
+    "text": "Last month, Lucas and his friends tried a strange experiment: a whole weekend offline, without phones or internet. They rented a cottage in the countryside, and on Friday evening they locked all their devices in a box. The first hours were so difficult that Lucas almost gave up. He kept reaching for his pocket, and he felt anxious about missing important messages. But on Saturday, something changed. They went for such a long walk that they forgot the time. In the evening, they cooked together, played cards and talked until two in the morning. Without maps, they got lost on Sunday, but a farmer gave them directions and even offered them fresh eggs. It was such a peaceful weekend that nobody wanted to open the box. 'Of course, I checked my phone on Monday,' Lucas admits. 'There was nothing urgent at all.'",
+    "word_count": 142
+  },
+  "grammar": {
+    "title_fr": "So et such : « si », « tellement »",
+    "explanation_fr": "So s'utilise devant un adjectif ou un adverbe seul (so difficult, so quickly). Such s'utilise devant un nom, avec ou sans adjectif (such a long walk, such nice people). On peut ajouter that pour donner la conséquence.",
+    "examples_en": [
+      "The first hours were so difficult that Lucas almost gave up.",
+      "They went for such a long walk that they forgot the time.",
+      "It was such a peaceful weekend that nobody wanted to open the box."
+    ],
+    "tip_fr": "Au singulier, n'oubliez pas l'article : such a good idea, jamais such good idea."
+  },
+  "vocabulary": [
+    {
+      "word": "offline",
+      "part_of_speech": "adj.",
+      "form_in_text": "offline",
+      "definition_en": "not connected to the internet",
+      "translation_fr": "hors ligne, déconnecté",
+      "example_en": "I work offline on the train."
+    },
+    {
+      "word": "experiment",
+      "part_of_speech": "n.",
+      "form_in_text": "experiment",
+      "definition_en": "a test to find out what happens",
+      "translation_fr": "expérience",
+      "example_en": "We did a science experiment at school."
+    },
+    {
+      "word": "whole",
+      "part_of_speech": "adj.",
+      "form_in_text": "whole",
+      "definition_en": "complete, all of something",
+      "translation_fr": "entier",
+      "example_en": "I slept the whole afternoon."
+    },
+    {
+      "word": "rent",
+      "part_of_speech": "v.",
+      "form_in_text": "rented",
+      "definition_en": "to pay money to use something for a time",
+      "translation_fr": "louer",
+      "example_en": "We rented a car for the holiday."
+    },
+    {
+      "word": "cottage",
+      "part_of_speech": "n.",
+      "form_in_text": "cottage",
+      "definition_en": "a small house in the countryside",
+      "translation_fr": "petite maison de campagne",
+      "example_en": "They have a cottage by the lake."
+    },
+    {
+      "word": "device",
+      "part_of_speech": "n.",
+      "form_in_text": "devices",
+      "definition_en": "a machine or tool, like a phone or tablet",
+      "translation_fr": "appareil",
+      "example_en": "Turn off all devices during the film."
+    },
+    {
+      "word": "reach for",
+      "part_of_speech": "v.",
+      "form_in_text": "reaching for",
+      "definition_en": "to move your hand to take something",
+      "translation_fr": "tendre la main vers",
+      "example_en": "She reached for her glasses."
+    },
+    {
+      "word": "anxious",
+      "part_of_speech": "adj.",
+      "form_in_text": "anxious",
+      "definition_en": "worried and nervous",
+      "translation_fr": "anxieux, inquiet",
+      "example_en": "I feel anxious before flights."
+    },
+    {
+      "word": "forget",
+      "part_of_speech": "v.",
+      "form_in_text": "forgot",
+      "definition_en": "to not remember",
+      "translation_fr": "oublier",
+      "example_en": "I forgot my umbrella."
+    },
+    {
+      "word": "get lost",
+      "part_of_speech": "v.",
+      "form_in_text": "got lost",
+      "definition_en": "to not know where you are",
+      "translation_fr": "se perdre",
+      "example_en": "We got lost in the old town."
+    },
+    {
+      "word": "directions",
+      "part_of_speech": "n.",
+      "form_in_text": "directions",
+      "definition_en": "instructions on how to go somewhere",
+      "translation_fr": "indications (pour aller quelque part)",
+      "example_en": "Can you give me directions to the station?"
+    },
+    {
+      "word": "fresh",
+      "part_of_speech": "adj.",
+      "form_in_text": "fresh",
+      "definition_en": "recently made or picked",
+      "translation_fr": "frais",
+      "example_en": "I love fresh bread."
+    },
+    {
+      "word": "peaceful",
+      "part_of_speech": "adj.",
+      "form_in_text": "peaceful",
+      "definition_en": "quiet and calm",
+      "translation_fr": "paisible",
+      "example_en": "It's a peaceful village."
+    },
+    {
+      "word": "of course",
+      "part_of_speech": "adv.",
+      "form_in_text": "of course",
+      "definition_en": "certainly",
+      "translation_fr": "bien sûr",
+      "example_en": "Of course you can come."
+    },
+    {
+      "word": "urgent",
+      "part_of_speech": "adj.",
+      "form_in_text": "urgent",
+      "definition_en": "needing attention immediately",
+      "translation_fr": "urgent",
+      "example_en": "I have an urgent message for you."
+    }
+  ],
+  "speaking_prompts": [
+    "Could you spend a weekend without your phone? Why or why not?",
+    "Tell me about a day that was so good you forgot the time. Use so or such.",
+    "Describe a peaceful place you know.",
+    "Should everyone have one day a week offline? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last month, Lucas and his friends tried a strange experiment: a whole weekend offline, without phones or internet."
+    },
+    {
+      "index": 2,
+      "text": "They rented a cottage in the countryside, and on Friday evening they locked all their devices in a box."
+    },
+    {
+      "index": 3,
+      "text": "The first hours were so difficult that Lucas almost gave up."
+    },
+    {
+      "index": 4,
+      "text": "He kept reaching for his pocket, and he felt anxious about missing important messages."
+    },
+    {
+      "index": 5,
+      "text": "But on Saturday, something changed."
+    },
+    {
+      "index": 6,
+      "text": "They went for such a long walk that they forgot the time."
+    },
+    {
+      "index": 7,
+      "text": "In the evening, they cooked together, played cards and talked until two in the morning."
+    },
+    {
+      "index": 8,
+      "text": "Without maps, they got lost on Sunday, but a farmer gave them directions and even offered them fresh eggs."
+    },
+    {
+      "index": 9,
+      "text": "It was such a peaceful weekend that nobody wanted to open the box."
+    },
+    {
+      "index": 10,
+      "text": "'Of course, I checked my phone on Monday,' Lucas admits."
+    },
+    {
+      "index": 11,
+      "text": "'There was nothing urgent at all.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

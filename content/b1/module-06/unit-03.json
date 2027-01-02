@@ -1,0 +1,229 @@
+{
+  "level": "B1",
+  "module": 6,
+  "module_title_fr": "Amis et relations",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m06-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "The argument",
+  "theme_fr": "Se disputer et se réconcilier",
+  "passage": {
+    "title": "The argument",
+    "text": "Ben and his sister Clara are very close, but last month they had a terrible argument about their parents' anniversary party. Ben thought Clara was organising everything by herself without asking him. Clara felt that Ben never offered to help. They shouted at each other on the phone, and then neither of them called for two weeks. Ben felt angry, but he also blamed himself. He realised that he had been busy and hadn't really listened to his sister. One evening, he bought some flowers and went to her flat. Clara opened the door, surprised. At first, they looked at each other in silence. Then Ben apologised, and Clara laughed and hugged him. They sat in the kitchen and planned the party together. 'We know each other too well to stay angry for long,' Clara says. 'And we promised ourselves that we would talk before we shout next time.'",
+    "word_count": 149
+  },
+  "grammar": {
+    "title_fr": "Pronoms réfléchis et each other",
+    "explanation_fr": "Les pronoms réfléchis (myself, yourself, himself, herself, ourselves, themselves) s'utilisent quand le sujet fait l'action sur lui-même, ou avec by pour dire « tout seul ». Each other exprime une action réciproque, entre deux personnes ou plus.",
+    "examples_en": [
+      "Clara was organising everything by herself.",
+      "He also blamed himself.",
+      "They shouted at each other on the phone."
+    ],
+    "tip_fr": "They looked at themselves = chacun se regarde dans le miroir ; they looked at each other = ils se regardent l'un l'autre."
+  },
+  "vocabulary": [
+    {
+      "word": "close",
+      "part_of_speech": "adj.",
+      "form_in_text": "close",
+      "definition_en": "having a strong relationship",
+      "translation_fr": "proche",
+      "example_en": "I'm very close to my grandmother."
+    },
+    {
+      "word": "argument",
+      "part_of_speech": "n.",
+      "form_in_text": "argument",
+      "definition_en": "an angry discussion",
+      "translation_fr": "dispute",
+      "example_en": "They had an argument about money."
+    },
+    {
+      "word": "anniversary",
+      "part_of_speech": "n.",
+      "form_in_text": "anniversary",
+      "definition_en": "a date when something happened in a past year",
+      "translation_fr": "anniversaire (de mariage, etc.)",
+      "example_en": "It's their tenth wedding anniversary."
+    },
+    {
+      "word": "by herself",
+      "part_of_speech": "expr.",
+      "form_in_text": "by herself",
+      "definition_en": "alone, without help",
+      "translation_fr": "toute seule",
+      "example_en": "She built the shed by herself."
+    },
+    {
+      "word": "offer",
+      "part_of_speech": "v.",
+      "form_in_text": "offered",
+      "definition_en": "to say you are willing to do something",
+      "translation_fr": "proposer",
+      "example_en": "He offered to carry my bag."
+    },
+    {
+      "word": "shout",
+      "part_of_speech": "v.",
+      "form_in_text": "shouted",
+      "definition_en": "to speak very loudly, often in anger",
+      "translation_fr": "crier",
+      "example_en": "Please don't shout at me."
+    },
+    {
+      "word": "each other",
+      "part_of_speech": "pron.",
+      "form_in_text": "each other",
+      "definition_en": "used for an action between two people",
+      "translation_fr": "l'un l'autre",
+      "example_en": "They help each other with homework."
+    },
+    {
+      "word": "neither",
+      "part_of_speech": "pron.",
+      "form_in_text": "neither",
+      "definition_en": "not one and not the other",
+      "translation_fr": "aucun des deux",
+      "example_en": "Neither of us wanted to leave."
+    },
+    {
+      "word": "blame",
+      "part_of_speech": "v.",
+      "form_in_text": "blamed",
+      "definition_en": "to say that someone is responsible for something bad",
+      "translation_fr": "reprocher, blâmer",
+      "example_en": "Don't blame yourself, it was an accident."
+    },
+    {
+      "word": "listen to",
+      "part_of_speech": "v.",
+      "form_in_text": "listened to",
+      "definition_en": "to pay attention to what someone says",
+      "translation_fr": "écouter",
+      "example_en": "You never listen to me."
+    },
+    {
+      "word": "surprised",
+      "part_of_speech": "adj.",
+      "form_in_text": "surprised",
+      "definition_en": "feeling that something is unexpected",
+      "translation_fr": "surpris",
+      "example_en": "I was surprised to see him there."
+    },
+    {
+      "word": "in silence",
+      "part_of_speech": "expr.",
+      "form_in_text": "in silence",
+      "definition_en": "without speaking",
+      "translation_fr": "en silence",
+      "example_en": "We ate in silence."
+    },
+    {
+      "word": "apologise",
+      "part_of_speech": "v.",
+      "form_in_text": "apologised",
+      "definition_en": "to say sorry",
+      "translation_fr": "s'excuser",
+      "example_en": "He apologised for being late.",
+      "variant_us": "apologize",
+      "variant_uk": "apologise"
+    },
+    {
+      "word": "hug",
+      "part_of_speech": "v.",
+      "form_in_text": "hugged",
+      "definition_en": "to put your arms around someone",
+      "translation_fr": "serrer dans ses bras",
+      "example_en": "She hugged her son at the station."
+    },
+    {
+      "word": "promise",
+      "part_of_speech": "v.",
+      "form_in_text": "promised",
+      "definition_en": "to say that you will certainly do something",
+      "translation_fr": "promettre",
+      "example_en": "I promise I'll call you tonight."
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about an argument you had and how you made up.",
+    "What do you like doing by yourself, and what do you and your friends do for each other?",
+    "Describe a person you are very close to.",
+    "Is it always good to say what you think, even in an argument? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Ben and his sister Clara are very close, but last month they had a terrible argument about their parents' anniversary party."
+    },
+    {
+      "index": 2,
+      "text": "Ben thought Clara was organising everything by herself without asking him."
+    },
+    {
+      "index": 3,
+      "text": "Clara felt that Ben never offered to help."
+    },
+    {
+      "index": 4,
+      "text": "They shouted at each other on the phone, and then neither of them called for two weeks."
+    },
+    {
+      "index": 5,
+      "text": "Ben felt angry, but he also blamed himself."
+    },
+    {
+      "index": 6,
+      "text": "He realised that he had been busy and hadn't really listened to his sister."
+    },
+    {
+      "index": 7,
+      "text": "One evening, he bought some flowers and went to her flat."
+    },
+    {
+      "index": 8,
+      "text": "Clara opened the door, surprised."
+    },
+    {
+      "index": 9,
+      "text": "At first, they looked at each other in silence."
+    },
+    {
+      "index": 10,
+      "text": "Then Ben apologised, and Clara laughed and hugged him."
+    },
+    {
+      "index": 11,
+      "text": "They sat in the kitchen and planned the party together."
+    },
+    {
+      "index": 12,
+      "text": "'We know each other too well to stay angry for long,' Clara says."
+    },
+    {
+      "index": 13,
+      "text": "'And we promised ourselves that we would talk before we shout next time.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

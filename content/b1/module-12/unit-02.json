@@ -1,0 +1,235 @@
+{
+  "level": "B1",
+  "module": 12,
+  "module_title_fr": "Projets et avenir",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m12-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The promise",
+  "theme_fr": "Tenir ses engagements",
+  "passage": {
+    "title": "The promise",
+    "text": "Eva's grandfather is eighty and lives alone in a small village. Last month, he fell in his garden, and Eva drove three hours to see him. He was fine, but he looked tired and a little lonely. Before she left, he asked her to help him with his old photo albums. 'I'll come back next month and we'll sort them out together,' Eva promised. On the way home, she thought about all the times she had been too busy to visit. 'That's it,' she decided. 'I'll call him every Sunday from now on.' A month later, her boss asked her to work on Saturday. 'I'm afraid I can't,' she answered. 'I'm visiting my grandfather. But I'll finish the report on Monday, I promise.' That weekend, Eva and her grandfather spent hours laughing at old pictures. 'Shall I make some tea?' she offered. 'I'll bake the cake,' he replied.",
+    "word_count": 148
+  },
+  "grammar": {
+    "title_fr": "Will : promesses, offres et décisions immédiates",
+    "explanation_fr": "On utilise will + base verbale pour une décision prise au moment où l'on parle, pour une promesse ou pour une offre d'aide. Pour proposer quelque chose sous forme de question, on utilise shall I… ? ou shall we… ?",
+    "examples_en": [
+      "I'll call him every Sunday from now on.",
+      "I'll finish the report on Monday, I promise.",
+      "Shall I make some tea?"
+    ],
+    "tip_fr": "Pour un projet déjà décidé avant, on préfère be going to ou le présent continu : I'm visiting my grandfather (c'est prévu)."
+  },
+  "vocabulary": [
+    {
+      "word": "alone",
+      "part_of_speech": "adj.",
+      "form_in_text": "alone",
+      "definition_en": "without other people",
+      "translation_fr": "seul",
+      "example_en": "She lives alone in a big house."
+    },
+    {
+      "word": "village",
+      "part_of_speech": "n.",
+      "form_in_text": "village",
+      "definition_en": "a very small town in the countryside",
+      "translation_fr": "village",
+      "example_en": "I grew up in a small village."
+    },
+    {
+      "word": "lonely",
+      "part_of_speech": "adj.",
+      "form_in_text": "lonely",
+      "definition_en": "sad because you are alone",
+      "translation_fr": "seul, isolé",
+      "example_en": "He felt lonely after his wife died."
+    },
+    {
+      "word": "photo album",
+      "part_of_speech": "n.",
+      "form_in_text": "photo albums",
+      "definition_en": "a book for keeping photographs",
+      "translation_fr": "album photo",
+      "example_en": "We looked at old photo albums."
+    },
+    {
+      "word": "come back",
+      "part_of_speech": "v.",
+      "form_in_text": "come back",
+      "definition_en": "to return",
+      "translation_fr": "revenir",
+      "example_en": "When will you come back?"
+    },
+    {
+      "word": "busy",
+      "part_of_speech": "adj.",
+      "form_in_text": "busy",
+      "definition_en": "having a lot to do",
+      "translation_fr": "occupé",
+      "example_en": "I'm busy this afternoon."
+    },
+    {
+      "word": "visit",
+      "part_of_speech": "v.",
+      "form_in_text": "visit",
+      "definition_en": "to go to see someone",
+      "translation_fr": "rendre visite à",
+      "example_en": "We visit my aunt every summer."
+    },
+    {
+      "word": "that's it",
+      "part_of_speech": "expr.",
+      "form_in_text": "That's it",
+      "definition_en": "used when you make a final decision",
+      "translation_fr": "c'est décidé",
+      "example_en": "That's it, I'm going to bed."
+    },
+    {
+      "word": "from now on",
+      "part_of_speech": "expr.",
+      "form_in_text": "from now on",
+      "definition_en": "starting now and continuing",
+      "translation_fr": "désormais, à partir de maintenant",
+      "example_en": "From now on, I'll be more careful."
+    },
+    {
+      "word": "boss",
+      "part_of_speech": "n.",
+      "form_in_text": "boss",
+      "definition_en": "the person who is in charge of you at work",
+      "translation_fr": "patron, chef",
+      "example_en": "My boss is on holiday."
+    },
+    {
+      "word": "I'm afraid",
+      "part_of_speech": "expr.",
+      "form_in_text": "I'm afraid",
+      "definition_en": "used to say something negative politely",
+      "translation_fr": "je crains que, désolé mais",
+      "example_en": "I'm afraid the shop is closed."
+    },
+    {
+      "word": "report",
+      "part_of_speech": "n.",
+      "form_in_text": "report",
+      "definition_en": "a document that gives information",
+      "translation_fr": "rapport",
+      "example_en": "I need to write a report for tomorrow."
+    },
+    {
+      "word": "picture",
+      "part_of_speech": "n.",
+      "form_in_text": "pictures",
+      "definition_en": "a photograph or drawing",
+      "translation_fr": "photo, image",
+      "example_en": "She took some beautiful pictures."
+    },
+    {
+      "word": "shall",
+      "part_of_speech": "mod.",
+      "form_in_text": "Shall",
+      "definition_en": "used to offer or suggest something",
+      "translation_fr": "(dois-je, voulez-vous que)",
+      "example_en": "Shall I open the window?"
+    },
+    {
+      "word": "bake",
+      "part_of_speech": "v.",
+      "form_in_text": "bake",
+      "definition_en": "to cook in an oven",
+      "translation_fr": "faire cuire au four",
+      "example_en": "I'm going to bake a chocolate cake."
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a promise you made and kept.",
+    "Make three offers or promises to a friend who is moving house.",
+    "Describe a grandparent or an older person you admire.",
+    "Do young people spend enough time with older people? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Eva's grandfather is eighty and lives alone in a small village."
+    },
+    {
+      "index": 2,
+      "text": "Last month, he fell in his garden, and Eva drove three hours to see him."
+    },
+    {
+      "index": 3,
+      "text": "He was fine, but he looked tired and a little lonely."
+    },
+    {
+      "index": 4,
+      "text": "Before she left, he asked her to help him with his old photo albums."
+    },
+    {
+      "index": 5,
+      "text": "'I'll come back next month and we'll sort them out together,' Eva promised."
+    },
+    {
+      "index": 6,
+      "text": "On the way home, she thought about all the times she had been too busy to visit."
+    },
+    {
+      "index": 7,
+      "text": "'That's it,' she decided."
+    },
+    {
+      "index": 8,
+      "text": "'I'll call him every Sunday from now on.'"
+    },
+    {
+      "index": 9,
+      "text": "A month later, her boss asked her to work on Saturday."
+    },
+    {
+      "index": 10,
+      "text": "'I'm afraid I can't,' she answered."
+    },
+    {
+      "index": 11,
+      "text": "'I'm visiting my grandfather."
+    },
+    {
+      "index": 12,
+      "text": "But I'll finish the report on Monday, I promise.'"
+    },
+    {
+      "index": 13,
+      "text": "That weekend, Eva and her grandfather spent hours laughing at old pictures."
+    },
+    {
+      "index": 14,
+      "text": "'Shall I make some tea?' she offered."
+    },
+    {
+      "index": 15,
+      "text": "'I'll bake the cake,' he replied."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

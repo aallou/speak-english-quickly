@@ -1,0 +1,231 @@
+{
+  "level": "B1",
+  "module": 8,
+  "module_title_fr": "Nature et environnement",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m08-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "The storm",
+  "theme_fr": "Vivre un événement climatique",
+  "passage": {
+    "title": "The storm",
+    "text": "On the night of the storm, Ines was alone in her house by the coast. The weather forecast had warned people to stay inside, so she had closed the shutters and filled some bottles with water. At about midnight, the wind became incredibly strong. She heard a loud crash outside: a tree had fallen onto her neighbour's garage. Then the electricity went off. Ines sat in the dark with a torch, listening to the rain hitting the windows. She had never felt so small. By the morning, the storm had passed. When she opened the door, she could hardly recognise the street. Branches and tiles covered the road, and the beach had almost disappeared under the sea. Nobody had been hurt, luckily. The whole village spent the day cleaning up together. 'Nature had reminded us who was in charge,' Ines says.",
+    "word_count": 141
+  },
+  "grammar": {
+    "title_fr": "Le plus-que-parfait (past perfect)",
+    "explanation_fr": "Le past perfect se forme avec had + participe passé. Il sert à parler d'une action qui s'est produite avant une autre action passée : il permet de « remonter » dans le passé. On le trouve souvent avec by, before, when ou already.",
+    "examples_en": [
+      "The weather forecast had warned people to stay inside.",
+      "A tree had fallen onto her neighbour's garage.",
+      "By the morning, the storm had passed."
+    ],
+    "tip_fr": "Comparez : when I arrived, the film started (en même temps) et when I arrived, the film had started (il avait déjà commencé)."
+  },
+  "vocabulary": [
+    {
+      "word": "storm",
+      "part_of_speech": "n.",
+      "form_in_text": "storm",
+      "definition_en": "very bad weather with strong wind and rain",
+      "translation_fr": "tempête",
+      "example_en": "The storm lasted all night."
+    },
+    {
+      "word": "coast",
+      "part_of_speech": "n.",
+      "form_in_text": "coast",
+      "definition_en": "the land next to the sea",
+      "translation_fr": "côte",
+      "example_en": "We drove along the coast."
+    },
+    {
+      "word": "weather forecast",
+      "part_of_speech": "n.",
+      "form_in_text": "weather forecast",
+      "definition_en": "a report about the weather that is coming",
+      "translation_fr": "prévisions météo",
+      "example_en": "The weather forecast says it will snow."
+    },
+    {
+      "word": "warn",
+      "part_of_speech": "v.",
+      "form_in_text": "warned",
+      "definition_en": "to tell someone about a danger",
+      "translation_fr": "prévenir, avertir",
+      "example_en": "I warned you about the ice."
+    },
+    {
+      "word": "shutter",
+      "part_of_speech": "n.",
+      "form_in_text": "shutters",
+      "definition_en": "a wooden or metal cover for a window",
+      "translation_fr": "volet",
+      "example_en": "Close the shutters, it's too sunny."
+    },
+    {
+      "word": "incredibly",
+      "part_of_speech": "adv.",
+      "form_in_text": "incredibly",
+      "definition_en": "extremely",
+      "translation_fr": "incroyablement",
+      "example_en": "The film was incredibly long."
+    },
+    {
+      "word": "crash",
+      "part_of_speech": "n.",
+      "form_in_text": "crash",
+      "definition_en": "a sudden loud noise of something falling or breaking",
+      "translation_fr": "fracas",
+      "example_en": "We heard a crash in the kitchen."
+    },
+    {
+      "word": "go off",
+      "part_of_speech": "v.",
+      "form_in_text": "went off",
+      "definition_en": "to stop working (light, electricity)",
+      "translation_fr": "être coupé, s'éteindre",
+      "example_en": "The lights went off during the film."
+    },
+    {
+      "word": "torch",
+      "part_of_speech": "n.",
+      "form_in_text": "torch",
+      "definition_en": "a small electric light that you carry",
+      "translation_fr": "lampe de poche",
+      "example_en": "Take a torch in case it gets dark.",
+      "variant_us": "flashlight",
+      "variant_uk": "torch"
+    },
+    {
+      "word": "recognise",
+      "part_of_speech": "v.",
+      "form_in_text": "recognise",
+      "definition_en": "to know someone or something you have seen before",
+      "translation_fr": "reconnaître",
+      "example_en": "I didn't recognise you with short hair.",
+      "variant_us": "recognize",
+      "variant_uk": "recognise"
+    },
+    {
+      "word": "branch",
+      "part_of_speech": "n.",
+      "form_in_text": "branches",
+      "definition_en": "a part of a tree that grows from the trunk",
+      "translation_fr": "branche",
+      "example_en": "A bird is sitting on the branch."
+    },
+    {
+      "word": "disappear",
+      "part_of_speech": "v.",
+      "form_in_text": "disappeared",
+      "definition_en": "to go where nobody can see",
+      "translation_fr": "disparaître",
+      "example_en": "The cat disappeared for two days."
+    },
+    {
+      "word": "hurt",
+      "part_of_speech": "adj.",
+      "form_in_text": "hurt",
+      "definition_en": "injured",
+      "translation_fr": "blessé",
+      "example_en": "Was anyone hurt in the accident?"
+    },
+    {
+      "word": "clean up",
+      "part_of_speech": "v.",
+      "form_in_text": "cleaning up",
+      "definition_en": "to make a place tidy after a mess",
+      "translation_fr": "nettoyer, ranger",
+      "example_en": "Let's clean up after the party."
+    },
+    {
+      "word": "be in charge",
+      "part_of_speech": "expr.",
+      "form_in_text": "was in charge",
+      "definition_en": "to be the person who controls",
+      "translation_fr": "commander, être responsable",
+      "example_en": "Who is in charge of this project?"
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever experienced very bad weather? What happened?",
+    "Tell me about a time you arrived somewhere and something had already happened. Use the past perfect.",
+    "Describe the weather where you live in winter.",
+    "Is the weather changing where you live? Give examples."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "On the night of the storm, Ines was alone in her house by the coast."
+    },
+    {
+      "index": 2,
+      "text": "The weather forecast had warned people to stay inside, so she had closed the shutters and filled some bottles with water."
+    },
+    {
+      "index": 3,
+      "text": "At about midnight, the wind became incredibly strong."
+    },
+    {
+      "index": 4,
+      "text": "She heard a loud crash outside: a tree had fallen onto her neighbour's garage."
+    },
+    {
+      "index": 5,
+      "text": "Then the electricity went off."
+    },
+    {
+      "index": 6,
+      "text": "Ines sat in the dark with a torch, listening to the rain hitting the windows."
+    },
+    {
+      "index": 7,
+      "text": "She had never felt so small."
+    },
+    {
+      "index": 8,
+      "text": "By the morning, the storm had passed."
+    },
+    {
+      "index": 9,
+      "text": "When she opened the door, she could hardly recognise the street."
+    },
+    {
+      "index": 10,
+      "text": "Branches and tiles covered the road, and the beach had almost disappeared under the sea."
+    },
+    {
+      "index": 11,
+      "text": "Nobody had been hurt, luckily."
+    },
+    {
+      "index": 12,
+      "text": "The whole village spent the day cleaning up together."
+    },
+    {
+      "index": 13,
+      "text": "'Nature had reminded us who was in charge,' Ines says."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

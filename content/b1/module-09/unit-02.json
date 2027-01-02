@@ -1,0 +1,231 @@
+{
+  "level": "B1",
+  "module": 9,
+  "module_title_fr": "Culture et loisirs",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m09-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "The book club",
+  "theme_fr": "Partager ses lectures",
+  "passage": {
+    "title": "The book club",
+    "text": "Every first Thursday of the month, eight people meet in a café to talk about a book. Karen started the club three years ago because she missed discussing novels with other people. 'I love crime stories,' she says. 'So do I,' says Paul, a retired teacher. 'But I don't like long descriptions.' 'Neither do I!' laughs Mia, the youngest member. This month, they have read a novel about a family that lives on an island. Some members found it slow, while others couldn't put it down. The discussion is lively but always friendly. Nobody has to agree, and everyone has the right to hate the book. After two hours, they vote for the next title and finish their cake. 'I didn't read much before I joined,' Paul admits. 'Neither did I,' says Mia. 'Now I read every evening instead of watching series.'",
+    "word_count": 142
+  },
+  "grammar": {
+    "title_fr": "So do I, neither do I",
+    "explanation_fr": "Pour dire qu'on est d'accord avec une phrase affirmative, on répond so + auxiliaire + sujet (« moi aussi »). Avec une phrase négative, on répond neither + auxiliaire + sujet (« moi non plus »). L'auxiliaire dépend du temps de la phrase : do, did, have, can, am…",
+    "examples_en": [
+      "'I love crime stories.' 'So do I.'",
+      "'I don't like long descriptions.' 'Neither do I!'",
+      "'I didn't read much before.' 'Neither did I.'"
+    ],
+    "tip_fr": "Pour exprimer un désaccord, on inverse : 'I love it.' 'I don't.' ; 'I can't swim.' 'I can.'"
+  },
+  "vocabulary": [
+    {
+      "word": "book club",
+      "part_of_speech": "n.",
+      "form_in_text": "club",
+      "definition_en": "a group that meets to talk about books",
+      "translation_fr": "club de lecture",
+      "example_en": "I joined a book club at the library."
+    },
+    {
+      "word": "discuss",
+      "part_of_speech": "v.",
+      "form_in_text": "discussing",
+      "definition_en": "to talk about something with other people",
+      "translation_fr": "discuter de",
+      "example_en": "We discussed the film after dinner."
+    },
+    {
+      "word": "novel",
+      "part_of_speech": "n.",
+      "form_in_text": "novels",
+      "definition_en": "a long written story",
+      "translation_fr": "roman",
+      "example_en": "She has written three novels."
+    },
+    {
+      "word": "crime story",
+      "part_of_speech": "n.",
+      "form_in_text": "crime stories",
+      "definition_en": "a story about a crime and the search for the criminal",
+      "translation_fr": "roman policier",
+      "example_en": "I read crime stories on holiday."
+    },
+    {
+      "word": "retired",
+      "part_of_speech": "adj.",
+      "form_in_text": "retired",
+      "definition_en": "no longer working because of age",
+      "translation_fr": "retraité",
+      "example_en": "My father is retired now."
+    },
+    {
+      "word": "description",
+      "part_of_speech": "n.",
+      "form_in_text": "descriptions",
+      "definition_en": "words that tell you what something is like",
+      "translation_fr": "description",
+      "example_en": "The description of the house was very long."
+    },
+    {
+      "word": "member",
+      "part_of_speech": "n.",
+      "form_in_text": "member",
+      "definition_en": "a person who belongs to a group",
+      "translation_fr": "membre",
+      "example_en": "She is a member of the tennis club."
+    },
+    {
+      "word": "island",
+      "part_of_speech": "n.",
+      "form_in_text": "island",
+      "definition_en": "land with water all around it",
+      "translation_fr": "île",
+      "example_en": "They live on a small island."
+    },
+    {
+      "word": "put down",
+      "part_of_speech": "v.",
+      "form_in_text": "put it down",
+      "definition_en": "to stop reading a book",
+      "translation_fr": "lâcher (un livre)",
+      "example_en": "The story was so good I couldn't put it down."
+    },
+    {
+      "word": "lively",
+      "part_of_speech": "adj.",
+      "form_in_text": "lively",
+      "definition_en": "full of energy and interest",
+      "translation_fr": "animé",
+      "example_en": "We had a lively conversation."
+    },
+    {
+      "word": "friendly",
+      "part_of_speech": "adj.",
+      "form_in_text": "friendly",
+      "definition_en": "kind and pleasant",
+      "translation_fr": "amical, sympathique",
+      "example_en": "The staff are very friendly."
+    },
+    {
+      "word": "the right to",
+      "part_of_speech": "expr.",
+      "form_in_text": "the right to",
+      "definition_en": "the freedom to do something",
+      "translation_fr": "le droit de",
+      "example_en": "You have the right to say no."
+    },
+    {
+      "word": "vote for",
+      "part_of_speech": "v.",
+      "form_in_text": "vote for",
+      "definition_en": "to choose something in a group decision",
+      "translation_fr": "voter pour",
+      "example_en": "We voted for the Italian restaurant."
+    },
+    {
+      "word": "title",
+      "part_of_speech": "n.",
+      "form_in_text": "title",
+      "definition_en": "the name of a book or film",
+      "translation_fr": "titre",
+      "example_en": "I can't remember the title of the film."
+    },
+    {
+      "word": "series",
+      "part_of_speech": "n.",
+      "form_in_text": "series",
+      "definition_en": "a TV programme with several episodes",
+      "translation_fr": "série",
+      "example_en": "I'm watching a great series at the moment."
+    }
+  ],
+  "speaking_prompts": [
+    "What kind of books or stories do you enjoy?",
+    "React to these sentences with so do I or neither do I: I love holidays. I can't cook. I didn't sleep well.",
+    "Describe a book or a film that you couldn't put down.",
+    "Is reading books better than watching series? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Every first Thursday of the month, eight people meet in a café to talk about a book."
+    },
+    {
+      "index": 2,
+      "text": "Karen started the club three years ago because she missed discussing novels with other people."
+    },
+    {
+      "index": 3,
+      "text": "'I love crime stories,' she says."
+    },
+    {
+      "index": 4,
+      "text": "'So do I,' says Paul, a retired teacher."
+    },
+    {
+      "index": 5,
+      "text": "'But I don't like long descriptions.'"
+    },
+    {
+      "index": 6,
+      "text": "'Neither do I!' laughs Mia, the youngest member."
+    },
+    {
+      "index": 7,
+      "text": "This month, they have read a novel about a family that lives on an island."
+    },
+    {
+      "index": 8,
+      "text": "Some members found it slow, while others couldn't put it down."
+    },
+    {
+      "index": 9,
+      "text": "The discussion is lively but always friendly."
+    },
+    {
+      "index": 10,
+      "text": "Nobody has to agree, and everyone has the right to hate the book."
+    },
+    {
+      "index": 11,
+      "text": "After two hours, they vote for the next title and finish their cake."
+    },
+    {
+      "index": 12,
+      "text": "'I didn't read much before I joined,' Paul admits."
+    },
+    {
+      "index": 13,
+      "text": "'Neither did I,' says Mia."
+    },
+    {
+      "index": 14,
+      "text": "'Now I read every evening instead of watching series.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

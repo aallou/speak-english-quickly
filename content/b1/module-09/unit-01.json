@@ -1,0 +1,221 @@
+{
+  "level": "B1",
+  "module": 9,
+  "module_title_fr": "Culture et loisirs",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m09-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The festival",
+  "theme_fr": "Vivre un concert en plein air",
+  "passage": {
+    "title": "The festival",
+    "text": "Rosa has been waiting for this moment for months. She and her friends have been saving money since January to buy tickets for the biggest music festival in the region. Now they are standing in a huge field, surrounded by thousands of people. It has been raining all morning, and their boots are covered in mud, but nobody cares. They have been dancing since lunchtime. Rosa's favourite band is about to play on the main stage. She has been listening to their songs on repeat for years, and she knows every word. When the lights come on and the singer appears, the crowd goes wild. Rosa sings so loudly that she loses her voice. Later, they queue for food and share a tent that smells of wet grass. 'It's been exhausting,' she says, 'but I've never felt so alive.'",
+    "word_count": 139
+  },
+  "grammar": {
+    "title_fr": "Le present perfect continu",
+    "explanation_fr": "Le present perfect continu (have/has been + -ing) insiste sur la durée d'une action qui a commencé dans le passé et qui continue maintenant, ou qui vient de s'arrêter avec un résultat visible. On l'utilise souvent avec for, since et how long.",
+    "examples_en": [
+      "Rosa has been waiting for this moment for months.",
+      "It has been raining all morning.",
+      "They have been dancing since lunchtime."
+    ],
+    "tip_fr": "Les verbes d'état (know, like, want, believe) ne se mettent pas à la forme continue : on dit she has known them for years."
+  },
+  "vocabulary": [
+    {
+      "word": "festival",
+      "part_of_speech": "n.",
+      "form_in_text": "festival",
+      "definition_en": "an event with music, films or art, often outdoors",
+      "translation_fr": "festival",
+      "example_en": "We go to a jazz festival every summer."
+    },
+    {
+      "word": "ticket",
+      "part_of_speech": "n.",
+      "form_in_text": "tickets",
+      "definition_en": "a piece of paper that lets you enter a place",
+      "translation_fr": "billet",
+      "example_en": "I bought two tickets for the concert."
+    },
+    {
+      "word": "field",
+      "part_of_speech": "n.",
+      "form_in_text": "field",
+      "definition_en": "an area of land with grass",
+      "translation_fr": "champ",
+      "example_en": "The cows are in the field."
+    },
+    {
+      "word": "surrounded by",
+      "part_of_speech": "adj.",
+      "form_in_text": "surrounded by",
+      "definition_en": "with people or things all around",
+      "translation_fr": "entouré de",
+      "example_en": "The house is surrounded by trees."
+    },
+    {
+      "word": "covered in",
+      "part_of_speech": "adj.",
+      "form_in_text": "covered in",
+      "definition_en": "with something all over the surface",
+      "translation_fr": "couvert de",
+      "example_en": "His shoes were covered in sand."
+    },
+    {
+      "word": "mud",
+      "part_of_speech": "n.",
+      "form_in_text": "mud",
+      "definition_en": "wet, soft earth",
+      "translation_fr": "boue",
+      "example_en": "The children were playing in the mud."
+    },
+    {
+      "word": "care",
+      "part_of_speech": "v.",
+      "form_in_text": "cares",
+      "definition_en": "to feel that something is important",
+      "translation_fr": "se soucier, s'en faire",
+      "example_en": "I don't care what other people think."
+    },
+    {
+      "word": "band",
+      "part_of_speech": "n.",
+      "form_in_text": "band",
+      "definition_en": "a group of musicians",
+      "translation_fr": "groupe (de musique)",
+      "example_en": "My brother plays in a rock band."
+    },
+    {
+      "word": "be about to",
+      "part_of_speech": "expr.",
+      "form_in_text": "is about to",
+      "definition_en": "to be going to do something very soon",
+      "translation_fr": "être sur le point de",
+      "example_en": "The train is about to leave."
+    },
+    {
+      "word": "stage",
+      "part_of_speech": "n.",
+      "form_in_text": "stage",
+      "definition_en": "the raised area where artists perform",
+      "translation_fr": "scène",
+      "example_en": "The actors came onto the stage."
+    },
+    {
+      "word": "on repeat",
+      "part_of_speech": "expr.",
+      "form_in_text": "on repeat",
+      "definition_en": "played again and again",
+      "translation_fr": "en boucle",
+      "example_en": "I listened to this song on repeat all day."
+    },
+    {
+      "word": "crowd",
+      "part_of_speech": "n.",
+      "form_in_text": "crowd",
+      "definition_en": "a large group of people",
+      "translation_fr": "foule",
+      "example_en": "There was a big crowd outside the stadium."
+    },
+    {
+      "word": "lose your voice",
+      "part_of_speech": "expr.",
+      "form_in_text": "loses her voice",
+      "definition_en": "to be unable to speak because your throat hurts",
+      "translation_fr": "perdre sa voix",
+      "example_en": "I lost my voice after the match."
+    },
+    {
+      "word": "queue",
+      "part_of_speech": "v.",
+      "form_in_text": "queue",
+      "definition_en": "to wait in a line",
+      "translation_fr": "faire la queue",
+      "example_en": "We queued for an hour to get in.",
+      "variant_us": "wait in line",
+      "variant_uk": "queue"
+    },
+    {
+      "word": "alive",
+      "part_of_speech": "adj.",
+      "form_in_text": "alive",
+      "definition_en": "full of energy, not dead",
+      "translation_fr": "vivant",
+      "example_en": "I feel alive when I travel."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever been to a festival or a big concert? Tell me about it.",
+    "What have you been doing recently in your free time? Use the present perfect continuous.",
+    "Describe your favourite band or singer.",
+    "Are festivals worth the money? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Rosa has been waiting for this moment for months."
+    },
+    {
+      "index": 2,
+      "text": "She and her friends have been saving money since January to buy tickets for the biggest music festival in the region."
+    },
+    {
+      "index": 3,
+      "text": "Now they are standing in a huge field, surrounded by thousands of people."
+    },
+    {
+      "index": 4,
+      "text": "It has been raining all morning, and their boots are covered in mud, but nobody cares."
+    },
+    {
+      "index": 5,
+      "text": "They have been dancing since lunchtime."
+    },
+    {
+      "index": 6,
+      "text": "Rosa's favourite band is about to play on the main stage."
+    },
+    {
+      "index": 7,
+      "text": "She has been listening to their songs on repeat for years, and she knows every word."
+    },
+    {
+      "index": 8,
+      "text": "When the lights come on and the singer appears, the crowd goes wild."
+    },
+    {
+      "index": 9,
+      "text": "Rosa sings so loudly that she loses her voice."
+    },
+    {
+      "index": 10,
+      "text": "Later, they queue for food and share a tent that smells of wet grass."
+    },
+    {
+      "index": 11,
+      "text": "'It's been exhausting,' she says, 'but I've never felt so alive.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

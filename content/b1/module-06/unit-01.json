@@ -1,0 +1,235 @@
+{
+  "level": "B1",
+  "module": 6,
+  "module_title_fr": "Amis et relations",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m06-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "An old friend",
+  "theme_fr": "Retrouver quelqu'un de perdu de vue",
+  "passage": {
+    "title": "An old friend",
+    "text": "Nadia and Julie were best friends at school, but they lost touch when Julie moved to Canada. Twenty years later, Nadia often wonders about her. 'If I knew her address, I would write her a long letter,' she tells her husband. 'And if she lived closer, we would meet for coffee every week.' One evening, her daughter suggests searching for Julie online. Nadia hesitates. What if Julie doesn't remember her? What would she say if they met again? Finally, she types Julie's name and finds a photo of a smiling woman in a garden. It is definitely her. Nadia sends a short message, and the next morning, a reply is waiting. Julie writes that she has thought about Nadia many times. They decide to talk on video that weekend. 'Years ago, I was too shy,' Nadia laughs. 'If I were braver, I would contact all my old friends.'",
+    "word_count": 148
+  },
+  "grammar": {
+    "title_fr": "Le conditionnel (second conditional)",
+    "explanation_fr": "Pour parler d'une situation imaginaire ou peu probable dans le présent, on utilise if + prétérit, puis would + base verbale. Le prétérit ne parle pas du passé ici : il marque l'irréel. Avec be, on dit souvent if I were, même avec I, he ou she.",
+    "examples_en": [
+      "If I knew her address, I would write her a long letter.",
+      "If she lived closer, we would meet every week.",
+      "What would she say if they met again?"
+    ],
+    "tip_fr": "Pas de would après if : on dit if I had time, jamais if I would have time."
+  },
+  "vocabulary": [
+    {
+      "word": "lose touch",
+      "part_of_speech": "v.",
+      "form_in_text": "lost touch",
+      "definition_en": "to stop communicating with someone",
+      "translation_fr": "perdre de vue, perdre contact",
+      "example_en": "We lost touch after university."
+    },
+    {
+      "word": "move",
+      "part_of_speech": "v.",
+      "form_in_text": "moved",
+      "definition_en": "to go to live in another place",
+      "translation_fr": "déménager",
+      "example_en": "They moved to the countryside."
+    },
+    {
+      "word": "wonder about",
+      "part_of_speech": "v.",
+      "form_in_text": "wonders about",
+      "definition_en": "to think about something and want to know more",
+      "translation_fr": "se demander, penser à",
+      "example_en": "I often wonder about my old teachers."
+    },
+    {
+      "word": "address",
+      "part_of_speech": "n.",
+      "form_in_text": "address",
+      "definition_en": "the details of where someone lives",
+      "translation_fr": "adresse",
+      "example_en": "Can you give me your new address?"
+    },
+    {
+      "word": "closer",
+      "part_of_speech": "adj.",
+      "form_in_text": "closer",
+      "definition_en": "nearer",
+      "translation_fr": "plus près",
+      "example_en": "I'd like to live closer to the sea."
+    },
+    {
+      "word": "suggest",
+      "part_of_speech": "v.",
+      "form_in_text": "suggests",
+      "definition_en": "to give an idea to someone",
+      "translation_fr": "proposer, suggérer",
+      "example_en": "He suggested going to the cinema."
+    },
+    {
+      "word": "search for",
+      "part_of_speech": "v.",
+      "form_in_text": "searching for",
+      "definition_en": "to look carefully for something",
+      "translation_fr": "chercher",
+      "example_en": "I'm searching for my keys."
+    },
+    {
+      "word": "hesitate",
+      "part_of_speech": "v.",
+      "form_in_text": "hesitates",
+      "definition_en": "to stop before you do something because you are not sure",
+      "translation_fr": "hésiter",
+      "example_en": "Don't hesitate to call me."
+    },
+    {
+      "word": "remember",
+      "part_of_speech": "v.",
+      "form_in_text": "remember",
+      "definition_en": "to keep something in your memory",
+      "translation_fr": "se souvenir de",
+      "example_en": "Do you remember our first trip?"
+    },
+    {
+      "word": "definitely",
+      "part_of_speech": "adv.",
+      "form_in_text": "definitely",
+      "definition_en": "certainly, without doubt",
+      "translation_fr": "sans aucun doute",
+      "example_en": "It's definitely going to rain."
+    },
+    {
+      "word": "reply",
+      "part_of_speech": "n.",
+      "form_in_text": "reply",
+      "definition_en": "an answer to a message",
+      "translation_fr": "réponse",
+      "example_en": "I'm still waiting for a reply."
+    },
+    {
+      "word": "think about",
+      "part_of_speech": "v.",
+      "form_in_text": "thought about",
+      "definition_en": "to have someone or something in your mind",
+      "translation_fr": "penser à",
+      "example_en": "I thought about you yesterday."
+    },
+    {
+      "word": "decide",
+      "part_of_speech": "v.",
+      "form_in_text": "decide",
+      "definition_en": "to make a choice",
+      "translation_fr": "décider",
+      "example_en": "We decided to stay one more night."
+    },
+    {
+      "word": "brave",
+      "part_of_speech": "adj.",
+      "form_in_text": "braver",
+      "definition_en": "not afraid of danger or difficult situations",
+      "translation_fr": "courageux",
+      "example_en": "It was brave of you to say that."
+    },
+    {
+      "word": "years ago",
+      "part_of_speech": "expr.",
+      "form_in_text": "years ago",
+      "definition_en": "a long time in the past",
+      "translation_fr": "il y a des années",
+      "example_en": "I met him years ago."
+    }
+  ],
+  "speaking_prompts": [
+    "Is there someone you have lost touch with? Who?",
+    "If you could meet any friend from your past, who would you choose? Why?",
+    "Describe your best friend when you were a child.",
+    "Is it a good idea to contact old friends online? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Nadia and Julie were best friends at school, but they lost touch when Julie moved to Canada."
+    },
+    {
+      "index": 2,
+      "text": "Twenty years later, Nadia often wonders about her."
+    },
+    {
+      "index": 3,
+      "text": "'If I knew her address, I would write her a long letter,' she tells her husband."
+    },
+    {
+      "index": 4,
+      "text": "'And if she lived closer, we would meet for coffee every week.'"
+    },
+    {
+      "index": 5,
+      "text": "One evening, her daughter suggests searching for Julie online."
+    },
+    {
+      "index": 6,
+      "text": "Nadia hesitates."
+    },
+    {
+      "index": 7,
+      "text": "What if Julie doesn't remember her?"
+    },
+    {
+      "index": 8,
+      "text": "What would she say if they met again?"
+    },
+    {
+      "index": 9,
+      "text": "Finally, she types Julie's name and finds a photo of a smiling woman in a garden."
+    },
+    {
+      "index": 10,
+      "text": "It is definitely her."
+    },
+    {
+      "index": 11,
+      "text": "Nadia sends a short message, and the next morning, a reply is waiting."
+    },
+    {
+      "index": 12,
+      "text": "Julie writes that she has thought about Nadia many times."
+    },
+    {
+      "index": 13,
+      "text": "They decide to talk on video that weekend."
+    },
+    {
+      "index": 14,
+      "text": "'Years ago, I was too shy,' Nadia laughs."
+    },
+    {
+      "index": 15,
+      "text": "'If I were braver, I would contact all my old friends.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -4,24 +4,16 @@ Le contenu est rédigé par Claude, puis relu par vous avant publication. Un fic
 
 ```
 content/
-├─ schema/unit.schema.json       format d'une unité
-├─ b1/module-01/                 B1, module 1 « Nouveaux départs »
-│  ├─ unit-01.json  The first step   (present perfect / prétérit)
-│  ├─ unit-02.json  Small steps      (instead of + -ing)
-│  ├─ unit-03.json  A new city       (used to / be used to)
-│  └─ review-01.json Starting again  (révision des unités 1 à 3)
-├─ b1/module-02/                 B1, module 2 « Au travail »
-│  ├─ unit-01.json  The interview          (will / be going to)
-│  ├─ unit-02.json  A difficult colleague  (should / shouldn't)
-│  ├─ unit-03.json  Working from home      (too / enough)
-│  └─ review-01.json A new team
-├─ b1/module-03/                 B1, module 3 « En voyage »
-│  ├─ unit-01.json  The missed train         (prétérit continu / simple)
-│  ├─ unit-02.json  Lost in translation      (if + présent, will)
-│  ├─ unit-03.json  A night in the mountains (who, which, that, where)
-│  └─ review-01.json On the road
-└─ placement/questions.json      banque du test de positionnement
+├─ schema/unit.schema.json      format d'une unité
+├─ <niveau>/module-NN/          ex. b1/module-04, b1p/module-01 (B1+)
+│  ├─ unit-01.json … unit-03.json
+│  └─ review-01.json            révision des unités 1 à 3
+└─ placement/questions.json     banque du test de positionnement
 ```
+
+La liste complète des modules et unités, avec leur thème et leur point de grammaire, est dans [`docs/programme.md`](../docs/programme.md), générée par `python3 scripts/content/programme.py`.
+
+**Écrire un module** : rédiger un fichier source compact (format décrit en tête de [`scripts/content/build_units.py`](../scripts/content/build_units.py)), puis `python3 scripts/content/build_units.py source.txt`. Le script découpe les phrases, compte les mots, prépare les audios à générer et vérifie les règles ci-dessous (longueur, 15 mots présents dans le texte, 4 questions).
 
 ## Fiche modèle d'une unité
 

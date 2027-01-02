@@ -1,0 +1,217 @@
+{
+  "level": "B1",
+  "module": 9,
+  "module_title_fr": "Culture et loisirs",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m09-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Learning the guitar",
+  "theme_fr": "Apprendre un instrument à l'âge adulte",
+  "passage": {
+    "title": "Learning the guitar",
+    "text": "When Sam was a child, he couldn't play any instrument, and he was always jealous of his cousin, who could play the piano beautifully. Last year, at forty-two, he finally bought a second-hand guitar. At first, his fingers hurt and he wasn't able to play a single chord properly. He watched free online lessons and practised for fifteen minutes every evening. After two months, he could play three simple songs, although he still made lots of mistakes. His children laughed at first, but now they sometimes sing along. Last week, he was able to play a whole song at a friend's birthday party without looking at his notes. Everyone clapped. 'I'll never be a star,' he says, 'but I can finally play for the people I love. I wish I had started years ago.'",
+    "word_count": 134
+  },
+  "grammar": {
+    "title_fr": "Can, could, be able to",
+    "explanation_fr": "Can exprime une capacité au présent, could une capacité générale dans le passé. Be able to remplace can aux autres temps (will be able to, has been able to). Pour une réussite ponctuelle dans le passé, on préfère was able to ou managed to plutôt que could.",
+    "examples_en": [
+      "He couldn't play any instrument when he was a child.",
+      "After two months, he could play three simple songs.",
+      "Last week, he was able to play a whole song at the party."
+    ],
+    "tip_fr": "Could décrit une capacité habituelle (I could swim at six) ; was able to une réussite précise (I was able to swim across the lake yesterday)."
+  },
+  "vocabulary": [
+    {
+      "word": "instrument",
+      "part_of_speech": "n.",
+      "form_in_text": "instrument",
+      "definition_en": "an object used to play music",
+      "translation_fr": "instrument",
+      "example_en": "Do you play an instrument?"
+    },
+    {
+      "word": "jealous",
+      "part_of_speech": "adj.",
+      "form_in_text": "jealous",
+      "definition_en": "unhappy because someone has something you want",
+      "translation_fr": "jaloux",
+      "example_en": "She was jealous of her sister's success."
+    },
+    {
+      "word": "beautifully",
+      "part_of_speech": "adv.",
+      "form_in_text": "beautifully",
+      "definition_en": "in a very nice way",
+      "translation_fr": "magnifiquement",
+      "example_en": "She sings beautifully."
+    },
+    {
+      "word": "finally",
+      "part_of_speech": "adv.",
+      "form_in_text": "finally",
+      "definition_en": "after a long time",
+      "translation_fr": "enfin",
+      "example_en": "The bus finally arrived."
+    },
+    {
+      "word": "second-hand",
+      "part_of_speech": "adj.",
+      "form_in_text": "second-hand",
+      "definition_en": "owned by someone before",
+      "translation_fr": "d'occasion",
+      "example_en": "I bought a second-hand car."
+    },
+    {
+      "word": "finger",
+      "part_of_speech": "n.",
+      "form_in_text": "fingers",
+      "definition_en": "one of the five parts at the end of your hand",
+      "translation_fr": "doigt",
+      "example_en": "I cut my finger while cooking."
+    },
+    {
+      "word": "chord",
+      "part_of_speech": "n.",
+      "form_in_text": "chord",
+      "definition_en": "several musical notes played together",
+      "translation_fr": "accord",
+      "example_en": "Can you teach me this chord?"
+    },
+    {
+      "word": "properly",
+      "part_of_speech": "adv.",
+      "form_in_text": "properly",
+      "definition_en": "correctly",
+      "translation_fr": "correctement",
+      "example_en": "Close the door properly."
+    },
+    {
+      "word": "practise",
+      "part_of_speech": "v.",
+      "form_in_text": "practised",
+      "definition_en": "to do something regularly to improve",
+      "translation_fr": "s'entraîner, pratiquer",
+      "example_en": "I practise English every day.",
+      "variant_us": "practice",
+      "variant_uk": "practise"
+    },
+    {
+      "word": "although",
+      "part_of_speech": "conj.",
+      "form_in_text": "although",
+      "definition_en": "despite the fact that",
+      "translation_fr": "bien que",
+      "example_en": "Although it was cold, we went swimming."
+    },
+    {
+      "word": "mistake",
+      "part_of_speech": "n.",
+      "form_in_text": "mistakes",
+      "definition_en": "something that is wrong",
+      "translation_fr": "erreur",
+      "example_en": "Everybody makes mistakes."
+    },
+    {
+      "word": "sing along",
+      "part_of_speech": "v.",
+      "form_in_text": "sing along",
+      "definition_en": "to sing with someone who is singing or playing",
+      "translation_fr": "chanter avec",
+      "example_en": "The audience sang along to every song."
+    },
+    {
+      "word": "notes",
+      "part_of_speech": "n.",
+      "form_in_text": "notes",
+      "definition_en": "written information to help you remember",
+      "translation_fr": "notes",
+      "example_en": "I read my notes before the meeting."
+    },
+    {
+      "word": "clap",
+      "part_of_speech": "v.",
+      "form_in_text": "clapped",
+      "definition_en": "to hit your hands together to show you liked something",
+      "translation_fr": "applaudir",
+      "example_en": "Everyone clapped at the end of the show."
+    },
+    {
+      "word": "star",
+      "part_of_speech": "n.",
+      "form_in_text": "star",
+      "definition_en": "a very famous performer",
+      "translation_fr": "vedette, star",
+      "example_en": "She wants to be a film star."
+    }
+  ],
+  "speaking_prompts": [
+    "Can you play an instrument? If not, which one would you like to learn?",
+    "What could you do as a child that you can't do now?",
+    "Describe a talented person you know.",
+    "Is it harder to learn something new as an adult? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "When Sam was a child, he couldn't play any instrument, and he was always jealous of his cousin, who could play the piano beautifully."
+    },
+    {
+      "index": 2,
+      "text": "Last year, at forty-two, he finally bought a second-hand guitar."
+    },
+    {
+      "index": 3,
+      "text": "At first, his fingers hurt and he wasn't able to play a single chord properly."
+    },
+    {
+      "index": 4,
+      "text": "He watched free online lessons and practised for fifteen minutes every evening."
+    },
+    {
+      "index": 5,
+      "text": "After two months, he could play three simple songs, although he still made lots of mistakes."
+    },
+    {
+      "index": 6,
+      "text": "His children laughed at first, but now they sometimes sing along."
+    },
+    {
+      "index": 7,
+      "text": "Last week, he was able to play a whole song at a friend's birthday party without looking at his notes."
+    },
+    {
+      "index": 8,
+      "text": "Everyone clapped."
+    },
+    {
+      "index": 9,
+      "text": "'I'll never be a star,' he says, 'but I can finally play for the people I love."
+    },
+    {
+      "index": 10,
+      "text": "I wish I had started years ago.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

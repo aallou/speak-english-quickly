@@ -1,0 +1,225 @@
+{
+  "level": "B1",
+  "module": 11,
+  "module_title_fr": "Études et formation",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m11-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Back to school at forty",
+  "theme_fr": "Se former en ligne",
+  "passage": {
+    "title": "Back to school at forty",
+    "text": "Fatima worked as a cashier for fifteen years, but she always wanted to work with computers. Last year, her manager encouraged her to train as a web developer. Her husband wanted her to follow her dream, and her children told her to go for it. So she signed up for an online course that lasted nine months. She studied every evening after the children were asleep. Some lessons were so technical that she wanted to give up. Her tutor advised her to take short breaks and to ask questions in the forum. Slowly, she started to understand how websites work. In her final project, she built a website for her friend's bakery. The course asked all students to present their work online, and Fatima's site got the highest mark. Last month, she started a new job. 'I wanted to prove that it's never too late,' she says.",
+    "word_count": 147
+  },
+  "grammar": {
+    "title_fr": "Verbe + complément + to",
+    "explanation_fr": "Avec certains verbes, on indique ce qu'on souhaite qu'une autre personne fasse : want, ask, tell, advise, encourage, expect + personne + to + base verbale. En français, on dit souvent « vouloir que quelqu'un fasse » : en anglais, pas de that, mais cette structure.",
+    "examples_en": [
+      "Her husband wanted her to follow her dream.",
+      "Her children told her to go for it.",
+      "Her tutor advised her to take short breaks."
+    ],
+    "tip_fr": "On dit I want you to come, jamais I want that you come."
+  },
+  "vocabulary": [
+    {
+      "word": "cashier",
+      "part_of_speech": "n.",
+      "form_in_text": "cashier",
+      "definition_en": "a person who takes money in a shop",
+      "translation_fr": "caissier",
+      "example_en": "The cashier gave me the wrong change."
+    },
+    {
+      "word": "encourage",
+      "part_of_speech": "v.",
+      "form_in_text": "encouraged",
+      "definition_en": "to give someone confidence to do something",
+      "translation_fr": "encourager",
+      "example_en": "My parents encouraged me to travel."
+    },
+    {
+      "word": "train",
+      "part_of_speech": "v.",
+      "form_in_text": "train",
+      "definition_en": "to learn the skills for a job",
+      "translation_fr": "se former",
+      "example_en": "She's training to be a nurse."
+    },
+    {
+      "word": "web developer",
+      "part_of_speech": "n.",
+      "form_in_text": "web developer",
+      "definition_en": "a person who builds websites",
+      "translation_fr": "développeur web",
+      "example_en": "He works as a web developer."
+    },
+    {
+      "word": "follow your dream",
+      "part_of_speech": "expr.",
+      "form_in_text": "follow her dream",
+      "definition_en": "to try to do what you really want in life",
+      "translation_fr": "suivre son rêve",
+      "example_en": "He left his job to follow his dream."
+    },
+    {
+      "word": "go for it",
+      "part_of_speech": "expr.",
+      "form_in_text": "go for it",
+      "definition_en": "used to encourage someone to try",
+      "translation_fr": "fonce, vas-y",
+      "example_en": "You want to start a business? Go for it!"
+    },
+    {
+      "word": "asleep",
+      "part_of_speech": "adj.",
+      "form_in_text": "asleep",
+      "definition_en": "sleeping",
+      "translation_fr": "endormi",
+      "example_en": "The baby is asleep."
+    },
+    {
+      "word": "technical",
+      "part_of_speech": "adj.",
+      "form_in_text": "technical",
+      "definition_en": "about science, machines or special skills",
+      "translation_fr": "technique",
+      "example_en": "The manual is too technical for me."
+    },
+    {
+      "word": "tutor",
+      "part_of_speech": "n.",
+      "form_in_text": "tutor",
+      "definition_en": "a teacher who helps one student or a small group",
+      "translation_fr": "tuteur, formateur",
+      "example_en": "My tutor checks my essays."
+    },
+    {
+      "word": "advise",
+      "part_of_speech": "v.",
+      "form_in_text": "advised",
+      "definition_en": "to tell someone what you think they should do",
+      "translation_fr": "conseiller",
+      "example_en": "The doctor advised me to rest."
+    },
+    {
+      "word": "break",
+      "part_of_speech": "n.",
+      "form_in_text": "breaks",
+      "definition_en": "a short time when you stop working",
+      "translation_fr": "pause",
+      "example_en": "Let's take a ten-minute break."
+    },
+    {
+      "word": "forum",
+      "part_of_speech": "n.",
+      "form_in_text": "forum",
+      "definition_en": "a website where people discuss a topic",
+      "translation_fr": "forum",
+      "example_en": "I asked for help on a cooking forum."
+    },
+    {
+      "word": "final",
+      "part_of_speech": "adj.",
+      "form_in_text": "final",
+      "definition_en": "the last one",
+      "translation_fr": "final",
+      "example_en": "This is the final episode."
+    },
+    {
+      "word": "mark",
+      "part_of_speech": "n.",
+      "form_in_text": "mark",
+      "definition_en": "a number or letter that shows how good your work is",
+      "translation_fr": "note",
+      "example_en": "I got a good mark in English.",
+      "variant_us": "grade",
+      "variant_uk": "mark"
+    },
+    {
+      "word": "prove",
+      "part_of_speech": "v.",
+      "form_in_text": "prove",
+      "definition_en": "to show that something is true",
+      "translation_fr": "prouver",
+      "example_en": "Can you prove it?"
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever taken an online course? How was it?",
+    "What do your friends or family often ask you to do? Use ask, tell or want + to.",
+    "Describe a skill you would like to learn.",
+    "Is it harder to study as an adult? Why or why not?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Fatima worked as a cashier for fifteen years, but she always wanted to work with computers."
+    },
+    {
+      "index": 2,
+      "text": "Last year, her manager encouraged her to train as a web developer."
+    },
+    {
+      "index": 3,
+      "text": "Her husband wanted her to follow her dream, and her children told her to go for it."
+    },
+    {
+      "index": 4,
+      "text": "So she signed up for an online course that lasted nine months."
+    },
+    {
+      "index": 5,
+      "text": "She studied every evening after the children were asleep."
+    },
+    {
+      "index": 6,
+      "text": "Some lessons were so technical that she wanted to give up."
+    },
+    {
+      "index": 7,
+      "text": "Her tutor advised her to take short breaks and to ask questions in the forum."
+    },
+    {
+      "index": 8,
+      "text": "Slowly, she started to understand how websites work."
+    },
+    {
+      "index": 9,
+      "text": "In her final project, she built a website for her friend's bakery."
+    },
+    {
+      "index": 10,
+      "text": "The course asked all students to present their work online, and Fatima's site got the highest mark."
+    },
+    {
+      "index": 11,
+      "text": "Last month, she started a new job."
+    },
+    {
+      "index": 12,
+      "text": "'I wanted to prove that it's never too late,' she says."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

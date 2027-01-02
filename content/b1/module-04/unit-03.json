@@ -1,0 +1,223 @@
+{
+  "level": "B1",
+  "module": 4,
+  "module_title_fr": "Santé et bien-être",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m04-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Back on my feet",
+  "theme_fr": "Se remettre d'une blessure",
+  "passage": {
+    "title": "Back on my feet",
+    "text": "Six weeks ago, Hugo fell off his bike on the way to work and broke his ankle. He has been at home since the accident, and for the first days he could barely walk to the kitchen. His friends have visited him several times, and his neighbour has done his shopping every week. At first, Hugo felt useless and frustrated. He has always been very active, and staying on the sofa was a real challenge. Then a physiotherapist gave him some exercises to do every morning. He hasn't missed a single session since then. Little by little, his ankle has got stronger. Last Monday, he walked around the park for the first time, slowly but without help. He hasn't ridden his bike yet, but he is getting better every day. 'I've learnt to be patient,' he says. 'For years, I never had time to rest.'",
+    "word_count": 145
+  },
+  "grammar": {
+    "title_fr": "Present perfect avec for et since",
+    "explanation_fr": "On utilise le present perfect pour une situation qui a commencé dans le passé et qui continue aujourd'hui. For indique une durée (for six weeks, for years). Since indique le point de départ (since the accident, since Monday). En français, on dit « depuis » dans les deux cas, avec un présent.",
+    "examples_en": [
+      "He has been at home since the accident.",
+      "For years, he has never had time to rest.",
+      "His friends have visited him several times."
+    ],
+    "tip_fr": "Ne traduisez pas « il est à la maison depuis » par he is at home since : en anglais, il faut le present perfect, he has been at home since."
+  },
+  "vocabulary": [
+    {
+      "word": "fall off",
+      "part_of_speech": "v.",
+      "form_in_text": "fell off",
+      "definition_en": "to drop to the ground from something",
+      "translation_fr": "tomber de",
+      "example_en": "She fell off a horse when she was ten."
+    },
+    {
+      "word": "on the way to",
+      "part_of_speech": "expr.",
+      "form_in_text": "on the way to",
+      "definition_en": "while going to a place",
+      "translation_fr": "en allant à",
+      "example_en": "I buy bread on the way to work."
+    },
+    {
+      "word": "break",
+      "part_of_speech": "v.",
+      "form_in_text": "broke",
+      "definition_en": "to damage a bone or object into pieces",
+      "translation_fr": "(se) casser",
+      "example_en": "He broke his arm playing football."
+    },
+    {
+      "word": "ankle",
+      "part_of_speech": "n.",
+      "form_in_text": "ankle",
+      "definition_en": "the joint between your foot and your leg",
+      "translation_fr": "cheville",
+      "example_en": "I twisted my ankle on the stairs."
+    },
+    {
+      "word": "barely",
+      "part_of_speech": "adv.",
+      "form_in_text": "barely",
+      "definition_en": "almost not",
+      "translation_fr": "à peine",
+      "example_en": "I could barely hear him."
+    },
+    {
+      "word": "several",
+      "part_of_speech": "det.",
+      "form_in_text": "several",
+      "definition_en": "more than two but not many",
+      "translation_fr": "plusieurs",
+      "example_en": "I've been to London several times."
+    },
+    {
+      "word": "useless",
+      "part_of_speech": "adj.",
+      "form_in_text": "useless",
+      "definition_en": "not helpful, with no purpose",
+      "translation_fr": "inutile",
+      "example_en": "I felt useless because I couldn't help."
+    },
+    {
+      "word": "frustrated",
+      "part_of_speech": "adj.",
+      "form_in_text": "frustrated",
+      "definition_en": "annoyed because you cannot do what you want",
+      "translation_fr": "frustré",
+      "example_en": "She was frustrated by the slow internet."
+    },
+    {
+      "word": "challenge",
+      "part_of_speech": "n.",
+      "form_in_text": "challenge",
+      "definition_en": "something difficult that tests your ability",
+      "translation_fr": "défi",
+      "example_en": "Learning a language is a big challenge."
+    },
+    {
+      "word": "session",
+      "part_of_speech": "n.",
+      "form_in_text": "session",
+      "definition_en": "a period of time for one activity",
+      "translation_fr": "séance",
+      "example_en": "I have a training session on Thursday."
+    },
+    {
+      "word": "little by little",
+      "part_of_speech": "adv.",
+      "form_in_text": "little by little",
+      "definition_en": "slowly, in small steps",
+      "translation_fr": "petit à petit",
+      "example_en": "Little by little, I understood the city."
+    },
+    {
+      "word": "get stronger",
+      "part_of_speech": "v.",
+      "form_in_text": "got stronger",
+      "definition_en": "to become stronger",
+      "translation_fr": "se renforcer",
+      "example_en": "The wind got stronger during the night."
+    },
+    {
+      "word": "get better",
+      "part_of_speech": "v.",
+      "form_in_text": "getting better",
+      "definition_en": "to improve, especially after an illness",
+      "translation_fr": "aller mieux",
+      "example_en": "My cold is getting better."
+    },
+    {
+      "word": "patient",
+      "part_of_speech": "adj.",
+      "form_in_text": "patient",
+      "definition_en": "able to wait calmly",
+      "translation_fr": "patient",
+      "example_en": "Be patient, the bus will come."
+    },
+    {
+      "word": "rest",
+      "part_of_speech": "v.",
+      "form_in_text": "rest",
+      "definition_en": "to stop working and relax",
+      "translation_fr": "se reposer",
+      "example_en": "You should rest after a long journey."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever had an accident or an injury? What happened?",
+    "How long have you lived in your home? Use for or since.",
+    "Describe a place where you like to rest.",
+    "Is it better to be patient or to act quickly? Explain."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Six weeks ago, Hugo fell off his bike on the way to work and broke his ankle."
+    },
+    {
+      "index": 2,
+      "text": "He has been at home since the accident, and for the first days he could barely walk to the kitchen."
+    },
+    {
+      "index": 3,
+      "text": "His friends have visited him several times, and his neighbour has done his shopping every week."
+    },
+    {
+      "index": 4,
+      "text": "At first, Hugo felt useless and frustrated."
+    },
+    {
+      "index": 5,
+      "text": "He has always been very active, and staying on the sofa was a real challenge."
+    },
+    {
+      "index": 6,
+      "text": "Then a physiotherapist gave him some exercises to do every morning."
+    },
+    {
+      "index": 7,
+      "text": "He hasn't missed a single session since then."
+    },
+    {
+      "index": 8,
+      "text": "Little by little, his ankle has got stronger."
+    },
+    {
+      "index": 9,
+      "text": "Last Monday, he walked around the park for the first time, slowly but without help."
+    },
+    {
+      "index": 10,
+      "text": "He hasn't ridden his bike yet, but he is getting better every day."
+    },
+    {
+      "index": 11,
+      "text": "'I've learnt to be patient,' he says."
+    },
+    {
+      "index": 12,
+      "text": "'For years, I never had time to rest.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

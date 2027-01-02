@@ -1,0 +1,221 @@
+{
+  "level": "B1",
+  "module": 6,
+  "module_title_fr": "Amis et relations",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m06-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Moving in together",
+  "theme_fr": "S'installer à deux",
+  "passage": {
+    "title": "Moving in together",
+    "text": "After two years together, Tom and Yasmin decided to move in together. Finding a flat was the easy part. Sharing it was harder. On the first weekend, they had to sort out two kitchens' worth of plates and cups. Tom wanted to keep everything, but Yasmin persuaded him to give some of it away. Then they had to put together a huge wardrobe. The instructions were confusing, and twice they had to take it apart and start again. By Sunday evening, they were tired and a little irritable. Tom suggested ordering pizza, and they sat on the floor among the boxes. Over the following weeks, they worked out a system for the housework: Yasmin cooks, Tom does the washing-up, and they take turns to clean the bathroom. 'We still argue about the heating,' Yasmin says, 'but we always make up before bed.'",
+    "word_count": 142
+  },
+  "grammar": {
+    "title_fr": "Les verbes à particule (phrasal verbs)",
+    "explanation_fr": "Un phrasal verb associe un verbe et une particule (up, out, away, apart…), et le sens change souvent complètement : put together veut dire « assembler ». Avec beaucoup d'entre eux, le complément peut se placer après la particule ou entre le verbe et la particule. Mais si le complément est un pronom (it, them), il se place obligatoirement au milieu.",
+    "examples_en": [
+      "Yasmin persuaded him to give some of it away.",
+      "They had to take it apart and start again.",
+      "They worked out a system for the housework."
+    ],
+    "tip_fr": "On dit put it together, jamais put together it."
+  },
+  "vocabulary": [
+    {
+      "word": "move in together",
+      "part_of_speech": "v.",
+      "form_in_text": "move in together",
+      "definition_en": "to start living in the same home",
+      "translation_fr": "s'installer ensemble",
+      "example_en": "They moved in together last spring."
+    },
+    {
+      "word": "share",
+      "part_of_speech": "v.",
+      "form_in_text": "sharing",
+      "definition_en": "to use something with another person",
+      "translation_fr": "partager",
+      "example_en": "I share an office with two colleagues."
+    },
+    {
+      "word": "sort out",
+      "part_of_speech": "v.",
+      "form_in_text": "sort out",
+      "definition_en": "to organise or solve something",
+      "translation_fr": "trier, régler",
+      "example_en": "I need to sort out my papers."
+    },
+    {
+      "word": "persuade",
+      "part_of_speech": "v.",
+      "form_in_text": "persuaded",
+      "definition_en": "to make someone agree to do something",
+      "translation_fr": "convaincre",
+      "example_en": "She persuaded me to come with her."
+    },
+    {
+      "word": "give away",
+      "part_of_speech": "v.",
+      "form_in_text": "give some of it away",
+      "definition_en": "to give something to someone for free",
+      "translation_fr": "donner",
+      "example_en": "I gave away my old clothes."
+    },
+    {
+      "word": "put together",
+      "part_of_speech": "v.",
+      "form_in_text": "put together",
+      "definition_en": "to build something from several parts",
+      "translation_fr": "assembler, monter",
+      "example_en": "Can you help me put this table together?"
+    },
+    {
+      "word": "wardrobe",
+      "part_of_speech": "n.",
+      "form_in_text": "wardrobe",
+      "definition_en": "a tall cupboard for clothes",
+      "translation_fr": "armoire",
+      "example_en": "My wardrobe is full."
+    },
+    {
+      "word": "confusing",
+      "part_of_speech": "adj.",
+      "form_in_text": "confusing",
+      "definition_en": "difficult to understand",
+      "translation_fr": "déroutant, compliqué",
+      "example_en": "The map was really confusing."
+    },
+    {
+      "word": "take apart",
+      "part_of_speech": "v.",
+      "form_in_text": "take it apart",
+      "definition_en": "to separate something into its pieces",
+      "translation_fr": "démonter",
+      "example_en": "He took the radio apart to repair it."
+    },
+    {
+      "word": "irritable",
+      "part_of_speech": "adj.",
+      "form_in_text": "irritable",
+      "definition_en": "easily annoyed",
+      "translation_fr": "irritable, de mauvaise humeur",
+      "example_en": "I get irritable when I'm hungry."
+    },
+    {
+      "word": "work out",
+      "part_of_speech": "v.",
+      "form_in_text": "worked out",
+      "definition_en": "to find a solution to a problem",
+      "translation_fr": "trouver, mettre au point",
+      "example_en": "We worked out a plan together."
+    },
+    {
+      "word": "housework",
+      "part_of_speech": "n.",
+      "form_in_text": "housework",
+      "definition_en": "cleaning and other jobs at home",
+      "translation_fr": "tâches ménagères",
+      "example_en": "I do the housework on Saturdays."
+    },
+    {
+      "word": "washing-up",
+      "part_of_speech": "n.",
+      "form_in_text": "washing-up",
+      "definition_en": "washing the dishes after a meal",
+      "translation_fr": "vaisselle",
+      "example_en": "It's your turn to do the washing-up.",
+      "variant_us": "the dishes",
+      "variant_uk": "the washing-up"
+    },
+    {
+      "word": "take turns",
+      "part_of_speech": "v.",
+      "form_in_text": "take turns",
+      "definition_en": "to do something one after the other",
+      "translation_fr": "faire chacun son tour",
+      "example_en": "The children take turns on the swing."
+    },
+    {
+      "word": "make up",
+      "part_of_speech": "v.",
+      "form_in_text": "make up",
+      "definition_en": "to become friends again after an argument",
+      "translation_fr": "se réconcilier",
+      "example_en": "They argued but they made up quickly."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever shared a home with someone? How was it?",
+    "Which jobs at home do you sort out, and which do you give away to others? Use phrasal verbs.",
+    "Describe your ideal shared flat.",
+    "Should couples share the housework equally? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "After two years together, Tom and Yasmin decided to move in together."
+    },
+    {
+      "index": 2,
+      "text": "Finding a flat was the easy part."
+    },
+    {
+      "index": 3,
+      "text": "Sharing it was harder."
+    },
+    {
+      "index": 4,
+      "text": "On the first weekend, they had to sort out two kitchens' worth of plates and cups."
+    },
+    {
+      "index": 5,
+      "text": "Tom wanted to keep everything, but Yasmin persuaded him to give some of it away."
+    },
+    {
+      "index": 6,
+      "text": "Then they had to put together a huge wardrobe."
+    },
+    {
+      "index": 7,
+      "text": "The instructions were confusing, and twice they had to take it apart and start again."
+    },
+    {
+      "index": 8,
+      "text": "By Sunday evening, they were tired and a little irritable."
+    },
+    {
+      "index": 9,
+      "text": "Tom suggested ordering pizza, and they sat on the floor among the boxes."
+    },
+    {
+      "index": 10,
+      "text": "Over the following weeks, they worked out a system for the housework: Yasmin cooks, Tom does the washing-up, and they take turns to clean the bathroom."
+    },
+    {
+      "index": 11,
+      "text": "'We still argue about the heating,' Yasmin says, 'but we always make up before bed.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

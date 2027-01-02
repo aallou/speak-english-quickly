@@ -1,0 +1,221 @@
+{
+  "level": "B1",
+  "module": 5,
+  "module_title_fr": "Argent et achats",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m05-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Made by hand",
+  "theme_fr": "Consommer local et artisanal",
+  "passage": {
+    "title": "Made by hand",
+    "text": "In a small street near the old harbour, there is a workshop where leather bags are made by hand. It belongs to Ana, who learnt the craft from her grandfather. Every bag is designed in the workshop and cut from local leather. The pieces are sewn together slowly, with strong thread, and each bag is finished with a small metal badge. Ana's bags are not cheap, but they last for decades. 'Most bags today are produced in huge factories and thrown away after a year or two,' she says. 'Mine are repaired for free if something breaks.' Her customers are often tourists, but more and more local people come too. They want to buy fewer things, but better ones. Ana is proud that her shop supports the neighbourhood. 'When you buy here,' she smiles, 'you know who made your bag.'",
+    "word_count": 140
+  },
+  "grammar": {
+    "title_fr": "Le passif au présent",
+    "explanation_fr": "Le passif met l'accent sur l'action ou l'objet, pas sur la personne qui agit. Au présent, il se forme avec am, is ou are + participe passé. Si on veut préciser qui fait l'action, on ajoute by.",
+    "examples_en": [
+      "Leather bags are made by hand.",
+      "Every bag is designed in the workshop.",
+      "Mine are repaired for free if something breaks."
+    ],
+    "tip_fr": "On utilise souvent le passif pour décrire un processus de fabrication : it is cut, then it is sewn, then it is finished."
+  },
+  "vocabulary": [
+    {
+      "word": "harbour",
+      "part_of_speech": "n.",
+      "form_in_text": "harbour",
+      "definition_en": "a place where boats stay safely",
+      "translation_fr": "port",
+      "example_en": "The fishing boats are in the harbour.",
+      "variant_us": "harbor",
+      "variant_uk": "harbour"
+    },
+    {
+      "word": "workshop",
+      "part_of_speech": "n.",
+      "form_in_text": "workshop",
+      "definition_en": "a room where things are made or repaired",
+      "translation_fr": "atelier",
+      "example_en": "My uncle has a workshop in his garage."
+    },
+    {
+      "word": "leather",
+      "part_of_speech": "n.",
+      "form_in_text": "leather",
+      "definition_en": "material made from animal skin",
+      "translation_fr": "cuir",
+      "example_en": "I'd like a leather jacket."
+    },
+    {
+      "word": "by hand",
+      "part_of_speech": "expr.",
+      "form_in_text": "by hand",
+      "definition_en": "made by a person, not a machine",
+      "translation_fr": "à la main",
+      "example_en": "This cake was made by hand."
+    },
+    {
+      "word": "belong to",
+      "part_of_speech": "v.",
+      "form_in_text": "belongs to",
+      "definition_en": "to be owned by someone",
+      "translation_fr": "appartenir à",
+      "example_en": "This house belongs to my parents."
+    },
+    {
+      "word": "craft",
+      "part_of_speech": "n.",
+      "form_in_text": "craft",
+      "definition_en": "a skill of making things with your hands",
+      "translation_fr": "métier artisanal, savoir-faire",
+      "example_en": "Pottery is a traditional craft."
+    },
+    {
+      "word": "design",
+      "part_of_speech": "v.",
+      "form_in_text": "designed",
+      "definition_en": "to plan how something will look",
+      "translation_fr": "concevoir, dessiner",
+      "example_en": "She designs her own clothes."
+    },
+    {
+      "word": "sew",
+      "part_of_speech": "v.",
+      "form_in_text": "sewn",
+      "definition_en": "to join pieces of material with a needle and thread",
+      "translation_fr": "coudre",
+      "example_en": "Can you sew this button back on?"
+    },
+    {
+      "word": "last",
+      "part_of_speech": "v.",
+      "form_in_text": "last",
+      "definition_en": "to continue to be good or to exist",
+      "translation_fr": "durer",
+      "example_en": "Good shoes last for years."
+    },
+    {
+      "word": "factory",
+      "part_of_speech": "n.",
+      "form_in_text": "factories",
+      "definition_en": "a building where products are made by machines",
+      "translation_fr": "usine",
+      "example_en": "He works in a car factory."
+    },
+    {
+      "word": "throw away",
+      "part_of_speech": "v.",
+      "form_in_text": "thrown away",
+      "definition_en": "to put something in the rubbish",
+      "translation_fr": "jeter",
+      "example_en": "Don't throw away that box, I need it."
+    },
+    {
+      "word": "repair",
+      "part_of_speech": "v.",
+      "form_in_text": "repaired",
+      "definition_en": "to fix something that is broken",
+      "translation_fr": "réparer",
+      "example_en": "They repaired my bike in an hour."
+    },
+    {
+      "word": "customer",
+      "part_of_speech": "n.",
+      "form_in_text": "customers",
+      "definition_en": "a person who buys from a shop",
+      "translation_fr": "client",
+      "example_en": "The shop has many regular customers."
+    },
+    {
+      "word": "proud",
+      "part_of_speech": "adj.",
+      "form_in_text": "proud",
+      "definition_en": "happy about something good you have done",
+      "translation_fr": "fier",
+      "example_en": "She's proud of her work."
+    },
+    {
+      "word": "support",
+      "part_of_speech": "v.",
+      "form_in_text": "supports",
+      "definition_en": "to help someone or something",
+      "translation_fr": "soutenir",
+      "example_en": "We support the local football team."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you own something that was made by hand? Tell me about it.",
+    "Explain how your favourite food is made. Use the passive.",
+    "Describe a small shop that you like in your town.",
+    "Should we buy fewer things of better quality? Why or why not?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "In a small street near the old harbour, there is a workshop where leather bags are made by hand."
+    },
+    {
+      "index": 2,
+      "text": "It belongs to Ana, who learnt the craft from her grandfather."
+    },
+    {
+      "index": 3,
+      "text": "Every bag is designed in the workshop and cut from local leather."
+    },
+    {
+      "index": 4,
+      "text": "The pieces are sewn together slowly, with strong thread, and each bag is finished with a small metal badge."
+    },
+    {
+      "index": 5,
+      "text": "Ana's bags are not cheap, but they last for decades."
+    },
+    {
+      "index": 6,
+      "text": "'Most bags today are produced in huge factories and thrown away after a year or two,' she says."
+    },
+    {
+      "index": 7,
+      "text": "'Mine are repaired for free if something breaks.'"
+    },
+    {
+      "index": 8,
+      "text": "Her customers are often tourists, but more and more local people come too."
+    },
+    {
+      "index": 9,
+      "text": "They want to buy fewer things, but better ones."
+    },
+    {
+      "index": 10,
+      "text": "Ana is proud that her shop supports the neighbourhood."
+    },
+    {
+      "index": 11,
+      "text": "'When you buy here,' she smiles, 'you know who made your bag.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

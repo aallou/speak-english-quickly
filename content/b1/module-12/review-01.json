@@ -1,0 +1,227 @@
+{
+  "level": "B1",
+  "module": 12,
+  "module_title_fr": "Projets et avenir",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m12-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "A letter to the future",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "A letter to the future",
+    "text": "On my thirtieth birthday, I decided to write a letter to myself, to be opened in ten years. I sat alone at the kitchen table and tried to imagine my future. 'This time in ten years, I'll be living by the sea,' I wrote. 'I'll probably be working less and travelling more.' I also made some promises: 'I'll visit my grandmother more often, and I'll call my parents every Sunday from now on.' Then I wrote about the things I wished were different. I wish I had more free time, and I wish I could speak Italian. If only I weren't so busy! Lately, I've felt a little stuck, so I added a final line: 'That's it. I'll act instead of just hoping.' I sealed the envelope and put it in an old photo album. I still wonder what I'll think when I read it.",
+    "word_count": 145
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "alone",
+      "from_unit": 2
+    },
+    {
+      "word": "imagine",
+      "from_unit": 1
+    },
+    {
+      "word": "future",
+      "from_unit": 1
+    },
+    {
+      "word": "probably",
+      "from_unit": 1
+    },
+    {
+      "word": "travel",
+      "from_unit": 1
+    },
+    {
+      "word": "visit",
+      "from_unit": 2
+    },
+    {
+      "word": "call",
+      "from_unit": 1
+    },
+    {
+      "word": "from now on",
+      "from_unit": 2
+    },
+    {
+      "word": "wish",
+      "from_unit": 3
+    },
+    {
+      "word": "free time",
+      "from_unit": 3
+    },
+    {
+      "word": "if only",
+      "from_unit": 3
+    },
+    {
+      "word": "busy",
+      "from_unit": 2
+    },
+    {
+      "word": "lately",
+      "from_unit": 3
+    },
+    {
+      "word": "stuck",
+      "from_unit": 3
+    },
+    {
+      "word": "add",
+      "from_unit": 1
+    },
+    {
+      "word": "that's it",
+      "from_unit": 2
+    },
+    {
+      "word": "act",
+      "from_unit": 3
+    },
+    {
+      "word": "hope",
+      "from_unit": 1
+    },
+    {
+      "word": "seal",
+      "from_unit": 1
+    },
+    {
+      "word": "envelope",
+      "from_unit": 1
+    },
+    {
+      "word": "photo album",
+      "from_unit": 2
+    },
+    {
+      "word": "still",
+      "from_unit": 1
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Le futur continu",
+      "items": [
+        {
+          "sentence": "This time next year, I ___ (live) by the sea.",
+          "answer": "will be living"
+        },
+        {
+          "sentence": "At eight tomorrow, we ___ (have) dinner.",
+          "answer": "will be having"
+        }
+      ]
+    },
+    {
+      "point": "Will pour promesses et offres",
+      "items": [
+        {
+          "sentence": "It's cold. ___ I close the window?",
+          "answer": "Shall"
+        },
+        {
+          "sentence": "I promise I ___ (call) you tonight.",
+          "answer": "will call"
+        }
+      ]
+    },
+    {
+      "point": "Wish + prétérit",
+      "items": [
+        {
+          "sentence": "I wish I ___ (have) more free time.",
+          "answer": "had"
+        },
+        {
+          "sentence": "I wish I ___ speak Italian. (capacité)",
+          "answer": "could"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about your plans and wishes for the future. Use at least three words from this module.",
+    "What will you be doing in five years? Make two promises to yourself.",
+    "Describe the life you wish you had.",
+    "Is it better to plan your future or live day by day? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "On my thirtieth birthday, I decided to write a letter to myself, to be opened in ten years."
+    },
+    {
+      "index": 2,
+      "text": "I sat alone at the kitchen table and tried to imagine my future."
+    },
+    {
+      "index": 3,
+      "text": "'This time in ten years, I'll be living by the sea,' I wrote."
+    },
+    {
+      "index": 4,
+      "text": "'I'll probably be working less and travelling more.'"
+    },
+    {
+      "index": 5,
+      "text": "I also made some promises: 'I'll visit my grandmother more often, and I'll call my parents every Sunday from now on.'"
+    },
+    {
+      "index": 6,
+      "text": "Then I wrote about the things I wished were different."
+    },
+    {
+      "index": 7,
+      "text": "I wish I had more free time, and I wish I could speak Italian."
+    },
+    {
+      "index": 8,
+      "text": "If only I weren't so busy!"
+    },
+    {
+      "index": 9,
+      "text": "Lately, I've felt a little stuck, so I added a final line: 'That's it."
+    },
+    {
+      "index": 10,
+      "text": "I'll act instead of just hoping.'"
+    },
+    {
+      "index": 11,
+      "text": "I sealed the envelope and put it in an old photo album."
+    },
+    {
+      "index": 12,
+      "text": "I still wonder what I'll think when I read it."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

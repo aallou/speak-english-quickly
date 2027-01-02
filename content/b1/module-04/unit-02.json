@@ -1,0 +1,219 @@
+{
+  "level": "B1",
+  "module": 4,
+  "module_title_fr": "Santé et bien-être",
+  "schema_version": 1,
+  "status": "published",
+  "id": "b1-m04-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Too much screen time",
+  "theme_fr": "Trouver l'équilibre avec les écrans",
+  "passage": {
+    "title": "Too much screen time",
+    "text": "Daniel enjoys playing video games, and for a long time he didn't see a problem. But last month, his phone told him that he spent six hours a day looking at screens. He couldn't believe it. He decided to change his habits, but he didn't want to stop completely. First, he tried to keep his phone in another room at night. It was strange at first, and he kept checking the table out of habit. Then he started reading paper books again, something he had avoided doing since school. He also agreed to go hiking with his brother every Sunday. After three weeks, he noticed that he felt calmer and less tired. He still plays games, but he has learnt to stop after an hour. 'I miss having my phone everywhere,' he admits, 'but I don't miss feeling nervous all the time.'",
+    "word_count": 142
+  },
+  "grammar": {
+    "title_fr": "Verbe + -ing ou verbe + to",
+    "explanation_fr": "Après certains verbes, le deuxième verbe prend -ing (enjoy, avoid, keep, miss, finish). Après d'autres, il prend to + base verbale (decide, want, agree, learn, try). Il faut apprendre ces verbes par cœur, en petites listes.",
+    "examples_en": [
+      "Daniel enjoys playing video games.",
+      "He decided to change his habits.",
+      "He kept checking the table out of habit."
+    ],
+    "tip_fr": "Astuce : les verbes de goût ou d'habitude (enjoy, mind, keep, miss) vont souvent avec -ing ; les verbes de décision ou de projet (decide, plan, hope, want) avec to."
+  },
+  "vocabulary": [
+    {
+      "word": "screen",
+      "part_of_speech": "n.",
+      "form_in_text": "screens",
+      "definition_en": "the flat surface of a phone, computer or TV",
+      "translation_fr": "écran",
+      "example_en": "I use screens all day at work."
+    },
+    {
+      "word": "enjoy",
+      "part_of_speech": "v.",
+      "form_in_text": "enjoys",
+      "definition_en": "to like doing something",
+      "translation_fr": "aimer, apprécier",
+      "example_en": "We enjoy cooking together."
+    },
+    {
+      "word": "believe",
+      "part_of_speech": "v.",
+      "form_in_text": "believe",
+      "definition_en": "to think that something is true",
+      "translation_fr": "croire",
+      "example_en": "I can't believe it's already December."
+    },
+    {
+      "word": "habit",
+      "part_of_speech": "n.",
+      "form_in_text": "habits",
+      "definition_en": "something you do often, without thinking",
+      "translation_fr": "habitude",
+      "example_en": "Drinking water in the morning is a good habit."
+    },
+    {
+      "word": "completely",
+      "part_of_speech": "adv.",
+      "form_in_text": "completely",
+      "definition_en": "totally",
+      "translation_fr": "complètement",
+      "example_en": "I completely forgot your birthday."
+    },
+    {
+      "word": "keep doing",
+      "part_of_speech": "v.",
+      "form_in_text": "kept checking",
+      "definition_en": "to continue doing something again and again",
+      "translation_fr": "continuer à, ne pas arrêter de",
+      "example_en": "She kept asking the same question."
+    },
+    {
+      "word": "out of habit",
+      "part_of_speech": "expr.",
+      "form_in_text": "out of habit",
+      "definition_en": "because you always do it",
+      "translation_fr": "par habitude",
+      "example_en": "I still buy two coffees out of habit."
+    },
+    {
+      "word": "avoid",
+      "part_of_speech": "v.",
+      "form_in_text": "avoided",
+      "definition_en": "to stay away from something",
+      "translation_fr": "éviter",
+      "example_en": "He avoids driving in the city."
+    },
+    {
+      "word": "agree",
+      "part_of_speech": "v.",
+      "form_in_text": "agreed",
+      "definition_en": "to say yes to a plan or idea",
+      "translation_fr": "accepter, être d'accord",
+      "example_en": "They agreed to meet on Friday."
+    },
+    {
+      "word": "go hiking",
+      "part_of_speech": "v.",
+      "form_in_text": "go hiking",
+      "definition_en": "to walk for a long time in nature",
+      "translation_fr": "faire de la randonnée",
+      "example_en": "We go hiking in the mountains every summer."
+    },
+    {
+      "word": "notice",
+      "part_of_speech": "v.",
+      "form_in_text": "noticed",
+      "definition_en": "to see or become aware of something",
+      "translation_fr": "remarquer",
+      "example_en": "Did you notice her new haircut?"
+    },
+    {
+      "word": "calm",
+      "part_of_speech": "adj.",
+      "form_in_text": "calmer",
+      "definition_en": "relaxed, not nervous",
+      "translation_fr": "calme",
+      "example_en": "The sea was calm this morning."
+    },
+    {
+      "word": "miss",
+      "part_of_speech": "v.",
+      "form_in_text": "miss",
+      "definition_en": "to feel sad because something is no longer there",
+      "translation_fr": "regretter, manquer",
+      "example_en": "I miss my old school friends."
+    },
+    {
+      "word": "admit",
+      "part_of_speech": "v.",
+      "form_in_text": "admits",
+      "definition_en": "to say that something is true, often unwillingly",
+      "translation_fr": "avouer, reconnaître",
+      "example_en": "He admitted that he was wrong."
+    },
+    {
+      "word": "nervous",
+      "part_of_speech": "adj.",
+      "form_in_text": "nervous",
+      "definition_en": "worried and a little afraid",
+      "translation_fr": "nerveux, anxieux",
+      "example_en": "I always feel nervous before an exam."
+    }
+  ],
+  "speaking_prompts": [
+    "How many hours a day do you spend looking at screens?",
+    "What do you enjoy doing in your free time, and what do you avoid doing?",
+    "Describe your evening routine.",
+    "Should schools limit phones for students? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Daniel enjoys playing video games, and for a long time he didn't see a problem."
+    },
+    {
+      "index": 2,
+      "text": "But last month, his phone told him that he spent six hours a day looking at screens."
+    },
+    {
+      "index": 3,
+      "text": "He couldn't believe it."
+    },
+    {
+      "index": 4,
+      "text": "He decided to change his habits, but he didn't want to stop completely."
+    },
+    {
+      "index": 5,
+      "text": "First, he tried to keep his phone in another room at night."
+    },
+    {
+      "index": 6,
+      "text": "It was strange at first, and he kept checking the table out of habit."
+    },
+    {
+      "index": 7,
+      "text": "Then he started reading paper books again, something he had avoided doing since school."
+    },
+    {
+      "index": 8,
+      "text": "He also agreed to go hiking with his brother every Sunday."
+    },
+    {
+      "index": 9,
+      "text": "After three weeks, he noticed that he felt calmer and less tired."
+    },
+    {
+      "index": 10,
+      "text": "He still plays games, but he has learnt to stop after an hour."
+    },
+    {
+      "index": 11,
+      "text": "'I miss having my phone everywhere,' he admits, 'but I don't miss feeling nervous all the time.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}
