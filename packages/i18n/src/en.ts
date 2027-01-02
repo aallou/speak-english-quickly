@@ -79,6 +79,7 @@ export const en: Record<keyof typeof fr, string> = {
   'catalog.comingSoon': 'Coming soon',
   'catalog.placementCta': 'Not sure of your level? Take the test.',
   'catalog.back': 'All levels',
+  'catalog.moduleLocked': 'Not activated',
   'catalog.module': 'Module {number}',
   'catalog.review': 'Review',
   'catalog.unit': 'Unit {number}',

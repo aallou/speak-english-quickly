@@ -34,6 +34,16 @@ test.describe('site public', () => {
   test('catalogue des niveaux', async ({ page }) => {
     await page.goto('/niveaux');
     await expect(page.getByRole('link', { name: /B1/ }).first()).toBeVisible();
+    // Sans code, aucun niveau n'est activé : tous sont grisés (B1 reste ouvert pour l'unité gratuite).
+    await expect(page.getByTestId('level-locked')).toHaveCount(6);
+    await expectAccessible(page);
+  });
+
+  test('page du niveau B1 : modules non activés grisés', async ({ page }) => {
+    await page.goto('/niveaux/B1');
+    // Sans code : le module 1 a son unité gratuite, les modules 2 et 3 sont grisés.
+    await expect(page.getByTestId('module-locked')).toHaveCount(2);
+    await expect(page.getByTestId('module-locked').first()).toContainText('Non activé');
     await expectAccessible(page);
   });
 

@@ -325,7 +325,8 @@ a {
   background: var(--color-white);
 }
 .unit.locked {
-  opacity: 0.6;
+  /* Unité verrouillée : texte atténué, sans opacité (contraste ≥ 4,5:1). */
+  color: var(--color-muted);
 }
 .unit-icon {
   width: 34px;
@@ -1113,4 +1114,23 @@ a {
     max-height: 100vh;
     overflow-y: auto;
   }
+}
+.level-locked,
+.module-locked {
+  /* Module non activé : fond grisé, textes atténués (sans opacité, pour garder le contraste). */
+  background: #ebe7df;
+  color: var(--color-muted);
+}
+.module-locked .module-title,
+.module-locked .unit-link,
+.module-locked b {
+  color: var(--color-muted);
+}
+.module-locked .chip {
+  background: var(--color-white);
+  color: var(--color-muted);
+}
+.level-locked .level-code,
+.level-locked b {
+  color: var(--color-muted);
 }

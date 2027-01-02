@@ -78,6 +78,7 @@ export const fr = {
   'catalog.comingSoon': 'Bientôt disponible',
   'catalog.placementCta': 'Pas sûr de votre niveau ? Faites le test.',
   'catalog.back': 'Tous les niveaux',
+  'catalog.moduleLocked': 'Non activé',
   'catalog.module': 'Module {number}',
   'catalog.review': 'Révision',
   'catalog.unit': 'Unité {number}',

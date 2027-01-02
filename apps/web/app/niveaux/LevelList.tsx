@@ -77,7 +77,11 @@ export function LevelList() {
             </>
           );
           return (
-            <li key={l.code} className={`card level-card ${l.recommended ? 'recommended' : ''}`}>
+            <li
+              key={l.code}
+              className={`card level-card ${l.recommended ? 'recommended' : ''} ${l.hasAccess ? '' : 'level-locked'}`}
+              data-testid={l.hasAccess ? undefined : 'level-locked'}
+            >
               {open ? (
                 <Link href={`/niveaux/${encodeURIComponent(l.code)}`} className="stack plain">
                   {body}
