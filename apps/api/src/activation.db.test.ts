@@ -1,5 +1,12 @@
 import { entitlementsResponseSchema, redeemResponseSchema } from '@speakloop/core';
-import { createCodeBatch, createDb, exportBatchCsv, importContent, type Db } from '@speakloop/db';
+import {
+  createCodeBatch,
+  createDb,
+  exportBatchCsv,
+  importContent,
+  revokeCodes,
+  type Db,
+} from '@speakloop/db';
 import { fileURLToPath } from 'node:url';
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
 import { buildApp } from './app';
@@ -111,8 +118,55 @@ describe.skipIf(!process.env.DATABASE_URL)("codes d'activation (base réelle)", 
     expect(again.json().error.code).toBe('activation_used');
 
     const csv = await exportBatchCsv(db, batch.batchId);
-    expect(csv.split('\n')[0]).toBe('code,offre,expire_le,utilise_le,utilise_par');
+    expect(csv.split('\n')[0]).toBe('code,offre,expire_le,utilise_le,utilise_par,revoque_le');
     expect(csv).toContain(`test-code-alice-${stamp}@exemple.fr`);
+  });
+
+  it('révoque des codes, avec ou sans retrait des accès déjà ouverts', async () => {
+    const { codes, batchId } = await createCodeBatch(db, {
+      offer: { name: `${offerName}-revoque`, levels: ['B1'] },
+      count: 4,
+    });
+    const [usedKept, usedRemoved, free, spare] = codes as [string, string, string, string];
+    const redeem = (headers: Record<string, string>, code: string) =>
+      app.inject({
+        method: 'POST',
+        url: '/v1/activation/redeem',
+        headers,
+        payload: { code },
+      });
+    const hasAccess = async (headers: Record<string, string>) =>
+      (await app.inject({ method: 'GET', url: '/v1/levels/B1', headers })).json().hasAccess;
+    const dan = await login('dan');
+    const eve = await login('eve');
+    expect((await redeem(dan, usedKept)).statusCode).toBe(200);
+    expect((await redeem(eve, usedRemoved)).statusCode).toBe(200);
+
+    // Sans retrait : le code libre est refusé, l'accès déjà ouvert reste.
+    expect(await revokeCodes(db, { codes: [usedKept, free], removeAccess: false })).toEqual({
+      revoked: 2,
+      accessRemoved: 0,
+    });
+    const refused = await redeem(dan, free);
+    expect(refused.statusCode).toBe(410);
+    expect(refused.json().error.code).toBe('activation_revoked');
+    expect(await hasAccess(dan)).toBe(true);
+
+    // Avec retrait : seul l'accès lié au code choisi est fermé.
+    expect(await revokeCodes(db, { codes: [usedRemoved], removeAccess: true })).toEqual({
+      revoked: 1,
+      accessRemoved: 1,
+    });
+    expect(await hasAccess(eve)).toBe(false);
+    expect(await hasAccess(dan)).toBe(true);
+
+    // Le lot entier : le dernier code libre, et l'accès gardé jusque-là.
+    expect(await revokeCodes(db, { batchId, removeAccess: true })).toEqual({
+      revoked: 1,
+      accessRemoved: 1,
+    });
+    expect((await redeem(eve, spare)).statusCode).toBe(410);
+    expect(await hasAccess(dan)).toBe(false);
   });
 
   it('refuse un code inconnu, expiré, ou sans connexion', async () => {

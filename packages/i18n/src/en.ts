@@ -198,6 +198,7 @@ export const en: Record<keyof typeof fr, string> = {
   'error.activation_unknown': "This code doesn't exist. Check each character.",
   'error.activation_used': 'This code has already been used.',
   'error.activation_expired': 'This code is no longer valid.',
+  'error.activation_revoked': 'This code has been deactivated.',
   'activate.title': 'Enter an activation code',
   'activate.intro':
     'The code is on your card or in the email you received after purchase. It can be used once.',

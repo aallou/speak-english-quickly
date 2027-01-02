@@ -1,9 +1,14 @@
 import {
+  activationStatus,
+  ADMIN_CODES_PAGE_SIZE,
+  adminCodesQuerySchema,
   adminPlacementQuestionSchema,
   createBatchBodySchema,
   DEFAULT_FLAGS,
   entitlementExpiry,
   grantBodySchema,
+  normalizeActivationCode,
+  revokeCodesBodySchema,
   setFlagBodySchema,
   updateUserBodySchema,
   type AdminFlags,
@@ -15,6 +20,7 @@ import {
   exportBatchCsv,
   levelCodeFromDb,
   levelCodeToDb,
+  revokeCodes,
   type Prisma,
   type Db,
 } from '@speakloop/db';
@@ -75,9 +81,21 @@ export const adminOpsRoutes: FastifyPluginAsync<{ db: Db }> = async (app, { db }
     const offers = await db.offer.findMany({ orderBy: { createdAt: 'desc' } });
     const stats = await db.activationCode.groupBy({
       by: ['offerId', 'batchId'],
-      _count: { _all: true, redeemedAt: true },
+      _count: { _all: true, redeemedAt: true, revokedAt: true },
       _min: { createdAt: true, expiresAt: true },
     });
+    const rights = await db.entitlement.findMany({
+      where: {
+        activationCodeId: { not: null },
+        OR: [{ expiresAt: null }, { expiresAt: { gt: new Date() } }],
+      },
+      select: { activationCode: { select: { batchId: true } } },
+    });
+    const activeAccess = new Map<string, number>();
+    for (const { activationCode } of rights) {
+      const id = activationCode!.batchId;
+      activeAccess.set(id, (activeAccess.get(id) ?? 0) + 1);
+    }
     return {
       offers: offers.map((o) => ({
         id: o.id,
@@ -92,6 +110,8 @@ export const adminOpsRoutes: FastifyPluginAsync<{ db: Db }> = async (app, { db }
             createdAt: s._min.createdAt!.toISOString(),
             total: s._count._all,
             redeemed: s._count.redeemedAt,
+            revoked: s._count.revokedAt,
+            activeAccess: activeAccess.get(s.batchId) ?? 0,
             expiresAt: s._min.expiresAt?.toISOString() ?? null,
           })),
       })),
@@ -124,6 +144,80 @@ export const adminOpsRoutes: FastifyPluginAsync<{ db: Db }> = async (app, { db }
         .send(csv);
     },
   );
+
+  /** Codes générés : état, et qui les a utilisés. Filtres combinables, 50 par page. */
+  app.get('/admin/codes', async (req, reply) => {
+    const query = parseBody(adminCodesQuerySchema, req.query, reply);
+    if (!query) return;
+    const now = new Date();
+    const inForce = { OR: [{ expiresAt: null }, { expiresAt: { gt: now } }] };
+    const and: Prisma.ActivationCodeWhereInput[] = [];
+    if (query.batchId) and.push({ batchId: query.batchId });
+    if (query.status === 'used') and.push({ redeemedAt: { not: null } });
+    if (query.status === 'revoked') and.push({ revokedAt: { not: null } });
+    if (query.status === 'available') and.push({ redeemedAt: null, revokedAt: null }, inForce);
+    if (query.status === 'expired')
+      and.push({ redeemedAt: null, revokedAt: null, expiresAt: { lte: now } });
+    if (query.q) {
+      const contains = { contains: query.q, mode: 'insensitive' } as const;
+      and.push({
+        OR: [
+          { code: { contains: normalizeActivationCode(query.q) } },
+          { user: { OR: [{ email: contains }, { name: contains }] } },
+        ],
+      });
+    }
+    const where = { AND: and };
+    const [total, rows] = await Promise.all([
+      db.activationCode.count({ where }),
+      db.activationCode.findMany({
+        where,
+        include: {
+          offer: true,
+          user: { select: { id: true, email: true, name: true } },
+          entitlement: { select: { expiresAt: true } },
+        },
+        orderBy: [{ createdAt: 'desc' }, { code: 'asc' }],
+        skip: (query.page - 1) * ADMIN_CODES_PAGE_SIZE,
+        take: ADMIN_CODES_PAGE_SIZE,
+      }),
+    ]);
+    return {
+      total,
+      codes: rows.map((r) => ({
+        code: r.code,
+        batchId: r.batchId,
+        offerName: r.offer.name,
+        levels: r.offer.levelCodes.map(levelCodeFromDb),
+        status: activationStatus(r, now),
+        createdAt: r.createdAt.toISOString(),
+        expiresAt: r.expiresAt?.toISOString() ?? null,
+        redeemedAt: r.redeemedAt?.toISOString() ?? null,
+        revokedAt: r.revokedAt?.toISOString() ?? null,
+        user: r.user,
+        accessActive:
+          !!r.entitlement && (!r.entitlement.expiresAt || r.entitlement.expiresAt > now),
+      })),
+    };
+  });
+
+  /** Révoque une sélection de codes ou un lot, avec ou sans retrait des accès déjà ouverts. */
+  app.post('/admin/codes/revoke', async (req, reply) => {
+    const body = parseBody(revokeCodesBodySchema, req.body, reply);
+    if (!body) return;
+    const result = await revokeCodes(db, body);
+    req.log.info(
+      {
+        admin: req.user!.id,
+        batchId: body.batchId,
+        codes: body.codes?.length,
+        removeAccess: body.removeAccess,
+        ...result,
+      },
+      'codes révoqués',
+    );
+    return result;
+  });
 
   // ─── Utilisateurs ─────────────────────────────────────────
 
@@ -176,6 +270,7 @@ export const adminOpsRoutes: FastifyPluginAsync<{ db: Db }> = async (app, { db }
       offerName: e.offer.name,
       levels: e.offer.levelCodes.map(levelCodeFromDb),
       source: e.source,
+      code: e.activationCodeId,
       grantedAt: e.grantedAt.toISOString(),
       expiresAt: e.expiresAt?.toISOString() ?? null,
       active: !e.expiresAt || e.expiresAt > now,

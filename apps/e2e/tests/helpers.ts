@@ -14,12 +14,17 @@ export function state(): { codes: string[]; admin: string } {
 export const uniqueEmail = (tag: string) =>
   `e2e-${tag}-${Date.now()}-${Math.random().toString(36).slice(2, 6)}@exemple.test`;
 
-/** Dernier code de connexion reçu par cette adresse, lu dans Mailpit. */
-async function loginCode(email: string): Promise<string> {
+/** Emails reçus par cette adresse, du plus récent au plus ancien, lus dans Mailpit. */
+async function inbox(email: string): Promise<{ Snippet: string }[]> {
+  const res = await fetch(`${MAILPIT}/api/v1/search?query=${encodeURIComponent(`to:${email}`)}`);
+  return ((await res.json()) as { messages: { Snippet: string }[] }).messages;
+}
+
+/** Code de connexion reçu après les `already` emails déjà présents (compte déjà connecté une fois). */
+async function loginCode(email: string, already: number): Promise<string> {
   for (let i = 0; i < 30; i++) {
-    const res = await fetch(`${MAILPIT}/api/v1/search?query=${encodeURIComponent(`to:${email}`)}`);
-    const data = (await res.json()) as { messages: { Snippet: string }[] };
-    const code = data.messages[0]?.Snippet.match(/\b\d{6}\b/)?.[0];
+    const messages = await inbox(email);
+    const code = messages.length > already && messages[0]?.Snippet.match(/\b\d{6}\b/)?.[0];
     if (code) return code;
     await new Promise((r) => setTimeout(r, 300));
   }
@@ -30,8 +35,9 @@ async function loginCode(email: string): Promise<string> {
 export async function signIn(page: Page, email: string, path = '/connexion') {
   await page.goto(path);
   await page.getByLabel(/e-?mail/i).fill(email);
+  const already = (await inbox(email)).length;
   await page.locator('button[type=submit]').click();
-  const code = await loginCode(email);
+  const code = await loginCode(email, already);
   await page.locator('input[inputmode=numeric]').fill(code);
   await page.locator('button[type=submit]').click();
   await page.waitForURL((u) => !u.pathname.startsWith('/connexion'));
