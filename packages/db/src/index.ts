@@ -5,6 +5,7 @@ export { importContent, type ImportReport } from './import/import-content';
 export {
   createCodeBatch,
   exportBatchCsv,
+  revokeCodes,
   type CodeBatch,
   type CodeBatchInput,
 } from './codes/codes';

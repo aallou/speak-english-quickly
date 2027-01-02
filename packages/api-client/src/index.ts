@@ -1,4 +1,5 @@
 import {
+  adminCodesSchema,
   adminContentSchema,
   adminFlagsSchema,
   adminOffersSchema,
@@ -7,13 +8,16 @@ import {
   adminUserDetailSchema,
   adminUsersSchema,
   createBatchResponseSchema,
+  revokeCodesResponseSchema,
   unitFileSchema,
+  type AdminCodesQuery,
   type AdminContent,
   type AdminFlags,
   type AdminOffers,
   type AdminPlacementQuestion,
   type CreateBatchBody,
   type LevelCode,
+  type RevokeCodesBody,
   type TimingsBody,
   type UnitFile,
   activityPingResponseSchema,
@@ -150,6 +154,13 @@ function adminClient(request: RequestFn) {
     offers: (): Promise<AdminOffers> => request('GET', '/v1/admin/offers', adminOffersSchema),
     createBatch: (body: CreateBatchBody) =>
       request('POST', '/v1/admin/code-batches', createBatchResponseSchema, body),
+    codes: (query: AdminCodesQuery) => {
+      const params = new URLSearchParams();
+      for (const [k, v] of Object.entries(query)) if (v) params.set(k, String(v));
+      return request('GET', `/v1/admin/codes?${params}`, adminCodesSchema);
+    },
+    revokeCodes: (body: RevokeCodesBody) =>
+      request('POST', '/v1/admin/codes/revoke', revokeCodesResponseSchema, body),
 
     users: (q: string) =>
       request('GET', `/v1/admin/users?q=${encodeURIComponent(q)}`, adminUsersSchema),
