@@ -31,6 +31,7 @@ export const authPlugin = fp<{ db: Db }>(async (app, { db }) => {
       include: { user: true },
     });
     if (!session || session.revokedAt || session.expiresAt <= new Date()) return;
+    if (session.user.blockedAt) return;
     req.user = session.user;
     req.sessionId = session.id;
   });
@@ -39,4 +40,10 @@ export const authPlugin = fp<{ db: Db }>(async (app, { db }) => {
 /** À placer en preHandler des routes qui exigent une connexion. */
 export async function requireUser(req: FastifyRequest, reply: FastifyReply) {
   if (!req.user) return sendError(reply, 401, 'unauthorized', 'Connexion requise');
+}
+
+/** Routes du back-office : connexion et rôle admin requis. */
+export async function requireAdmin(req: FastifyRequest, reply: FastifyReply) {
+  if (!req.user) return sendError(reply, 401, 'unauthorized', 'Connexion requise');
+  if (req.user.role !== 'admin') return sendError(reply, 403, 'forbidden', 'Accès réservé');
 }

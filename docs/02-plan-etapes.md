@@ -60,7 +60,7 @@ Démo : reprendre là où on s'était arrêté sur un autre navigateur. (2 jours
 Offres, droits, saisie de code, protection du contenu payant, unités gratuites, ordre libre ou imposé selon le paramètre.
 Démo : débloquer B1 avec un code. (1 à 2 jours)
 
-**Étape 14. Back-office**
+**Étape 14. Back-office** *(livrée et fusionnée le 02/01/2027)*
 Édition des niveaux, modules, unités, vocabulaire, questions et de la banque du test ; téléversement des audios et des horodatages ; brouillon et publication ; génération et export des codes ; gestion des utilisateurs ; écran des paramètres activables.
 Démo : créer une unité de bout en bout sans toucher au code. (4 à 5 jours)
 

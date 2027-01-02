@@ -53,14 +53,17 @@ export const unitRoutes: FastifyPluginAsync<{ db: Db; storage?: Storage }> = asy
         speakingPrompts: { orderBy: { order: 'asc' } },
       },
     });
-    if (!unit) {
+    // Brouillon : invisible, sauf pour un admin qui le prévisualise.
+    if (!unit || (unit.status !== 'published' && req.user?.role !== 'admin')) {
       void sendError(reply, 404, 'not_found', 'Unité inconnue');
       return null;
     }
     const level = levelCodeFromDb(unit.module.level.code);
     const ctx = await learnerContext(db, req.user?.id);
     const { flags, statuses } = await levelStatuses(db, level, unit.module.levelId, ctx);
-    const status = statuses.get(unit.id)!;
+    // Un admin prévisualise toute unité, même verrouillée pour un apprenant.
+    const raw = statuses.get(unit.id)!;
+    const status = req.user?.role === 'admin' && raw.startsWith('locked') ? 'available' : raw;
     if (status === 'locked_access' || status === 'locked_order') {
       void sendError(reply, 403, 'unit_locked', 'Unité verrouillée', { status });
       return null;

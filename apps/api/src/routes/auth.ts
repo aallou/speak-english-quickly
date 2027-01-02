@@ -138,6 +138,8 @@ export const authRoutes: FastifyPluginAsync<AuthDeps> = async (app, { db, mailer
       return sendError(reply, 400, 'code_expired', 'Ce code a déjà été utilisé.');
 
     const existing = await db.user.findUnique({ where: { email: body.email } });
+    if (existing?.blockedAt)
+      return sendError(reply, 403, 'account_blocked', 'Ce compte est bloqué. Contactez-nous.');
     const user =
       existing ??
       (await db.user.create({

@@ -5,7 +5,7 @@ import {
   unitFileSchema,
   type PlacementFile,
   type UnitFile,
-} from './content-schema';
+} from '@speakloop/core';
 
 export interface ContentBundle {
   units: UnitFile[];

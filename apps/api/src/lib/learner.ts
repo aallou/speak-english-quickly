@@ -30,6 +30,14 @@ export async function learnerContext(db: Db, userId: string | undefined) {
 }
 export type LearnerContext = Awaited<ReturnType<typeof learnerContext>>;
 
+/**
+ * Unités visibles : publiées seulement (F-65). Un admin voit aussi les brouillons,
+ * pour les prévisualiser dans l'application telle que les apprenants la verront.
+ */
+export function visibleUnits(ctx: Pick<LearnerContext, 'user'>): { status?: 'published' } {
+  return ctx.user?.role === 'admin' ? {} : { status: 'published' };
+}
+
 /** Statuts de toutes les unités d'un niveau, avec les flags de ce niveau. */
 export async function levelStatuses(
   db: Db,
@@ -40,7 +48,7 @@ export async function levelStatuses(
 ): Promise<{ flags: FeatureFlags; statuses: Map<string, UnitStatus> }> {
   const flags = resolveFlags(ctx.flagRows, levelCode);
   const units = await db.unit.findMany({
-    where: { module: { levelId: dbLevelId } },
+    where: { module: { levelId: dbLevelId }, ...visibleUnits(ctx) },
     select: { id: true, number: true, module: { select: { number: true } } },
   });
   const refs: UnitForStatus[] = units.map((u) => ({

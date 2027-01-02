@@ -12,7 +12,7 @@
 5. [Production chez Scaleway](#5-production-chez-scaleway)
 6. [Données](#6-données)
 7. [API](#7-api)
-8. [Audio, accents et stockage](#8-audio-accents-et-stockage) ; 8 bis. [Progression et tableau de bord](#8-bis-progression-et-tableau-de-bord) ; 8 ter. [Codes d'activation et droits](#8-ter-codes-dactivation-et-droits)
+8. [Audio, accents et stockage](#8-audio-accents-et-stockage) ; 8 bis. [Progression et tableau de bord](#8-bis-progression-et-tableau-de-bord) ; 8 ter. [Codes d'activation et droits](#8-ter-codes-dactivation-et-droits) ; 8 quater. [Back-office](#8-quater-back-office)
 9. [Connexion sans mot de passe](#9-connexion-sans-mot-de-passe)
 10. [Fabrication du contenu](#10-fabrication-du-contenu)
 11. [Qualité, CI et déploiement](#11-qualité-ci-et-déploiement)
@@ -133,6 +133,7 @@ Arrêter les services : `pnpm infra:down` (les données restent dans les volumes
 | `pnpm --filter @speakloop/db exec prisma studio` | Explorer la base dans le navigateur |
 | `pnpm --filter @speakloop/db migrate:dev --name <nom>` | Créer une migration après un changement du schéma |
 | `python scripts/audio/generate_kokoro.py` puis `pnpm db:import` | Générer les audios manquants (Mac, `.venv-audio`) et les envoyer dans le stockage |
+| `pnpm admin:grant prenom@exemple.fr` | Donne le rôle admin à un compte (le premier admin ne peut pas être nommé depuis le back-office) |
 | `pnpm codes:create --levels B1 --count 20 --days 365 [--expires 2027-12-31] [--out codes.csv]` | Créer une offre et un lot de codes d'activation, exportés en CSV (en attendant le back-office) |
 
 Les tests d'intégration de la base (`*.db.test.ts`) ne tournent que si `DATABASE_URL` est défini.
@@ -257,6 +258,29 @@ Une **offre** (`offers`) donne accès à un ou plusieurs niveaux, pour une duré
 - **Création des codes** : `createCodeBatch` et `exportBatchCsv` (`packages/db/src/codes`), utilisés par `pnpm codes:create` et, à l'étape 14, par le back-office.
 - **Web** : `/activer` (lien « Débloquer ce niveau avec un code » sur un niveau verrouillé, et depuis Mon compte, qui liste les accès). Un visiteur non connecté passe par la connexion puis revient sur `/activer` (`/connexion?suite=`, chemins internes seulement).
 
+## 8 quater. Back-office
+
+Écrans sous `/admin` (web, en français), réservés aux comptes `role = admin`. L'API le vérifie à chaque requête (`requireAdmin`) ; le web ne fait qu'afficher « Accès réservé ». Le premier admin se nomme avec `pnpm admin:grant <email>`, les suivants depuis l'écran Utilisateurs.
+
+| Écran | Routes | Rôle |
+|---|---|---|
+| Contenu | `GET /v1/admin/content`, `PATCH /v1/admin/modules/:id` | Niveaux → modules → unités, statut et état des audios |
+| Éditeur d'unité | `GET`, `PUT /v1/admin/units/:slug`, `POST /v1/admin/units` | Texte et phrases, vocabulaire, grammaire, révision, questions orales, JSON brut |
+| Audio | `POST` et `GET /v1/admin/units/:slug/audio/:accent`, `PUT /v1/admin/units/:slug/timings/:accent` | Téléversement d'un fichier par accent (40 Mo au plus), écoute, horodatage des phrases |
+| Publication | `POST /v1/admin/units/:slug/publish` et `/unpublish` | Brouillon ou publiée (F-65) |
+| Test de positionnement | `GET /v1/admin/placement-questions`, `PUT /v1/admin/placement-questions/:id` | Banque de questions, par niveau, activer ou désactiver |
+| Codes | `GET /v1/admin/offers`, `POST /v1/admin/code-batches`, `GET /v1/admin/code-batches/:id/csv` | Offres, lots, utilisation, export CSV |
+| Utilisateurs | `GET /v1/admin/users?q=`, `GET`, `PATCH /v1/admin/users/:id`, `POST /v1/admin/users/:id/entitlements`, `DELETE /v1/admin/entitlements/:id` | Recherche, accès accordés à la main (source `manual`) ou retirés (ils expirent, l'historique reste), blocage, rôle |
+| Paramètres | `GET`, `PUT /v1/admin/flags` | Les réglages du §6.1, pour tous les niveaux ou un seul, sans redéployer ; `null` revient à la valeur héritée |
+
+**Un seul format d'unité.** L'éditeur travaille sur l'unité au format des fichiers de `content/` : le schéma (`unitFileSchema`, déplacé dans `packages/core/src/content.ts`) et ses règles (15 mots présents dans le texte, etc.) sont les mêmes que pour l'import. `exportUnit` relit une unité de la base dans ce format, `saveUnit` l'enregistre avec le code de l'import. L'onglet JSON permet de coller ou de télécharger le fichier : une unité faite dans le back-office peut être versionnée dans `content/`.
+
+**Brouillon et publication.** Les apprenants ne voient que les unités publiées (`visibleUnits`, dans `apps/api/src/lib/learner.ts`) : catalogue, tableau de bord et page unité. Un admin voit aussi les brouillons, même verrouillés, pour les prévisualiser dans l'application. Publier exige un audio par accent, sa durée et l'horodatage de chaque phrase (`publishIssues`, dans core). Attention : `pnpm db:import` réécrit les unités présentes dans `content/`, avec le statut du fichier.
+
+**Horodatage dans l'éditeur.** Trois façons, combinables : importer le JSON produit par `generate_kokoro.py` (phrases et mots), répartir les phrases sur la durée au prorata de leur longueur, ou caler chaque phrase à l'oreille (le bouton ⏱ copie la position de lecture). Le surlignage mot à mot de l'étape Lire demande l'horodatage des mots, que seul l'import fournit.
+
+**Comptes bloqués.** `users.blocked_at` : la connexion est refusée (`403 account_blocked`) et les sessions sont fermées.
+
 ## 9. Connexion sans mot de passe
 
 Un code à 6 chiffres est envoyé par email à chaque connexion (règle R-06b : valable 10 minutes, 5 essais, 5 demandes par heure). Seule l'empreinte du code est stockée. La session dure 30 jours, dans un cookie `httpOnly` et `Secure` pour le web (un jeton dans le stockage sécurisé du téléphone pour le mobile). Le code est écrit dans l'API, sans bibliothèque d'authentification ([ADR 0004](docs/adr/0004-connexion-sans-mot-de-passe.md)). Routes : `POST /v1/auth/request-code`, `POST /v1/auth/verify-code`, `POST /v1/auth/logout`, `POST /v1/auth/logout-all`, `GET`, `PATCH` et `DELETE /v1/me`.
@@ -281,6 +305,7 @@ Un code à 6 chiffres est envoyé par email à chaque connexion (règle R-06b : 
 - Données hébergées en France (Scaleway), sous-traitants européens quand c'est possible (Sentry UE).
 - Aucun mot de passe stocké. Codes de connexion et jetons de session stockés sous forme d'empreinte.
 - Codes d'activation : usage unique garanti en base, essais limités par adresse IP.
+- Back-office : rôle admin vérifié par l'API à chaque requête ; les actions sensibles (droits, blocage, paramètres, lots de codes) sont journalisées.
 - Audios et enregistrements privés, accessibles uniquement par URL signée à durée courte.
 - Secrets dans Secret Manager et dans les secrets GitHub, jamais dans le code (`.env` est ignoré par git).
 - Suppression du compte : suppression en cascade des données de l'apprenant (progression, enregistrements).

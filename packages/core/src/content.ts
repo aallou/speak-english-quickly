@@ -1,4 +1,5 @@
-import { accentSchema, levelCodeSchema } from '@speakloop/core';
+import { accentSchema } from './accent';
+import { levelCodeSchema } from './levels';
 import { z } from 'zod';
 
 /** Lecture des fichiers de `content/` (format décrit dans content/schema/unit.schema.json). */
