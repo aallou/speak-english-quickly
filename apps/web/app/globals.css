@@ -1097,11 +1097,37 @@ a {
     overflow-y: auto;
   }
 }
-.level-locked,
+/* Trois états bien distincts pour les niveaux :
+   - disponible et activé : carte blanche, contour vert d'eau ;
+   - disponible, non activé : carte blanche cliquable, pastille rose « premières unités gratuites » ;
+   - bientôt disponible : pas de carte (fond transparent, sans ombre), contour pointillé fin, texte atténué. */
+.level-unlocked {
+  box-shadow:
+    0 0 0 2px var(--color-success),
+    var(--shadow);
+}
+.level-free {
+  background: var(--color-white);
+}
+.level-soon,
 .module-locked {
-  /* Module non activé : fond grisé, textes atténués (sans opacité, pour garder le contraste). */
+  /* Non disponible / non activé : aplati (ni fond blanc ni ombre), textes atténués sans opacité. */
+  background: transparent;
+  box-shadow: none;
+  border: 1.5px solid var(--color-border);
+  color: var(--color-muted);
+}
+.level-soon .level-code {
+  font-size: 22px;
+}
+.chip-free {
+  background: var(--color-accent-light);
+  color: var(--color-action-hover);
+}
+.chip-soon {
   background: var(--color-disabled);
   color: var(--color-muted);
+  align-self: flex-start;
 }
 .module-locked .module-title,
 .module-locked .unit-link,
@@ -1112,8 +1138,8 @@ a {
   background: var(--color-white);
   color: var(--color-muted);
 }
-.level-locked .level-code,
-.level-locked b {
+.level-soon .level-code,
+.level-soon b {
   color: var(--color-muted);
 }
 .app-side .app-back {

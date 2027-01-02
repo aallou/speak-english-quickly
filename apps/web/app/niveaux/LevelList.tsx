@@ -67,19 +67,21 @@ export function LevelList() {
                       total: l.unitsAvailable,
                     })}
                   </span>
-                  <span className={`chip ${l.hasAccess ? 'chip-ok' : ''}`}>
+                  <span className={`chip ${l.hasAccess ? 'chip-ok' : 'chip-free'}`}>
                     {t(locale, l.hasAccess ? 'catalog.unlocked' : 'catalog.freeUnits')}
                   </span>
                 </>
               ) : (
-                <span className="muted small">{t(locale, 'catalog.comingSoon')}</span>
+                <span className="chip chip-soon">{t(locale, 'catalog.comingSoon')}</span>
               )}
             </>
           );
           return (
             <li
               key={l.code}
-              className={`card level-card ${l.recommended ? 'recommended' : ''} ${l.hasAccess ? '' : 'level-locked'}`}
+              className={`card level-card ${l.recommended ? 'recommended' : ''} ${
+                !open ? 'level-soon' : l.hasAccess ? 'level-unlocked' : 'level-free'
+              } ${l.hasAccess ? '' : 'level-locked'}`}
               data-testid={l.hasAccess ? undefined : 'level-locked'}
             >
               {open ? (
