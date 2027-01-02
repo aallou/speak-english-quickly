@@ -201,19 +201,1669 @@
   "audio": {
     "us": {
       "voice": "af_heart",
-      "status": "to_generate",
-      "file": null,
-      "duration_ms": null,
-      "segment_timings": null,
-      "word_timings": null
+      "status": "aligned",
+      "file": "audio/b1/module-01/b1-m01-unit-02.us.mp3",
+      "duration_ms": 49650,
+      "segment_timings": [
+        {
+          "index": 1,
+          "start_ms": 0,
+          "end_ms": 3550
+        },
+        {
+          "index": 2,
+          "start_ms": 3900,
+          "end_ms": 8375
+        },
+        {
+          "index": 3,
+          "start_ms": 8725,
+          "end_ms": 10925
+        },
+        {
+          "index": 4,
+          "start_ms": 11275,
+          "end_ms": 14225
+        },
+        {
+          "index": 5,
+          "start_ms": 14575,
+          "end_ms": 20975
+        },
+        {
+          "index": 6,
+          "start_ms": 21325,
+          "end_ms": 24400
+        },
+        {
+          "index": 7,
+          "start_ms": 24750,
+          "end_ms": 27475
+        },
+        {
+          "index": 8,
+          "start_ms": 27825,
+          "end_ms": 31800
+        },
+        {
+          "index": 9,
+          "start_ms": 32150,
+          "end_ms": 40900
+        },
+        {
+          "index": 10,
+          "start_ms": 41250,
+          "end_ms": 45700
+        },
+        {
+          "index": 11,
+          "start_ms": 46050,
+          "end_ms": 49300
+        }
+      ],
+      "word_timings": [
+        {
+          "index": 0,
+          "word": "Last",
+          "start_ms": 300,
+          "end_ms": 612
+        },
+        {
+          "index": 1,
+          "word": "year",
+          "start_ms": 612,
+          "end_ms": 975
+        },
+        {
+          "index": 2,
+          "word": "Maya",
+          "start_ms": 1088,
+          "end_ms": 1400
+        },
+        {
+          "index": 3,
+          "word": "wanted",
+          "start_ms": 1400,
+          "end_ms": 1612
+        },
+        {
+          "index": 4,
+          "word": "to",
+          "start_ms": 1612,
+          "end_ms": 1738
+        },
+        {
+          "index": 5,
+          "word": "change",
+          "start_ms": 1738,
+          "end_ms": 2138
+        },
+        {
+          "index": 6,
+          "word": "everything",
+          "start_ms": 2138,
+          "end_ms": 2562
+        },
+        {
+          "index": 7,
+          "word": "at",
+          "start_ms": 2562,
+          "end_ms": 2650
+        },
+        {
+          "index": 8,
+          "word": "once",
+          "start_ms": 2650,
+          "end_ms": 3300
+        },
+        {
+          "index": 9,
+          "word": "She",
+          "start_ms": 4200,
+          "end_ms": 4300
+        },
+        {
+          "index": 10,
+          "word": "planned",
+          "start_ms": 4300,
+          "end_ms": 4562
+        },
+        {
+          "index": 11,
+          "word": "to",
+          "start_ms": 4562,
+          "end_ms": 4675
+        },
+        {
+          "index": 12,
+          "word": "run",
+          "start_ms": 4675,
+          "end_ms": 4925
+        },
+        {
+          "index": 13,
+          "word": "every",
+          "start_ms": 4925,
+          "end_ms": 5225
+        },
+        {
+          "index": 14,
+          "word": "morning",
+          "start_ms": 5225,
+          "end_ms": 5825
+        },
+        {
+          "index": 15,
+          "word": "cook",
+          "start_ms": 5950,
+          "end_ms": 6175
+        },
+        {
+          "index": 16,
+          "word": "healthy",
+          "start_ms": 6175,
+          "end_ms": 6550
+        },
+        {
+          "index": 17,
+          "word": "meals",
+          "start_ms": 6550,
+          "end_ms": 6975
+        },
+        {
+          "index": 18,
+          "word": "and",
+          "start_ms": 6975,
+          "end_ms": 7100
+        },
+        {
+          "index": 19,
+          "word": "learn",
+          "start_ms": 7100,
+          "end_ms": 7375
+        },
+        {
+          "index": 20,
+          "word": "Spanish",
+          "start_ms": 7375,
+          "end_ms": 8125
+        },
+        {
+          "index": 21,
+          "word": "After",
+          "start_ms": 9000,
+          "end_ms": 9250
+        },
+        {
+          "index": 22,
+          "word": "two",
+          "start_ms": 9250,
+          "end_ms": 9450
+        },
+        {
+          "index": 23,
+          "word": "weeks",
+          "start_ms": 9450,
+          "end_ms": 9750
+        },
+        {
+          "index": 24,
+          "word": "she",
+          "start_ms": 9825,
+          "end_ms": 9975
+        },
+        {
+          "index": 25,
+          "word": "gave",
+          "start_ms": 9975,
+          "end_ms": 10212
+        },
+        {
+          "index": 26,
+          "word": "up",
+          "start_ms": 10212,
+          "end_ms": 10650
+        },
+        {
+          "index": 27,
+          "word": "This",
+          "start_ms": 11550,
+          "end_ms": 11750
+        },
+        {
+          "index": 28,
+          "word": "year",
+          "start_ms": 11750,
+          "end_ms": 12075
+        },
+        {
+          "index": 29,
+          "word": "she",
+          "start_ms": 12188,
+          "end_ms": 12350
+        },
+        {
+          "index": 30,
+          "word": "is",
+          "start_ms": 12350,
+          "end_ms": 12500
+        },
+        {
+          "index": 31,
+          "word": "trying",
+          "start_ms": 12500,
+          "end_ms": 12862
+        },
+        {
+          "index": 32,
+          "word": "a",
+          "start_ms": 12862,
+          "end_ms": 12925
+        },
+        {
+          "index": 33,
+          "word": "different",
+          "start_ms": 12925,
+          "end_ms": 13212
+        },
+        {
+          "index": 34,
+          "word": "approach",
+          "start_ms": 13212,
+          "end_ms": 13950
+        },
+        {
+          "index": 35,
+          "word": "Instead",
+          "start_ms": 14850,
+          "end_ms": 15188
+        },
+        {
+          "index": 36,
+          "word": "of",
+          "start_ms": 15188,
+          "end_ms": 15300
+        },
+        {
+          "index": 37,
+          "word": "setting",
+          "start_ms": 15300,
+          "end_ms": 15650
+        },
+        {
+          "index": 38,
+          "word": "big",
+          "start_ms": 15650,
+          "end_ms": 15875
+        },
+        {
+          "index": 39,
+          "word": "goals",
+          "start_ms": 15875,
+          "end_ms": 16550
+        },
+        {
+          "index": 40,
+          "word": "she",
+          "start_ms": 16662,
+          "end_ms": 16838
+        },
+        {
+          "index": 41,
+          "word": "chooses",
+          "start_ms": 16838,
+          "end_ms": 17275
+        },
+        {
+          "index": 42,
+          "word": "one",
+          "start_ms": 17275,
+          "end_ms": 17512
+        },
+        {
+          "index": 43,
+          "word": "small",
+          "start_ms": 17512,
+          "end_ms": 17875
+        },
+        {
+          "index": 44,
+          "word": "habit",
+          "start_ms": 17875,
+          "end_ms": 18412
+        },
+        {
+          "index": 45,
+          "word": "and",
+          "start_ms": 18412,
+          "end_ms": 18550
+        },
+        {
+          "index": 46,
+          "word": "repeats",
+          "start_ms": 18550,
+          "end_ms": 18975
+        },
+        {
+          "index": 47,
+          "word": "it",
+          "start_ms": 18975,
+          "end_ms": 19250
+        },
+        {
+          "index": 48,
+          "word": "until",
+          "start_ms": 19250,
+          "end_ms": 19538
+        },
+        {
+          "index": 49,
+          "word": "it",
+          "start_ms": 19538,
+          "end_ms": 19625
+        },
+        {
+          "index": 50,
+          "word": "feels",
+          "start_ms": 19625,
+          "end_ms": 19925
+        },
+        {
+          "index": 51,
+          "word": "natural",
+          "start_ms": 19925,
+          "end_ms": 20725
+        },
+        {
+          "index": 52,
+          "word": "First",
+          "start_ms": 21625,
+          "end_ms": 22075
+        },
+        {
+          "index": 53,
+          "word": "she",
+          "start_ms": 22150,
+          "end_ms": 22300
+        },
+        {
+          "index": 54,
+          "word": "walks",
+          "start_ms": 22300,
+          "end_ms": 22625
+        },
+        {
+          "index": 55,
+          "word": "for",
+          "start_ms": 22625,
+          "end_ms": 22762
+        },
+        {
+          "index": 56,
+          "word": "ten",
+          "start_ms": 22762,
+          "end_ms": 22988
+        },
+        {
+          "index": 57,
+          "word": "minutes",
+          "start_ms": 22988,
+          "end_ms": 23275
+        },
+        {
+          "index": 58,
+          "word": "after",
+          "start_ms": 23275,
+          "end_ms": 23550
+        },
+        {
+          "index": 59,
+          "word": "lunch",
+          "start_ms": 23550,
+          "end_ms": 24125
+        },
+        {
+          "index": 60,
+          "word": "It",
+          "start_ms": 25000,
+          "end_ms": 25112
+        },
+        {
+          "index": 61,
+          "word": "doesn't",
+          "start_ms": 25112,
+          "end_ms": 25375
+        },
+        {
+          "index": 62,
+          "word": "seem",
+          "start_ms": 25375,
+          "end_ms": 25588
+        },
+        {
+          "index": 63,
+          "word": "like",
+          "start_ms": 25588,
+          "end_ms": 25800
+        },
+        {
+          "index": 64,
+          "word": "much",
+          "start_ms": 25800,
+          "end_ms": 26175
+        },
+        {
+          "index": 65,
+          "word": "but",
+          "start_ms": 26225,
+          "end_ms": 26362
+        },
+        {
+          "index": 66,
+          "word": "it",
+          "start_ms": 26362,
+          "end_ms": 26462
+        },
+        {
+          "index": 67,
+          "word": "adds",
+          "start_ms": 26462,
+          "end_ms": 26750
+        },
+        {
+          "index": 68,
+          "word": "up",
+          "start_ms": 26750,
+          "end_ms": 27225
+        },
+        {
+          "index": 69,
+          "word": "When",
+          "start_ms": 28075,
+          "end_ms": 28188
+        },
+        {
+          "index": 70,
+          "word": "the",
+          "start_ms": 28188,
+          "end_ms": 28275
+        },
+        {
+          "index": 71,
+          "word": "habit",
+          "start_ms": 28275,
+          "end_ms": 28625
+        },
+        {
+          "index": 72,
+          "word": "becomes",
+          "start_ms": 28625,
+          "end_ms": 29025
+        },
+        {
+          "index": 73,
+          "word": "part",
+          "start_ms": 29025,
+          "end_ms": 29238
+        },
+        {
+          "index": 74,
+          "word": "of",
+          "start_ms": 29238,
+          "end_ms": 29312
+        },
+        {
+          "index": 75,
+          "word": "her",
+          "start_ms": 29312,
+          "end_ms": 29425
+        },
+        {
+          "index": 76,
+          "word": "routine",
+          "start_ms": 29425,
+          "end_ms": 30125
+        },
+        {
+          "index": 77,
+          "word": "she",
+          "start_ms": 30262,
+          "end_ms": 30438
+        },
+        {
+          "index": 78,
+          "word": "adds",
+          "start_ms": 30438,
+          "end_ms": 30712
+        },
+        {
+          "index": 79,
+          "word": "another",
+          "start_ms": 30712,
+          "end_ms": 31050
+        },
+        {
+          "index": 80,
+          "word": "one",
+          "start_ms": 31050,
+          "end_ms": 31550
+        },
+        {
+          "index": 81,
+          "word": "Some",
+          "start_ms": 32450,
+          "end_ms": 32675
+        },
+        {
+          "index": 82,
+          "word": "days",
+          "start_ms": 32675,
+          "end_ms": 32900
+        },
+        {
+          "index": 83,
+          "word": "she",
+          "start_ms": 32900,
+          "end_ms": 33000
+        },
+        {
+          "index": 84,
+          "word": "doesn't",
+          "start_ms": 33000,
+          "end_ms": 33300
+        },
+        {
+          "index": 85,
+          "word": "feel",
+          "start_ms": 33300,
+          "end_ms": 33550
+        },
+        {
+          "index": 86,
+          "word": "motivated",
+          "start_ms": 33550,
+          "end_ms": 34400
+        },
+        {
+          "index": 87,
+          "word": "but",
+          "start_ms": 34500,
+          "end_ms": 34650
+        },
+        {
+          "index": 88,
+          "word": "she",
+          "start_ms": 34650,
+          "end_ms": 34800
+        },
+        {
+          "index": 89,
+          "word": "keeps",
+          "start_ms": 34800,
+          "end_ms": 35100
+        },
+        {
+          "index": 90,
+          "word": "going",
+          "start_ms": 35100,
+          "end_ms": 35400
+        },
+        {
+          "index": 91,
+          "word": "anyway",
+          "start_ms": 35400,
+          "end_ms": 36100
+        },
+        {
+          "index": 92,
+          "word": "because",
+          "start_ms": 36225,
+          "end_ms": 36525
+        },
+        {
+          "index": 93,
+          "word": "missing",
+          "start_ms": 36525,
+          "end_ms": 36862
+        },
+        {
+          "index": 94,
+          "word": "one",
+          "start_ms": 36862,
+          "end_ms": 37100
+        },
+        {
+          "index": 95,
+          "word": "day",
+          "start_ms": 37100,
+          "end_ms": 37300
+        },
+        {
+          "index": 96,
+          "word": "is",
+          "start_ms": 37300,
+          "end_ms": 37462
+        },
+        {
+          "index": 97,
+          "word": "easy",
+          "start_ms": 37462,
+          "end_ms": 38062
+        },
+        {
+          "index": 98,
+          "word": "and",
+          "start_ms": 38062,
+          "end_ms": 38200
+        },
+        {
+          "index": 99,
+          "word": "missing",
+          "start_ms": 38200,
+          "end_ms": 38538
+        },
+        {
+          "index": 100,
+          "word": "two",
+          "start_ms": 38538,
+          "end_ms": 38750
+        },
+        {
+          "index": 101,
+          "word": "days",
+          "start_ms": 38750,
+          "end_ms": 39150
+        },
+        {
+          "index": 102,
+          "word": "is",
+          "start_ms": 39150,
+          "end_ms": 39288
+        },
+        {
+          "index": 103,
+          "word": "the",
+          "start_ms": 39288,
+          "end_ms": 39375
+        },
+        {
+          "index": 104,
+          "word": "beginning",
+          "start_ms": 39375,
+          "end_ms": 39838
+        },
+        {
+          "index": 105,
+          "word": "of",
+          "start_ms": 39838,
+          "end_ms": 39912
+        },
+        {
+          "index": 106,
+          "word": "the",
+          "start_ms": 39912,
+          "end_ms": 40050
+        },
+        {
+          "index": 107,
+          "word": "end",
+          "start_ms": 40050,
+          "end_ms": 40625
+        },
+        {
+          "index": 108,
+          "word": "Six",
+          "start_ms": 41550,
+          "end_ms": 41800
+        },
+        {
+          "index": 109,
+          "word": "months",
+          "start_ms": 41800,
+          "end_ms": 42100
+        },
+        {
+          "index": 110,
+          "word": "later",
+          "start_ms": 42100,
+          "end_ms": 42550
+        },
+        {
+          "index": 111,
+          "word": "she",
+          "start_ms": 42675,
+          "end_ms": 42825
+        },
+        {
+          "index": 112,
+          "word": "is",
+          "start_ms": 42825,
+          "end_ms": 43012
+        },
+        {
+          "index": 113,
+          "word": "fitter",
+          "start_ms": 43012,
+          "end_ms": 43425
+        },
+        {
+          "index": 114,
+          "word": "calmer",
+          "start_ms": 43538,
+          "end_ms": 43975
+        },
+        {
+          "index": 115,
+          "word": "and",
+          "start_ms": 43975,
+          "end_ms": 44112
+        },
+        {
+          "index": 116,
+          "word": "proud",
+          "start_ms": 44112,
+          "end_ms": 44462
+        },
+        {
+          "index": 117,
+          "word": "of",
+          "start_ms": 44462,
+          "end_ms": 44538
+        },
+        {
+          "index": 118,
+          "word": "her",
+          "start_ms": 44538,
+          "end_ms": 44650
+        },
+        {
+          "index": 119,
+          "word": "progress",
+          "start_ms": 44650,
+          "end_ms": 45450
+        },
+        {
+          "index": 120,
+          "word": "Small",
+          "start_ms": 46375,
+          "end_ms": 46650
+        },
+        {
+          "index": 121,
+          "word": "steps",
+          "start_ms": 46650,
+          "end_ms": 47075
+        },
+        {
+          "index": 122,
+          "word": "she",
+          "start_ms": 47150,
+          "end_ms": 47300
+        },
+        {
+          "index": 123,
+          "word": "says",
+          "start_ms": 47300,
+          "end_ms": 47675
+        },
+        {
+          "index": 124,
+          "word": "are",
+          "start_ms": 47825,
+          "end_ms": 47962
+        },
+        {
+          "index": 125,
+          "word": "easier",
+          "start_ms": 47962,
+          "end_ms": 48350
+        },
+        {
+          "index": 126,
+          "word": "to",
+          "start_ms": 48350,
+          "end_ms": 48450
+        },
+        {
+          "index": 127,
+          "word": "keep",
+          "start_ms": 48450,
+          "end_ms": 49000
+        }
+      ]
     },
     "uk": {
       "voice": "bm_fable",
-      "status": "to_generate",
-      "file": null,
-      "duration_ms": null,
-      "segment_timings": null,
-      "word_timings": null
+      "status": "aligned",
+      "file": "audio/b1/module-01/b1-m01-unit-02.uk.mp3",
+      "duration_ms": 52525,
+      "segment_timings": [
+        {
+          "index": 1,
+          "start_ms": 0,
+          "end_ms": 3925
+        },
+        {
+          "index": 2,
+          "start_ms": 4275,
+          "end_ms": 9175
+        },
+        {
+          "index": 3,
+          "start_ms": 9525,
+          "end_ms": 12200
+        },
+        {
+          "index": 4,
+          "start_ms": 12550,
+          "end_ms": 15800
+        },
+        {
+          "index": 5,
+          "start_ms": 16150,
+          "end_ms": 22450
+        },
+        {
+          "index": 6,
+          "start_ms": 22800,
+          "end_ms": 26400
+        },
+        {
+          "index": 7,
+          "start_ms": 26750,
+          "end_ms": 29850
+        },
+        {
+          "index": 8,
+          "start_ms": 30200,
+          "end_ms": 34475
+        },
+        {
+          "index": 9,
+          "start_ms": 34825,
+          "end_ms": 43225
+        },
+        {
+          "index": 10,
+          "start_ms": 43575,
+          "end_ms": 48325
+        },
+        {
+          "index": 11,
+          "start_ms": 48675,
+          "end_ms": 52175
+        }
+      ],
+      "word_timings": [
+        {
+          "index": 0,
+          "word": "Last",
+          "start_ms": 300,
+          "end_ms": 600
+        },
+        {
+          "index": 1,
+          "word": "year",
+          "start_ms": 600,
+          "end_ms": 925
+        },
+        {
+          "index": 2,
+          "word": "Maya",
+          "start_ms": 975,
+          "end_ms": 1200
+        },
+        {
+          "index": 3,
+          "word": "wanted",
+          "start_ms": 1200,
+          "end_ms": 1475
+        },
+        {
+          "index": 4,
+          "word": "to",
+          "start_ms": 1475,
+          "end_ms": 1612
+        },
+        {
+          "index": 5,
+          "word": "change",
+          "start_ms": 1612,
+          "end_ms": 2038
+        },
+        {
+          "index": 6,
+          "word": "everything",
+          "start_ms": 2038,
+          "end_ms": 2488
+        },
+        {
+          "index": 7,
+          "word": "at",
+          "start_ms": 2488,
+          "end_ms": 2575
+        },
+        {
+          "index": 8,
+          "word": "once",
+          "start_ms": 2575,
+          "end_ms": 3625
+        },
+        {
+          "index": 9,
+          "word": "She",
+          "start_ms": 4575,
+          "end_ms": 4700
+        },
+        {
+          "index": 10,
+          "word": "planned",
+          "start_ms": 4700,
+          "end_ms": 4988
+        },
+        {
+          "index": 11,
+          "word": "to",
+          "start_ms": 4988,
+          "end_ms": 5075
+        },
+        {
+          "index": 12,
+          "word": "run",
+          "start_ms": 5075,
+          "end_ms": 5325
+        },
+        {
+          "index": 13,
+          "word": "every",
+          "start_ms": 5325,
+          "end_ms": 5600
+        },
+        {
+          "index": 14,
+          "word": "morning",
+          "start_ms": 5600,
+          "end_ms": 6100
+        },
+        {
+          "index": 15,
+          "word": "cook",
+          "start_ms": 6200,
+          "end_ms": 6425
+        },
+        {
+          "index": 16,
+          "word": "healthy",
+          "start_ms": 6425,
+          "end_ms": 6800
+        },
+        {
+          "index": 17,
+          "word": "meals",
+          "start_ms": 6800,
+          "end_ms": 7275
+        },
+        {
+          "index": 18,
+          "word": "and",
+          "start_ms": 7275,
+          "end_ms": 7400
+        },
+        {
+          "index": 19,
+          "word": "learn",
+          "start_ms": 7400,
+          "end_ms": 7688
+        },
+        {
+          "index": 20,
+          "word": "Spanish",
+          "start_ms": 7688,
+          "end_ms": 8875
+        },
+        {
+          "index": 21,
+          "word": "After",
+          "start_ms": 9800,
+          "end_ms": 10062
+        },
+        {
+          "index": 22,
+          "word": "two",
+          "start_ms": 10062,
+          "end_ms": 10275
+        },
+        {
+          "index": 23,
+          "word": "weeks",
+          "start_ms": 10275,
+          "end_ms": 10675
+        },
+        {
+          "index": 24,
+          "word": "she",
+          "start_ms": 10750,
+          "end_ms": 10875
+        },
+        {
+          "index": 25,
+          "word": "gave",
+          "start_ms": 10875,
+          "end_ms": 11112
+        },
+        {
+          "index": 26,
+          "word": "up",
+          "start_ms": 11112,
+          "end_ms": 11850
+        },
+        {
+          "index": 27,
+          "word": "This",
+          "start_ms": 12800,
+          "end_ms": 13062
+        },
+        {
+          "index": 28,
+          "word": "year",
+          "start_ms": 13062,
+          "end_ms": 13400
+        },
+        {
+          "index": 29,
+          "word": "she",
+          "start_ms": 13475,
+          "end_ms": 13588
+        },
+        {
+          "index": 30,
+          "word": "is",
+          "start_ms": 13588,
+          "end_ms": 13725
+        },
+        {
+          "index": 31,
+          "word": "trying",
+          "start_ms": 13725,
+          "end_ms": 14062
+        },
+        {
+          "index": 32,
+          "word": "a",
+          "start_ms": 14062,
+          "end_ms": 14125
+        },
+        {
+          "index": 33,
+          "word": "different",
+          "start_ms": 14125,
+          "end_ms": 14412
+        },
+        {
+          "index": 34,
+          "word": "approach",
+          "start_ms": 14412,
+          "end_ms": 15475
+        },
+        {
+          "index": 35,
+          "word": "Instead",
+          "start_ms": 16425,
+          "end_ms": 16738
+        },
+        {
+          "index": 36,
+          "word": "of",
+          "start_ms": 16738,
+          "end_ms": 16825
+        },
+        {
+          "index": 37,
+          "word": "setting",
+          "start_ms": 16825,
+          "end_ms": 17175
+        },
+        {
+          "index": 38,
+          "word": "big",
+          "start_ms": 17175,
+          "end_ms": 17400
+        },
+        {
+          "index": 39,
+          "word": "goals",
+          "start_ms": 17400,
+          "end_ms": 17950
+        },
+        {
+          "index": 40,
+          "word": "she",
+          "start_ms": 18050,
+          "end_ms": 18188
+        },
+        {
+          "index": 41,
+          "word": "chooses",
+          "start_ms": 18188,
+          "end_ms": 18575
+        },
+        {
+          "index": 42,
+          "word": "one",
+          "start_ms": 18575,
+          "end_ms": 18812
+        },
+        {
+          "index": 43,
+          "word": "small",
+          "start_ms": 18812,
+          "end_ms": 19150
+        },
+        {
+          "index": 44,
+          "word": "habit",
+          "start_ms": 19150,
+          "end_ms": 19638
+        },
+        {
+          "index": 45,
+          "word": "and",
+          "start_ms": 19638,
+          "end_ms": 19762
+        },
+        {
+          "index": 46,
+          "word": "repeats",
+          "start_ms": 19762,
+          "end_ms": 20200
+        },
+        {
+          "index": 47,
+          "word": "it",
+          "start_ms": 20200,
+          "end_ms": 20400
+        },
+        {
+          "index": 48,
+          "word": "until",
+          "start_ms": 20400,
+          "end_ms": 20688
+        },
+        {
+          "index": 49,
+          "word": "it",
+          "start_ms": 20688,
+          "end_ms": 20775
+        },
+        {
+          "index": 50,
+          "word": "feels",
+          "start_ms": 20775,
+          "end_ms": 21075
+        },
+        {
+          "index": 51,
+          "word": "natural",
+          "start_ms": 21075,
+          "end_ms": 22175
+        },
+        {
+          "index": 52,
+          "word": "First",
+          "start_ms": 23100,
+          "end_ms": 23525
+        },
+        {
+          "index": 53,
+          "word": "she",
+          "start_ms": 23600,
+          "end_ms": 23725
+        },
+        {
+          "index": 54,
+          "word": "walks",
+          "start_ms": 23725,
+          "end_ms": 24025
+        },
+        {
+          "index": 55,
+          "word": "for",
+          "start_ms": 24025,
+          "end_ms": 24162
+        },
+        {
+          "index": 56,
+          "word": "ten",
+          "start_ms": 24162,
+          "end_ms": 24425
+        },
+        {
+          "index": 57,
+          "word": "minutes",
+          "start_ms": 24425,
+          "end_ms": 24750
+        },
+        {
+          "index": 58,
+          "word": "after",
+          "start_ms": 24750,
+          "end_ms": 25075
+        },
+        {
+          "index": 59,
+          "word": "lunch",
+          "start_ms": 25075,
+          "end_ms": 26075
+        },
+        {
+          "index": 60,
+          "word": "It",
+          "start_ms": 27000,
+          "end_ms": 27112
+        },
+        {
+          "index": 61,
+          "word": "doesn't",
+          "start_ms": 27112,
+          "end_ms": 27375
+        },
+        {
+          "index": 62,
+          "word": "seem",
+          "start_ms": 27375,
+          "end_ms": 27625
+        },
+        {
+          "index": 63,
+          "word": "like",
+          "start_ms": 27625,
+          "end_ms": 27850
+        },
+        {
+          "index": 64,
+          "word": "much",
+          "start_ms": 27850,
+          "end_ms": 28200
+        },
+        {
+          "index": 65,
+          "word": "but",
+          "start_ms": 28250,
+          "end_ms": 28388
+        },
+        {
+          "index": 66,
+          "word": "it",
+          "start_ms": 28388,
+          "end_ms": 28475
+        },
+        {
+          "index": 67,
+          "word": "adds",
+          "start_ms": 28475,
+          "end_ms": 28725
+        },
+        {
+          "index": 68,
+          "word": "up",
+          "start_ms": 28725,
+          "end_ms": 29525
+        },
+        {
+          "index": 69,
+          "word": "When",
+          "start_ms": 30450,
+          "end_ms": 30562
+        },
+        {
+          "index": 70,
+          "word": "the",
+          "start_ms": 30562,
+          "end_ms": 30650
+        },
+        {
+          "index": 71,
+          "word": "habit",
+          "start_ms": 30650,
+          "end_ms": 30950
+        },
+        {
+          "index": 72,
+          "word": "becomes",
+          "start_ms": 30950,
+          "end_ms": 31375
+        },
+        {
+          "index": 73,
+          "word": "part",
+          "start_ms": 31375,
+          "end_ms": 31588
+        },
+        {
+          "index": 74,
+          "word": "of",
+          "start_ms": 31588,
+          "end_ms": 31662
+        },
+        {
+          "index": 75,
+          "word": "her",
+          "start_ms": 31662,
+          "end_ms": 31775
+        },
+        {
+          "index": 76,
+          "word": "routine",
+          "start_ms": 31775,
+          "end_ms": 32450
+        },
+        {
+          "index": 77,
+          "word": "she",
+          "start_ms": 32588,
+          "end_ms": 32750
+        },
+        {
+          "index": 78,
+          "word": "adds",
+          "start_ms": 32750,
+          "end_ms": 32988
+        },
+        {
+          "index": 79,
+          "word": "another",
+          "start_ms": 32988,
+          "end_ms": 33325
+        },
+        {
+          "index": 80,
+          "word": "one",
+          "start_ms": 33325,
+          "end_ms": 34175
+        },
+        {
+          "index": 81,
+          "word": "Some",
+          "start_ms": 35125,
+          "end_ms": 35350
+        },
+        {
+          "index": 82,
+          "word": "days",
+          "start_ms": 35350,
+          "end_ms": 35550
+        },
+        {
+          "index": 83,
+          "word": "she",
+          "start_ms": 35550,
+          "end_ms": 35662
+        },
+        {
+          "index": 84,
+          "word": "doesn't",
+          "start_ms": 35662,
+          "end_ms": 35925
+        },
+        {
+          "index": 85,
+          "word": "feel",
+          "start_ms": 35925,
+          "end_ms": 36175
+        },
+        {
+          "index": 86,
+          "word": "motivated",
+          "start_ms": 36175,
+          "end_ms": 36975
+        },
+        {
+          "index": 87,
+          "word": "but",
+          "start_ms": 37075,
+          "end_ms": 37225
+        },
+        {
+          "index": 88,
+          "word": "she",
+          "start_ms": 37225,
+          "end_ms": 37350
+        },
+        {
+          "index": 89,
+          "word": "keeps",
+          "start_ms": 37350,
+          "end_ms": 37625
+        },
+        {
+          "index": 90,
+          "word": "going",
+          "start_ms": 37625,
+          "end_ms": 37862
+        },
+        {
+          "index": 91,
+          "word": "anyway",
+          "start_ms": 37862,
+          "end_ms": 38375
+        },
+        {
+          "index": 92,
+          "word": "because",
+          "start_ms": 38500,
+          "end_ms": 38775
+        },
+        {
+          "index": 93,
+          "word": "missing",
+          "start_ms": 38775,
+          "end_ms": 39100
+        },
+        {
+          "index": 94,
+          "word": "one",
+          "start_ms": 39100,
+          "end_ms": 39325
+        },
+        {
+          "index": 95,
+          "word": "day",
+          "start_ms": 39325,
+          "end_ms": 39525
+        },
+        {
+          "index": 96,
+          "word": "is",
+          "start_ms": 39525,
+          "end_ms": 39688
+        },
+        {
+          "index": 97,
+          "word": "easy",
+          "start_ms": 39688,
+          "end_ms": 40238
+        },
+        {
+          "index": 98,
+          "word": "and",
+          "start_ms": 40238,
+          "end_ms": 40375
+        },
+        {
+          "index": 99,
+          "word": "missing",
+          "start_ms": 40375,
+          "end_ms": 40712
+        },
+        {
+          "index": 100,
+          "word": "two",
+          "start_ms": 40712,
+          "end_ms": 40900
+        },
+        {
+          "index": 101,
+          "word": "days",
+          "start_ms": 40900,
+          "end_ms": 41250
+        },
+        {
+          "index": 102,
+          "word": "is",
+          "start_ms": 41250,
+          "end_ms": 41388
+        },
+        {
+          "index": 103,
+          "word": "the",
+          "start_ms": 41388,
+          "end_ms": 41475
+        },
+        {
+          "index": 104,
+          "word": "beginning",
+          "start_ms": 41475,
+          "end_ms": 41838
+        },
+        {
+          "index": 105,
+          "word": "of",
+          "start_ms": 41838,
+          "end_ms": 41912
+        },
+        {
+          "index": 106,
+          "word": "the",
+          "start_ms": 41912,
+          "end_ms": 42050
+        },
+        {
+          "index": 107,
+          "word": "end",
+          "start_ms": 42050,
+          "end_ms": 42925
+        },
+        {
+          "index": 108,
+          "word": "Six",
+          "start_ms": 43875,
+          "end_ms": 44125
+        },
+        {
+          "index": 109,
+          "word": "months",
+          "start_ms": 44125,
+          "end_ms": 44450
+        },
+        {
+          "index": 110,
+          "word": "later",
+          "start_ms": 44450,
+          "end_ms": 44825
+        },
+        {
+          "index": 111,
+          "word": "she",
+          "start_ms": 44900,
+          "end_ms": 45012
+        },
+        {
+          "index": 112,
+          "word": "is",
+          "start_ms": 45012,
+          "end_ms": 45162
+        },
+        {
+          "index": 113,
+          "word": "fitter",
+          "start_ms": 45162,
+          "end_ms": 45625
+        },
+        {
+          "index": 114,
+          "word": "calmer",
+          "start_ms": 45762,
+          "end_ms": 46200
+        },
+        {
+          "index": 115,
+          "word": "and",
+          "start_ms": 46200,
+          "end_ms": 46325
+        },
+        {
+          "index": 116,
+          "word": "proud",
+          "start_ms": 46325,
+          "end_ms": 46662
+        },
+        {
+          "index": 117,
+          "word": "of",
+          "start_ms": 46662,
+          "end_ms": 46738
+        },
+        {
+          "index": 118,
+          "word": "her",
+          "start_ms": 46738,
+          "end_ms": 46850
+        },
+        {
+          "index": 119,
+          "word": "progress",
+          "start_ms": 46850,
+          "end_ms": 48025
+        },
+        {
+          "index": 120,
+          "word": "Small",
+          "start_ms": 49000,
+          "end_ms": 49288
+        },
+        {
+          "index": 121,
+          "word": "steps",
+          "start_ms": 49288,
+          "end_ms": 49750
+        },
+        {
+          "index": 122,
+          "word": "she",
+          "start_ms": 49825,
+          "end_ms": 49950
+        },
+        {
+          "index": 123,
+          "word": "says",
+          "start_ms": 49950,
+          "end_ms": 50300
+        },
+        {
+          "index": 124,
+          "word": "are",
+          "start_ms": 50400,
+          "end_ms": 50500
+        },
+        {
+          "index": 125,
+          "word": "easier",
+          "start_ms": 50500,
+          "end_ms": 50850
+        },
+        {
+          "index": 126,
+          "word": "to",
+          "start_ms": 50850,
+          "end_ms": 50975
+        },
+        {
+          "index": 127,
+          "word": "keep",
+          "start_ms": 50975,
+          "end_ms": 51825
+        }
+      ]
     }
   }
 }
