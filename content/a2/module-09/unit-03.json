@@ -1,0 +1,223 @@
+{
+  "level": "A2",
+  "module": 9,
+  "module_title_fr": "Voyages",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m09-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "A postcard from Scotland",
+  "theme_fr": "Écrire à ses proches",
+  "passage": {
+    "title": "A postcard from Scotland",
+    "text": "Dear Grandma, I'm in Edinburgh with Tom, and it's wonderful! We arrived on Monday. The city is old and beautiful, with a big castle on a hill. Yesterday, we visited it, and a guide told us its history. I loved it! Tom bought you a scarf, and he is going to give it to you next week. The weather is cold and windy, but we have warm coats. Every evening, we eat in a pub. The people are very friendly, and they always talk to us. Tomorrow, we are going to the Highlands. I'm sending you a photo of us. Love, Emma.",
+    "word_count": 102
+  },
+  "grammar": {
+    "title_fr": "Les pronoms compléments",
+    "explanation_fr": "Les pronoms compléments remplacent un nom après un verbe ou une préposition : me, you, him, her, it, us, them. His, her et its sont des possessifs, à ne pas confondre avec les pronoms.",
+    "examples_en": [
+      "We visited it.",
+      "Tom bought you a scarf, and he is going to give it to you.",
+      "They always talk to us."
+    ],
+    "tip_fr": "On dit Give it to me, jamais Give me it en anglais soigné, et jamais Give it to I."
+  },
+  "vocabulary": [
+    {
+      "word": "dear",
+      "part_of_speech": "adj.",
+      "form_in_text": "Dear",
+      "definition_en": "used at the start of a letter",
+      "translation_fr": "cher",
+      "example_en": "Dear Sir or Madam."
+    },
+    {
+      "word": "wonderful",
+      "part_of_speech": "adj.",
+      "form_in_text": "wonderful",
+      "definition_en": "very, very good",
+      "translation_fr": "merveilleux",
+      "example_en": "We had a wonderful time."
+    },
+    {
+      "word": "castle",
+      "part_of_speech": "n.",
+      "form_in_text": "castle",
+      "definition_en": "a large old building with strong walls",
+      "translation_fr": "château",
+      "example_en": "The castle is on a hill."
+    },
+    {
+      "word": "hill",
+      "part_of_speech": "n.",
+      "form_in_text": "hill",
+      "definition_en": "a small mountain",
+      "translation_fr": "colline",
+      "example_en": "Our house is on a hill."
+    },
+    {
+      "word": "guide",
+      "part_of_speech": "n.",
+      "form_in_text": "guide",
+      "definition_en": "a person who shows places to tourists",
+      "translation_fr": "guide",
+      "example_en": "The guide spoke French."
+    },
+    {
+      "word": "history",
+      "part_of_speech": "n.",
+      "form_in_text": "history",
+      "definition_en": "events in the past",
+      "translation_fr": "histoire",
+      "example_en": "I love history."
+    },
+    {
+      "word": "scarf",
+      "part_of_speech": "n.",
+      "form_in_text": "scarf",
+      "definition_en": "a piece of cloth you wear around your neck",
+      "translation_fr": "écharpe",
+      "example_en": "Wear a scarf, it's cold."
+    },
+    {
+      "word": "give",
+      "part_of_speech": "v.",
+      "form_in_text": "give",
+      "definition_en": "to put something in someone's hands",
+      "translation_fr": "donner",
+      "example_en": "Give me the book, please."
+    },
+    {
+      "word": "windy",
+      "part_of_speech": "adj.",
+      "form_in_text": "windy",
+      "definition_en": "with a lot of wind",
+      "translation_fr": "venteux, avec du vent",
+      "example_en": "It's very windy today."
+    },
+    {
+      "word": "coat",
+      "part_of_speech": "n.",
+      "form_in_text": "coats",
+      "definition_en": "a long warm jacket",
+      "translation_fr": "manteau",
+      "example_en": "Put on your coat."
+    },
+    {
+      "word": "pub",
+      "part_of_speech": "n.",
+      "form_in_text": "pub",
+      "definition_en": "a British bar",
+      "translation_fr": "pub",
+      "example_en": "Let's meet at the pub."
+    },
+    {
+      "word": "talk to",
+      "part_of_speech": "v.",
+      "form_in_text": "talk to",
+      "definition_en": "to speak with someone",
+      "translation_fr": "parler à",
+      "example_en": "I need to talk to you."
+    },
+    {
+      "word": "tomorrow",
+      "part_of_speech": "adv.",
+      "form_in_text": "Tomorrow",
+      "definition_en": "the day after today",
+      "translation_fr": "demain",
+      "example_en": "See you tomorrow."
+    },
+    {
+      "word": "send",
+      "part_of_speech": "v.",
+      "form_in_text": "sending",
+      "definition_en": "to make something go to a person",
+      "translation_fr": "envoyer",
+      "example_en": "I'll send you an email."
+    },
+    {
+      "word": "love",
+      "part_of_speech": "n.",
+      "form_in_text": "Love",
+      "definition_en": "used at the end of a letter to family or friends",
+      "translation_fr": "bises, affectueusement",
+      "example_en": "Love, Maria."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you send postcards or messages when you travel?",
+    "Tell me about a present you gave to someone, using pronouns.",
+    "Describe a castle or an old building you visited.",
+    "Are postcards still important today? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Dear Grandma, I'm in Edinburgh with Tom, and it's wonderful!"
+    },
+    {
+      "index": 2,
+      "text": "We arrived on Monday."
+    },
+    {
+      "index": 3,
+      "text": "The city is old and beautiful, with a big castle on a hill."
+    },
+    {
+      "index": 4,
+      "text": "Yesterday, we visited it, and a guide told us its history."
+    },
+    {
+      "index": 5,
+      "text": "I loved it!"
+    },
+    {
+      "index": 6,
+      "text": "Tom bought you a scarf, and he is going to give it to you next week."
+    },
+    {
+      "index": 7,
+      "text": "The weather is cold and windy, but we have warm coats."
+    },
+    {
+      "index": 8,
+      "text": "Every evening, we eat in a pub."
+    },
+    {
+      "index": 9,
+      "text": "The people are very friendly, and they always talk to us."
+    },
+    {
+      "index": 10,
+      "text": "Tomorrow, we are going to the Highlands."
+    },
+    {
+      "index": 11,
+      "text": "I'm sending you a photo of us."
+    },
+    {
+      "index": 12,
+      "text": "Love, Emma."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

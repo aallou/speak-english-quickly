@@ -1,0 +1,235 @@
+{
+  "level": "A2",
+  "module": 3,
+  "module_title_fr": "Chez moi",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m03-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "Cleaning day",
+  "theme_fr": "Faire le ménage",
+  "passage": {
+    "title": "Cleaning day",
+    "text": "It's Saturday, and Chloe and her flatmate are cleaning the flat. There is a lot of work. 'How much time do we have?' asks Chloe. 'Not much. My parents are coming at four!' answers Julie. There is dust on the shelves and there are many dirty plates in the sink. Chloe washes the dishes, and Julie cleans the bathroom. They don't have much soap, so Chloe goes to the shop. She also buys some flowers and a little chocolate. At half past three, the flat is clean. 'How many chairs do we have?' Julie asks. 'Only three!' They laugh and put a cushion on the floor.",
+    "word_count": 106
+  },
+  "grammar": {
+    "title_fr": "Much, many, a lot of",
+    "explanation_fr": "Much s'utilise avec les noms indénombrables (time, soap, money), many avec les noms dénombrables au pluriel (plates, chairs). A lot of fonctionne avec les deux. Much et many s'emploient surtout dans les questions et les phrases négatives.",
+    "examples_en": [
+      "How much time do we have?",
+      "There are many dirty plates in the sink.",
+      "There is a lot of work."
+    ],
+    "tip_fr": "How much… ? demande une quantité (indénombrable), How many… ? un nombre (dénombrable)."
+  },
+  "vocabulary": [
+    {
+      "word": "clean",
+      "part_of_speech": "v.",
+      "form_in_text": "cleaning",
+      "definition_en": "to remove dirt",
+      "translation_fr": "nettoyer",
+      "example_en": "I clean my room every week."
+    },
+    {
+      "word": "flatmate",
+      "part_of_speech": "n.",
+      "form_in_text": "flatmate",
+      "definition_en": "a person you share a flat with",
+      "translation_fr": "colocataire",
+      "example_en": "My flatmate is from Italy.",
+      "variant_us": "roommate",
+      "variant_uk": "flatmate"
+    },
+    {
+      "word": "work",
+      "part_of_speech": "n.",
+      "form_in_text": "work",
+      "definition_en": "things you have to do",
+      "translation_fr": "travail",
+      "example_en": "There's a lot of work today."
+    },
+    {
+      "word": "dust",
+      "part_of_speech": "n.",
+      "form_in_text": "dust",
+      "definition_en": "very small dry pieces of dirt",
+      "translation_fr": "poussière",
+      "example_en": "There's dust on the TV."
+    },
+    {
+      "word": "shelf",
+      "part_of_speech": "n.",
+      "form_in_text": "shelves",
+      "definition_en": "a flat board on a wall to put things on",
+      "translation_fr": "étagère",
+      "example_en": "The books are on the shelf."
+    },
+    {
+      "word": "dirty",
+      "part_of_speech": "adj.",
+      "form_in_text": "dirty",
+      "definition_en": "not clean",
+      "translation_fr": "sale",
+      "example_en": "Your shoes are dirty."
+    },
+    {
+      "word": "plate",
+      "part_of_speech": "n.",
+      "form_in_text": "plates",
+      "definition_en": "a flat dish for food",
+      "translation_fr": "assiette",
+      "example_en": "Put the plates on the table."
+    },
+    {
+      "word": "sink",
+      "part_of_speech": "n.",
+      "form_in_text": "sink",
+      "definition_en": "a place with taps to wash dishes",
+      "translation_fr": "évier",
+      "example_en": "The sink is full."
+    },
+    {
+      "word": "wash the dishes",
+      "part_of_speech": "v.",
+      "form_in_text": "washes the dishes",
+      "definition_en": "to clean plates and cups after a meal",
+      "translation_fr": "faire la vaisselle",
+      "example_en": "I wash the dishes after dinner."
+    },
+    {
+      "word": "soap",
+      "part_of_speech": "n.",
+      "form_in_text": "soap",
+      "definition_en": "a thing you use with water to wash",
+      "translation_fr": "savon",
+      "example_en": "Wash your hands with soap."
+    },
+    {
+      "word": "shop",
+      "part_of_speech": "n.",
+      "form_in_text": "shop",
+      "definition_en": "a place where you buy things",
+      "translation_fr": "magasin",
+      "example_en": "The shop closes at seven.",
+      "variant_us": "store",
+      "variant_uk": "shop"
+    },
+    {
+      "word": "flower",
+      "part_of_speech": "n.",
+      "form_in_text": "flowers",
+      "definition_en": "the coloured part of a plant",
+      "translation_fr": "fleur",
+      "example_en": "She bought some flowers."
+    },
+    {
+      "word": "half past",
+      "part_of_speech": "expr.",
+      "form_in_text": "half past",
+      "definition_en": "thirty minutes after the hour",
+      "translation_fr": "et demie",
+      "example_en": "It's half past six."
+    },
+    {
+      "word": "chair",
+      "part_of_speech": "n.",
+      "form_in_text": "chairs",
+      "definition_en": "a seat for one person",
+      "translation_fr": "chaise",
+      "example_en": "We need four chairs."
+    },
+    {
+      "word": "floor",
+      "part_of_speech": "n.",
+      "form_in_text": "floor",
+      "definition_en": "the surface you walk on inside",
+      "translation_fr": "sol",
+      "example_en": "The keys are on the floor."
+    }
+  ],
+  "speaking_prompts": [
+    "Who does the cleaning in your home?",
+    "Ask me questions with How much… ? and How many… ? about my home.",
+    "Describe your home on a cleaning day.",
+    "Should children help with the housework? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "It's Saturday, and Chloe and her flatmate are cleaning the flat."
+    },
+    {
+      "index": 2,
+      "text": "There is a lot of work."
+    },
+    {
+      "index": 3,
+      "text": "'How much time do we have?' asks Chloe."
+    },
+    {
+      "index": 4,
+      "text": "'Not much."
+    },
+    {
+      "index": 5,
+      "text": "My parents are coming at four!' answers Julie."
+    },
+    {
+      "index": 6,
+      "text": "There is dust on the shelves and there are many dirty plates in the sink."
+    },
+    {
+      "index": 7,
+      "text": "Chloe washes the dishes, and Julie cleans the bathroom."
+    },
+    {
+      "index": 8,
+      "text": "They don't have much soap, so Chloe goes to the shop."
+    },
+    {
+      "index": 9,
+      "text": "She also buys some flowers and a little chocolate."
+    },
+    {
+      "index": 10,
+      "text": "At half past three, the flat is clean."
+    },
+    {
+      "index": 11,
+      "text": "'How many chairs do we have?'"
+    },
+    {
+      "index": 12,
+      "text": "Julie asks."
+    },
+    {
+      "index": 13,
+      "text": "'Only three!'"
+    },
+    {
+      "index": 14,
+      "text": "They laugh and put a cushion on the floor."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

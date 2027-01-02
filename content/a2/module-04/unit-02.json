@@ -1,0 +1,233 @@
+{
+  "level": "A2",
+  "module": 4,
+  "module_title_fr": "Faire les courses",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m04-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "A new jacket",
+  "theme_fr": "Comparer des vêtements",
+  "passage": {
+    "title": "A new jacket",
+    "text": "Sam needs a new jacket for the winter. He goes to a big shop with his friend Lea. He tries on a black jacket and a blue one. 'The black jacket is cheaper than the blue one,' Lea says. 'But the blue one is warmer.' Sam looks in the mirror. The blue jacket is also more comfortable, but it is a bit bigger. He asks the shop assistant for a smaller size. She brings him a medium. It's perfect! It's more expensive than the black jacket, but Sam decides to buy it. 'It's better for the cold,' he says. Lea laughs. 'And it's nicer with your eyes.'",
+    "word_count": 107
+  },
+  "grammar": {
+    "title_fr": "Les comparatifs",
+    "explanation_fr": "Pour comparer deux choses, on ajoute -er aux adjectifs courts (cheap → cheaper) et on met more devant les adjectifs longs (comfortable → more comfortable), suivis de than. Les adjectifs en -y deviennent -ier (easy → easier).",
+    "examples_en": [
+      "The black jacket is cheaper than the blue one.",
+      "The blue one is also more comfortable.",
+      "It's more expensive than the black jacket."
+    ],
+    "tip_fr": "Irréguliers : good → better, bad → worse. Et big → bigger (on double la consonne)."
+  },
+  "vocabulary": [
+    {
+      "word": "jacket",
+      "part_of_speech": "n.",
+      "form_in_text": "jacket",
+      "definition_en": "a short coat",
+      "translation_fr": "veste",
+      "example_en": "I need a warm jacket."
+    },
+    {
+      "word": "winter",
+      "part_of_speech": "n.",
+      "form_in_text": "winter",
+      "definition_en": "the coldest season",
+      "translation_fr": "hiver",
+      "example_en": "It snows in winter."
+    },
+    {
+      "word": "try on",
+      "part_of_speech": "v.",
+      "form_in_text": "tries on",
+      "definition_en": "to put on clothes to see if they fit",
+      "translation_fr": "essayer",
+      "example_en": "Can I try on these shoes?"
+    },
+    {
+      "word": "black",
+      "part_of_speech": "adj.",
+      "form_in_text": "black",
+      "definition_en": "the darkest colour",
+      "translation_fr": "noir",
+      "example_en": "She wears a black dress."
+    },
+    {
+      "word": "cheap",
+      "part_of_speech": "adj.",
+      "form_in_text": "cheaper",
+      "definition_en": "not expensive",
+      "translation_fr": "bon marché",
+      "example_en": "This shop is very cheap."
+    },
+    {
+      "word": "mirror",
+      "part_of_speech": "n.",
+      "form_in_text": "mirror",
+      "definition_en": "a glass where you can see yourself",
+      "translation_fr": "miroir",
+      "example_en": "Look in the mirror."
+    },
+    {
+      "word": "comfortable",
+      "part_of_speech": "adj.",
+      "form_in_text": "comfortable",
+      "definition_en": "pleasant to wear",
+      "translation_fr": "confortable",
+      "example_en": "These shoes are comfortable."
+    },
+    {
+      "word": "a bit",
+      "part_of_speech": "expr.",
+      "form_in_text": "a bit",
+      "definition_en": "a little",
+      "translation_fr": "un peu",
+      "example_en": "I'm a bit tired."
+    },
+    {
+      "word": "shop assistant",
+      "part_of_speech": "n.",
+      "form_in_text": "shop assistant",
+      "definition_en": "a person who helps customers in a shop",
+      "translation_fr": "vendeur",
+      "example_en": "The shop assistant was very kind.",
+      "variant_us": "sales clerk",
+      "variant_uk": "shop assistant"
+    },
+    {
+      "word": "size",
+      "part_of_speech": "n.",
+      "form_in_text": "size",
+      "definition_en": "how big something is",
+      "translation_fr": "taille",
+      "example_en": "What size are you?"
+    },
+    {
+      "word": "medium",
+      "part_of_speech": "n.",
+      "form_in_text": "medium",
+      "definition_en": "the size between small and large",
+      "translation_fr": "taille moyenne",
+      "example_en": "I take a medium."
+    },
+    {
+      "word": "perfect",
+      "part_of_speech": "adj.",
+      "form_in_text": "perfect",
+      "definition_en": "exactly right",
+      "translation_fr": "parfait",
+      "example_en": "This dress is perfect for you."
+    },
+    {
+      "word": "decide",
+      "part_of_speech": "v.",
+      "form_in_text": "decides",
+      "definition_en": "to choose after thinking",
+      "translation_fr": "décider",
+      "example_en": "I can't decide."
+    },
+    {
+      "word": "better",
+      "part_of_speech": "adj.",
+      "form_in_text": "better",
+      "definition_en": "more good",
+      "translation_fr": "mieux, meilleur",
+      "example_en": "This one is better."
+    },
+    {
+      "word": "cold",
+      "part_of_speech": "n.",
+      "form_in_text": "cold",
+      "definition_en": "low temperature",
+      "translation_fr": "froid",
+      "example_en": "I don't like the cold."
+    }
+  ],
+  "speaking_prompts": [
+    "When do you buy new clothes?",
+    "Compare two things you own, using -er and more.",
+    "Describe your favourite piece of clothing.",
+    "Is it better to buy cheap clothes or expensive clothes? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Sam needs a new jacket for the winter."
+    },
+    {
+      "index": 2,
+      "text": "He goes to a big shop with his friend Lea."
+    },
+    {
+      "index": 3,
+      "text": "He tries on a black jacket and a blue one."
+    },
+    {
+      "index": 4,
+      "text": "'The black jacket is cheaper than the blue one,' Lea says."
+    },
+    {
+      "index": 5,
+      "text": "'But the blue one is warmer.'"
+    },
+    {
+      "index": 6,
+      "text": "Sam looks in the mirror."
+    },
+    {
+      "index": 7,
+      "text": "The blue jacket is also more comfortable, but it is a bit bigger."
+    },
+    {
+      "index": 8,
+      "text": "He asks the shop assistant for a smaller size."
+    },
+    {
+      "index": 9,
+      "text": "She brings him a medium."
+    },
+    {
+      "index": 10,
+      "text": "It's perfect!"
+    },
+    {
+      "index": 11,
+      "text": "It's more expensive than the black jacket, but Sam decides to buy it."
+    },
+    {
+      "index": 12,
+      "text": "'It's better for the cold,' he says."
+    },
+    {
+      "index": 13,
+      "text": "Lea laughs."
+    },
+    {
+      "index": 14,
+      "text": "'And it's nicer with your eyes.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "level": "A2",
+  "module": 12,
+  "module_title_fr": "Souvenirs",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m12-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "I could swim at five",
+  "theme_fr": "Parler de ses capacités passées",
+  "passage": {
+    "title": "I could swim at five",
+    "text": "Marco is telling his daughter about his childhood by the sea. 'I could swim when I was five,' he says proudly. 'My father taught me in the summer.' His daughter, Lia, is seven, and she can't swim yet. 'Could you ride a bike too?' she asks. 'Yes, I could, but I couldn't ride without help until I was eight.' He laughs. 'And I couldn't read very well. I preferred playing on the beach.' Lia wants to learn to swim this summer. 'Dad, can you teach me, like your father?' Marco smiles. 'Of course! When you go back to school in September, you'll be able to swim.'",
+    "word_count": 106
+  },
+  "grammar": {
+    "title_fr": "Could et couldn't",
+    "explanation_fr": "Could + base verbale est le prétérit de can : il exprime une capacité dans le passé (« je savais, je pouvais »). La forme négative est couldn't. Pour poser une question, on inverse : Could you… ?",
+    "examples_en": [
+      "I could swim when I was five.",
+      "Could you ride a bike too?",
+      "I couldn't read very well."
+    ],
+    "tip_fr": "Pour le futur, can devient will be able to : you'll be able to swim."
+  },
+  "vocabulary": [
+    {
+      "word": "tell",
+      "part_of_speech": "v.",
+      "form_in_text": "telling",
+      "definition_en": "to say something to someone",
+      "translation_fr": "raconter, dire",
+      "example_en": "Tell me a story."
+    },
+    {
+      "word": "childhood",
+      "part_of_speech": "n.",
+      "form_in_text": "childhood",
+      "definition_en": "the time when you were a child",
+      "translation_fr": "enfance",
+      "example_en": "I had a happy childhood."
+    },
+    {
+      "word": "could",
+      "part_of_speech": "mod.",
+      "form_in_text": "could",
+      "definition_en": "was able to",
+      "translation_fr": "pouvait, savait",
+      "example_en": "I could read at four."
+    },
+    {
+      "word": "proudly",
+      "part_of_speech": "adv.",
+      "form_in_text": "proudly",
+      "definition_en": "in a proud way",
+      "translation_fr": "fièrement",
+      "example_en": "She proudly showed her drawing."
+    },
+    {
+      "word": "teach",
+      "part_of_speech": "v.",
+      "form_in_text": "taught",
+      "definition_en": "to help someone learn",
+      "translation_fr": "apprendre à, enseigner",
+      "example_en": "My mother taught me to cook."
+    },
+    {
+      "word": "ride a bike",
+      "part_of_speech": "v.",
+      "form_in_text": "ride a bike",
+      "definition_en": "to travel on a bicycle",
+      "translation_fr": "faire du vélo",
+      "example_en": "Can you ride a bike?"
+    },
+    {
+      "word": "without",
+      "part_of_speech": "prep.",
+      "form_in_text": "without",
+      "definition_en": "not having",
+      "translation_fr": "sans",
+      "example_en": "I can't live without music."
+    },
+    {
+      "word": "help",
+      "part_of_speech": "n.",
+      "form_in_text": "help",
+      "definition_en": "the act of making something easier for someone",
+      "translation_fr": "aide",
+      "example_en": "Thanks for your help."
+    },
+    {
+      "word": "until",
+      "part_of_speech": "prep.",
+      "form_in_text": "until",
+      "definition_en": "up to a point in time",
+      "translation_fr": "jusqu'à",
+      "example_en": "I worked until midnight."
+    },
+    {
+      "word": "couldn't",
+      "part_of_speech": "mod.",
+      "form_in_text": "couldn't",
+      "definition_en": "wasn't able to",
+      "translation_fr": "ne pouvait pas",
+      "example_en": "I couldn't sleep."
+    },
+    {
+      "word": "prefer",
+      "part_of_speech": "v.",
+      "form_in_text": "preferred",
+      "definition_en": "to like one thing more",
+      "translation_fr": "préférer",
+      "example_en": "I preferred maths to English."
+    },
+    {
+      "word": "beach",
+      "part_of_speech": "n.",
+      "form_in_text": "beach",
+      "definition_en": "sand by the sea",
+      "translation_fr": "plage",
+      "example_en": "We played on the beach."
+    },
+    {
+      "word": "learn",
+      "part_of_speech": "v.",
+      "form_in_text": "learn",
+      "definition_en": "to get a new skill",
+      "translation_fr": "apprendre",
+      "example_en": "I want to learn Japanese."
+    },
+    {
+      "word": "go back",
+      "part_of_speech": "v.",
+      "form_in_text": "go back",
+      "definition_en": "to return",
+      "translation_fr": "retourner",
+      "example_en": "We go back to school in September."
+    },
+    {
+      "word": "be able to",
+      "part_of_speech": "expr.",
+      "form_in_text": "be able to",
+      "definition_en": "can",
+      "translation_fr": "pouvoir, être capable de",
+      "example_en": "One day, I'll be able to speak English well."
+    }
+  ],
+  "speaking_prompts": [
+    "What could you do when you were five? What couldn't you do?",
+    "Tell me three things you could do as a child and can't do now.",
+    "Describe a person who taught you something important.",
+    "What is the best age to learn to swim or ride a bike? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Marco is telling his daughter about his childhood by the sea."
+    },
+    {
+      "index": 2,
+      "text": "'I could swim when I was five,' he says proudly."
+    },
+    {
+      "index": 3,
+      "text": "'My father taught me in the summer.'"
+    },
+    {
+      "index": 4,
+      "text": "His daughter, Lia, is seven, and she can't swim yet."
+    },
+    {
+      "index": 5,
+      "text": "'Could you ride a bike too?' she asks."
+    },
+    {
+      "index": 6,
+      "text": "'Yes, I could, but I couldn't ride without help until I was eight.'"
+    },
+    {
+      "index": 7,
+      "text": "He laughs."
+    },
+    {
+      "index": 8,
+      "text": "'And I couldn't read very well."
+    },
+    {
+      "index": 9,
+      "text": "I preferred playing on the beach.'"
+    },
+    {
+      "index": 10,
+      "text": "Lia wants to learn to swim this summer."
+    },
+    {
+      "index": 11,
+      "text": "'Dad, can you teach me, like your father?'"
+    },
+    {
+      "index": 12,
+      "text": "Marco smiles."
+    },
+    {
+      "index": 13,
+      "text": "'Of course!"
+    },
+    {
+      "index": 14,
+      "text": "When you go back to school in September, you'll be able to swim.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

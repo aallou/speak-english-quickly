@@ -1,0 +1,219 @@
+{
+  "level": "A2",
+  "module": 1,
+  "module_title_fr": "Moi et mes proches",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m01-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "My best friend",
+  "theme_fr": "Décrire un ami",
+  "passage": {
+    "title": "My best friend",
+    "text": "My best friend is called Ana. We met at school when we were twelve. Now she lives in Madrid, and I live in Paris, but we talk on the phone every Sunday. Ana is tall, with long dark hair and big brown eyes. She is very kind and always happy. She is a vet, so she works with animals every day. She has a dog and two cats. Sometimes I visit her in the summer. We walk in the old town, eat tapas and talk for hours. Ana's parents are very friendly, and her mother's cakes are delicious. I'm lucky to have a friend like her.",
+    "word_count": 106
+  },
+  "grammar": {
+    "title_fr": "Le génitif 's et les adjectifs possessifs",
+    "explanation_fr": "Pour dire à qui appartient quelque chose, on ajoute 's au nom de la personne : Ana's parents (les parents d'Ana). Les adjectifs possessifs sont my, your, his, her, its, our, their. His s'utilise pour un homme, her pour une femme.",
+    "examples_en": [
+      "Ana's parents are very friendly.",
+      "Her mother's cakes are delicious.",
+      "My best friend is called Ana."
+    ],
+    "tip_fr": "Avec un nom au pluriel en -s, on ajoute seulement l'apostrophe : my parents' house."
+  },
+  "vocabulary": [
+    {
+      "word": "best friend",
+      "part_of_speech": "n.",
+      "form_in_text": "best friend",
+      "definition_en": "the friend you like most",
+      "translation_fr": "meilleur ami",
+      "example_en": "My best friend lives next door."
+    },
+    {
+      "word": "be called",
+      "part_of_speech": "v.",
+      "form_in_text": "is called",
+      "definition_en": "to have a name",
+      "translation_fr": "s'appeler",
+      "example_en": "Her dog is called Max."
+    },
+    {
+      "word": "meet",
+      "part_of_speech": "v.",
+      "form_in_text": "met",
+      "definition_en": "to see someone for the first time",
+      "translation_fr": "rencontrer",
+      "example_en": "We met at university."
+    },
+    {
+      "word": "talk",
+      "part_of_speech": "v.",
+      "form_in_text": "talk",
+      "definition_en": "to speak with someone",
+      "translation_fr": "parler",
+      "example_en": "We talk every day."
+    },
+    {
+      "word": "tall",
+      "part_of_speech": "adj.",
+      "form_in_text": "tall",
+      "definition_en": "high, not short",
+      "translation_fr": "grand",
+      "example_en": "My brother is very tall."
+    },
+    {
+      "word": "dark",
+      "part_of_speech": "adj.",
+      "form_in_text": "dark",
+      "definition_en": "almost black",
+      "translation_fr": "foncé, brun",
+      "example_en": "She has dark eyes."
+    },
+    {
+      "word": "kind",
+      "part_of_speech": "adj.",
+      "form_in_text": "kind",
+      "definition_en": "nice to other people",
+      "translation_fr": "gentil",
+      "example_en": "Thank you, you're very kind."
+    },
+    {
+      "word": "vet",
+      "part_of_speech": "n.",
+      "form_in_text": "vet",
+      "definition_en": "a doctor for animals",
+      "translation_fr": "vétérinaire",
+      "example_en": "We took the cat to the vet."
+    },
+    {
+      "word": "animal",
+      "part_of_speech": "n.",
+      "form_in_text": "animals",
+      "definition_en": "a living creature, like a dog or a horse",
+      "translation_fr": "animal",
+      "example_en": "I love animals."
+    },
+    {
+      "word": "sometimes",
+      "part_of_speech": "adv.",
+      "form_in_text": "Sometimes",
+      "definition_en": "not always",
+      "translation_fr": "parfois",
+      "example_en": "Sometimes I walk to work."
+    },
+    {
+      "word": "visit",
+      "part_of_speech": "v.",
+      "form_in_text": "visit",
+      "definition_en": "to go to see someone",
+      "translation_fr": "rendre visite à",
+      "example_en": "I visit my grandparents every month."
+    },
+    {
+      "word": "old town",
+      "part_of_speech": "n.",
+      "form_in_text": "old town",
+      "definition_en": "the historic part of a city",
+      "translation_fr": "vieille ville",
+      "example_en": "The old town is very beautiful."
+    },
+    {
+      "word": "friendly",
+      "part_of_speech": "adj.",
+      "form_in_text": "friendly",
+      "definition_en": "nice and welcoming",
+      "translation_fr": "sympathique",
+      "example_en": "The people here are friendly."
+    },
+    {
+      "word": "delicious",
+      "part_of_speech": "adj.",
+      "form_in_text": "delicious",
+      "definition_en": "very good to eat",
+      "translation_fr": "délicieux",
+      "example_en": "This soup is delicious."
+    },
+    {
+      "word": "lucky",
+      "part_of_speech": "adj.",
+      "form_in_text": "lucky",
+      "definition_en": "having good things happen to you",
+      "translation_fr": "chanceux",
+      "example_en": "You're lucky to live by the sea."
+    }
+  ],
+  "speaking_prompts": [
+    "Who is your best friend? How did you meet?",
+    "Describe a friend's family, using 's and his or her.",
+    "Describe what your best friend looks like.",
+    "Is it easy to stay friends with someone who lives far away? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "My best friend is called Ana."
+    },
+    {
+      "index": 2,
+      "text": "We met at school when we were twelve."
+    },
+    {
+      "index": 3,
+      "text": "Now she lives in Madrid, and I live in Paris, but we talk on the phone every Sunday."
+    },
+    {
+      "index": 4,
+      "text": "Ana is tall, with long dark hair and big brown eyes."
+    },
+    {
+      "index": 5,
+      "text": "She is very kind and always happy."
+    },
+    {
+      "index": 6,
+      "text": "She is a vet, so she works with animals every day."
+    },
+    {
+      "index": 7,
+      "text": "She has a dog and two cats."
+    },
+    {
+      "index": 8,
+      "text": "Sometimes I visit her in the summer."
+    },
+    {
+      "index": 9,
+      "text": "We walk in the old town, eat tapas and talk for hours."
+    },
+    {
+      "index": 10,
+      "text": "Ana's parents are very friendly, and her mother's cakes are delicious."
+    },
+    {
+      "index": 11,
+      "text": "I'm lucky to have a friend like her."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

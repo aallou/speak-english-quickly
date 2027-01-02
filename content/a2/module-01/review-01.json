@@ -1,0 +1,187 @@
+{
+  "level": "A2",
+  "module": 1,
+  "module_title_fr": "Moi et mes proches",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m01-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Sunday lunch",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Sunday lunch",
+    "text": "Every Sunday, my whole family meets at my grandmother's house. My grandmother always cooks a big lunch, and we never leave hungry. My cousins usually arrive late, and my uncle hardly ever stops talking. After lunch, the children play in the garden, and the adults play cards. My grandfather is very good at cards, so he often wins. My best friend, Tom, sometimes comes too, because his parents live far away. He says my grandmother's cakes are delicious. My mother takes photos of everyone, and my father tells funny stories. We don't have a lot of free time during the week, so these Sundays are very special.",
+    "word_count": 107
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "always",
+      "from_unit": 3
+    },
+    {
+      "word": "never",
+      "from_unit": 1
+    },
+    {
+      "word": "usually",
+      "from_unit": 1
+    },
+    {
+      "word": "hardly ever",
+      "from_unit": 3
+    },
+    {
+      "word": "garden",
+      "from_unit": 3
+    },
+    {
+      "word": "play cards",
+      "from_unit": 3
+    },
+    {
+      "word": "good at",
+      "from_unit": 3
+    },
+    {
+      "word": "often",
+      "from_unit": 1
+    },
+    {
+      "word": "best friend",
+      "from_unit": 2
+    },
+    {
+      "word": "sometimes",
+      "from_unit": 2
+    },
+    {
+      "word": "delicious",
+      "from_unit": 2
+    },
+    {
+      "word": "take",
+      "from_unit": 1
+    },
+    {
+      "word": "funny",
+      "from_unit": 1
+    },
+    {
+      "word": "free time",
+      "from_unit": 1
+    },
+    {
+      "word": "children",
+      "from_unit": 1
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Le présent simple",
+      "items": [
+        {
+          "sentence": "My grandmother ___ (cook) every Sunday.",
+          "answer": "cooks"
+        },
+        {
+          "sentence": "We ___ (not have) much free time.",
+          "answer": "don't have"
+        }
+      ]
+    },
+    {
+      "point": "Le génitif et les possessifs",
+      "items": [
+        {
+          "sentence": "the cakes of my grandmother → my ___ cakes",
+          "answer": "grandmother's"
+        },
+        {
+          "sentence": "Tom lives with ___ parents.",
+          "answer": "his"
+        }
+      ]
+    },
+    {
+      "point": "Les adverbes de fréquence",
+      "items": [
+        {
+          "sentence": "My uncle / never / is / quiet",
+          "answer": "My uncle is never quiet"
+        },
+        {
+          "sentence": "He / wins / often",
+          "answer": "He often wins"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a family tradition. Use at least three words from this module.",
+    "What do you always, sometimes and never do on Sundays?",
+    "Describe your family's favourite meal.",
+    "Is it important to see your family every week? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Every Sunday, my whole family meets at my grandmother's house."
+    },
+    {
+      "index": 2,
+      "text": "My grandmother always cooks a big lunch, and we never leave hungry."
+    },
+    {
+      "index": 3,
+      "text": "My cousins usually arrive late, and my uncle hardly ever stops talking."
+    },
+    {
+      "index": 4,
+      "text": "After lunch, the children play in the garden, and the adults play cards."
+    },
+    {
+      "index": 5,
+      "text": "My grandfather is very good at cards, so he often wins."
+    },
+    {
+      "index": 6,
+      "text": "My best friend, Tom, sometimes comes too, because his parents live far away."
+    },
+    {
+      "index": 7,
+      "text": "He says my grandmother's cakes are delicious."
+    },
+    {
+      "index": 8,
+      "text": "My mother takes photos of everyone, and my father tells funny stories."
+    },
+    {
+      "index": 9,
+      "text": "We don't have a lot of free time during the week, so these Sundays are very special."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

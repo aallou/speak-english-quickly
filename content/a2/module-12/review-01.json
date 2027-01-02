@@ -1,0 +1,199 @@
+{
+  "level": "A2",
+  "module": 12,
+  "module_title_fr": "Souvenirs",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m12-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Old photos",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Old photos",
+    "text": "Yesterday, I looked at old photos with my grandfather. He was born in 1948 in a small village by the sea. When he was a child, there wasn't any electricity in his house. He could swim when he was four, but he couldn't read until he was nine. He preferred playing on the beach! In one photo, he is young and he is smiling at a train station. 'That's the day I met your grandmother,' he told me. She was looking for her platform when she dropped her bag, and he helped her. They talked together for hours. 'It was the best day of my life,' he said proudly.",
+    "word_count": 109
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "be born",
+      "from_unit": 1
+    },
+    {
+      "word": "village",
+      "from_unit": 1
+    },
+    {
+      "word": "child",
+      "from_unit": 1
+    },
+    {
+      "word": "electricity",
+      "from_unit": 1
+    },
+    {
+      "word": "could",
+      "from_unit": 2
+    },
+    {
+      "word": "couldn't",
+      "from_unit": 2
+    },
+    {
+      "word": "until",
+      "from_unit": 2
+    },
+    {
+      "word": "prefer",
+      "from_unit": 2
+    },
+    {
+      "word": "beach",
+      "from_unit": 2
+    },
+    {
+      "word": "young",
+      "from_unit": 3
+    },
+    {
+      "word": "smile",
+      "from_unit": 3
+    },
+    {
+      "word": "train station",
+      "from_unit": 3
+    },
+    {
+      "word": "meet",
+      "from_unit": 3
+    },
+    {
+      "word": "platform",
+      "from_unit": 3
+    },
+    {
+      "word": "drop",
+      "from_unit": 3
+    },
+    {
+      "word": "together",
+      "from_unit": 3
+    },
+    {
+      "word": "proudly",
+      "from_unit": 2
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Was et were",
+      "items": [
+        {
+          "sentence": "He ___ born in 1948.",
+          "answer": "was"
+        },
+        {
+          "sentence": "There ___ any electricity.",
+          "answer": "wasn't"
+        }
+      ]
+    },
+    {
+      "point": "Could et couldn't",
+      "items": [
+        {
+          "sentence": "He ___ swim at four.",
+          "answer": "could"
+        },
+        {
+          "sentence": "He ___ read until he was nine.",
+          "answer": "couldn't"
+        }
+      ]
+    },
+    {
+      "point": "When + prétérit",
+      "items": [
+        {
+          "sentence": "She ___ (look) for her platform when she dropped her bag.",
+          "answer": "was looking"
+        },
+        {
+          "sentence": "When I arrived, it ___ (rain).",
+          "answer": "was raining"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about an old photo you love. Use at least three words from this module.",
+    "What could you do at ten that you couldn't do at five?",
+    "Describe the day you met an important person in your life.",
+    "Is it important to keep old photos? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Yesterday, I looked at old photos with my grandfather."
+    },
+    {
+      "index": 2,
+      "text": "He was born in 1948 in a small village by the sea."
+    },
+    {
+      "index": 3,
+      "text": "When he was a child, there wasn't any electricity in his house."
+    },
+    {
+      "index": 4,
+      "text": "He could swim when he was four, but he couldn't read until he was nine."
+    },
+    {
+      "index": 5,
+      "text": "He preferred playing on the beach!"
+    },
+    {
+      "index": 6,
+      "text": "In one photo, he is young and he is smiling at a train station."
+    },
+    {
+      "index": 7,
+      "text": "'That's the day I met your grandmother,' he told me."
+    },
+    {
+      "index": 8,
+      "text": "She was looking for her platform when she dropped her bag, and he helped her."
+    },
+    {
+      "index": 9,
+      "text": "They talked together for hours."
+    },
+    {
+      "index": 10,
+      "text": "'It was the best day of my life,' he said proudly."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

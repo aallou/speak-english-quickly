@@ -1,0 +1,211 @@
+{
+  "level": "A2",
+  "module": 11,
+  "module_title_fr": "Loisirs",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m11-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "A rainy day",
+  "theme_fr": "Donner des raisons et des conséquences",
+  "passage": {
+    "title": "A rainy day",
+    "text": "On Sunday, Paul and his children wanted to go to the beach, but it was raining, so they stayed at home. The children were bored because there was nothing on TV. Paul had an idea. 'Let's make a cake!' They didn't have any eggs, so Paul went to the shop next door. The cake was a disaster because they forgot the sugar, but everyone laughed. Then they built a tent in the living room with blankets and chairs. They ate popcorn and watched an old film inside it. In the evening, the children didn't want to go to bed because they were having so much fun.",
+    "word_count": 106
+  },
+  "grammar": {
+    "title_fr": "Because et so",
+    "explanation_fr": "Because introduit une cause (« parce que »). So introduit une conséquence (« donc, alors »). Les deux relient deux propositions complètes.",
+    "examples_en": [
+      "It was raining, so they stayed at home.",
+      "The children were bored because there was nothing on TV.",
+      "The cake was a disaster because they forgot the sugar."
+    ],
+    "tip_fr": "Because répond à la question Why ? ; so dit ce qui se passe ensuite."
+  },
+  "vocabulary": [
+    {
+      "word": "beach",
+      "part_of_speech": "n.",
+      "form_in_text": "beach",
+      "definition_en": "land with sand next to the sea",
+      "translation_fr": "plage",
+      "example_en": "We went to the beach."
+    },
+    {
+      "word": "rain",
+      "part_of_speech": "v.",
+      "form_in_text": "raining",
+      "definition_en": "when water falls from the sky",
+      "translation_fr": "pleuvoir",
+      "example_en": "It's raining again."
+    },
+    {
+      "word": "so",
+      "part_of_speech": "conj.",
+      "form_in_text": "so",
+      "definition_en": "for this reason",
+      "translation_fr": "donc, alors",
+      "example_en": "I was tired, so I went to bed."
+    },
+    {
+      "word": "bored",
+      "part_of_speech": "adj.",
+      "form_in_text": "bored",
+      "definition_en": "not interested, with nothing to do",
+      "translation_fr": "qui s'ennuie",
+      "example_en": "I'm bored."
+    },
+    {
+      "word": "because",
+      "part_of_speech": "conj.",
+      "form_in_text": "because",
+      "definition_en": "for the reason that",
+      "translation_fr": "parce que",
+      "example_en": "I stayed home because I was ill."
+    },
+    {
+      "word": "nothing",
+      "part_of_speech": "pron.",
+      "form_in_text": "nothing",
+      "definition_en": "not anything",
+      "translation_fr": "rien",
+      "example_en": "There's nothing in the fridge."
+    },
+    {
+      "word": "have an idea",
+      "part_of_speech": "expr.",
+      "form_in_text": "had an idea",
+      "definition_en": "to think of something new",
+      "translation_fr": "avoir une idée",
+      "example_en": "I have an idea!"
+    },
+    {
+      "word": "next door",
+      "part_of_speech": "adv.",
+      "form_in_text": "next door",
+      "definition_en": "in the next building",
+      "translation_fr": "à côté, la porte à côté",
+      "example_en": "My friend lives next door."
+    },
+    {
+      "word": "disaster",
+      "part_of_speech": "n.",
+      "form_in_text": "disaster",
+      "definition_en": "something that goes very wrong",
+      "translation_fr": "désastre, catastrophe",
+      "example_en": "The party was a disaster."
+    },
+    {
+      "word": "sugar",
+      "part_of_speech": "n.",
+      "form_in_text": "sugar",
+      "definition_en": "a sweet white food",
+      "translation_fr": "sucre",
+      "example_en": "Do you take sugar in your coffee?"
+    },
+    {
+      "word": "tent",
+      "part_of_speech": "n.",
+      "form_in_text": "tent",
+      "definition_en": "a shelter made of cloth",
+      "translation_fr": "tente",
+      "example_en": "We slept in a tent."
+    },
+    {
+      "word": "blanket",
+      "part_of_speech": "n.",
+      "form_in_text": "blankets",
+      "definition_en": "a warm cover for a bed",
+      "translation_fr": "couverture",
+      "example_en": "I need another blanket."
+    },
+    {
+      "word": "popcorn",
+      "part_of_speech": "n.",
+      "form_in_text": "popcorn",
+      "definition_en": "a snack made from corn",
+      "translation_fr": "pop-corn",
+      "example_en": "We ate popcorn at the cinema."
+    },
+    {
+      "word": "go to bed",
+      "part_of_speech": "v.",
+      "form_in_text": "go to bed",
+      "definition_en": "to go to sleep",
+      "translation_fr": "aller se coucher",
+      "example_en": "I go to bed at eleven."
+    },
+    {
+      "word": "have fun",
+      "part_of_speech": "expr.",
+      "form_in_text": "having so much fun",
+      "definition_en": "to enjoy yourself",
+      "translation_fr": "s'amuser",
+      "example_en": "We had fun at the party."
+    }
+  ],
+  "speaking_prompts": [
+    "What do you do on rainy days?",
+    "Tell me about your last weekend, using because and so.",
+    "Describe a day when something went wrong but it was still fun.",
+    "Is it better to stay at home or go out at the weekend? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "On Sunday, Paul and his children wanted to go to the beach, but it was raining, so they stayed at home."
+    },
+    {
+      "index": 2,
+      "text": "The children were bored because there was nothing on TV."
+    },
+    {
+      "index": 3,
+      "text": "Paul had an idea."
+    },
+    {
+      "index": 4,
+      "text": "'Let's make a cake!'"
+    },
+    {
+      "index": 5,
+      "text": "They didn't have any eggs, so Paul went to the shop next door."
+    },
+    {
+      "index": 6,
+      "text": "The cake was a disaster because they forgot the sugar, but everyone laughed."
+    },
+    {
+      "index": 7,
+      "text": "Then they built a tent in the living room with blankets and chairs."
+    },
+    {
+      "index": 8,
+      "text": "They ate popcorn and watched an old film inside it."
+    },
+    {
+      "index": 9,
+      "text": "In the evening, the children didn't want to go to bed because they were having so much fun."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

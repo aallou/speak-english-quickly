@@ -1,0 +1,233 @@
+{
+  "level": "A2",
+  "module": 11,
+  "module_title_fr": "Loisirs",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m11-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "What do you like doing?",
+  "theme_fr": "Parler de ses goûts",
+  "passage": {
+    "title": "What do you like doing?",
+    "text": "Four friends are talking about their hobbies. Lucy loves dancing. She goes to salsa classes every Tuesday, and she enjoys meeting new people there. Max likes playing video games, but he doesn't like playing sports. 'I hate running,' he says. 'It's boring.' Tina enjoys reading. She reads about two books a week, usually crime novels. Her brother Sam loves cooking for his friends, but he hates washing up after dinner. 'What about you?' Lucy asks her new friend, Omar. 'I love taking photos,' he answers. 'Can I take a photo of you all?' They all smile for the camera.",
+    "word_count": 99
+  },
+  "grammar": {
+    "title_fr": "Like, love, hate, enjoy + -ing",
+    "explanation_fr": "Après like, love, hate, enjoy et don't mind, le deuxième verbe prend généralement la forme en -ing. Ces verbes expriment des goûts. Après would like, on utilise to + base verbale.",
+    "examples_en": [
+      "Lucy loves dancing.",
+      "Max doesn't like playing sports.",
+      "Tina enjoys reading."
+    ],
+    "tip_fr": "Comparez : I like swimming (en général) et I would like to swim today (une envie précise)."
+  },
+  "vocabulary": [
+    {
+      "word": "hobby",
+      "part_of_speech": "n.",
+      "form_in_text": "hobbies",
+      "definition_en": "an activity you do for pleasure",
+      "translation_fr": "loisir, passe-temps",
+      "example_en": "My hobby is painting."
+    },
+    {
+      "word": "dance",
+      "part_of_speech": "v.",
+      "form_in_text": "dancing",
+      "definition_en": "to move your body to music",
+      "translation_fr": "danser",
+      "example_en": "Do you like dancing?"
+    },
+    {
+      "word": "class",
+      "part_of_speech": "n.",
+      "form_in_text": "classes",
+      "definition_en": "a lesson",
+      "translation_fr": "cours",
+      "example_en": "I have a yoga class tonight."
+    },
+    {
+      "word": "enjoy",
+      "part_of_speech": "v.",
+      "form_in_text": "enjoys",
+      "definition_en": "to like doing something",
+      "translation_fr": "aimer, apprécier",
+      "example_en": "I enjoy cooking."
+    },
+    {
+      "word": "video game",
+      "part_of_speech": "n.",
+      "form_in_text": "video games",
+      "definition_en": "a game you play on a screen",
+      "translation_fr": "jeu vidéo",
+      "example_en": "My son plays video games."
+    },
+    {
+      "word": "sport",
+      "part_of_speech": "n.",
+      "form_in_text": "sports",
+      "definition_en": "a physical activity or game",
+      "translation_fr": "sport",
+      "example_en": "I love all sports."
+    },
+    {
+      "word": "hate",
+      "part_of_speech": "v.",
+      "form_in_text": "hate",
+      "definition_en": "to not like at all",
+      "translation_fr": "détester",
+      "example_en": "I hate getting up early."
+    },
+    {
+      "word": "boring",
+      "part_of_speech": "adj.",
+      "form_in_text": "boring",
+      "definition_en": "not interesting",
+      "translation_fr": "ennuyeux",
+      "example_en": "This film is boring."
+    },
+    {
+      "word": "read",
+      "part_of_speech": "v.",
+      "form_in_text": "reading",
+      "definition_en": "to look at words and understand them",
+      "translation_fr": "lire",
+      "example_en": "I read every evening."
+    },
+    {
+      "word": "crime novel",
+      "part_of_speech": "n.",
+      "form_in_text": "crime novels",
+      "definition_en": "a book about a crime and a detective",
+      "translation_fr": "roman policier",
+      "example_en": "I love crime novels."
+    },
+    {
+      "word": "wash up",
+      "part_of_speech": "v.",
+      "form_in_text": "washing up",
+      "definition_en": "to wash the dishes",
+      "translation_fr": "faire la vaisselle",
+      "example_en": "I'll wash up tonight.",
+      "variant_us": "do the dishes",
+      "variant_uk": "wash up"
+    },
+    {
+      "word": "What about you",
+      "part_of_speech": "expr.",
+      "form_in_text": "What about you",
+      "definition_en": "used to ask someone the same question",
+      "translation_fr": "et toi ?",
+      "example_en": "I'm fine. What about you?"
+    },
+    {
+      "word": "take photos",
+      "part_of_speech": "v.",
+      "form_in_text": "taking photos",
+      "definition_en": "to use a camera",
+      "translation_fr": "prendre des photos",
+      "example_en": "She takes photos of birds."
+    },
+    {
+      "word": "answer",
+      "part_of_speech": "v.",
+      "form_in_text": "answers",
+      "definition_en": "to reply",
+      "translation_fr": "répondre",
+      "example_en": "He didn't answer my question."
+    },
+    {
+      "word": "camera",
+      "part_of_speech": "n.",
+      "form_in_text": "camera",
+      "definition_en": "a machine for taking photos",
+      "translation_fr": "appareil photo",
+      "example_en": "I bought a new camera."
+    }
+  ],
+  "speaking_prompts": [
+    "What are your hobbies?",
+    "Tell me three things you love doing, two things you don't like doing and one thing you hate doing.",
+    "Describe a hobby you would like to try.",
+    "Is it important to have a hobby? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Four friends are talking about their hobbies."
+    },
+    {
+      "index": 2,
+      "text": "Lucy loves dancing."
+    },
+    {
+      "index": 3,
+      "text": "She goes to salsa classes every Tuesday, and she enjoys meeting new people there."
+    },
+    {
+      "index": 4,
+      "text": "Max likes playing video games, but he doesn't like playing sports."
+    },
+    {
+      "index": 5,
+      "text": "'I hate running,' he says."
+    },
+    {
+      "index": 6,
+      "text": "'It's boring.'"
+    },
+    {
+      "index": 7,
+      "text": "Tina enjoys reading."
+    },
+    {
+      "index": 8,
+      "text": "She reads about two books a week, usually crime novels."
+    },
+    {
+      "index": 9,
+      "text": "Her brother Sam loves cooking for his friends, but he hates washing up after dinner."
+    },
+    {
+      "index": 10,
+      "text": "'What about you?'"
+    },
+    {
+      "index": 11,
+      "text": "Lucy asks her new friend, Omar."
+    },
+    {
+      "index": 12,
+      "text": "'I love taking photos,' he answers."
+    },
+    {
+      "index": 13,
+      "text": "'Can I take a photo of you all?'"
+    },
+    {
+      "index": 14,
+      "text": "They all smile for the camera."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "level": "A2",
+  "module": 9,
+  "module_title_fr": "Voyages",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m09-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "Have you ever…?",
+  "theme_fr": "Parler de ses expériences",
+  "passage": {
+    "title": "Have you ever…?",
+    "text": "Nina and her new colleague, Sam, are having lunch together. 'Have you ever been to Asia?' Nina asks. 'Yes, I have, I've been to Japan twice, and it's my favourite country.' 'Wow, I've never been to Asia. Have you ever eaten sushi in Tokyo?' 'Of course, and I've climbed Mount Fuji!' Nina is impressed. She has travelled a lot in Europe, but she has never flown for more than three hours. 'Have you ever seen the Northern Lights?' Sam asks. 'Yes, I saw them in Norway two years ago, and it was magical.' Sam smiles and says he has never seen them. 'Maybe we can swap travel tips.'",
+    "word_count": 108
+  },
+  "grammar": {
+    "title_fr": "Le present perfect : ever et never",
+    "explanation_fr": "Le present perfect (have ou has + participe passé) sert à parler d'expériences de la vie, sans dire quand. Ever s'utilise dans les questions (« déjà, un jour »), never dans les phrases affirmatives au sens négatif (« jamais »). Si on donne un moment précis, on passe au prétérit.",
+    "examples_en": [
+      "Have you ever been to Asia?",
+      "I've never been to Asia.",
+      "I saw them in Norway two years ago."
+    ],
+    "tip_fr": "Been est le participe passé de go quand on est allé et revenu : I've been to Japan."
+  },
+  "vocabulary": [
+    {
+      "word": "have lunch",
+      "part_of_speech": "v.",
+      "form_in_text": "having lunch",
+      "definition_en": "to eat the midday meal",
+      "translation_fr": "déjeuner",
+      "example_en": "We have lunch at one."
+    },
+    {
+      "word": "ever",
+      "part_of_speech": "adv.",
+      "form_in_text": "ever",
+      "definition_en": "at any time in your life",
+      "translation_fr": "déjà (question)",
+      "example_en": "Have you ever been to Paris?"
+    },
+    {
+      "word": "twice",
+      "part_of_speech": "adv.",
+      "form_in_text": "twice",
+      "definition_en": "two times",
+      "translation_fr": "deux fois",
+      "example_en": "I've seen this film twice."
+    },
+    {
+      "word": "country",
+      "part_of_speech": "n.",
+      "form_in_text": "country",
+      "definition_en": "a nation, like France or Japan",
+      "translation_fr": "pays",
+      "example_en": "Japan is a beautiful country."
+    },
+    {
+      "word": "never",
+      "part_of_speech": "adv.",
+      "form_in_text": "never",
+      "definition_en": "not at any time",
+      "translation_fr": "jamais",
+      "example_en": "I've never seen snow."
+    },
+    {
+      "word": "of course",
+      "part_of_speech": "expr.",
+      "form_in_text": "Of course",
+      "definition_en": "yes, certainly",
+      "translation_fr": "bien sûr",
+      "example_en": "Of course I remember you."
+    },
+    {
+      "word": "climb",
+      "part_of_speech": "v.",
+      "form_in_text": "climbed",
+      "definition_en": "to go up a mountain or stairs",
+      "translation_fr": "escalader, gravir",
+      "example_en": "We climbed the hill."
+    },
+    {
+      "word": "mount",
+      "part_of_speech": "n.",
+      "form_in_text": "Mount",
+      "definition_en": "a mountain, used in names",
+      "translation_fr": "mont",
+      "example_en": "Mount Everest is very high."
+    },
+    {
+      "word": "impressed",
+      "part_of_speech": "adj.",
+      "form_in_text": "impressed",
+      "definition_en": "admiring something or someone",
+      "translation_fr": "impressionné",
+      "example_en": "I was impressed by her English."
+    },
+    {
+      "word": "fly",
+      "part_of_speech": "v.",
+      "form_in_text": "flown",
+      "definition_en": "to travel by plane",
+      "translation_fr": "prendre l'avion",
+      "example_en": "I've never flown before."
+    },
+    {
+      "word": "Northern Lights",
+      "part_of_speech": "n.",
+      "form_in_text": "Northern Lights",
+      "definition_en": "coloured lights in the sky near the North Pole",
+      "translation_fr": "aurores boréales",
+      "example_en": "We saw the Northern Lights in Iceland."
+    },
+    {
+      "word": "ago",
+      "part_of_speech": "adv.",
+      "form_in_text": "ago",
+      "definition_en": "before now",
+      "translation_fr": "il y a",
+      "example_en": "I met him three years ago."
+    },
+    {
+      "word": "magical",
+      "part_of_speech": "adj.",
+      "form_in_text": "magical",
+      "definition_en": "wonderful, like magic",
+      "translation_fr": "magique",
+      "example_en": "It was a magical evening."
+    },
+    {
+      "word": "swap",
+      "part_of_speech": "v.",
+      "form_in_text": "swap",
+      "definition_en": "to give something and receive something else",
+      "translation_fr": "échanger",
+      "example_en": "Let's swap phone numbers."
+    },
+    {
+      "word": "tip",
+      "part_of_speech": "n.",
+      "form_in_text": "tips",
+      "definition_en": "a useful piece of advice",
+      "translation_fr": "conseil, astuce",
+      "example_en": "Do you have any tips for learning English?"
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever been abroad? Where?",
+    "Ask me three questions with Have you ever… ?",
+    "Describe the most beautiful place you have ever seen.",
+    "Is it important to travel to other countries? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Nina and her new colleague, Sam, are having lunch together."
+    },
+    {
+      "index": 2,
+      "text": "'Have you ever been to Asia?'"
+    },
+    {
+      "index": 3,
+      "text": "Nina asks."
+    },
+    {
+      "index": 4,
+      "text": "'Yes, I have, I've been to Japan twice, and it's my favourite country.'"
+    },
+    {
+      "index": 5,
+      "text": "'Wow, I've never been to Asia."
+    },
+    {
+      "index": 6,
+      "text": "Have you ever eaten sushi in Tokyo?'"
+    },
+    {
+      "index": 7,
+      "text": "'Of course, and I've climbed Mount Fuji!'"
+    },
+    {
+      "index": 8,
+      "text": "Nina is impressed."
+    },
+    {
+      "index": 9,
+      "text": "She has travelled a lot in Europe, but she has never flown for more than three hours."
+    },
+    {
+      "index": 10,
+      "text": "'Have you ever seen the Northern Lights?'"
+    },
+    {
+      "index": 11,
+      "text": "Sam asks."
+    },
+    {
+      "index": 12,
+      "text": "'Yes, I saw them in Norway two years ago, and it was magical.'"
+    },
+    {
+      "index": 13,
+      "text": "Sam smiles and says he has never seen them."
+    },
+    {
+      "index": 14,
+      "text": "'Maybe we can swap travel tips.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

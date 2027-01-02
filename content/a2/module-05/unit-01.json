@@ -1,0 +1,219 @@
+{
+  "level": "A2",
+  "module": 5,
+  "module_title_fr": "Le week-end dernier",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m05-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "A weekend in the country",
+  "theme_fr": "Raconter son week-end",
+  "passage": {
+    "title": "A weekend in the country",
+    "text": "Last weekend, Clara and her husband visited her parents in the country. They arrived on Friday evening and had dinner in the garden. On Saturday morning, Clara walked to the village with her father. They talked about her job and her new flat. In the afternoon, it started to rain, so they stayed inside. Her mother cooked a big chicken, and they played board games. On Sunday, the sun came back. They picked cherries in the orchard and had a picnic by the river. In the evening, they returned to the city. Clara was tired but happy. 'I really enjoyed it,' she said to her husband.",
+    "word_count": 106
+  },
+  "grammar": {
+    "title_fr": "Le prétérit des verbes réguliers",
+    "explanation_fr": "Le prétérit (past simple) raconte une action terminée dans le passé, souvent avec un repère de temps (last weekend, yesterday, on Sunday). Pour les verbes réguliers, on ajoute -ed à la base verbale. La forme est la même à toutes les personnes.",
+    "examples_en": [
+      "They arrived on Friday evening.",
+      "Clara walked to the village with her father.",
+      "In the afternoon, it started to rain."
+    ],
+    "tip_fr": "Prononciation de -ed : /t/ (walked), /d/ (played), /ɪd/ après t ou d (started, visited)."
+  },
+  "vocabulary": [
+    {
+      "word": "last weekend",
+      "part_of_speech": "expr.",
+      "form_in_text": "Last weekend",
+      "definition_en": "the weekend before this one",
+      "translation_fr": "le week-end dernier",
+      "example_en": "What did you do last weekend?"
+    },
+    {
+      "word": "husband",
+      "part_of_speech": "n.",
+      "form_in_text": "husband",
+      "definition_en": "the man a woman is married to",
+      "translation_fr": "mari",
+      "example_en": "Her husband is a doctor."
+    },
+    {
+      "word": "country",
+      "part_of_speech": "n.",
+      "form_in_text": "country",
+      "definition_en": "land outside towns, with fields and farms",
+      "translation_fr": "campagne",
+      "example_en": "They live in the country."
+    },
+    {
+      "word": "arrive",
+      "part_of_speech": "v.",
+      "form_in_text": "arrived",
+      "definition_en": "to get to a place",
+      "translation_fr": "arriver",
+      "example_en": "We arrived at six."
+    },
+    {
+      "word": "village",
+      "part_of_speech": "n.",
+      "form_in_text": "village",
+      "definition_en": "a very small town",
+      "translation_fr": "village",
+      "example_en": "My grandparents live in a village."
+    },
+    {
+      "word": "rain",
+      "part_of_speech": "v.",
+      "form_in_text": "rain",
+      "definition_en": "to have water falling from the sky",
+      "translation_fr": "pleuvoir",
+      "example_en": "It often rains in autumn."
+    },
+    {
+      "word": "stay",
+      "part_of_speech": "v.",
+      "form_in_text": "stayed",
+      "definition_en": "to not leave a place",
+      "translation_fr": "rester",
+      "example_en": "We stayed at home."
+    },
+    {
+      "word": "inside",
+      "part_of_speech": "adv.",
+      "form_in_text": "inside",
+      "definition_en": "in a building",
+      "translation_fr": "à l'intérieur",
+      "example_en": "Let's go inside, it's cold."
+    },
+    {
+      "word": "board game",
+      "part_of_speech": "n.",
+      "form_in_text": "board games",
+      "definition_en": "a game played on a board, like chess",
+      "translation_fr": "jeu de société",
+      "example_en": "We love board games."
+    },
+    {
+      "word": "sun",
+      "part_of_speech": "n.",
+      "form_in_text": "sun",
+      "definition_en": "the star that gives us light and heat",
+      "translation_fr": "soleil",
+      "example_en": "The sun is hot today."
+    },
+    {
+      "word": "cherry",
+      "part_of_speech": "n.",
+      "form_in_text": "cherries",
+      "definition_en": "a small round red fruit",
+      "translation_fr": "cerise",
+      "example_en": "These cherries are sweet."
+    },
+    {
+      "word": "orchard",
+      "part_of_speech": "n.",
+      "form_in_text": "orchard",
+      "definition_en": "land with fruit trees",
+      "translation_fr": "verger",
+      "example_en": "There are apple trees in the orchard."
+    },
+    {
+      "word": "picnic",
+      "part_of_speech": "n.",
+      "form_in_text": "picnic",
+      "definition_en": "a meal you eat outside",
+      "translation_fr": "pique-nique",
+      "example_en": "Let's have a picnic in the park."
+    },
+    {
+      "word": "return",
+      "part_of_speech": "v.",
+      "form_in_text": "returned",
+      "definition_en": "to go back",
+      "translation_fr": "revenir, rentrer",
+      "example_en": "She returned home at ten."
+    },
+    {
+      "word": "enjoy",
+      "part_of_speech": "v.",
+      "form_in_text": "enjoyed",
+      "definition_en": "to like doing something",
+      "translation_fr": "aimer, apprécier",
+      "example_en": "Did you enjoy the film?"
+    }
+  ],
+  "speaking_prompts": [
+    "What did you do last weekend?",
+    "Tell me five things you did yesterday, using regular verbs.",
+    "Describe a day in the countryside.",
+    "Do you prefer weekends in the city or in the country? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last weekend, Clara and her husband visited her parents in the country."
+    },
+    {
+      "index": 2,
+      "text": "They arrived on Friday evening and had dinner in the garden."
+    },
+    {
+      "index": 3,
+      "text": "On Saturday morning, Clara walked to the village with her father."
+    },
+    {
+      "index": 4,
+      "text": "They talked about her job and her new flat."
+    },
+    {
+      "index": 5,
+      "text": "In the afternoon, it started to rain, so they stayed inside."
+    },
+    {
+      "index": 6,
+      "text": "Her mother cooked a big chicken, and they played board games."
+    },
+    {
+      "index": 7,
+      "text": "On Sunday, the sun came back."
+    },
+    {
+      "index": 8,
+      "text": "They picked cherries in the orchard and had a picnic by the river."
+    },
+    {
+      "index": 9,
+      "text": "In the evening, they returned to the city."
+    },
+    {
+      "index": 10,
+      "text": "Clara was tired but happy."
+    },
+    {
+      "index": 11,
+      "text": "'I really enjoyed it,' she said to her husband."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

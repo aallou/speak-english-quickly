@@ -1,0 +1,215 @@
+{
+  "level": "A2",
+  "module": 4,
+  "module_title_fr": "Faire les courses",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m04-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Dinner for friends",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Dinner for friends",
+    "text": "On Saturday, I invited some friends for dinner. In the morning, I wrote a shopping list and went to the market in the main square. I bought vegetables, some cheese and warm bread. 'How much are the strawberries?' I asked the seller. They were expensive, but I bought a kilo for dessert. Then I went to the supermarket for rice and a bottle of olive oil. There was a long queue at the checkout, but I was happy. In the evening, I tried on two shirts. The blue one was more comfortable than the white one. The dinner was perfect, but I forgot the strawberries in the fridge!",
+    "word_count": 108
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "shopping list",
+      "from_unit": 3
+    },
+    {
+      "word": "market",
+      "from_unit": 1
+    },
+    {
+      "word": "main square",
+      "from_unit": 1
+    },
+    {
+      "word": "vegetables",
+      "from_unit": 1
+    },
+    {
+      "word": "cheese",
+      "from_unit": 1
+    },
+    {
+      "word": "warm",
+      "from_unit": 1
+    },
+    {
+      "word": "seller",
+      "from_unit": 1
+    },
+    {
+      "word": "strawberry",
+      "from_unit": 1
+    },
+    {
+      "word": "expensive",
+      "from_unit": 1
+    },
+    {
+      "word": "kilo",
+      "from_unit": 1
+    },
+    {
+      "word": "dessert",
+      "from_unit": 3
+    },
+    {
+      "word": "rice",
+      "from_unit": 3
+    },
+    {
+      "word": "bottle",
+      "from_unit": 3
+    },
+    {
+      "word": "queue",
+      "from_unit": 3
+    },
+    {
+      "word": "checkout",
+      "from_unit": 3
+    },
+    {
+      "word": "try on",
+      "from_unit": 2
+    },
+    {
+      "word": "comfortable",
+      "from_unit": 2
+    },
+    {
+      "word": "perfect",
+      "from_unit": 2
+    },
+    {
+      "word": "forget",
+      "from_unit": 3
+    },
+    {
+      "word": "fridge",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "How much, how many",
+      "items": [
+        {
+          "sentence": "___ are the strawberries? (prix)",
+          "answer": "How much"
+        },
+        {
+          "sentence": "___ eggs do you need?",
+          "answer": "How many"
+        }
+      ]
+    },
+    {
+      "point": "Les comparatifs",
+      "items": [
+        {
+          "sentence": "The blue shirt is ___ (comfortable) than the white one.",
+          "answer": "more comfortable"
+        },
+        {
+          "sentence": "This jacket is ___ (cheap) than that one.",
+          "answer": "cheaper"
+        }
+      ]
+    },
+    {
+      "point": "Some, any et quantités",
+      "items": [
+        {
+          "sentence": "There isn't ___ milk.",
+          "answer": "any"
+        },
+        {
+          "sentence": "I need a ___ of olive oil.",
+          "answer": "bottle"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about a meal you prepared for friends. Use at least three words from this module.",
+    "Compare two shops in your town.",
+    "Describe what you buy every week.",
+    "Is it important to buy local food? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "On Saturday, I invited some friends for dinner."
+    },
+    {
+      "index": 2,
+      "text": "In the morning, I wrote a shopping list and went to the market in the main square."
+    },
+    {
+      "index": 3,
+      "text": "I bought vegetables, some cheese and warm bread."
+    },
+    {
+      "index": 4,
+      "text": "'How much are the strawberries?'"
+    },
+    {
+      "index": 5,
+      "text": "I asked the seller."
+    },
+    {
+      "index": 6,
+      "text": "They were expensive, but I bought a kilo for dessert."
+    },
+    {
+      "index": 7,
+      "text": "Then I went to the supermarket for rice and a bottle of olive oil."
+    },
+    {
+      "index": 8,
+      "text": "There was a long queue at the checkout, but I was happy."
+    },
+    {
+      "index": 9,
+      "text": "In the evening, I tried on two shirts."
+    },
+    {
+      "index": 10,
+      "text": "The blue one was more comfortable than the white one."
+    },
+    {
+      "index": 11,
+      "text": "The dinner was perfect, but I forgot the strawberries in the fridge!"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

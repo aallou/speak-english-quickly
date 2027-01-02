@@ -1,0 +1,183 @@
+{
+  "level": "A2",
+  "module": 10,
+  "module_title_fr": "Le travail",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m10-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "A day at the office",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "A day at the office",
+    "text": "My friend Paul works in an office in the city centre. He gets up at six to catch the first train. He works to pay for his new flat, but he also loves his job. He thinks robots will do some of his work in the future, but he is positive. 'There will be new jobs,' he says. Today, he has a big presentation. He might finish late, because his boss wants to discuss it. On Fridays, he sometimes works from home. 'Maybe next year I'll work from home every day,' he says. 'But I'll miss my colleagues. They are like a family.'",
+    "word_count": 103
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "get up",
+      "from_unit": 3
+    },
+    {
+      "word": "pay for",
+      "from_unit": 3
+    },
+    {
+      "word": "robot",
+      "from_unit": 1
+    },
+    {
+      "word": "future",
+      "from_unit": 1
+    },
+    {
+      "word": "positive",
+      "from_unit": 1
+    },
+    {
+      "word": "presentation",
+      "from_unit": 2
+    },
+    {
+      "word": "might",
+      "from_unit": 2
+    },
+    {
+      "word": "work from home",
+      "from_unit": 1
+    },
+    {
+      "word": "maybe",
+      "from_unit": 2
+    },
+    {
+      "word": "like a family",
+      "from_unit": 3
+    },
+    {
+      "word": "job",
+      "from_unit": 1
+    },
+    {
+      "word": "still",
+      "from_unit": 1
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Will pour les prédictions",
+      "items": [
+        {
+          "sentence": "Robots ___ do some of his work.",
+          "answer": "will"
+        },
+        {
+          "sentence": "There ___ be new jobs.",
+          "answer": "will"
+        }
+      ]
+    },
+    {
+      "point": "Might",
+      "items": [
+        {
+          "sentence": "He ___ finish late. (possible)",
+          "answer": "might"
+        },
+        {
+          "sentence": "It ___ not rain today.",
+          "answer": "might"
+        }
+      ]
+    },
+    {
+      "point": "To + verbe pour le but",
+      "items": [
+        {
+          "sentence": "He gets up at six ___ catch the train.",
+          "answer": "to"
+        },
+        {
+          "sentence": "She works ___ pay for her flat.",
+          "answer": "to"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about someone's job. Use at least three words from this module.",
+    "What might you do next year? What will the world be like in 2050?",
+    "Describe your perfect workplace.",
+    "Is it better to work in an office or at home? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "My friend Paul works in an office in the city centre."
+    },
+    {
+      "index": 2,
+      "text": "He gets up at six to catch the first train."
+    },
+    {
+      "index": 3,
+      "text": "He works to pay for his new flat, but he also loves his job."
+    },
+    {
+      "index": 4,
+      "text": "He thinks robots will do some of his work in the future, but he is positive."
+    },
+    {
+      "index": 5,
+      "text": "'There will be new jobs,' he says."
+    },
+    {
+      "index": 6,
+      "text": "Today, he has a big presentation."
+    },
+    {
+      "index": 7,
+      "text": "He might finish late, because his boss wants to discuss it."
+    },
+    {
+      "index": 8,
+      "text": "On Fridays, he sometimes works from home."
+    },
+    {
+      "index": 9,
+      "text": "'Maybe next year I'll work from home every day,' he says."
+    },
+    {
+      "index": 10,
+      "text": "'But I'll miss my colleagues."
+    },
+    {
+      "index": 11,
+      "text": "They are like a family.'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

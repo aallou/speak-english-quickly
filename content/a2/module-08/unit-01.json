@@ -1,0 +1,235 @@
+{
+  "level": "A2",
+  "module": 8,
+  "module_title_fr": "La santé",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m08-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "At the doctor's",
+  "theme_fr": "Consulter un médecin",
+  "passage": {
+    "title": "At the doctor's",
+    "text": "Ben doesn't feel well. He has a headache and a sore throat, and he is very tired. He goes to the doctor. 'How long have you had these problems?' asks the doctor. 'Since Monday,' says Ben. The doctor checks his temperature. 'You have a cold. You should stay at home for two days and rest. You should drink a lot of water and hot tea with honey.' 'Should I take antibiotics?' 'No, you shouldn't. They don't help with a cold. You should take this medicine for the pain.' Ben goes home and sleeps all afternoon. On Thursday, he feels much better.",
+    "word_count": 101
+  },
+  "grammar": {
+    "title_fr": "Should et shouldn't",
+    "explanation_fr": "Should + base verbale sert à donner un conseil (« tu devrais »). Shouldn't donne un conseil négatif (« tu ne devrais pas »). Should ne prend pas de -s et n'est pas suivi de to. Pour demander un conseil : Should I… ?",
+    "examples_en": [
+      "You should stay at home for two days.",
+      "You shouldn't take antibiotics.",
+      "Should I take antibiotics?"
+    ],
+    "tip_fr": "Should est plus doux que must : c'est un conseil, pas une obligation."
+  },
+  "vocabulary": [
+    {
+      "word": "feel well",
+      "part_of_speech": "expr.",
+      "form_in_text": "feel well",
+      "definition_en": "to be in good health",
+      "translation_fr": "se sentir bien",
+      "example_en": "I don't feel well today."
+    },
+    {
+      "word": "headache",
+      "part_of_speech": "n.",
+      "form_in_text": "headache",
+      "definition_en": "a pain in your head",
+      "translation_fr": "mal de tête",
+      "example_en": "I have a terrible headache."
+    },
+    {
+      "word": "sore throat",
+      "part_of_speech": "n.",
+      "form_in_text": "sore throat",
+      "definition_en": "a pain in your throat",
+      "translation_fr": "mal de gorge",
+      "example_en": "Hot tea is good for a sore throat."
+    },
+    {
+      "word": "tired",
+      "part_of_speech": "adj.",
+      "form_in_text": "tired",
+      "definition_en": "needing rest or sleep",
+      "translation_fr": "fatigué",
+      "example_en": "I'm tired after work."
+    },
+    {
+      "word": "doctor",
+      "part_of_speech": "n.",
+      "form_in_text": "doctor",
+      "definition_en": "a person who treats sick people",
+      "translation_fr": "médecin",
+      "example_en": "You should see a doctor."
+    },
+    {
+      "word": "problem",
+      "part_of_speech": "n.",
+      "form_in_text": "problems",
+      "definition_en": "something that is wrong",
+      "translation_fr": "problème",
+      "example_en": "What's the problem?"
+    },
+    {
+      "word": "temperature",
+      "part_of_speech": "n.",
+      "form_in_text": "temperature",
+      "definition_en": "how hot your body is",
+      "translation_fr": "température",
+      "example_en": "The nurse took my temperature."
+    },
+    {
+      "word": "cold",
+      "part_of_speech": "n.",
+      "form_in_text": "cold",
+      "definition_en": "a common illness with a runny nose",
+      "translation_fr": "rhume",
+      "example_en": "I have a cold."
+    },
+    {
+      "word": "rest",
+      "part_of_speech": "v.",
+      "form_in_text": "rest",
+      "definition_en": "to relax and not work",
+      "translation_fr": "se reposer",
+      "example_en": "You should rest this weekend."
+    },
+    {
+      "word": "water",
+      "part_of_speech": "n.",
+      "form_in_text": "water",
+      "definition_en": "the clear liquid you drink",
+      "translation_fr": "eau",
+      "example_en": "Drink more water."
+    },
+    {
+      "word": "honey",
+      "part_of_speech": "n.",
+      "form_in_text": "honey",
+      "definition_en": "a sweet food made by bees",
+      "translation_fr": "miel",
+      "example_en": "I put honey in my tea."
+    },
+    {
+      "word": "antibiotic",
+      "part_of_speech": "n.",
+      "form_in_text": "antibiotics",
+      "definition_en": "a medicine that kills bacteria",
+      "translation_fr": "antibiotique",
+      "example_en": "The doctor gave me antibiotics."
+    },
+    {
+      "word": "medicine",
+      "part_of_speech": "n.",
+      "form_in_text": "medicine",
+      "definition_en": "something you take when you are ill",
+      "translation_fr": "médicament",
+      "example_en": "Take this medicine twice a day."
+    },
+    {
+      "word": "pain",
+      "part_of_speech": "n.",
+      "form_in_text": "pain",
+      "definition_en": "the feeling when part of your body hurts",
+      "translation_fr": "douleur",
+      "example_en": "I have a pain in my back."
+    },
+    {
+      "word": "much better",
+      "part_of_speech": "expr.",
+      "form_in_text": "much better",
+      "definition_en": "a lot better",
+      "translation_fr": "beaucoup mieux",
+      "example_en": "I feel much better today."
+    }
+  ],
+  "speaking_prompts": [
+    "When did you last see a doctor?",
+    "A friend has a cold. Give three pieces of advice with should and shouldn't.",
+    "Describe what you do when you feel ill.",
+    "Should people go to work when they have a cold? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Ben doesn't feel well."
+    },
+    {
+      "index": 2,
+      "text": "He has a headache and a sore throat, and he is very tired."
+    },
+    {
+      "index": 3,
+      "text": "He goes to the doctor."
+    },
+    {
+      "index": 4,
+      "text": "'How long have you had these problems?' asks the doctor."
+    },
+    {
+      "index": 5,
+      "text": "'Since Monday,' says Ben."
+    },
+    {
+      "index": 6,
+      "text": "The doctor checks his temperature."
+    },
+    {
+      "index": 7,
+      "text": "'You have a cold."
+    },
+    {
+      "index": 8,
+      "text": "You should stay at home for two days and rest."
+    },
+    {
+      "index": 9,
+      "text": "You should drink a lot of water and hot tea with honey.'"
+    },
+    {
+      "index": 10,
+      "text": "'Should I take antibiotics?'"
+    },
+    {
+      "index": 11,
+      "text": "'No, you shouldn't."
+    },
+    {
+      "index": 12,
+      "text": "They don't help with a cold."
+    },
+    {
+      "index": 13,
+      "text": "You should take this medicine for the pain.'"
+    },
+    {
+      "index": 14,
+      "text": "Ben goes home and sleeps all afternoon."
+    },
+    {
+      "index": 15,
+      "text": "On Thursday, he feels much better."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

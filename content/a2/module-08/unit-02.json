@@ -1,0 +1,219 @@
+{
+  "level": "A2",
+  "module": 8,
+  "module_title_fr": "La santé",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m08-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Swimming pool rules",
+  "theme_fr": "Comprendre les interdictions",
+  "passage": {
+    "title": "Swimming pool rules",
+    "text": "Every Wednesday, Zoe takes her children to the swimming pool. At the entrance, there is a big sign with the rules. You must take a shower before you swim. You must wear a swimming cap. You mustn't run near the pool, because the floor is wet. You mustn't eat or drink in the water. Children under eight must stay with an adult. Zoe's son, Leo, always wants to jump into the deep end, but he mustn't, because he can't swim well yet. The lifeguard watches everyone carefully. After an hour, the children are hungry, so they eat a sandwich in the café. Leo is already asking about next Wednesday.",
+    "word_count": 109
+  },
+  "grammar": {
+    "title_fr": "Must et mustn't",
+    "explanation_fr": "Must + base verbale exprime une obligation forte ou une règle (« il faut, on doit »). Mustn't exprime une interdiction (« il ne faut pas, il est interdit de »). Must ne change pas à la troisième personne et n'est pas suivi de to.",
+    "examples_en": [
+      "You must take a shower before you swim.",
+      "You mustn't run near the pool.",
+      "Children under eight must stay with an adult."
+    ],
+    "tip_fr": "Attention : mustn't = interdit ; don't have to = pas obligé. Ce ne sont pas des synonymes !"
+  },
+  "vocabulary": [
+    {
+      "word": "swimming pool",
+      "part_of_speech": "n.",
+      "form_in_text": "swimming pool",
+      "definition_en": "a place with water for swimming",
+      "translation_fr": "piscine",
+      "example_en": "The swimming pool is open on Sundays."
+    },
+    {
+      "word": "entrance",
+      "part_of_speech": "n.",
+      "form_in_text": "entrance",
+      "definition_en": "the door or place where you go in",
+      "translation_fr": "entrée",
+      "example_en": "Meet me at the entrance."
+    },
+    {
+      "word": "sign",
+      "part_of_speech": "n.",
+      "form_in_text": "sign",
+      "definition_en": "a board with information",
+      "translation_fr": "panneau",
+      "example_en": "Read the sign."
+    },
+    {
+      "word": "must",
+      "part_of_speech": "mod.",
+      "form_in_text": "must",
+      "definition_en": "it is necessary to",
+      "translation_fr": "devoir (obligation)",
+      "example_en": "You must wear a seatbelt."
+    },
+    {
+      "word": "take a shower",
+      "part_of_speech": "v.",
+      "form_in_text": "take a shower",
+      "definition_en": "to wash under a shower",
+      "translation_fr": "prendre une douche",
+      "example_en": "I take a shower every morning."
+    },
+    {
+      "word": "swimming cap",
+      "part_of_speech": "n.",
+      "form_in_text": "swimming cap",
+      "definition_en": "a cap you wear in the pool",
+      "translation_fr": "bonnet de bain",
+      "example_en": "Don't forget your swimming cap."
+    },
+    {
+      "word": "mustn't",
+      "part_of_speech": "mod.",
+      "form_in_text": "mustn't",
+      "definition_en": "it is not allowed to",
+      "translation_fr": "il ne faut pas, interdit de",
+      "example_en": "You mustn't smoke here."
+    },
+    {
+      "word": "wet",
+      "part_of_speech": "adj.",
+      "form_in_text": "wet",
+      "definition_en": "covered in water",
+      "translation_fr": "mouillé",
+      "example_en": "The floor is wet."
+    },
+    {
+      "word": "adult",
+      "part_of_speech": "n.",
+      "form_in_text": "adult",
+      "definition_en": "a grown-up person",
+      "translation_fr": "adulte",
+      "example_en": "Children must come with an adult."
+    },
+    {
+      "word": "jump",
+      "part_of_speech": "v.",
+      "form_in_text": "jump",
+      "definition_en": "to push yourself into the air with your legs",
+      "translation_fr": "sauter",
+      "example_en": "The cat jumped on the table."
+    },
+    {
+      "word": "deep end",
+      "part_of_speech": "n.",
+      "form_in_text": "deep end",
+      "definition_en": "the part of a pool with the deepest water",
+      "translation_fr": "grand bassin",
+      "example_en": "He swam in the deep end."
+    },
+    {
+      "word": "lifeguard",
+      "part_of_speech": "n.",
+      "form_in_text": "lifeguard",
+      "definition_en": "a person who keeps swimmers safe",
+      "translation_fr": "maître-nageur, sauveteur",
+      "example_en": "The lifeguard is watching."
+    },
+    {
+      "word": "carefully",
+      "part_of_speech": "adv.",
+      "form_in_text": "carefully",
+      "definition_en": "with attention",
+      "translation_fr": "attentivement",
+      "example_en": "Listen carefully."
+    },
+    {
+      "word": "hungry",
+      "part_of_speech": "adj.",
+      "form_in_text": "hungry",
+      "definition_en": "wanting to eat",
+      "translation_fr": "affamé, avoir faim",
+      "example_en": "I'm so hungry!"
+    },
+    {
+      "word": "sandwich",
+      "part_of_speech": "n.",
+      "form_in_text": "sandwich",
+      "definition_en": "two pieces of bread with food between them",
+      "translation_fr": "sandwich",
+      "example_en": "I had a cheese sandwich."
+    }
+  ],
+  "speaking_prompts": [
+    "Do you like swimming? Where do you go?",
+    "Tell me three rules at your work or school, using must and mustn't.",
+    "Describe a swimming pool or a beach you know.",
+    "Are rules in public places important? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Every Wednesday, Zoe takes her children to the swimming pool."
+    },
+    {
+      "index": 2,
+      "text": "At the entrance, there is a big sign with the rules."
+    },
+    {
+      "index": 3,
+      "text": "You must take a shower before you swim."
+    },
+    {
+      "index": 4,
+      "text": "You must wear a swimming cap."
+    },
+    {
+      "index": 5,
+      "text": "You mustn't run near the pool, because the floor is wet."
+    },
+    {
+      "index": 6,
+      "text": "You mustn't eat or drink in the water."
+    },
+    {
+      "index": 7,
+      "text": "Children under eight must stay with an adult."
+    },
+    {
+      "index": 8,
+      "text": "Zoe's son, Leo, always wants to jump into the deep end, but he mustn't, because he can't swim well yet."
+    },
+    {
+      "index": 9,
+      "text": "The lifeguard watches everyone carefully."
+    },
+    {
+      "index": 10,
+      "text": "After an hour, the children are hungry, so they eat a sandwich in the café."
+    },
+    {
+      "index": 11,
+      "text": "Leo is already asking about next Wednesday."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

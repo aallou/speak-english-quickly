@@ -1,0 +1,231 @@
+{
+  "level": "A2",
+  "module": 6,
+  "module_title_fr": "En ville",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m06-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "Excuse me, where is…?",
+  "theme_fr": "Demander et indiquer le chemin",
+  "passage": {
+    "title": "Excuse me, where is…?",
+    "text": "Yuki is a tourist in London, and she wants to go to the museum. She stops a woman in the street. 'Excuse me, where is the National Museum?' 'Go straight on to the traffic lights. Then turn left into Park Road. Walk past the church, and take the second street on the right. The museum is on the corner, opposite the bank.' 'Is it far?' 'No, it's about ten minutes on foot.' Yuki thanks the woman and follows the directions. She walks past the church, but she takes the first street on the right by mistake. She asks again. Finally, she arrives at the museum. It's closed on Mondays!",
+    "word_count": 109
+  },
+  "grammar": {
+    "title_fr": "L'impératif",
+    "explanation_fr": "L'impératif sert à donner des instructions, des indications ou des conseils. On utilise la base verbale, sans sujet. À la forme négative, on met don't devant le verbe.",
+    "examples_en": [
+      "Go straight on to the traffic lights.",
+      "Turn left into Park Road.",
+      "Walk past the church."
+    ],
+    "tip_fr": "Pour être poli, on ajoute please : Please sit down. Don't forget your ticket."
+  },
+  "vocabulary": [
+    {
+      "word": "tourist",
+      "part_of_speech": "n.",
+      "form_in_text": "tourist",
+      "definition_en": "a person who visits a place on holiday",
+      "translation_fr": "touriste",
+      "example_en": "The city is full of tourists."
+    },
+    {
+      "word": "street",
+      "part_of_speech": "n.",
+      "form_in_text": "street",
+      "definition_en": "a road in a town",
+      "translation_fr": "rue",
+      "example_en": "I live in a quiet street."
+    },
+    {
+      "word": "excuse me",
+      "part_of_speech": "expr.",
+      "form_in_text": "Excuse me",
+      "definition_en": "used to politely start talking to someone",
+      "translation_fr": "excusez-moi",
+      "example_en": "Excuse me, what time is it?"
+    },
+    {
+      "word": "go straight on",
+      "part_of_speech": "v.",
+      "form_in_text": "Go straight on",
+      "definition_en": "to continue in the same direction",
+      "translation_fr": "aller tout droit",
+      "example_en": "Go straight on for two hundred metres."
+    },
+    {
+      "word": "traffic lights",
+      "part_of_speech": "n.",
+      "form_in_text": "traffic lights",
+      "definition_en": "red, yellow and green lights for cars",
+      "translation_fr": "feux (de circulation)",
+      "example_en": "Stop at the traffic lights."
+    },
+    {
+      "word": "turn left",
+      "part_of_speech": "v.",
+      "form_in_text": "turn left",
+      "definition_en": "to change direction to the left",
+      "translation_fr": "tourner à gauche",
+      "example_en": "Turn left after the bank."
+    },
+    {
+      "word": "past",
+      "part_of_speech": "prep.",
+      "form_in_text": "past",
+      "definition_en": "going by something",
+      "translation_fr": "devant (en passant)",
+      "example_en": "Walk past the school."
+    },
+    {
+      "word": "church",
+      "part_of_speech": "n.",
+      "form_in_text": "church",
+      "definition_en": "a building where Christians pray",
+      "translation_fr": "église",
+      "example_en": "There's an old church in the village."
+    },
+    {
+      "word": "on the right",
+      "part_of_speech": "expr.",
+      "form_in_text": "on the right",
+      "definition_en": "on the right side",
+      "translation_fr": "à droite",
+      "example_en": "The bank is on the right."
+    },
+    {
+      "word": "corner",
+      "part_of_speech": "n.",
+      "form_in_text": "corner",
+      "definition_en": "where two streets meet",
+      "translation_fr": "coin",
+      "example_en": "The shop is on the corner."
+    },
+    {
+      "word": "opposite",
+      "part_of_speech": "prep.",
+      "form_in_text": "opposite",
+      "definition_en": "on the other side, facing",
+      "translation_fr": "en face de",
+      "example_en": "The café is opposite the station."
+    },
+    {
+      "word": "far",
+      "part_of_speech": "adj.",
+      "form_in_text": "far",
+      "definition_en": "a long way away",
+      "translation_fr": "loin",
+      "example_en": "Is the beach far?"
+    },
+    {
+      "word": "on foot",
+      "part_of_speech": "expr.",
+      "form_in_text": "on foot",
+      "definition_en": "walking",
+      "translation_fr": "à pied",
+      "example_en": "I go to school on foot."
+    },
+    {
+      "word": "directions",
+      "part_of_speech": "n.",
+      "form_in_text": "directions",
+      "definition_en": "instructions to go somewhere",
+      "translation_fr": "indications",
+      "example_en": "Can you give me directions?"
+    },
+    {
+      "word": "closed",
+      "part_of_speech": "adj.",
+      "form_in_text": "closed",
+      "definition_en": "not open",
+      "translation_fr": "fermé",
+      "example_en": "The shop is closed on Sundays."
+    }
+  ],
+  "speaking_prompts": [
+    "Have you ever been lost in a city?",
+    "Give me directions from your home to a shop, using the imperative.",
+    "Describe your street.",
+    "Is it better to use a map or to ask people for directions? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Yuki is a tourist in London, and she wants to go to the museum."
+    },
+    {
+      "index": 2,
+      "text": "She stops a woman in the street."
+    },
+    {
+      "index": 3,
+      "text": "'Excuse me, where is the National Museum?'"
+    },
+    {
+      "index": 4,
+      "text": "'Go straight on to the traffic lights."
+    },
+    {
+      "index": 5,
+      "text": "Then turn left into Park Road."
+    },
+    {
+      "index": 6,
+      "text": "Walk past the church, and take the second street on the right."
+    },
+    {
+      "index": 7,
+      "text": "The museum is on the corner, opposite the bank.'"
+    },
+    {
+      "index": 8,
+      "text": "'Is it far?'"
+    },
+    {
+      "index": 9,
+      "text": "'No, it's about ten minutes on foot.'"
+    },
+    {
+      "index": 10,
+      "text": "Yuki thanks the woman and follows the directions."
+    },
+    {
+      "index": 11,
+      "text": "She walks past the church, but she takes the first street on the right by mistake."
+    },
+    {
+      "index": 12,
+      "text": "She asks again."
+    },
+    {
+      "index": 13,
+      "text": "Finally, she arrives at the museum."
+    },
+    {
+      "index": 14,
+      "text": "It's closed on Mondays!"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

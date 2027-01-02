@@ -1,0 +1,223 @@
+{
+  "level": "A2",
+  "module": 8,
+  "module_title_fr": "La santé",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m08-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "A new start",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "A new start",
+    "text": "Last winter, my father didn't feel well. He was always tired, and he often had headaches. His doctor said, 'You should change your habits. You must stop smoking, and you shouldn't eat so much sugar.' So my father made some changes. Now he gets up early and goes for a walk every morning. He eats slowly and chooses healthy food. On Wednesdays, he goes to the swimming pool. The lifeguard knows him now! He breathes deeply when he feels stressed, and he sleeps well. Yesterday, he said happily, 'I feel much better. I'm sixty, but I feel forty!'",
+    "word_count": 98
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "feel well",
+      "from_unit": 1
+    },
+    {
+      "word": "tired",
+      "from_unit": 1
+    },
+    {
+      "word": "headache",
+      "from_unit": 1
+    },
+    {
+      "word": "doctor",
+      "from_unit": 1
+    },
+    {
+      "word": "should",
+      "from_unit": 1
+    },
+    {
+      "word": "must",
+      "from_unit": 2
+    },
+    {
+      "word": "shouldn't",
+      "from_unit": 1
+    },
+    {
+      "word": "change",
+      "from_unit": 3
+    },
+    {
+      "word": "get up",
+      "from_unit": 3
+    },
+    {
+      "word": "go for a walk",
+      "from_unit": 3
+    },
+    {
+      "word": "slowly",
+      "from_unit": 3
+    },
+    {
+      "word": "choose",
+      "from_unit": 3
+    },
+    {
+      "word": "healthy",
+      "from_unit": 3
+    },
+    {
+      "word": "swimming pool",
+      "from_unit": 2
+    },
+    {
+      "word": "lifeguard",
+      "from_unit": 2
+    },
+    {
+      "word": "breathe",
+      "from_unit": 3
+    },
+    {
+      "word": "deeply",
+      "from_unit": 3
+    },
+    {
+      "word": "stressed",
+      "from_unit": 3
+    },
+    {
+      "word": "well",
+      "from_unit": 3
+    },
+    {
+      "word": "happily",
+      "from_unit": 3
+    },
+    {
+      "word": "much better",
+      "from_unit": 1
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Should et shouldn't",
+      "items": [
+        {
+          "sentence": "You ___ eat more vegetables. (conseil)",
+          "answer": "should"
+        },
+        {
+          "sentence": "You ___ drink coffee at night.",
+          "answer": "shouldn't"
+        }
+      ]
+    },
+    {
+      "point": "Must et mustn't",
+      "items": [
+        {
+          "sentence": "You ___ run near the pool. (interdit)",
+          "answer": "mustn't"
+        },
+        {
+          "sentence": "You ___ take a shower first. (obligation)",
+          "answer": "must"
+        }
+      ]
+    },
+    {
+      "point": "Les adverbes de manière",
+      "items": [
+        {
+          "sentence": "He eats ___ (slow).",
+          "answer": "slowly"
+        },
+        {
+          "sentence": "He sleeps ___ (good).",
+          "answer": "well"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about someone who changed their habits. Use at least three words from this module.",
+    "Give advice to a friend who is always tired.",
+    "Describe your daily routine for staying healthy.",
+    "What is the most important thing for good health? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Last winter, my father didn't feel well."
+    },
+    {
+      "index": 2,
+      "text": "He was always tired, and he often had headaches."
+    },
+    {
+      "index": 3,
+      "text": "His doctor said, 'You should change your habits."
+    },
+    {
+      "index": 4,
+      "text": "You must stop smoking, and you shouldn't eat so much sugar.'"
+    },
+    {
+      "index": 5,
+      "text": "So my father made some changes."
+    },
+    {
+      "index": 6,
+      "text": "Now he gets up early and goes for a walk every morning."
+    },
+    {
+      "index": 7,
+      "text": "He eats slowly and chooses healthy food."
+    },
+    {
+      "index": 8,
+      "text": "On Wednesdays, he goes to the swimming pool."
+    },
+    {
+      "index": 9,
+      "text": "The lifeguard knows him now!"
+    },
+    {
+      "index": 10,
+      "text": "He breathes deeply when he feels stressed, and he sleeps well."
+    },
+    {
+      "index": 11,
+      "text": "Yesterday, he said happily, 'I feel much better."
+    },
+    {
+      "index": 12,
+      "text": "I'm sixty, but I feel forty!'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

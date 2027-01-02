@@ -1,0 +1,223 @@
+{
+  "level": "A2",
+  "module": 10,
+  "module_title_fr": "Le travail",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m10-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "The future of work",
+  "theme_fr": "Faire des prédictions",
+  "passage": {
+    "title": "The future of work",
+    "text": "Today, Ms Lee's class is talking about the future of work. 'What will jobs be like in twenty years?' she asks. Karim thinks robots will do a lot of jobs. 'People won't drive taxis anymore, because cars will drive themselves,' he says. Julia is more positive. 'There will be new jobs that we can't imagine today.' Ben thinks most people will work from home. 'We won't need big offices.' Ms Lee agrees with some ideas. 'I think teachers will still exist,' she laughs. 'Robots can't explain grammar as well as I can!' At the end, each student writes a short text about their future job.",
+    "word_count": 105
+  },
+  "grammar": {
+    "title_fr": "Will pour les prédictions",
+    "explanation_fr": "Will + base verbale sert à faire une prédiction, à dire ce qu'on pense du futur, souvent avec I think, I'm sure ou probably. La forme négative est won't (will not). Will ne change pas à la troisième personne.",
+    "examples_en": [
+      "Robots will do a lot of jobs.",
+      "People won't drive taxis anymore.",
+      "There will be new jobs that we can't imagine."
+    ],
+    "tip_fr": "Pour un projet déjà décidé, on préfère be going to. Pour une opinion sur le futur, will."
+  },
+  "vocabulary": [
+    {
+      "word": "future",
+      "part_of_speech": "n.",
+      "form_in_text": "future",
+      "definition_en": "the time after now",
+      "translation_fr": "avenir",
+      "example_en": "What will you do in the future?"
+    },
+    {
+      "word": "job",
+      "part_of_speech": "n.",
+      "form_in_text": "jobs",
+      "definition_en": "work you do for money",
+      "translation_fr": "travail, métier",
+      "example_en": "She has a new job."
+    },
+    {
+      "word": "robot",
+      "part_of_speech": "n.",
+      "form_in_text": "robots",
+      "definition_en": "a machine that can do work like a person",
+      "translation_fr": "robot",
+      "example_en": "Robots build cars in this factory."
+    },
+    {
+      "word": "taxi",
+      "part_of_speech": "n.",
+      "form_in_text": "taxis",
+      "definition_en": "a car with a driver you pay",
+      "translation_fr": "taxi",
+      "example_en": "Let's take a taxi."
+    },
+    {
+      "word": "not anymore",
+      "part_of_speech": "expr.",
+      "form_in_text": "anymore",
+      "definition_en": "no longer",
+      "translation_fr": "ne plus",
+      "example_en": "I don't smoke anymore."
+    },
+    {
+      "word": "positive",
+      "part_of_speech": "adj.",
+      "form_in_text": "positive",
+      "definition_en": "hopeful, thinking good things will happen",
+      "translation_fr": "positif, optimiste",
+      "example_en": "She's always positive."
+    },
+    {
+      "word": "imagine",
+      "part_of_speech": "v.",
+      "form_in_text": "imagine",
+      "definition_en": "to make a picture in your mind",
+      "translation_fr": "imaginer",
+      "example_en": "Imagine a world without cars."
+    },
+    {
+      "word": "work from home",
+      "part_of_speech": "v.",
+      "form_in_text": "work from home",
+      "definition_en": "to do your job at home",
+      "translation_fr": "télétravailler",
+      "example_en": "I work from home on Fridays."
+    },
+    {
+      "word": "need",
+      "part_of_speech": "v.",
+      "form_in_text": "need",
+      "definition_en": "to must have something",
+      "translation_fr": "avoir besoin de",
+      "example_en": "I need a new computer."
+    },
+    {
+      "word": "agree",
+      "part_of_speech": "v.",
+      "form_in_text": "agrees",
+      "definition_en": "to have the same opinion",
+      "translation_fr": "être d'accord",
+      "example_en": "I agree with you."
+    },
+    {
+      "word": "idea",
+      "part_of_speech": "n.",
+      "form_in_text": "ideas",
+      "definition_en": "a thought or plan",
+      "translation_fr": "idée",
+      "example_en": "That's a good idea."
+    },
+    {
+      "word": "still",
+      "part_of_speech": "adv.",
+      "form_in_text": "still",
+      "definition_en": "continuing to exist or happen",
+      "translation_fr": "toujours, encore",
+      "example_en": "Do you still live in Paris?"
+    },
+    {
+      "word": "exist",
+      "part_of_speech": "v.",
+      "form_in_text": "exist",
+      "definition_en": "to be real",
+      "translation_fr": "exister",
+      "example_en": "Do ghosts exist?"
+    },
+    {
+      "word": "explain",
+      "part_of_speech": "v.",
+      "form_in_text": "explain",
+      "definition_en": "to help someone understand",
+      "translation_fr": "expliquer",
+      "example_en": "Can you explain the rules?"
+    },
+    {
+      "word": "grammar",
+      "part_of_speech": "n.",
+      "form_in_text": "grammar",
+      "definition_en": "the rules of a language",
+      "translation_fr": "grammaire",
+      "example_en": "English grammar is not easy."
+    }
+  ],
+  "speaking_prompts": [
+    "What job would you like to do in the future?",
+    "Make three predictions about life in twenty years, with will and won't.",
+    "Describe the job of someone in your family.",
+    "Will robots take our jobs? Give your opinion."
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Today, Ms Lee's class is talking about the future of work."
+    },
+    {
+      "index": 2,
+      "text": "'What will jobs be like in twenty years?' she asks."
+    },
+    {
+      "index": 3,
+      "text": "Karim thinks robots will do a lot of jobs."
+    },
+    {
+      "index": 4,
+      "text": "'People won't drive taxis anymore, because cars will drive themselves,' he says."
+    },
+    {
+      "index": 5,
+      "text": "Julia is more positive."
+    },
+    {
+      "index": 6,
+      "text": "'There will be new jobs that we can't imagine today.'"
+    },
+    {
+      "index": 7,
+      "text": "Ben thinks most people will work from home."
+    },
+    {
+      "index": 8,
+      "text": "'We won't need big offices.'"
+    },
+    {
+      "index": 9,
+      "text": "Ms Lee agrees with some ideas."
+    },
+    {
+      "index": 10,
+      "text": "'I think teachers will still exist,' she laughs."
+    },
+    {
+      "index": 11,
+      "text": "'Robots can't explain grammar as well as I can!'"
+    },
+    {
+      "index": 12,
+      "text": "At the end, each student writes a short text about their future job."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

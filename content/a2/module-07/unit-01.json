@@ -1,0 +1,207 @@
+{
+  "level": "A2",
+  "module": 7,
+  "module_title_fr": "Projets",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m07-unit-01",
+  "number": 1,
+  "kind": "standard",
+  "title": "Next summer",
+  "theme_fr": "Parler de ses projets",
+  "passage": {
+    "title": "Next summer",
+    "text": "Maya is a student, and she is already thinking about next summer. She is going to work in a hotel in July, because she wants to save some money. In August, she is going to travel around Italy with her best friend, Sofia. They are going to take trains, not planes, because it's better for the planet. They are going to visit Rome, Florence and Venice, and they are going to sleep in cheap hostels. Maya isn't going to take a lot of clothes, just a small backpack. Sofia is going to learn some Italian before the trip. 'It's going to be the best summer ever,' says Maya.",
+    "word_count": 108
+  },
+  "grammar": {
+    "title_fr": "Be going to",
+    "explanation_fr": "Be going to + base verbale s'utilise pour parler d'un projet ou d'une intention déjà décidés. Be se conjugue (am, is, are). À la forme négative, on ajoute not : I'm not going to. On l'utilise aussi pour une prévision basée sur ce qu'on voit : it's going to rain.",
+    "examples_en": [
+      "She is going to work in a hotel in July.",
+      "They are going to take trains, not planes.",
+      "Maya isn't going to take a lot of clothes."
+    ],
+    "tip_fr": "À l'oral, going to se prononce souvent « gonna ». Ne l'écrivez pas ainsi !"
+  },
+  "vocabulary": [
+    {
+      "word": "already",
+      "part_of_speech": "adv.",
+      "form_in_text": "already",
+      "definition_en": "before now, earlier than expected",
+      "translation_fr": "déjà",
+      "example_en": "I'm already tired."
+    },
+    {
+      "word": "think about",
+      "part_of_speech": "v.",
+      "form_in_text": "thinking about",
+      "definition_en": "to have something in your mind",
+      "translation_fr": "penser à",
+      "example_en": "I'm thinking about my holiday."
+    },
+    {
+      "word": "hotel",
+      "part_of_speech": "n.",
+      "form_in_text": "hotel",
+      "definition_en": "a building where you pay to sleep",
+      "translation_fr": "hôtel",
+      "example_en": "We stayed in a small hotel."
+    },
+    {
+      "word": "save",
+      "part_of_speech": "v.",
+      "form_in_text": "save",
+      "definition_en": "to keep money for later",
+      "translation_fr": "économiser",
+      "example_en": "I want to save money for a car."
+    },
+    {
+      "word": "money",
+      "part_of_speech": "n.",
+      "form_in_text": "money",
+      "definition_en": "what you use to buy things",
+      "translation_fr": "argent",
+      "example_en": "I don't have much money."
+    },
+    {
+      "word": "travel around",
+      "part_of_speech": "v.",
+      "form_in_text": "travel around",
+      "definition_en": "to visit many places in an area",
+      "translation_fr": "voyager à travers",
+      "example_en": "We travelled around Spain."
+    },
+    {
+      "word": "plane",
+      "part_of_speech": "n.",
+      "form_in_text": "planes",
+      "definition_en": "a vehicle that flies",
+      "translation_fr": "avion",
+      "example_en": "The plane is late."
+    },
+    {
+      "word": "planet",
+      "part_of_speech": "n.",
+      "form_in_text": "planet",
+      "definition_en": "the Earth",
+      "translation_fr": "planète",
+      "example_en": "We must protect the planet."
+    },
+    {
+      "word": "hostel",
+      "part_of_speech": "n.",
+      "form_in_text": "hostels",
+      "definition_en": "a cheap place to sleep for travellers",
+      "translation_fr": "auberge de jeunesse",
+      "example_en": "We stayed in a hostel in Berlin."
+    },
+    {
+      "word": "clothes",
+      "part_of_speech": "n.",
+      "form_in_text": "clothes",
+      "definition_en": "things you wear",
+      "translation_fr": "vêtements",
+      "example_en": "I need new clothes."
+    },
+    {
+      "word": "just",
+      "part_of_speech": "adv.",
+      "form_in_text": "just",
+      "definition_en": "only",
+      "translation_fr": "juste, seulement",
+      "example_en": "I just want a coffee."
+    },
+    {
+      "word": "backpack",
+      "part_of_speech": "n.",
+      "form_in_text": "backpack",
+      "definition_en": "a bag you carry on your back",
+      "translation_fr": "sac à dos",
+      "example_en": "My backpack is heavy."
+    },
+    {
+      "word": "learn",
+      "part_of_speech": "v.",
+      "form_in_text": "learn",
+      "definition_en": "to get knowledge or a skill",
+      "translation_fr": "apprendre",
+      "example_en": "I want to learn to swim."
+    },
+    {
+      "word": "trip",
+      "part_of_speech": "n.",
+      "form_in_text": "trip",
+      "definition_en": "a journey to a place and back",
+      "translation_fr": "voyage",
+      "example_en": "We're planning a trip to Japan."
+    },
+    {
+      "word": "ever",
+      "part_of_speech": "adv.",
+      "form_in_text": "ever",
+      "definition_en": "at any time",
+      "translation_fr": "jamais (dans « the best … ever »)",
+      "example_en": "It's the best film ever."
+    }
+  ],
+  "speaking_prompts": [
+    "What are you going to do next summer?",
+    "Tell me three things you are going to do and one thing you aren't going to do this year.",
+    "Describe a trip you are planning.",
+    "Is it better to travel by train or by plane? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Maya is a student, and she is already thinking about next summer."
+    },
+    {
+      "index": 2,
+      "text": "She is going to work in a hotel in July, because she wants to save some money."
+    },
+    {
+      "index": 3,
+      "text": "In August, she is going to travel around Italy with her best friend, Sofia."
+    },
+    {
+      "index": 4,
+      "text": "They are going to take trains, not planes, because it's better for the planet."
+    },
+    {
+      "index": 5,
+      "text": "They are going to visit Rome, Florence and Venice, and they are going to sleep in cheap hostels."
+    },
+    {
+      "index": 6,
+      "text": "Maya isn't going to take a lot of clothes, just a small backpack."
+    },
+    {
+      "index": 7,
+      "text": "Sofia is going to learn some Italian before the trip."
+    },
+    {
+      "index": 8,
+      "text": "'It's going to be the best summer ever,' says Maya."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

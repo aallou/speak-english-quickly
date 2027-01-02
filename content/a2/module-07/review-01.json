@@ -1,0 +1,191 @@
+{
+  "level": "A2",
+  "module": 7,
+  "module_title_fr": "Projets",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m07-review-01",
+  "number": 4,
+  "kind": "review",
+  "title": "Big plans",
+  "theme_fr": "Révision des unités 1 à 3",
+  "covers_units": [
+    1,
+    2,
+    3
+  ],
+  "passage": {
+    "title": "Big plans",
+    "text": "My cousin Leo has big plans for next year. He is going to finish school in June, and he wants to study cooking. His dream job is to be a chef, and one day he would like to open his own restaurant. This summer, he is going to work in a hotel kitchen to save money. He is starting on the first of July. In August, he is going to travel around Spain with a backpack and sleep in hostels. He wants to learn about Spanish food. Next Saturday, we are having a barbecue for his birthday. 'I'd love to cook!' he says.",
+    "word_count": 103
+  },
+  "recycled_vocabulary": [
+    {
+      "word": "plan",
+      "from_unit": 2
+    },
+    {
+      "word": "dream job",
+      "from_unit": 3
+    },
+    {
+      "word": "chef",
+      "from_unit": 3
+    },
+    {
+      "word": "one day",
+      "from_unit": 3
+    },
+    {
+      "word": "own",
+      "from_unit": 3
+    },
+    {
+      "word": "restaurant",
+      "from_unit": 3
+    },
+    {
+      "word": "hotel",
+      "from_unit": 1
+    },
+    {
+      "word": "save",
+      "from_unit": 1
+    },
+    {
+      "word": "money",
+      "from_unit": 1
+    },
+    {
+      "word": "travel around",
+      "from_unit": 1
+    },
+    {
+      "word": "backpack",
+      "from_unit": 1
+    },
+    {
+      "word": "hostel",
+      "from_unit": 1
+    },
+    {
+      "word": "learn",
+      "from_unit": 1
+    },
+    {
+      "word": "barbecue",
+      "from_unit": 2
+    },
+    {
+      "word": "I'd love to",
+      "from_unit": 2
+    },
+    {
+      "word": "would like to",
+      "from_unit": 3
+    }
+  ],
+  "grammar_recap": [
+    {
+      "point": "Be going to",
+      "items": [
+        {
+          "sentence": "He ___ going to finish school in June.",
+          "answer": "is"
+        },
+        {
+          "sentence": "They ___ going to sleep in hotels. (négatif)",
+          "answer": "aren't"
+        }
+      ]
+    },
+    {
+      "point": "Présent continu pour le futur",
+      "items": [
+        {
+          "sentence": "He ___ (start) on the first of July.",
+          "answer": "is starting"
+        },
+        {
+          "sentence": "We ___ (have) a barbecue next Saturday.",
+          "answer": "are having"
+        }
+      ]
+    },
+    {
+      "point": "Want to, would like to",
+      "items": [
+        {
+          "sentence": "He wants ___ study cooking.",
+          "answer": "to"
+        },
+        {
+          "sentence": "___ you like to come?",
+          "answer": "Would"
+        }
+      ]
+    }
+  ],
+  "speaking_prompts": [
+    "Tell me about your plans for next year. Use at least three words from this module.",
+    "What are you doing next weekend?",
+    "Describe a restaurant you would like to open.",
+    "Is it better to have big dreams or small, realistic plans? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "My cousin Leo has big plans for next year."
+    },
+    {
+      "index": 2,
+      "text": "He is going to finish school in June, and he wants to study cooking."
+    },
+    {
+      "index": 3,
+      "text": "His dream job is to be a chef, and one day he would like to open his own restaurant."
+    },
+    {
+      "index": 4,
+      "text": "This summer, he is going to work in a hotel kitchen to save money."
+    },
+    {
+      "index": 5,
+      "text": "He is starting on the first of July."
+    },
+    {
+      "index": 6,
+      "text": "In August, he is going to travel around Spain with a backpack and sleep in hostels."
+    },
+    {
+      "index": 7,
+      "text": "He wants to learn about Spanish food."
+    },
+    {
+      "index": 8,
+      "text": "Next Saturday, we are having a barbecue for his birthday."
+    },
+    {
+      "index": 9,
+      "text": "'I'd love to cook!' he says."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

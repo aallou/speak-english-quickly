@@ -2,7 +2,60 @@
 
 Généré par `python3 scripts/content/programme.py` à partir de `content/`. Ne pas modifier à la main.
 
-Total : 72 unités et 24 révisions.
+Total : 108 unités et 36 révisions.
+
+## A2 (12 modules, 36 unités, 12 révisions)
+
+| Module | Unité | Titre | Thème | Grammaire |
+|---|---|---|---|---|
+| 1. Moi et mes proches | 1 | A busy family | Présenter sa famille | Le présent simple |
+| 1. Moi et mes proches | 2 | My best friend | Décrire un ami | Le génitif 's et les adjectifs possessifs |
+| 1. Moi et mes proches | 3 | A day with Grandpa | Passer du temps avec ses grands-parents | Les adverbes de fréquence |
+| 1. Moi et mes proches | R | Sunday lunch | Révision des unités 1 à 3 | Révision |
+| 2. Ma journée | 1 | A day at the café | Raconter une journée de travail | Présent simple ou présent continu |
+| 2. Ma journée | 2 | What time? | Organiser son emploi du temps | Les prépositions de temps : at, on, in |
+| 2. Ma journée | 3 | Can you help me? | Parler de ses capacités | Can et can't |
+| 2. Ma journée | R | A new job | Révision des unités 1 à 3 | Révision |
+| 3. Chez moi | 1 | My new flat | Décrire un logement | There is, there are + some, any |
+| 3. Chez moi | 2 | Where are my keys? | Retrouver un objet perdu | Les prépositions de lieu |
+| 3. Chez moi | 3 | Cleaning day | Faire le ménage | Much, many, a lot of |
+| 3. Chez moi | R | Welcome home | Révision des unités 1 à 3 | Révision |
+| 4. Faire les courses | 1 | At the market | Acheter au marché | How much, how many et I'd like |
+| 4. Faire les courses | 2 | A new jacket | Comparer des vêtements | Les comparatifs |
+| 4. Faire les courses | 3 | The supermarket list | Faire une liste de courses | Some, any et les noms de quantité |
+| 4. Faire les courses | R | Dinner for friends | Révision des unités 1 à 3 | Révision |
+| 5. Le week-end dernier | 1 | A weekend in the country | Raconter son week-end | Le prétérit des verbes réguliers |
+| 5. Le week-end dernier | 2 | The concert | Raconter une sortie | Le prétérit des verbes irréguliers |
+| 5. Le week-end dernier | 3 | Did you have a good holiday? | Poser des questions sur le passé | Questions et négations au prétérit |
+| 5. Le week-end dernier | R | A great weekend | Révision des unités 1 à 3 | Révision |
+| 6. En ville | 1 | Excuse me, where is…? | Demander et indiquer le chemin | L'impératif |
+| 6. En ville | 2 | The best city | Comparer des villes | Le superlatif |
+| 6. En ville | 3 | Rules at the library | Comprendre les règles | Have to et don't have to |
+| 6. En ville | R | A day in Barcelona | Révision des unités 1 à 3 | Révision |
+| 7. Projets | 1 | Next summer | Parler de ses projets | Be going to |
+| 7. Projets | 2 | A busy week | Organiser des rendez-vous | Le présent continu pour le futur |
+| 7. Projets | 3 | My dream job | Parler de ses envies | Want to et would like to |
+| 7. Projets | R | Big plans | Révision des unités 1 à 3 | Révision |
+| 8. La santé | 1 | At the doctor's | Consulter un médecin | Should et shouldn't |
+| 8. La santé | 2 | Swimming pool rules | Comprendre les interdictions | Must et mustn't |
+| 8. La santé | 3 | A healthy life | Adopter de bonnes habitudes | Les adverbes de manière |
+| 8. La santé | R | A new start | Révision des unités 1 à 3 | Révision |
+| 9. Voyages | 1 | Have you ever…? | Parler de ses expériences | Le present perfect : ever et never |
+| 9. Voyages | 2 | At the airport | Prendre l'avion | Le present perfect : just, already, yet |
+| 9. Voyages | 3 | A postcard from Scotland | Écrire à ses proches | Les pronoms compléments |
+| 9. Voyages | R | My travel diary | Révision des unités 1 à 3 | Révision |
+| 10. Le travail | 1 | The future of work | Faire des prédictions | Will pour les prédictions |
+| 10. Le travail | 2 | Maybe tomorrow | Exprimer une possibilité | Might pour la possibilité |
+| 10. Le travail | 3 | Why do you work? | Expliquer un but | To + base verbale pour exprimer un but |
+| 10. Le travail | R | A day at the office | Révision des unités 1 à 3 | Révision |
+| 11. Loisirs | 1 | What do you like doing? | Parler de ses goûts | Like, love, hate, enjoy + -ing |
+| 11. Loisirs | 2 | A rainy day | Donner des raisons et des conséquences | Because et so |
+| 11. Loisirs | 3 | Too tired | Exprimer l'excès | Too et very |
+| 11. Loisirs | R | A weekend of hobbies | Révision des unités 1 à 3 | Révision |
+| 12. Souvenirs | 1 | When I was a child | Évoquer son enfance | Was et were |
+| 12. Souvenirs | 2 | I could swim at five | Parler de ses capacités passées | Could et couldn't |
+| 12. Souvenirs | 3 | The day we met | Raconter un souvenir marquant | When + prétérit |
+| 12. Souvenirs | R | Old photos | Révision des unités 1 à 3 | Révision |
 
 ## B1 (12 modules, 36 unités, 12 révisions)
 

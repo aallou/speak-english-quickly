@@ -1,0 +1,229 @@
+{
+  "level": "A2",
+  "module": 1,
+  "module_title_fr": "Moi et mes proches",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m01-unit-03",
+  "number": 3,
+  "kind": "standard",
+  "title": "A day with Grandpa",
+  "theme_fr": "Passer du temps avec ses grands-parents",
+  "passage": {
+    "title": "A day with Grandpa",
+    "text": "Every Thursday, Nora spends the afternoon with her grandfather. He is eighty-two and lives alone in a small house with a garden. He always makes tea, and she always brings biscuits. They usually sit in the garden and play cards. Her grandfather is very good at cards, and he hardly ever loses. Sometimes they go for a short walk to the river. He walks slowly, but he never complains. He often tells her stories about his life. When he was young, he was a sailor and travelled around the world. Nora loves these afternoons. 'You're my favourite granddaughter,' he says. 'Grandpa, I'm your only granddaughter!' she laughs.",
+    "word_count": 107
+  },
+  "grammar": {
+    "title_fr": "Les adverbes de fréquence",
+    "explanation_fr": "Always, usually, often, sometimes, hardly ever et never indiquent la fréquence d'une action. Ils se placent avant le verbe principal, mais après le verbe be.",
+    "examples_en": [
+      "He always makes tea.",
+      "He hardly ever loses.",
+      "He is never late."
+    ],
+    "tip_fr": "Sometimes peut aussi se placer au début de la phrase : Sometimes they go for a walk."
+  },
+  "vocabulary": [
+    {
+      "word": "spend",
+      "part_of_speech": "v.",
+      "form_in_text": "spends",
+      "definition_en": "to use time doing something",
+      "translation_fr": "passer (du temps)",
+      "example_en": "I spend a lot of time reading."
+    },
+    {
+      "word": "grandfather",
+      "part_of_speech": "n.",
+      "form_in_text": "grandfather",
+      "definition_en": "the father of your mother or father",
+      "translation_fr": "grand-père",
+      "example_en": "My grandfather is ninety."
+    },
+    {
+      "word": "alone",
+      "part_of_speech": "adv.",
+      "form_in_text": "alone",
+      "definition_en": "without other people",
+      "translation_fr": "seul",
+      "example_en": "She lives alone."
+    },
+    {
+      "word": "garden",
+      "part_of_speech": "n.",
+      "form_in_text": "garden",
+      "definition_en": "land next to a house with grass and flowers",
+      "translation_fr": "jardin",
+      "example_en": "We have a small garden."
+    },
+    {
+      "word": "always",
+      "part_of_speech": "adv.",
+      "form_in_text": "always",
+      "definition_en": "every time",
+      "translation_fr": "toujours",
+      "example_en": "I always drink coffee in the morning."
+    },
+    {
+      "word": "biscuit",
+      "part_of_speech": "n.",
+      "form_in_text": "biscuits",
+      "definition_en": "a small dry sweet cake",
+      "translation_fr": "biscuit",
+      "example_en": "Would you like a biscuit?",
+      "variant_us": "cookie",
+      "variant_uk": "biscuit"
+    },
+    {
+      "word": "play cards",
+      "part_of_speech": "v.",
+      "form_in_text": "play cards",
+      "definition_en": "to play a game with cards",
+      "translation_fr": "jouer aux cartes",
+      "example_en": "We play cards after dinner."
+    },
+    {
+      "word": "good at",
+      "part_of_speech": "adj.",
+      "form_in_text": "good at",
+      "definition_en": "able to do something well",
+      "translation_fr": "doué pour",
+      "example_en": "She's good at maths."
+    },
+    {
+      "word": "hardly ever",
+      "part_of_speech": "adv.",
+      "form_in_text": "hardly ever",
+      "definition_en": "almost never",
+      "translation_fr": "presque jamais",
+      "example_en": "I hardly ever watch TV."
+    },
+    {
+      "word": "lose",
+      "part_of_speech": "v.",
+      "form_in_text": "loses",
+      "definition_en": "to not win",
+      "translation_fr": "perdre",
+      "example_en": "Our team lost the match."
+    },
+    {
+      "word": "slowly",
+      "part_of_speech": "adv.",
+      "form_in_text": "slowly",
+      "definition_en": "not fast",
+      "translation_fr": "lentement",
+      "example_en": "Please speak slowly."
+    },
+    {
+      "word": "complain",
+      "part_of_speech": "v.",
+      "form_in_text": "complains",
+      "definition_en": "to say you are not happy about something",
+      "translation_fr": "se plaindre",
+      "example_en": "He always complains about the weather."
+    },
+    {
+      "word": "sailor",
+      "part_of_speech": "n.",
+      "form_in_text": "sailor",
+      "definition_en": "a person who works on a ship",
+      "translation_fr": "marin",
+      "example_en": "My uncle was a sailor."
+    },
+    {
+      "word": "travel",
+      "part_of_speech": "v.",
+      "form_in_text": "travelled",
+      "definition_en": "to go to different places",
+      "translation_fr": "voyager",
+      "example_en": "She travelled around Asia.",
+      "variant_us": "traveled",
+      "variant_uk": "travelled"
+    },
+    {
+      "word": "favourite",
+      "part_of_speech": "adj.",
+      "form_in_text": "favourite",
+      "definition_en": "the one you like most",
+      "translation_fr": "préféré",
+      "example_en": "What's your favourite colour?",
+      "variant_us": "favorite",
+      "variant_uk": "favourite"
+    }
+  ],
+  "speaking_prompts": [
+    "What do you do with your grandparents or older relatives?",
+    "How often do you do these things: cook, do sport, go to the cinema?",
+    "Describe an older person you like.",
+    "Should grandparents look after their grandchildren? Why?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Every Thursday, Nora spends the afternoon with her grandfather."
+    },
+    {
+      "index": 2,
+      "text": "He is eighty-two and lives alone in a small house with a garden."
+    },
+    {
+      "index": 3,
+      "text": "He always makes tea, and she always brings biscuits."
+    },
+    {
+      "index": 4,
+      "text": "They usually sit in the garden and play cards."
+    },
+    {
+      "index": 5,
+      "text": "Her grandfather is very good at cards, and he hardly ever loses."
+    },
+    {
+      "index": 6,
+      "text": "Sometimes they go for a short walk to the river."
+    },
+    {
+      "index": 7,
+      "text": "He walks slowly, but he never complains."
+    },
+    {
+      "index": 8,
+      "text": "He often tells her stories about his life."
+    },
+    {
+      "index": 9,
+      "text": "When he was young, he was a sailor and travelled around the world."
+    },
+    {
+      "index": 10,
+      "text": "Nora loves these afternoons."
+    },
+    {
+      "index": 11,
+      "text": "'You're my favourite granddaughter,' he says."
+    },
+    {
+      "index": 12,
+      "text": "'Grandpa, I'm your only granddaughter!' she laughs."
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}

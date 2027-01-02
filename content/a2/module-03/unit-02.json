@@ -1,0 +1,231 @@
+{
+  "level": "A2",
+  "module": 3,
+  "module_title_fr": "Chez moi",
+  "schema_version": 1,
+  "status": "published",
+  "id": "a2-m03-unit-02",
+  "number": 2,
+  "kind": "standard",
+  "title": "Where are my keys?",
+  "theme_fr": "Retrouver un objet perdu",
+  "passage": {
+    "title": "Where are my keys?",
+    "text": "Every morning, Tom looks for something. Today, he can't find his keys. 'Are they on the table?' his wife asks. No, they aren't. He looks under the sofa, behind the door and in his coat pocket. Nothing. His daughter finds his glasses next to the television, but not the keys. Tom is late for work, and he is getting angry. Then the dog walks into the kitchen. It has something in its mouth. 'Your keys are between the dog's teeth!' his daughter laughs. Tom takes the keys and runs to the car. In front of the house, he stops. 'Where is my phone?'",
+    "word_count": 103
+  },
+  "grammar": {
+    "title_fr": "Les prépositions de lieu",
+    "explanation_fr": "On, in, under, behind, in front of, next to et between indiquent où se trouve quelque chose. On = sur, in = dans, under = sous, behind = derrière, in front of = devant, next to = à côté de, between = entre.",
+    "examples_en": [
+      "Are they on the table?",
+      "He looks under the sofa, behind the door and in his coat pocket.",
+      "She finds his glasses next to the television."
+    ],
+    "tip_fr": "Between s'utilise pour deux choses ; pour un groupe, on dit among."
+  },
+  "vocabulary": [
+    {
+      "word": "look for",
+      "part_of_speech": "v.",
+      "form_in_text": "looks for",
+      "definition_en": "to try to find",
+      "translation_fr": "chercher",
+      "example_en": "I'm looking for my phone."
+    },
+    {
+      "word": "find",
+      "part_of_speech": "v.",
+      "form_in_text": "find",
+      "definition_en": "to see something you are looking for",
+      "translation_fr": "trouver",
+      "example_en": "I can't find my bag."
+    },
+    {
+      "word": "key",
+      "part_of_speech": "n.",
+      "form_in_text": "keys",
+      "definition_en": "a metal object to open a door",
+      "translation_fr": "clé",
+      "example_en": "Where are the car keys?"
+    },
+    {
+      "word": "under",
+      "part_of_speech": "prep.",
+      "form_in_text": "under",
+      "definition_en": "below",
+      "translation_fr": "sous",
+      "example_en": "The cat is under the bed."
+    },
+    {
+      "word": "behind",
+      "part_of_speech": "prep.",
+      "form_in_text": "behind",
+      "definition_en": "at the back of",
+      "translation_fr": "derrière",
+      "example_en": "The garden is behind the house."
+    },
+    {
+      "word": "pocket",
+      "part_of_speech": "n.",
+      "form_in_text": "pocket",
+      "definition_en": "a small bag in your clothes",
+      "translation_fr": "poche",
+      "example_en": "My phone is in my pocket."
+    },
+    {
+      "word": "glasses",
+      "part_of_speech": "n.",
+      "form_in_text": "glasses",
+      "definition_en": "things you wear to see better",
+      "translation_fr": "lunettes",
+      "example_en": "I need my glasses to read."
+    },
+    {
+      "word": "next to",
+      "part_of_speech": "prep.",
+      "form_in_text": "next to",
+      "definition_en": "very near, at the side of",
+      "translation_fr": "à côté de",
+      "example_en": "Sit next to me."
+    },
+    {
+      "word": "late",
+      "part_of_speech": "adj.",
+      "form_in_text": "late",
+      "definition_en": "after the right time",
+      "translation_fr": "en retard",
+      "example_en": "Sorry I'm late."
+    },
+    {
+      "word": "angry",
+      "part_of_speech": "adj.",
+      "form_in_text": "angry",
+      "definition_en": "not happy, annoyed",
+      "translation_fr": "en colère",
+      "example_en": "My father was angry."
+    },
+    {
+      "word": "mouth",
+      "part_of_speech": "n.",
+      "form_in_text": "mouth",
+      "definition_en": "the part of your face for eating and speaking",
+      "translation_fr": "bouche",
+      "example_en": "Open your mouth, please."
+    },
+    {
+      "word": "between",
+      "part_of_speech": "prep.",
+      "form_in_text": "between",
+      "definition_en": "in the middle of two things",
+      "translation_fr": "entre",
+      "example_en": "The bank is between the café and the shop."
+    },
+    {
+      "word": "teeth",
+      "part_of_speech": "n.",
+      "form_in_text": "teeth",
+      "definition_en": "the white things in your mouth for eating",
+      "translation_fr": "dents",
+      "example_en": "Brush your teeth."
+    },
+    {
+      "word": "run",
+      "part_of_speech": "v.",
+      "form_in_text": "runs",
+      "definition_en": "to move very fast on your legs",
+      "translation_fr": "courir",
+      "example_en": "He runs to catch the bus."
+    },
+    {
+      "word": "in front of",
+      "part_of_speech": "prep.",
+      "form_in_text": "In front of",
+      "definition_en": "before, facing",
+      "translation_fr": "devant",
+      "example_en": "There's a tree in front of my house."
+    }
+  ],
+  "speaking_prompts": [
+    "What do you often lose at home?",
+    "Describe where things are in your kitchen, using on, in, under and next to.",
+    "Describe your desk or your bag.",
+    "Are you an organised person? Why or why not?"
+  ],
+  "segments": [
+    {
+      "index": 1,
+      "text": "Every morning, Tom looks for something."
+    },
+    {
+      "index": 2,
+      "text": "Today, he can't find his keys."
+    },
+    {
+      "index": 3,
+      "text": "'Are they on the table?' his wife asks."
+    },
+    {
+      "index": 4,
+      "text": "No, they aren't."
+    },
+    {
+      "index": 5,
+      "text": "He looks under the sofa, behind the door and in his coat pocket."
+    },
+    {
+      "index": 6,
+      "text": "Nothing."
+    },
+    {
+      "index": 7,
+      "text": "His daughter finds his glasses next to the television, but not the keys."
+    },
+    {
+      "index": 8,
+      "text": "Tom is late for work, and he is getting angry."
+    },
+    {
+      "index": 9,
+      "text": "Then the dog walks into the kitchen."
+    },
+    {
+      "index": 10,
+      "text": "It has something in its mouth."
+    },
+    {
+      "index": 11,
+      "text": "'Your keys are between the dog's teeth!' his daughter laughs."
+    },
+    {
+      "index": 12,
+      "text": "Tom takes the keys and runs to the car."
+    },
+    {
+      "index": 13,
+      "text": "In front of the house, he stops."
+    },
+    {
+      "index": 14,
+      "text": "'Where is my phone?'"
+    }
+  ],
+  "audio": {
+    "us": {
+      "voice": "af_heart",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    },
+    "uk": {
+      "voice": "bm_fable",
+      "status": "to_generate",
+      "file": null,
+      "duration_ms": null,
+      "segment_timings": null,
+      "word_timings": null
+    }
+  }
+}
