@@ -12,7 +12,7 @@
 5. [Production chez Scaleway](#5-production-chez-scaleway)
 6. [Données](#6-données)
 7. [API](#7-api)
-8. [Audio, accents et stockage](#8-audio-accents-et-stockage) ; 8 bis. [Progression et tableau de bord](#8-bis-progression-et-tableau-de-bord) ; 8 ter. [Codes d'activation et droits](#8-ter-codes-dactivation-et-droits) ; 8 quater. [Back-office](#8-quater-back-office)
+8. [Audio, accents et stockage](#8-audio-accents-et-stockage) ; 8 bis. [Progression et tableau de bord](#8-bis-progression-et-tableau-de-bord) ; 8 ter. [Codes d'activation et droits](#8-ter-codes-dactivation-et-droits) ; 8 quater. [Back-office](#8-quater-back-office) ; 8 quinquies. [Site public et langues](#8-quinquies-site-public-et-langues)
 9. [Connexion sans mot de passe](#9-connexion-sans-mot-de-passe)
 10. [Fabrication du contenu](#10-fabrication-du-contenu)
 11. [Qualité, CI et déploiement](#11-qualité-ci-et-déploiement)
@@ -280,6 +280,27 @@ Une **offre** (`offers`) donne accès à un ou plusieurs niveaux, pour une duré
 **Horodatage dans l'éditeur.** Trois façons, combinables : importer le JSON produit par `generate_kokoro.py` (phrases et mots), répartir les phrases sur la durée au prorata de leur longueur, ou caler chaque phrase à l'oreille (le bouton ⏱ copie la position de lecture). Le surlignage mot à mot de l'étape Lire demande l'horodatage des mots, que seul l'import fournit.
 
 **Comptes bloqués.** `users.blocked_at` : la connexion est refusée (`403 account_blocked`) et les sessions sont fermées.
+
+## 8 quinquies. Site public et langues
+
+**Pages publiques** (F-71), dans `apps/web/app` : textes et gabarit dans `_site/` (dossier privé, hors routes), une route par page et par langue.
+
+| Page | Français | Anglais |
+|---|---|---|
+| Accueil | `/` | `/en` |
+| Méthode | `/methode` | `/en/method` |
+| Tarifs | `/tarifs` | `/en/pricing` |
+| Mentions légales | `/mentions-legales` | `/en/legal-notice` |
+| Confidentialité | `/confidentialite` | `/en/privacy` |
+| CGU | `/cgu` | `/en/terms` |
+
+Les textes sont dans `_site/texts.ts` (et `HomePage.tsx` pour l'accueil). Les informations propres à l'éditeur, marquées **[À COMPLÉTER]** (société, adresse, contact, prix, prestataire d'email, durée des journaux), sont à remplir avant la mise en ligne. L'accueil est régénéré toutes les 10 minutes (liste des niveaux lue dans l'API).
+
+**Langue de l'interface.** Un cookie `speakloop_locale` (`fr` ou `en`) fixe la langue de l'application ; à défaut, la langue du navigateur, sinon le français (`lib/locale-server.ts`). La mise en page racine la lit et la transmet aux composants par `LocaleProvider` / `useLocale()` (`lib/locale.tsx`). Le cookie est posé par le lien de langue de l'en-tête, par la visite d'une page `/en/…` (ou de son équivalent français), par le choix de langue de Mon compte et à la connexion (langue du profil). Les pages publiques ont une adresse par langue ; les pages de l'application (niveaux, unités, compte…) gardent la même adresse et s'affichent dans la langue du cookie. Un petit `proxy.ts` transmet le chemin demandé, pour que `<html lang>` soit juste sur les pages `/en`. Le back-office reste en français.
+
+**Référencement.** Chaque page publique a un titre, une description, une adresse canonique et ses équivalents dans l'autre langue (`hreflang`, `_site/metadata.ts`), plus Open Graph. `sitemap.xml` liste les pages publiques dans les deux langues et `/niveaux` ; `robots.txt` exclut les espaces privés (`/admin`, `/compte`, `/tableau-de-bord`…). Les adresses absolues viennent de `NEXT_PUBLIC_SITE_URL`.
+
+**Cookies.** Seulement le cookie de session et celui de langue, tous deux nécessaires au service : pas de bandeau de consentement (expliqué dans la politique de confidentialité).
 
 ## 9. Connexion sans mot de passe
 

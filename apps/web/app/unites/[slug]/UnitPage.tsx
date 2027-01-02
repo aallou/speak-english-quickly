@@ -14,8 +14,8 @@ import { browserApi, errorMessage } from '../../lib/api';
 import { addGuestListen, addGuestStep, guestMarks, guestUnit } from '../../lib/guest';
 import { SpeakStep, VocabularyStep } from './StudySteps';
 import { SPEEDS, useUnitAudio, type UnitAudio } from './useUnitAudio';
+import { useLocale } from '../../lib/locale';
 
-const locale = 'fr';
 type Tab = UnitStep;
 const TABS: UnitStep[] = ['listen', 'shadow', 'read', 'vocabulary', 'speak'];
 
@@ -26,6 +26,7 @@ function fmt(ms: number) {
 
 /** Page unité, étapes Écouter, Shadowing et Lire (F-20 à F-23). */
 export function UnitPage({ slug }: { slug: string }) {
+  const locale = useLocale();
   const [unit, setUnit] = useState<UnitDetail | null>(null);
   const [error, setError] = useState<string | null>(null);
   const [tab, setTab] = useState<Tab>('listen');
@@ -228,6 +229,7 @@ function UnitBody(props: {
   onChanged: () => Promise<void>;
   guest: boolean;
 }) {
+  const locale = useLocale();
   const { unit, accent, tab, required } = props;
   const audio = useUnitAudio(unit, accent, props.onCompleteListen);
 
@@ -248,6 +250,7 @@ function UnitBody(props: {
 }
 
 function Player({ audio, unit }: { audio: UnitAudio; unit: UnitDetail }) {
+  const locale = useLocale();
   return (
     <div className="stack">
       <div className="row">
@@ -314,6 +317,7 @@ function ListenStep({
   listenCount: number;
   guest: boolean;
 }) {
+  const locale = useLocale();
   return (
     <>
       <p className="muted">{t(locale, 'unit.listenHint', { required })}</p>
@@ -348,6 +352,7 @@ function ShadowStep({
   accent: Accent;
   onMarkStep: (step: UnitStep) => Promise<void>;
 }) {
+  const locale = useLocale();
   const segments = unit.segments ?? [];
   const timings = unit.audio[accent].segments;
   const [i, setI] = useState(0);
@@ -455,6 +460,7 @@ function ReadStep({
   accent: Accent;
   onMarkStep: (step: UnitStep) => Promise<void>;
 }) {
+  const locale = useLocale();
   const words = unit.audio[accent].words ?? [];
   const text = (unit.segments ?? []).map((s) => s.text).join(' ');
   const tokens = useMemo(() => alignTextToWords(text, words), [text, words]);
@@ -500,6 +506,7 @@ function StepDone({
   canMark: boolean;
   onMark: () => void;
 }) {
+  const locale = useLocale();
   if (done) return <p className="ok small">✓ {t(locale, 'unit.stepDone')}</p>;
   if (!canMark) return null;
   return (

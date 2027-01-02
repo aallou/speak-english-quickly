@@ -2,19 +2,26 @@ import type { Metadata } from 'next';
 import { cssVariables } from '@speakloop/ui-tokens';
 import type { ReactNode } from 'react';
 import './globals.css';
+import { LocaleProvider } from './lib/locale';
+import { getLocale } from './lib/locale-server';
+import { SITE_URL } from './_site/routes';
 
 export const metadata: Metadata = {
-  title: 'SpeakLoop',
+  metadataBase: new URL(SITE_URL),
+  title: { default: 'SpeakLoop', template: '%s · SpeakLoop' },
   description: 'Parlez anglais, pas seulement le comprendre.',
 };
 
-export default function RootLayout({ children }: { children: ReactNode }) {
+export default async function RootLayout({ children }: { children: ReactNode }) {
+  const locale = await getLocale();
   return (
-    <html lang="fr">
+    <html lang={locale}>
       <head>
         <style>{`:root{${cssVariables()}}`}</style>
       </head>
-      <body>{children}</body>
+      <body>
+        <LocaleProvider locale={locale}>{children}</LocaleProvider>
+      </body>
     </html>
   );
 }

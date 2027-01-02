@@ -777,3 +777,109 @@ a {
 .admin .timing-row .row {
   flex-wrap: nowrap;
 }
+
+/* ─── Site public ─────────────────────────────────────────── */
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 18px 24px;
+}
+.site-logo {
+  font-weight: 800;
+  font-size: 22px;
+  color: var(--color-petrol);
+  text-decoration: none;
+}
+.site-header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+.site-header nav a {
+  color: var(--color-petrol);
+  text-decoration: none;
+  font-weight: 500;
+}
+.site-header nav a:hover {
+  text-decoration: underline;
+}
+.hero {
+  padding: 48px 0 56px;
+}
+.hero h1 {
+  font-size: clamp(34px, 6vw, 56px);
+  line-height: 1.08;
+  max-width: 14em;
+}
+.lead {
+  font-size: 19px;
+  line-height: 1.55;
+  max-width: 38em;
+}
+.site-section {
+  padding: 32px 24px;
+}
+.method-steps {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 12px;
+}
+.method-steps li {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.step-number {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background: var(--color-terracotta);
+  color: var(--color-white);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+}
+.prose h2 {
+  margin-top: 28px;
+}
+.prose p {
+  line-height: 1.6;
+}
+.site-footer {
+  max-width: 1040px;
+  margin: 48px auto 0;
+  padding: 24px;
+  border-top: 1px solid var(--color-champagne);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 32px;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.site-footer a {
+  color: var(--color-petrol);
+}
+.home-levels {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 12px;
+}
+.home-levels a {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  height: 100%;
+  box-sizing: border-box;
+}

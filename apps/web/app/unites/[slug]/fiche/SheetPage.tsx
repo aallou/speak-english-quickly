@@ -5,11 +5,11 @@ import { t } from '@speakloop/i18n';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
 import { browserApi, errorMessage } from '../../../lib/api';
-
-const locale = 'fr';
+import { useLocale } from '../../../lib/locale';
 
 /** Fiche A4 de l'unité (F-30) : texte, vocabulaire, grammaire, questions. « Enregistrer en PDF » depuis l'impression. */
 export function SheetPage({ slug }: { slug: string }) {
+  const locale = useLocale();
   const [unit, setUnit] = useState<UnitDetail | null>(null);
   const [error, setError] = useState<string | null>(null);
 
